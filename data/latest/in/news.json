@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "snapshotDate": "2026-12-02",
-  "collectedAt": "2026-12-01T17:10:10.095Z",
-  "sourceUpdatedAt": "2026-12-01T09:10:09-07:00",
+  "snapshotDate": "2026-12-03",
+  "collectedAt": "2026-12-02T22:32:51.882Z",
+  "sourceUpdatedAt": "2026-12-02T14:32:51-07:00",
   "source": "Apple iTunes RSS",
   "sourceUrl": "https://itunes.apple.com/in/rss/toppaidapplications/limit=100/genre=6009/json",
   "chartType": "paid",
@@ -17,16 +17,38 @@
     "name": "新闻"
   },
   "requestedLimit": 100,
-  "expectedCount": 59,
-  "actualCount": 59,
+  "expectedCount": 57,
+  "actualCount": 57,
   "status": "complete",
   "issues": [],
-  "previousSnapshotDate": "2026-11-30",
+  "previousSnapshotDate": "2026-12-02",
   "apps": [
     {
       "rank": 1,
+      "previousRank": 30,
+      "rankChange": 29,
+      "isNew": false,
+      "appleId": "1527233179",
+      "name": "WatchFeed - RSS for Feedly",
+      "developer": "Nienhuis Development",
+      "developerUrl": "https://apps.apple.com/in/developer/nienhuis-development/id1522036501?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/92/ff/9592fff1-e23d-2a9c-53a5-00351dbc9448/AppIcon-0-0-1x_U007emarketing-0-10-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/watchfeed-rss-for-feedly/id1527233179?uo=2",
+      "price": {
+        "amount": 99,
+        "currency": "INR",
+        "formatted": "₹ 99"
+      },
+      "primaryCategory": {
+        "id": "6009",
+        "name": "News"
+      },
+      "releaseDate": "25 September 2020"
+    },
+    {
+      "rank": 2,
       "previousRank": 1,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1607080654",
       "name": "Khabri Bai - My News Buddy",
@@ -46,9 +68,9 @@
       "releaseDate": "26 January 2022"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "previousRank": 2,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1529445840",
       "name": "Reeder Classic",
@@ -68,9 +90,9 @@
       "releaseDate": "16 October 2020"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "previousRank": 3,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "393858566",
       "name": "Downcast",
@@ -90,9 +112,9 @@
       "releaseDate": "01 October 2010"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "previousRank": 4,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1474335294",
       "name": "GoodLinks: Read Later",
@@ -112,9 +134,9 @@
       "releaseDate": "10 June 2020"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "previousRank": 5,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1326693810",
       "name": "Outcast for Watch",
@@ -132,28 +154,6 @@
         "name": "News"
       },
       "releaseDate": "23 January 2018"
-    },
-    {
-      "rank": 6,
-      "previousRank": 6,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "313147645",
-      "name": "World Newspapers - 200 countries",
-      "developer": "BoCoSoft,Inc.",
-      "developerUrl": "https://apps.apple.com/in/developer/bocosoft-inc/id303687884?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple111/v4/ee/9c/84/ee9c8490-f891-fad8-0f45-416991e6475f/mzl.ayjsojhw.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/world-newspapers-200-countries/id313147645?uo=2",
-      "price": {
-        "amount": 99,
-        "currency": "INR",
-        "formatted": "₹ 99"
-      },
-      "primaryCategory": {
-        "id": "6009",
-        "name": "News"
-      },
-      "releaseDate": "07 May 2009"
     },
     {
       "rank": 7,
@@ -179,8 +179,30 @@
     },
     {
       "rank": 8,
+      "previousRank": 6,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "313147645",
+      "name": "World Newspapers - 200 countries",
+      "developer": "BoCoSoft,Inc.",
+      "developerUrl": "https://apps.apple.com/in/developer/bocosoft-inc/id303687884?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple111/v4/ee/9c/84/ee9c8490-f891-fad8-0f45-416991e6475f/mzl.ayjsojhw.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/world-newspapers-200-countries/id313147645?uo=2",
+      "price": {
+        "amount": 99,
+        "currency": "INR",
+        "formatted": "₹ 99"
+      },
+      "primaryCategory": {
+        "id": "6009",
+        "name": "News"
+      },
+      "releaseDate": "07 May 2009"
+    },
+    {
+      "rank": 9,
       "previousRank": 8,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "903637019",
       "name": "The Aviation Herald",
@@ -200,15 +222,15 @@
       "releaseDate": "01 August 2014"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "previousRank": 9,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1531976425",
       "name": "lire: RSS Reader",
       "developer": "Kunal Sood",
       "developerUrl": "https://apps.apple.com/in/developer/kunal-sood/id542137548?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/08/d1/58/08d158cc-f728-344f-8306-0980a6cb7385/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/13/f1/4413f15e-75fa-d7cd-0cf8-2a466e31743b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
       "storeUrl": "https://apps.apple.com/in/app/lire-rss-reader/id1531976425?uo=2",
       "price": {
         "amount": 999,
@@ -222,9 +244,9 @@
       "releaseDate": "16 September 2020"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "previousRank": 10,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "919056339",
       "name": "Feeddler RSS Reader Pro",
@@ -244,9 +266,9 @@
       "releaseDate": "25 September 2014"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "previousRank": 11,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "414419105",
       "name": "iCatcher! Podcast App",
@@ -266,9 +288,9 @@
       "releaseDate": "14 March 2011"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "previousRank": 12,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "314600768",
       "name": "QuakeWatch",
@@ -288,9 +310,9 @@
       "releaseDate": "06 May 2009"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "previousRank": 13,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6758530974",
       "name": "Current - RSS Feed Reader",
@@ -310,9 +332,9 @@
       "releaseDate": "17 February 2026"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "previousRank": 14,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "590254755",
       "name": "Contacts Cleaner Pro !",
@@ -332,9 +354,9 @@
       "releaseDate": "24 January 2013"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "previousRank": 15,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1279768116",
       "name": "Legi (RSS Feed Reader)",
@@ -354,9 +376,9 @@
       "releaseDate": "03 January 2018"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "previousRank": 16,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1084209377",
       "name": "HackerWeb - Hacker News client",
@@ -374,28 +396,6 @@
         "name": "News"
       },
       "releaseDate": "29 February 2016"
-    },
-    {
-      "rank": 17,
-      "previousRank": 17,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "292410356",
-      "name": "NewsTap (Usenet Newsreader)",
-      "developer": "Alexander Clauss",
-      "developerUrl": "https://apps.apple.com/in/developer/alexander-clauss/id286091996?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/74/e8/4174e864-fb01-875c-9ea2-7ac98ebc5485/AppIcon-New-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/newstap-usenet-newsreader/id292410356?uo=2",
-      "price": {
-        "amount": 399,
-        "currency": "INR",
-        "formatted": "₹ 399"
-      },
-      "primaryCategory": {
-        "id": "6009",
-        "name": "News"
-      },
-      "releaseDate": "07 October 2008"
     },
     {
       "rank": 18,
@@ -663,30 +663,8 @@
     },
     {
       "rank": 30,
-      "previousRank": 30,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "1527233179",
-      "name": "WatchFeed - RSS for Feedly",
-      "developer": "Nienhuis Development",
-      "developerUrl": "https://apps.apple.com/in/developer/nienhuis-development/id1522036501?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/92/ff/9592fff1-e23d-2a9c-53a5-00351dbc9448/AppIcon-0-0-1x_U007emarketing-0-10-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/watchfeed-rss-for-feedly/id1527233179?uo=2",
-      "price": {
-        "amount": 99,
-        "currency": "INR",
-        "formatted": "₹ 99"
-      },
-      "primaryCategory": {
-        "id": "6009",
-        "name": "News"
-      },
-      "releaseDate": "25 September 2020"
-    },
-    {
-      "rank": 31,
       "previousRank": 31,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1450659317",
       "name": "Deep Web & Dark Web",
@@ -706,9 +684,9 @@
       "releaseDate": "31 January 2019"
     },
     {
-      "rank": 32,
+      "rank": 31,
       "previousRank": 32,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1117146910",
       "name": "Speak News - RSS news reader",
@@ -728,9 +706,9 @@
       "releaseDate": "09 September 2016"
     },
     {
-      "rank": 33,
+      "rank": 32,
       "previousRank": 33,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "724226640",
       "name": "RIP VIP: The Death Alert App.",
@@ -750,9 +728,9 @@
       "releaseDate": "22 October 2013"
     },
     {
-      "rank": 34,
+      "rank": 33,
       "previousRank": 34,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "698220406",
       "name": "Pincase - A Pinboard.in client, that is simple, elegant and powerful, perfect for managing your daily discoveries.",
@@ -772,9 +750,9 @@
       "releaseDate": "25 September 2013"
     },
     {
-      "rank": 35,
+      "rank": 34,
       "previousRank": 35,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "348142406",
       "name": "VIC Fires",
@@ -794,9 +772,9 @@
       "releaseDate": "28 December 2009"
     },
     {
-      "rank": 36,
+      "rank": 35,
       "previousRank": 36,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "6740914910",
       "name": "Explorineer | 10min IT Trends",
@@ -816,9 +794,9 @@
       "releaseDate": "26 January 2025"
     },
     {
-      "rank": 37,
+      "rank": 36,
       "previousRank": 37,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1622782342",
       "name": "HeadNews",
@@ -838,9 +816,9 @@
       "releaseDate": "12 May 2022"
     },
     {
-      "rank": 38,
+      "rank": 37,
       "previousRank": 38,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1585543362",
       "name": "Feedibus — RSS Feed Reader",
@@ -860,9 +838,9 @@
       "releaseDate": "07 October 2021"
     },
     {
-      "rank": 39,
+      "rank": 38,
       "previousRank": 39,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1479540317",
       "name": "USA Headlines",
@@ -882,9 +860,9 @@
       "releaseDate": "14 September 2019"
     },
     {
-      "rank": 40,
+      "rank": 39,
       "previousRank": 40,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "723422355",
       "name": "Network - Podcast App",
@@ -904,9 +882,9 @@
       "releaseDate": "18 December 2013"
     },
     {
-      "rank": 41,
+      "rank": 40,
       "previousRank": 41,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "6796877599",
       "name": "Wallflower - Boring Reader",
@@ -926,9 +904,9 @@
       "releaseDate": "18 August 2026"
     },
     {
-      "rank": 42,
+      "rank": 41,
       "previousRank": 42,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "6783929706",
       "name": "Gotcha RSS Feed",
@@ -948,9 +926,9 @@
       "releaseDate": "03 July 2026"
     },
     {
-      "rank": 43,
+      "rank": 42,
       "previousRank": 43,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "6761442829",
       "name": "Corvus RSS Reader for Safari",
@@ -970,8 +948,8 @@
       "releaseDate": "09 April 2026"
     },
     {
-      "rank": 44,
-      "previousRank": 45,
+      "rank": 43,
+      "previousRank": 44,
       "rankChange": 1,
       "isNew": false,
       "appleId": "6757721236",
@@ -992,8 +970,8 @@
       "releaseDate": "23 January 2026"
     },
     {
-      "rank": 45,
-      "previousRank": 46,
+      "rank": 44,
+      "previousRank": 45,
       "rankChange": 1,
       "isNew": false,
       "appleId": "6738314614",
@@ -1014,31 +992,9 @@
       "releaseDate": "20 December 2024"
     },
     {
-      "rank": 46,
+      "rank": 45,
       "previousRank": 47,
-      "rankChange": 1,
-      "isNew": false,
-      "appleId": "6736364779",
-      "name": "Loop - Podcast Player",
-      "developer": "Augusto Simionato",
-      "developerUrl": "https://apps.apple.com/in/developer/augusto-simionato/id1734532605?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/43/3c/a3/433ca3a2-4a5f-09fd-04f3-ed54c58bd38c/loop-0-0-1x_U007epad-0-0-0-1-0-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/loop-podcast-player/id6736364779?uo=2",
-      "price": {
-        "amount": 499,
-        "currency": "INR",
-        "formatted": "₹ 499"
-      },
-      "primaryCategory": {
-        "id": "6009",
-        "name": "News"
-      },
-      "releaseDate": "19 February 2025"
-    },
-    {
-      "rank": 47,
-      "previousRank": 48,
-      "rankChange": 1,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "6590631281",
       "name": "Jubilee25",
@@ -1058,9 +1014,9 @@
       "releaseDate": "24 December 2024"
     },
     {
-      "rank": 48,
-      "previousRank": 49,
-      "rankChange": 1,
+      "rank": 46,
+      "previousRank": 48,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "6497563903",
       "name": "TV Show Tracker - TV Club",
@@ -1080,9 +1036,9 @@
       "releaseDate": "22 April 2024"
     },
     {
-      "rank": 49,
-      "previousRank": 50,
-      "rankChange": 1,
+      "rank": 47,
+      "previousRank": 49,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "6453764375",
       "name": "NQSubBlock - Block Sub Banner",
@@ -1102,9 +1058,9 @@
       "releaseDate": "06 October 2023"
     },
     {
-      "rank": 50,
-      "previousRank": 51,
-      "rankChange": 1,
+      "rank": 48,
+      "previousRank": 50,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "1667142134",
       "name": "Reader mini - 24H News & RSS",
@@ -1124,15 +1080,15 @@
       "releaseDate": "10 May 2023"
     },
     {
-      "rank": 51,
-      "previousRank": 52,
-      "rankChange": 1,
+      "rank": 49,
+      "previousRank": 51,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "1528917651",
       "name": "Den for Readers",
       "developer": "Garrett Johnson",
       "developerUrl": "https://apps.apple.com/in/developer/garrett-johnson/id1437349438?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8c/90/87/8c9087dd-e260-63b8-9fe8-1917ed228004/Den-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1e/77/d3/1e77d340-8e92-9b69-e047-189f1c7011e9/Den-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
       "storeUrl": "https://apps.apple.com/in/app/den-for-readers/id1528917651?uo=2",
       "price": {
         "amount": 499,
@@ -1146,9 +1102,9 @@
       "releaseDate": "03 September 2020"
     },
     {
-      "rank": 52,
-      "previousRank": 53,
-      "rankChange": 1,
+      "rank": 50,
+      "previousRank": 52,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "1480957425",
       "name": "Breaking news Premium",
@@ -1168,9 +1124,9 @@
       "releaseDate": "28 September 2019"
     },
     {
-      "rank": 53,
-      "previousRank": 54,
-      "rankChange": 1,
+      "rank": 51,
+      "previousRank": 53,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "1255399496",
       "name": "华人头条(专业版)-海外华人新闻资讯生活平台",
@@ -1190,9 +1146,9 @@
       "releaseDate": "13 October 2017"
     },
     {
-      "rank": 54,
-      "previousRank": 55,
-      "rankChange": 1,
+      "rank": 52,
+      "previousRank": 54,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "1081117281",
       "name": "Keyboard Translator Pro",
@@ -1212,9 +1168,9 @@
       "releaseDate": "10 February 2016"
     },
     {
-      "rank": 55,
-      "previousRank": 56,
-      "rankChange": 1,
+      "rank": 53,
+      "previousRank": 55,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "1072795232",
       "name": "Color Keys Keyboard Pro",
@@ -1234,9 +1190,9 @@
       "releaseDate": "13 January 2016"
     },
     {
-      "rank": 56,
-      "previousRank": 57,
-      "rankChange": 1,
+      "rank": 54,
+      "previousRank": 56,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "897185985",
       "name": "Mocast",
@@ -1256,9 +1212,9 @@
       "releaseDate": "18 July 2014"
     },
     {
-      "rank": 57,
-      "previousRank": 58,
-      "rankChange": 1,
+      "rank": 55,
+      "previousRank": 57,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "403879490",
       "name": "Sylfeed",
@@ -1278,9 +1234,9 @@
       "releaseDate": "22 March 2011"
     },
     {
-      "rank": 58,
-      "previousRank": 59,
-      "rankChange": 1,
+      "rank": 56,
+      "previousRank": 58,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "376534631",
       "name": "Italian TV Schedule",
@@ -1300,9 +1256,9 @@
       "releaseDate": "11 June 2010"
     },
     {
-      "rank": 59,
-      "previousRank": 60,
-      "rankChange": 1,
+      "rank": 57,
+      "previousRank": 59,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "323994185",
       "name": "TextTV",

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "snapshotDate": "2026-12-02",
-  "collectedAt": "2026-12-01T17:09:36.634Z",
-  "sourceUpdatedAt": "2026-12-01T09:09:36-07:00",
+  "snapshotDate": "2026-12-03",
+  "collectedAt": "2026-12-02T22:32:18.010Z",
+  "sourceUpdatedAt": "2026-12-02T14:32:17-07:00",
   "source": "Apple iTunes RSS",
   "sourceUrl": "https://itunes.apple.com/de/rss/toppaidapplications/limit=100/genre=6009/json",
   "chartType": "paid",
@@ -17,37 +17,15 @@
     "name": "新闻"
   },
   "requestedLimit": 100,
-  "expectedCount": 96,
-  "actualCount": 96,
+  "expectedCount": 95,
+  "actualCount": 95,
   "status": "complete",
   "issues": [],
-  "previousSnapshotDate": "2026-11-30",
+  "previousSnapshotDate": "2026-12-02",
   "apps": [
     {
       "rank": 1,
-      "previousRank": 4,
-      "rankChange": 3,
-      "isNew": false,
-      "appleId": "393858566",
-      "name": "Downcast",
-      "developer": "Jamawkinaw Enterprises LLC",
-      "developerUrl": "https://apps.apple.com/de/developer/jamawkinaw-enterprises-llc/id393858569?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c8/35/7d/c8357d34-cc7a-f888-c6b6-4ebb3d8d6f2a/AppIcon-0-0-1x_U007epad-0-1-0-512MB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/downcast/id393858566?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "EUR",
-        "formatted": "2,99 €"
-      },
-      "primaryCategory": {
-        "id": "6009",
-        "name": "Nachrichten"
-      },
-      "releaseDate": "01.10.2010"
-    },
-    {
-      "rank": 2,
-      "previousRank": 3,
+      "previousRank": 2,
       "rankChange": 1,
       "isNew": false,
       "appleId": "317642402",
@@ -68,9 +46,31 @@
       "releaseDate": "04.06.2009"
     },
     {
+      "rank": 2,
+      "previousRank": 4,
+      "rankChange": 2,
+      "isNew": false,
+      "appleId": "1474335294",
+      "name": "GoodLinks: Später lesen",
+      "developer": "Ngoc Luu",
+      "developerUrl": "https://apps.apple.com/de/developer/ngoc-luu/id476810735?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/ef/a8/26efa829-8302-eff8-25a5-c877794235aa/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/goodlinks-sp%C3%A4ter-lesen/id1474335294?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "EUR",
+        "formatted": "9,99 €"
+      },
+      "primaryCategory": {
+        "id": "6009",
+        "name": "Nachrichten"
+      },
+      "releaseDate": "10.06.2020"
+    },
+    {
       "rank": 3,
-      "previousRank": 11,
-      "rankChange": 8,
+      "previousRank": 3,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1032668306",
       "name": "News Explorer",
@@ -91,30 +91,30 @@
     },
     {
       "rank": 4,
-      "previousRank": 2,
-      "rankChange": -2,
+      "previousRank": 82,
+      "rankChange": 78,
       "isNew": false,
-      "appleId": "1474335294",
-      "name": "GoodLinks: Später lesen",
-      "developer": "Ngoc Luu",
-      "developerUrl": "https://apps.apple.com/de/developer/ngoc-luu/id476810735?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/ef/a8/26efa829-8302-eff8-25a5-c877794235aa/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/goodlinks-sp%C3%A4ter-lesen/id1474335294?uo=2",
+      "appleId": "6821134750",
+      "name": "Fanfold: News als Magazin",
+      "developer": "HMZ craftsmanship GmbH",
+      "developerUrl": "https://apps.apple.com/de/developer/hmz-craftsmanship-gmbh/id1785155432?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/5d/25/295d252b-57cd-8662-0edb-cad3a7b499ab/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/fanfold-news-als-magazin/id6821134750?uo=2",
       "price": {
-        "amount": 9.99,
+        "amount": 5.99,
         "currency": "EUR",
-        "formatted": "9,99 €"
+        "formatted": "5,99 €"
       },
       "primaryCategory": {
         "id": "6009",
         "name": "Nachrichten"
       },
-      "releaseDate": "10.06.2020"
+      "releaseDate": "15.10.2026"
     },
     {
       "rank": 5,
-      "previousRank": 1,
-      "rankChange": -4,
+      "previousRank": 5,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1529445840",
       "name": "Reeder Classic",
@@ -135,8 +135,52 @@
     },
     {
       "rank": 6,
-      "previousRank": 18,
-      "rankChange": 12,
+      "previousRank": 1,
+      "rankChange": -5,
+      "isNew": false,
+      "appleId": "393858566",
+      "name": "Downcast",
+      "developer": "Jamawkinaw Enterprises LLC",
+      "developerUrl": "https://apps.apple.com/de/developer/jamawkinaw-enterprises-llc/id393858569?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c8/35/7d/c8357d34-cc7a-f888-c6b6-4ebb3d8d6f2a/AppIcon-0-0-1x_U007epad-0-1-0-512MB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/downcast/id393858566?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "EUR",
+        "formatted": "2,99 €"
+      },
+      "primaryCategory": {
+        "id": "6009",
+        "name": "Nachrichten"
+      },
+      "releaseDate": "01.10.2010"
+    },
+    {
+      "rank": 7,
+      "previousRank": 8,
+      "rankChange": 1,
+      "isNew": false,
+      "appleId": "1531976425",
+      "name": "lire: RSS Reader",
+      "developer": "Kunal Sood",
+      "developerUrl": "https://apps.apple.com/de/developer/kunal-sood/id542137548?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/13/f1/4413f15e-75fa-d7cd-0cf8-2a466e31743b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/lire-rss-reader/id1531976425?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "EUR",
+        "formatted": "9,99 €"
+      },
+      "primaryCategory": {
+        "id": "6009",
+        "name": "Nachrichten"
+      },
+      "releaseDate": "16.09.2020"
+    },
+    {
+      "rank": 8,
+      "previousRank": 6,
+      "rankChange": -2,
       "isNew": false,
       "appleId": "6758530974",
       "name": "Current - RSS Feed Reader",
@@ -156,15 +200,15 @@
       "releaseDate": "17.02.2026"
     },
     {
-      "rank": 7,
-      "previousRank": 84,
-      "rankChange": 77,
+      "rank": 9,
+      "previousRank": 7,
+      "rankChange": -2,
       "isNew": false,
       "appleId": "6765636604",
       "name": "Lettura",
       "developer": "Giulio Magnifico",
       "developerUrl": "https://apps.apple.com/de/developer/giulio-magnifico/id1887787417?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/9c/7f/8f9c7f4f-aceb-556a-fb49-cdc55d9db999/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/e7/3f/98e73f0b-08f0-9e16-3323-eba22288d901/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
       "storeUrl": "https://apps.apple.com/de/app/lettura/id6765636604?uo=2",
       "price": {
         "amount": 3.99,
@@ -178,31 +222,9 @@
       "releaseDate": "01.09.2026"
     },
     {
-      "rank": 8,
-      "previousRank": 5,
-      "rankChange": -3,
-      "isNew": false,
-      "appleId": "1531976425",
-      "name": "lire: RSS Reader",
-      "developer": "Kunal Sood",
-      "developerUrl": "https://apps.apple.com/de/developer/kunal-sood/id542137548?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/08/d1/58/08d158cc-f728-344f-8306-0980a6cb7385/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/lire-rss-reader/id1531976425?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "EUR",
-        "formatted": "9,99 €"
-      },
-      "primaryCategory": {
-        "id": "6009",
-        "name": "Nachrichten"
-      },
-      "releaseDate": "16.09.2020"
-    },
-    {
-      "rank": 9,
-      "previousRank": 6,
-      "rankChange": -3,
+      "rank": 10,
+      "previousRank": 9,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1531645542",
       "name": "claw: Unofficial Lobsters App",
@@ -222,9 +244,9 @@
       "releaseDate": "16.09.2020"
     },
     {
-      "rank": 10,
-      "previousRank": 7,
-      "rankChange": -3,
+      "rank": 11,
+      "previousRank": 10,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "414419105",
       "name": "iCatcher! Podcast App",
@@ -244,9 +266,9 @@
       "releaseDate": "14.03.2011"
     },
     {
-      "rank": 11,
-      "previousRank": 8,
-      "rankChange": -3,
+      "rank": 12,
+      "previousRank": 11,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6757721236",
       "name": "YourPods: Podcast Player",
@@ -266,75 +288,9 @@
       "releaseDate": "16.01.2026"
     },
     {
-      "rank": 12,
-      "previousRank": 9,
-      "rankChange": -3,
-      "isNew": false,
-      "appleId": "903637019",
-      "name": "The Aviation Herald",
-      "developer": "The Aviation Herald",
-      "developerUrl": "https://apps.apple.com/de/developer/the-aviation-herald/id903637022?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/8a/b9/9c/8ab99c2f-c87e-d864-3a96-0b42ed3de431/AppIcon-2-1x_U007emarketing-0-6-85-220.jpeg/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/the-aviation-herald/id903637019?uo=2",
-      "price": {
-        "amount": 14.99,
-        "currency": "EUR",
-        "formatted": "14,99 €"
-      },
-      "primaryCategory": {
-        "id": "6009",
-        "name": "Nachrichten"
-      },
-      "releaseDate": "01.08.2014"
-    },
-    {
       "rank": 13,
-      "previousRank": 10,
-      "rankChange": -3,
-      "isNew": false,
-      "appleId": "1153531723",
-      "name": "Evangelische Zeitung",
-      "developer": "Evangelischer Presseverband Norddeutschland GmbH",
-      "developerUrl": "https://apps.apple.com/de/developer/evangelischer-presseverband-norddeutschland-gmbh/id1153531722?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/43/91/85/439185ec-cb5c-46ef-bb54-896303120ca8/AppIcons-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/evangelische-zeitung/id1153531723?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "EUR",
-        "formatted": "1,99 €"
-      },
-      "primaryCategory": {
-        "id": "6009",
-        "name": "Nachrichten"
-      },
-      "releaseDate": "22.09.2016"
-    },
-    {
-      "rank": 14,
-      "previousRank": 12,
-      "rankChange": -2,
-      "isNew": false,
-      "appleId": "6760038059",
-      "name": "Minimal RSS Reader",
-      "developer": "Michiel Devliegere",
-      "developerUrl": "https://apps.apple.com/de/developer/michiel-devliegere/id1882447402?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/e8/57/61e85763-da4b-8430-b4c0-9b10f0a75415/RSS-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/minimal-rss-reader/id6760038059?uo=2",
-      "price": {
-        "amount": 0.99,
-        "currency": "EUR",
-        "formatted": "0,99 €"
-      },
-      "primaryCategory": {
-        "id": "6009",
-        "name": "Nachrichten"
-      },
-      "releaseDate": "13.03.2026"
-    },
-    {
-      "rank": 15,
-      "previousRank": 13,
-      "rankChange": -2,
+      "previousRank": 15,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "1326693810",
       "name": "Outcast für Watch",
@@ -354,31 +310,31 @@
       "releaseDate": "23.01.2018"
     },
     {
-      "rank": 16,
-      "previousRank": 15,
-      "rankChange": -1,
+      "rank": 14,
+      "previousRank": 12,
+      "rankChange": -2,
       "isNew": false,
-      "appleId": "292410356",
-      "name": "NewsTap (Usenet Newsreader)",
-      "developer": "Alexander Clauss",
-      "developerUrl": "https://apps.apple.com/de/developer/alexander-clauss/id286091996?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/74/e8/4174e864-fb01-875c-9ea2-7ac98ebc5485/AppIcon-New-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/newstap-usenet-newsreader/id292410356?uo=2",
+      "appleId": "903637019",
+      "name": "The Aviation Herald",
+      "developer": "The Aviation Herald",
+      "developerUrl": "https://apps.apple.com/de/developer/the-aviation-herald/id903637022?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/8a/b9/9c/8ab99c2f-c87e-d864-3a96-0b42ed3de431/AppIcon-2-1x_U007emarketing-0-6-85-220.jpeg/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/the-aviation-herald/id903637019?uo=2",
       "price": {
-        "amount": 3.99,
+        "amount": 14.99,
         "currency": "EUR",
-        "formatted": "3,99 €"
+        "formatted": "14,99 €"
       },
       "primaryCategory": {
         "id": "6009",
         "name": "Nachrichten"
       },
-      "releaseDate": "07.10.2008"
+      "releaseDate": "01.08.2014"
     },
     {
-      "rank": 17,
-      "previousRank": 16,
-      "rankChange": -1,
+      "rank": 15,
+      "previousRank": 17,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "336902466",
       "name": "Deutsch TV",
@@ -398,9 +354,9 @@
       "releaseDate": "03.11.2009"
     },
     {
-      "rank": 18,
-      "previousRank": 17,
-      "rankChange": -1,
+      "rank": 16,
+      "previousRank": 18,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "1279768116",
       "name": "Legi (RSS Feed Reader)",
@@ -420,9 +376,9 @@
       "releaseDate": "03.01.2018"
     },
     {
-      "rank": 19,
+      "rank": 17,
       "previousRank": 19,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "683859706",
       "name": "CloudNews - Feed Reader",
@@ -442,9 +398,9 @@
       "releaseDate": "12.08.2013"
     },
     {
-      "rank": 20,
+      "rank": 18,
       "previousRank": 20,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "337268548",
       "name": "BiH TV",
@@ -464,9 +420,9 @@
       "releaseDate": "04.11.2009"
     },
     {
-      "rank": 21,
+      "rank": 19,
       "previousRank": 21,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "376534631",
       "name": "Italian TV Schedule",
@@ -486,9 +442,9 @@
       "releaseDate": "11.06.2010"
     },
     {
-      "rank": 22,
+      "rank": 20,
       "previousRank": 22,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "1585543362",
       "name": "Feedibus — RSS Feed Reader",
@@ -508,9 +464,9 @@
       "releaseDate": "07.10.2021"
     },
     {
-      "rank": 23,
+      "rank": 21,
       "previousRank": 23,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "323994185",
       "name": "TextTV",
@@ -530,9 +486,9 @@
       "releaseDate": "07.08.2009"
     },
     {
-      "rank": 24,
+      "rank": 22,
       "previousRank": 24,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "590254755",
       "name": "Contacts Cleaner Pro",
@@ -552,9 +508,9 @@
       "releaseDate": "24.01.2013"
     },
     {
-      "rank": 25,
+      "rank": 23,
       "previousRank": 25,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "350111353",
       "name": "NSW Fires",
@@ -574,9 +530,9 @@
       "releaseDate": "13.01.2010"
     },
     {
-      "rank": 26,
+      "rank": 24,
       "previousRank": 26,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "1190935479",
       "name": "The Aviation Herald - Feed",
@@ -596,9 +552,9 @@
       "releaseDate": "05.01.2017"
     },
     {
-      "rank": 27,
+      "rank": 25,
       "previousRank": 27,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "865369938",
       "name": "Croatian TV+",
@@ -618,9 +574,9 @@
       "releaseDate": "20.06.2014"
     },
     {
-      "rank": 28,
+      "rank": 26,
       "previousRank": 28,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "698220406",
       "name": "Pincase - A Pinboard.in client, that is simple, elegant and powerful, perfect for managing your daily discoveries.",
@@ -640,9 +596,9 @@
       "releaseDate": "25.09.2013"
     },
     {
-      "rank": 29,
+      "rank": 27,
       "previousRank": 29,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "943358739",
       "name": "Serbian TV+",
@@ -662,9 +618,9 @@
       "releaseDate": "02.12.2014"
     },
     {
-      "rank": 30,
+      "rank": 28,
       "previousRank": 30,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "1527233179",
       "name": "WatchFeed - RSS for Feedly",
@@ -684,9 +640,9 @@
       "releaseDate": "25.09.2020"
     },
     {
-      "rank": 31,
+      "rank": 29,
       "previousRank": 31,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "425116234",
       "name": "Schweizer Zeitungen +",
@@ -706,9 +662,9 @@
       "releaseDate": "17.03.2011"
     },
     {
-      "rank": 32,
+      "rank": 30,
       "previousRank": 32,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "897185985",
       "name": "Mocast",
@@ -728,9 +684,9 @@
       "releaseDate": "18.07.2014"
     },
     {
-      "rank": 33,
+      "rank": 31,
       "previousRank": 33,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "723422355",
       "name": "Network - Podcast App",
@@ -750,9 +706,9 @@
       "releaseDate": "18.12.2013"
     },
     {
-      "rank": 34,
+      "rank": 32,
       "previousRank": 34,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "1441890371",
       "name": "Podcast Alarm: Wecker & News",
@@ -772,9 +728,9 @@
       "releaseDate": "30.09.2019"
     },
     {
-      "rank": 35,
+      "rank": 33,
       "previousRank": 35,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "1038892737",
       "name": "Backup Kontakte Einfach Pro",
@@ -794,9 +750,9 @@
       "releaseDate": "20.09.2015"
     },
     {
-      "rank": 36,
+      "rank": 34,
       "previousRank": 36,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "448638079",
       "name": "Earthquake 3D",
@@ -816,9 +772,9 @@
       "releaseDate": "14.07.2011"
     },
     {
-      "rank": 37,
+      "rank": 35,
       "previousRank": 37,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "576245922",
       "name": "QLD Fires",
@@ -838,9 +794,31 @@
       "releaseDate": "26.11.2012"
     },
     {
-      "rank": 38,
+      "rank": 36,
+      "previousRank": 14,
+      "rankChange": -22,
+      "isNew": false,
+      "appleId": "6760038059",
+      "name": "Minimal RSS Reader",
+      "developer": "Michiel Devliegere",
+      "developerUrl": "https://apps.apple.com/de/developer/michiel-devliegere/id1882447402?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/e8/57/61e85763-da4b-8430-b4c0-9b10f0a75415/RSS-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/minimal-rss-reader/id6760038059?uo=2",
+      "price": {
+        "amount": 0.99,
+        "currency": "EUR",
+        "formatted": "0,99 €"
+      },
+      "primaryCategory": {
+        "id": "6009",
+        "name": "Nachrichten"
+      },
+      "releaseDate": "13.03.2026"
+    },
+    {
+      "rank": 37,
       "previousRank": 38,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "416339439",
       "name": "Lottery (Thai) - ตรวจหวย",
@@ -860,8 +838,8 @@
       "releaseDate": "10.02.2011"
     },
     {
-      "rank": 39,
-      "previousRank": 40,
+      "rank": 38,
+      "previousRank": 39,
       "rankChange": 1,
       "isNew": false,
       "appleId": "948897052",
@@ -882,8 +860,8 @@
       "releaseDate": "06.01.2015"
     },
     {
-      "rank": 40,
-      "previousRank": 41,
+      "rank": 39,
+      "previousRank": 40,
       "rankChange": 1,
       "isNew": false,
       "appleId": "724226640",
@@ -904,8 +882,8 @@
       "releaseDate": "22.10.2013"
     },
     {
-      "rank": 41,
-      "previousRank": 42,
+      "rank": 40,
+      "previousRank": 41,
       "rankChange": 1,
       "isNew": false,
       "appleId": "348142406",
@@ -926,8 +904,8 @@
       "releaseDate": "28.12.2009"
     },
     {
-      "rank": 42,
-      "previousRank": 43,
+      "rank": 41,
+      "previousRank": 42,
       "rankChange": 1,
       "isNew": false,
       "appleId": "1084209377",
@@ -948,9 +926,31 @@
       "releaseDate": "29.02.2016"
     },
     {
+      "rank": 42,
+      "previousRank": 13,
+      "rankChange": -29,
+      "isNew": false,
+      "appleId": "1153531723",
+      "name": "Evangelische Zeitung",
+      "developer": "Evangelischer Presseverband Norddeutschland GmbH",
+      "developerUrl": "https://apps.apple.com/de/developer/evangelischer-presseverband-norddeutschland-gmbh/id1153531722?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/43/91/85/439185ec-cb5c-46ef-bb54-896303120ca8/AppIcons-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/evangelische-zeitung/id1153531723?uo=2",
+      "price": {
+        "amount": 1.99,
+        "currency": "EUR",
+        "formatted": "1,99 €"
+      },
+      "primaryCategory": {
+        "id": "6009",
+        "name": "Nachrichten"
+      },
+      "releaseDate": "22.09.2016"
+    },
+    {
       "rank": 43,
-      "previousRank": 39,
-      "rankChange": -4,
+      "previousRank": 43,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1207200983",
       "name": "Videoüberwachung",
@@ -971,30 +971,8 @@
     },
     {
       "rank": 44,
-      "previousRank": 14,
-      "rankChange": -30,
-      "isNew": false,
-      "appleId": "6815815830",
-      "name": "Yarn: Podcast Player",
-      "developer": "Sasank Sasikumar",
-      "developerUrl": "https://apps.apple.com/de/developer/sasank-sasikumar/id1465369251?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/95/52/a8955295-e2e4-50d0-05cb-a29fc04d8d7a/Yarn-Story-Play-BlueGlass-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/yarn-podcast-player/id6815815830?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "EUR",
-        "formatted": "9,99 €"
-      },
-      "primaryCategory": {
-        "id": "6009",
-        "name": "Nachrichten"
-      },
-      "releaseDate": "16.11.2026"
-    },
-    {
-      "rank": 45,
-      "previousRank": 44,
-      "rankChange": -1,
+      "previousRank": 45,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "946229250",
       "name": "Slovak TV+",
@@ -1014,9 +992,31 @@
       "releaseDate": "09.12.2014"
     },
     {
-      "rank": 46,
-      "previousRank": 45,
+      "rank": 45,
+      "previousRank": 44,
       "rankChange": -1,
+      "isNew": false,
+      "appleId": "6815815830",
+      "name": "Yarn: Podcast Player",
+      "developer": "Sasank Sasikumar",
+      "developerUrl": "https://apps.apple.com/de/developer/sasank-sasikumar/id1465369251?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/95/52/a8955295-e2e4-50d0-05cb-a29fc04d8d7a/Yarn-Story-Play-BlueGlass-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/yarn-podcast-player/id6815815830?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "EUR",
+        "formatted": "9,99 €"
+      },
+      "primaryCategory": {
+        "id": "6009",
+        "name": "Nachrichten"
+      },
+      "releaseDate": "16.11.2026"
+    },
+    {
+      "rank": 46,
+      "previousRank": 46,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1135890904",
       "name": "网易新闻（专业版）",
@@ -1037,8 +1037,8 @@
     },
     {
       "rank": 47,
-      "previousRank": 46,
-      "rankChange": -1,
+      "previousRank": 47,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1039945866",
       "name": "Electoral Map Maker 2024",
@@ -1059,8 +1059,8 @@
     },
     {
       "rank": 48,
-      "previousRank": 47,
-      "rankChange": -1,
+      "previousRank": 48,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1081117281",
       "name": "Tastatur Übersetzer Pro .",
@@ -1081,8 +1081,8 @@
     },
     {
       "rank": 49,
-      "previousRank": 48,
-      "rankChange": -1,
+      "previousRank": 49,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "471239806",
       "name": "ApergiaGR Plus",
@@ -1103,8 +1103,8 @@
     },
     {
       "rank": 50,
-      "previousRank": 49,
-      "rankChange": -1,
+      "previousRank": 50,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "352740821",
       "name": "SA Fires",
@@ -1125,8 +1125,8 @@
     },
     {
       "rank": 51,
-      "previousRank": 50,
-      "rankChange": -1,
+      "previousRank": 51,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6796877599",
       "name": "Wallflower - Boring Reader",
@@ -1147,8 +1147,8 @@
     },
     {
       "rank": 52,
-      "previousRank": 51,
-      "rankChange": -1,
+      "previousRank": 52,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1672636125",
       "name": "Grossraubtiere Graubünden",
@@ -1169,8 +1169,8 @@
     },
     {
       "rank": 53,
-      "previousRank": 52,
-      "rankChange": -1,
+      "previousRank": 53,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1117146910",
       "name": "Speak News - RSS news reader",
@@ -1191,8 +1191,8 @@
     },
     {
       "rank": 54,
-      "previousRank": 53,
-      "rankChange": -1,
+      "previousRank": 54,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "936262497",
       "name": "Hungarian TV+",
@@ -1213,8 +1213,8 @@
     },
     {
       "rank": 55,
-      "previousRank": 54,
-      "rankChange": -1,
+      "previousRank": 55,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1597838632",
       "name": "TinyFeeds",
@@ -1235,8 +1235,8 @@
     },
     {
       "rank": 56,
-      "previousRank": 55,
-      "rankChange": -1,
+      "previousRank": 56,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "965210551",
       "name": "PDF Converter",
@@ -1301,30 +1301,8 @@
     },
     {
       "rank": 59,
-      "previousRank": 56,
-      "rankChange": -3,
-      "isNew": false,
-      "appleId": "6763022469",
-      "name": "Lede Reader: Smarter RSS",
-      "developer": "Antti Mielonen",
-      "developerUrl": "https://apps.apple.com/de/developer/antti-mielonen/id1895125349?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/62/c3/1462c3cb-5fd2-60cb-dcf9-e4314a488500/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/lede-reader-smarter-rss/id6763022469?uo=2",
-      "price": {
-        "amount": 0.99,
-        "currency": "EUR",
-        "formatted": "0,99 €"
-      },
-      "primaryCategory": {
-        "id": "6009",
-        "name": "Nachrichten"
-      },
-      "releaseDate": "30.04.2026"
-    },
-    {
-      "rank": 60,
-      "previousRank": 59,
-      "rankChange": -1,
+      "previousRank": 60,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "723706796",
       "name": "TextTV II",
@@ -1344,15 +1322,15 @@
       "releaseDate": "23.10.2013"
     },
     {
-      "rank": 61,
-      "previousRank": 60,
-      "rankChange": -1,
+      "rank": 60,
+      "previousRank": 61,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "6758680022",
       "name": "Wave Reader",
       "developer": "Bartos Martin Gwozdz",
       "developerUrl": "https://apps.apple.com/de/developer/bartos-martin-gwozdz/id1874400025?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/96/92/a6969243-3d81-8c83-9502-dd0156631c29/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6a/e8/3c/6ae83c3a-570c-710e-d07d-9150ba3462d3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
       "storeUrl": "https://apps.apple.com/de/app/wave-reader/id6758680022?uo=2",
       "price": {
         "amount": 0.99,
@@ -1366,9 +1344,31 @@
       "releaseDate": "12.02.2026"
     },
     {
+      "rank": 61,
+      "previousRank": 59,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "6763022469",
+      "name": "Lede Reader: Smarter RSS",
+      "developer": "Antti Mielonen",
+      "developerUrl": "https://apps.apple.com/de/developer/antti-mielonen/id1895125349?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/62/c3/1462c3cb-5fd2-60cb-dcf9-e4314a488500/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/lede-reader-smarter-rss/id6763022469?uo=2",
+      "price": {
+        "amount": 0.99,
+        "currency": "EUR",
+        "formatted": "0,99 €"
+      },
+      "primaryCategory": {
+        "id": "6009",
+        "name": "Nachrichten"
+      },
+      "releaseDate": "30.04.2026"
+    },
+    {
       "rank": 62,
-      "previousRank": 61,
-      "rankChange": -1,
+      "previousRank": 62,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1551833363",
       "name": "Σαν σήμερα!",
@@ -1389,8 +1389,8 @@
     },
     {
       "rank": 63,
-      "previousRank": 62,
-      "rankChange": -1,
+      "previousRank": 63,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6742195107",
       "name": "Crustacean for Lobsters",
@@ -1411,30 +1411,8 @@
     },
     {
       "rank": 64,
-      "previousRank": 63,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "6736364779",
-      "name": "Loop - Podcast-Player",
-      "developer": "Augusto Simionato",
-      "developerUrl": "https://apps.apple.com/de/developer/augusto-simionato/id1734532605?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/43/3c/a3/433ca3a2-4a5f-09fd-04f3-ed54c58bd38c/loop-0-0-1x_U007epad-0-0-0-1-0-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/loop-podcast-player/id6736364779?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "EUR",
-        "formatted": "5,99 €"
-      },
-      "primaryCategory": {
-        "id": "6009",
-        "name": "Nachrichten"
-      },
-      "releaseDate": "19.02.2025"
-    },
-    {
-      "rank": 65,
-      "previousRank": 64,
-      "rankChange": -1,
+      "previousRank": 65,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1015225810",
       "name": "ZAKER专业版",
@@ -1454,9 +1432,9 @@
       "releaseDate": "02.05.2018"
     },
     {
-      "rank": 66,
-      "previousRank": 65,
-      "rankChange": -1,
+      "rank": 65,
+      "previousRank": 66,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "583228610",
       "name": "TAS Fires",
@@ -1476,9 +1454,9 @@
       "releaseDate": "12.12.2012"
     },
     {
-      "rank": 67,
-      "previousRank": 66,
-      "rankChange": -1,
+      "rank": 66,
+      "previousRank": 67,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "6501986975",
       "name": "Hepsi Elazığ",
@@ -1498,9 +1476,9 @@
       "releaseDate": "12.05.2024"
     },
     {
-      "rank": 68,
-      "previousRank": 67,
-      "rankChange": -1,
+      "rank": 67,
+      "previousRank": 68,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "6497563903",
       "name": "TV Show Tracker - TV Club",
@@ -1520,9 +1498,9 @@
       "releaseDate": "22.04.2024"
     },
     {
-      "rank": 69,
-      "previousRank": 68,
-      "rankChange": -1,
+      "rank": 68,
+      "previousRank": 69,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1450659317",
       "name": "Deep Web & Dark Web",
@@ -1542,9 +1520,9 @@
       "releaseDate": "31.01.2019"
     },
     {
-      "rank": 70,
-      "previousRank": 69,
-      "rankChange": -1,
+      "rank": 69,
+      "previousRank": 70,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "403879490",
       "name": "Sylfeed",
@@ -1564,9 +1542,9 @@
       "releaseDate": "22.03.2011"
     },
     {
-      "rank": 71,
-      "previousRank": 70,
-      "rankChange": -1,
+      "rank": 70,
+      "previousRank": 71,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "6787390323",
       "name": "Fire Detector Europe",
@@ -1586,9 +1564,9 @@
       "releaseDate": "06.07.2026"
     },
     {
-      "rank": 72,
-      "previousRank": 71,
-      "rankChange": -1,
+      "rank": 71,
+      "previousRank": 72,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "6475071209",
       "name": "All Radio Pro - Radio App",
@@ -1608,9 +1586,9 @@
       "releaseDate": "30.12.2023"
     },
     {
-      "rank": 73,
-      "previousRank": 72,
-      "rankChange": -1,
+      "rank": 72,
+      "previousRank": 73,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1168059654",
       "name": "Trump Tapes",
@@ -1630,9 +1608,9 @@
       "releaseDate": "23.10.2016"
     },
     {
-      "rank": 74,
-      "previousRank": 73,
-      "rankChange": -1,
+      "rank": 73,
+      "previousRank": 74,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "6590631281",
       "name": "Jubilee25",
@@ -1652,9 +1630,9 @@
       "releaseDate": "24.12.2024"
     },
     {
-      "rank": 75,
-      "previousRank": 74,
-      "rankChange": -1,
+      "rank": 74,
+      "previousRank": 75,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1667142134",
       "name": "Reader mini - 24H News & RSS",
@@ -1674,9 +1652,9 @@
       "releaseDate": "10.05.2023"
     },
     {
-      "rank": 76,
-      "previousRank": 75,
-      "rankChange": -1,
+      "rank": 75,
+      "previousRank": 76,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1539571750",
       "name": "WAFires",
@@ -1696,9 +1674,9 @@
       "releaseDate": "16.11.2020"
     },
     {
-      "rank": 77,
-      "previousRank": 76,
-      "rankChange": -1,
+      "rank": 76,
+      "previousRank": 77,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "501928212",
       "name": "Thailand Lottery ตรวจลอตเตอรี่",
@@ -1718,9 +1696,9 @@
       "releaseDate": "21.02.2012"
     },
     {
-      "rank": 78,
-      "previousRank": 77,
-      "rankChange": -1,
+      "rank": 77,
+      "previousRank": 78,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "6755734272",
       "name": "RSS Reader for Safari",
@@ -1740,9 +1718,9 @@
       "releaseDate": "26.11.2025"
     },
     {
-      "rank": 79,
-      "previousRank": 78,
-      "rankChange": -1,
+      "rank": 78,
+      "previousRank": 79,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "6752511428",
       "name": "World News 206・Übersetzung",
@@ -1762,15 +1740,15 @@
       "releaseDate": "16.09.2025"
     },
     {
-      "rank": 80,
-      "previousRank": 79,
-      "rankChange": -1,
+      "rank": 79,
+      "previousRank": 80,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1528917651",
       "name": "Den for Readers",
       "developer": "Garrett Johnson",
       "developerUrl": "https://apps.apple.com/de/developer/garrett-johnson/id1437349438?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8c/90/87/8c9087dd-e260-63b8-9fe8-1917ed228004/Den-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1e/77/d3/1e77d340-8e92-9b69-e047-189f1c7011e9/Den-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
       "storeUrl": "https://apps.apple.com/de/app/den-for-readers/id1528917651?uo=2",
       "price": {
         "amount": 5.99,
@@ -1784,9 +1762,9 @@
       "releaseDate": "03.09.2020"
     },
     {
-      "rank": 81,
-      "previousRank": 80,
-      "rankChange": -1,
+      "rank": 80,
+      "previousRank": 81,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1072795232",
       "name": "Color Keys Keyboard Pro",
@@ -1806,31 +1784,9 @@
       "releaseDate": "13.01.2016"
     },
     {
-      "rank": 82,
-      "previousRank": 81,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "6821134750",
-      "name": "Fanfold: News als Magazin",
-      "developer": "HMZ craftsmanship GmbH",
-      "developerUrl": "https://apps.apple.com/de/developer/hmz-craftsmanship-gmbh/id1785155432?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/5d/25/295d252b-57cd-8662-0edb-cad3a7b499ab/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/fanfold-news-als-magazin/id6821134750?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "EUR",
-        "formatted": "5,99 €"
-      },
-      "primaryCategory": {
-        "id": "6009",
-        "name": "Nachrichten"
-      },
-      "releaseDate": "15.10.2026"
-    },
-    {
-      "rank": 83,
-      "previousRank": 82,
-      "rankChange": -1,
+      "rank": 81,
+      "previousRank": 83,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "6814807371",
       "name": "PodcastAI",
@@ -1850,9 +1806,9 @@
       "releaseDate": "01.10.2026"
     },
     {
-      "rank": 84,
-      "previousRank": 83,
-      "rankChange": -1,
+      "rank": 82,
+      "previousRank": 84,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "6787335677",
       "name": "content — RSS feed reader",
@@ -1872,9 +1828,9 @@
       "releaseDate": "09.07.2026"
     },
     {
-      "rank": 85,
+      "rank": 83,
       "previousRank": 85,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "6738026699",
       "name": "RSS-Filter – News Feed Reader",
@@ -1894,9 +1850,9 @@
       "releaseDate": "14.11.2024"
     },
     {
-      "rank": 86,
+      "rank": 84,
       "previousRank": 86,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "6469060028",
       "name": "StarCat - Launch Tracker",
@@ -1916,9 +1872,9 @@
       "releaseDate": "27.11.2023"
     },
     {
-      "rank": 87,
+      "rank": 85,
       "previousRank": 87,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "1503490043",
       "name": "Police Scanner on Watch",
@@ -1938,9 +1894,9 @@
       "releaseDate": "30.03.2020"
     },
     {
-      "rank": 88,
+      "rank": 86,
       "previousRank": 88,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "1480957425",
       "name": "Breaking news Premium",
@@ -1960,9 +1916,9 @@
       "releaseDate": "28.09.2019"
     },
     {
-      "rank": 89,
+      "rank": 87,
       "previousRank": 89,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "1479540317",
       "name": "USA Headlines",
@@ -1982,9 +1938,9 @@
       "releaseDate": "14.09.2019"
     },
     {
-      "rank": 90,
+      "rank": 88,
       "previousRank": 90,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "1255399496",
       "name": "华人头条(专业版)-海外华人新闻资讯生活平台",
@@ -2004,9 +1960,9 @@
       "releaseDate": "13.10.2017"
     },
     {
-      "rank": 91,
+      "rank": 89,
       "previousRank": 91,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "1072769428",
       "name": "Tastatur Coole Schriftarten",
@@ -2026,9 +1982,9 @@
       "releaseDate": "15.01.2016"
     },
     {
-      "rank": 92,
+      "rank": 90,
       "previousRank": 92,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "796812056",
       "name": "NITAS - Doctor Who News Matrix",
@@ -2048,9 +2004,9 @@
       "releaseDate": "20.01.2014"
     },
     {
-      "rank": 93,
+      "rank": 91,
       "previousRank": 93,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "6813849902",
       "name": "Baitless: Clickbait-Auflöser",
@@ -2070,9 +2026,9 @@
       "releaseDate": "23.09.2026"
     },
     {
-      "rank": 94,
+      "rank": 92,
       "previousRank": 94,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "6760581651",
       "name": "SwiftWire - RSS Reader",
@@ -2092,9 +2048,9 @@
       "releaseDate": "18.03.2026"
     },
     {
-      "rank": 95,
+      "rank": 93,
       "previousRank": 95,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "6759520295",
       "name": "Election Explorer: 2026 Map",
@@ -2114,9 +2070,9 @@
       "releaseDate": "24.02.2026"
     },
     {
-      "rank": 96,
+      "rank": 94,
       "previousRank": 96,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "6756433329",
       "name": "4RSS",
@@ -2134,6 +2090,28 @@
         "name": "Nachrichten"
       },
       "releaseDate": "09.03.2026"
+    },
+    {
+      "rank": 95,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6752526576",
+      "name": "NtfyChat",
+      "developer": "Robert Meyer",
+      "developerUrl": "https://apps.apple.com/de/developer/robert-meyer/id1795684962?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/43/ec/79/43ec79d8-b579-414a-550b-b005e3780677/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/ntfychat/id6752526576?uo=2",
+      "price": {
+        "amount": 4.99,
+        "currency": "EUR",
+        "formatted": "4,99 €"
+      },
+      "primaryCategory": {
+        "id": "6009",
+        "name": "Nachrichten"
+      },
+      "releaseDate": "16.09.2025"
     }
   ]
 }
