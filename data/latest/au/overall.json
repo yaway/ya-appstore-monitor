@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "snapshotDate": "2026-12-03",
-  "collectedAt": "2026-12-02T22:32:31.135Z",
-  "sourceUpdatedAt": "2026-12-02T14:32:30-07:00",
+  "snapshotDate": "2026-12-04",
+  "collectedAt": "2026-12-04T01:52:37.362Z",
+  "sourceUpdatedAt": "2026-12-03T17:52:36-07:00",
   "source": "Apple iTunes RSS",
   "sourceUrl": "https://itunes.apple.com/au/rss/toppaidapplications/limit=100/json",
   "chartType": "paid",
@@ -17,11 +17,11 @@
     "name": "付费总榜"
   },
   "requestedLimit": 100,
-  "expectedCount": 100,
-  "actualCount": 100,
+  "expectedCount": 99,
+  "actualCount": 99,
   "status": "complete",
   "issues": [],
-  "previousSnapshotDate": "2026-12-02",
+  "previousSnapshotDate": "2026-12-03",
   "apps": [
     {
       "rank": 1,
@@ -91,8 +91,8 @@
     },
     {
       "rank": 4,
-      "previousRank": 5,
-      "rankChange": 1,
+      "previousRank": 4,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "578665578",
       "name": "Threema. The Secure Messenger",
@@ -113,8 +113,8 @@
     },
     {
       "rank": 5,
-      "previousRank": 4,
-      "rankChange": -1,
+      "previousRank": 5,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "294730339",
       "name": "TripView",
@@ -135,29 +135,7 @@
     },
     {
       "rank": 6,
-      "previousRank": 6,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "763692274",
-      "name": "Grand Theft Auto: San Andreas",
-      "developer": "Rockstar Games",
-      "developerUrl": "https://apps.apple.com/au/developer/rockstar-games/id330049731?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/02/f2/c002f295-cf73-0278-8e73-d8d1f9e7a9af/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/grand-theft-auto-san-andreas/id763692274?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "AUD",
-        "formatted": "$9.99"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Games"
-      },
-      "releaseDate": "12 Dec 2013"
-    },
-    {
-      "rank": 7,
-      "previousRank": 8,
+      "previousRank": 7,
       "rankChange": 1,
       "isNew": false,
       "appleId": "623592465",
@@ -178,9 +156,31 @@
       "releaseDate": "02 May 2013"
     },
     {
-      "rank": 8,
-      "previousRank": 7,
+      "rank": 7,
+      "previousRank": 6,
       "rankChange": -1,
+      "isNew": false,
+      "appleId": "763692274",
+      "name": "Grand Theft Auto: San Andreas",
+      "developer": "Rockstar Games",
+      "developerUrl": "https://apps.apple.com/au/developer/rockstar-games/id330049731?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/02/f2/c002f295-cf73-0278-8e73-d8d1f9e7a9af/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/grand-theft-auto-san-andreas/id763692274?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "AUD",
+        "formatted": "$9.99"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Games"
+      },
+      "releaseDate": "12 Dec 2013"
+    },
+    {
+      "rank": 8,
+      "previousRank": 8,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "586149216",
       "name": "Monash FODMAP Diet",
@@ -201,30 +201,8 @@
     },
     {
       "rank": 9,
-      "previousRank": 9,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "1406710800",
-      "name": "Stardew Valley",
-      "developer": "ConcernedApe",
-      "developerUrl": "https://apps.apple.com/au/developer/concernedape/id1620477446?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/df/12/0edf1230-3f6e-fbb3-7f72-f2aa844d100a/AppIcons-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/stardew-valley/id1406710800?uo=2",
-      "price": {
-        "amount": 7.99,
-        "currency": "AUD",
-        "formatted": "$7.99"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Games"
-      },
-      "releaseDate": "24 Oct 2018"
-    },
-    {
-      "rank": 10,
       "previousRank": 10,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1118115766",
       "name": "Bloons TD 6",
@@ -244,9 +222,53 @@
       "releaseDate": "14 Jun 2018"
     },
     {
+      "rank": 10,
+      "previousRank": 9,
+      "rankChange": -1,
+      "isNew": false,
+      "appleId": "1406710800",
+      "name": "Stardew Valley",
+      "developer": "ConcernedApe",
+      "developerUrl": "https://apps.apple.com/au/developer/concernedape/id1620477446?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/df/12/0edf1230-3f6e-fbb3-7f72-f2aa844d100a/AppIcons-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/stardew-valley/id1406710800?uo=2",
+      "price": {
+        "amount": 7.99,
+        "currency": "AUD",
+        "formatted": "$7.99"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Games"
+      },
+      "releaseDate": "24 Oct 2018"
+    },
+    {
       "rank": 11,
-      "previousRank": 12,
-      "rankChange": 1,
+      "previousRank": 13,
+      "rankChange": 2,
+      "isNew": false,
+      "appleId": "625334537",
+      "name": "Geometry Dash",
+      "developer": "RobTop Games AB",
+      "developerUrl": "https://apps.apple.com/au/developer/robtop-games-ab/id414027834?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c2/54/50/c25450dd-65ad-c273-fec0-1ef0469968cb/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/geometry-dash/id625334537?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "AUD",
+        "formatted": "$5.99"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Games"
+      },
+      "releaseDate": "13 Aug 2013"
+    },
+    {
+      "rank": 12,
+      "previousRank": 11,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6502453075",
       "name": "Balatro",
@@ -266,9 +288,9 @@
       "releaseDate": "26 Sep 2024"
     },
     {
-      "rank": 12,
-      "previousRank": 15,
-      "rankChange": 3,
+      "rank": 13,
+      "previousRank": 12,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "525818839",
       "name": "Plague Inc.",
@@ -286,28 +308,6 @@
         "name": "Games"
       },
       "releaseDate": "25 May 2012"
-    },
-    {
-      "rank": 13,
-      "previousRank": 11,
-      "rankChange": -2,
-      "isNew": false,
-      "appleId": "625334537",
-      "name": "Geometry Dash",
-      "developer": "RobTop Games AB",
-      "developerUrl": "https://apps.apple.com/au/developer/robtop-games-ab/id414027834?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c2/54/50/c25450dd-65ad-c273-fec0-1ef0469968cb/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/geometry-dash/id625334537?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "AUD",
-        "formatted": "$5.99"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Games"
-      },
-      "releaseDate": "13 Aug 2013"
     },
     {
       "rank": 14,
@@ -333,7 +333,51 @@
     },
     {
       "rank": 15,
-      "previousRank": 13,
+      "previousRank": 20,
+      "rankChange": 5,
+      "isNew": false,
+      "appleId": "6759664029",
+      "name": "Kingdom Rush 6: Genesis TD",
+      "developer": "Ironhide S.A.",
+      "developerUrl": "https://apps.apple.com/au/developer/ironhide-s-a/id558612918?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/80/cb/58/80cb58aa-9a7b-fb8b-fa3a-fa6ccddec068/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/kingdom-rush-6-genesis-td/id6759664029?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "AUD",
+        "formatted": "$9.99"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Games"
+      },
+      "releaseDate": "24 Sep 2026"
+    },
+    {
+      "rank": 16,
+      "previousRank": 23,
+      "rankChange": 7,
+      "isNew": false,
+      "appleId": "549105915",
+      "name": "True Skate",
+      "developer": "True Axis",
+      "developerUrl": "https://apps.apple.com/au/developer/true-axis/id337866373?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/46/8a/3e468a34-207c-3093-8fec-49919232f7e1/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/true-skate/id549105915?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "AUD",
+        "formatted": "$2.99"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Games"
+      },
+      "releaseDate": "18 Oct 2012"
+    },
+    {
+      "rank": 17,
+      "previousRank": 15,
       "rankChange": -2,
       "isNew": false,
       "appleId": "373493387",
@@ -354,141 +398,9 @@
       "releaseDate": "26 May 2010"
     },
     {
-      "rank": 16,
-      "previousRank": 16,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "6833548041",
-      "name": "Zombies Aren't Real",
-      "developer": "Jordan O'Leary",
-      "developerUrl": "https://apps.apple.com/au/developer/jordan-oleary/id1875617636?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/86/07/07/860707c9-943f-23b4-799c-71e61558bcaa/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/zombies-arent-real/id6833548041?uo=2",
-      "price": {
-        "amount": 7.99,
-        "currency": "AUD",
-        "formatted": "$7.99"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Games"
-      },
-      "releaseDate": "23 Nov 2026"
-    },
-    {
-      "rank": 17,
-      "previousRank": 19,
-      "rankChange": 2,
-      "isNew": false,
-      "appleId": "1477966166",
-      "name": "MONOPOLY",
-      "developer": "Marmalade Game Studio",
-      "developerUrl": "https://apps.apple.com/au/developer/marmalade-game-studio/id988365603?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/23/4b/bf234bef-ca37-d05c-3ad2-63b8be86e4d9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/monopoly/id1477966166?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "AUD",
-        "formatted": "$9.99"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Games"
-      },
-      "releaseDate": "04 Dec 2019"
-    },
-    {
       "rank": 18,
-      "previousRank": 20,
-      "rankChange": 2,
-      "isNew": false,
-      "appleId": "578448682",
-      "name": "Grand Theft Auto: Vice City",
-      "developer": "Rockstar Games",
-      "developerUrl": "https://apps.apple.com/au/developer/rockstar-games/id330049731?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/57/01/fd/5701fd72-a6a2-35db-0710-30a0fb014cc6/AppIcon-0-1x_U007emarketing-85-220-4.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/grand-theft-auto-vice-city/id578448682?uo=2",
-      "price": {
-        "amount": 7.99,
-        "currency": "AUD",
-        "formatted": "$7.99"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Games"
-      },
-      "releaseDate": "05 Dec 2012"
-    },
-    {
-      "rank": 19,
-      "previousRank": 27,
-      "rankChange": 8,
-      "isNew": false,
-      "appleId": "1491530147",
-      "name": "Slay the Spire",
-      "developer": "Balor Games",
-      "developerUrl": "https://apps.apple.com/au/developer/balor-games/id1896756778?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/91/0c/92/910c920a-0ab6-1939-e297-083995b640c7/AppIcon-1x_U007emarketing-0-11-0-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/slay-the-spire/id1491530147?uo=2",
-      "price": {
-        "amount": 14.99,
-        "currency": "AUD",
-        "formatted": "$14.99"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Games"
-      },
-      "releaseDate": "13 Jun 2020"
-    },
-    {
-      "rank": 20,
-      "previousRank": 18,
-      "rankChange": -2,
-      "isNew": false,
-      "appleId": "6759664029",
-      "name": "Kingdom Rush 6: Genesis TD",
-      "developer": "Ironhide S.A.",
-      "developerUrl": "https://apps.apple.com/au/developer/ironhide-s-a/id558612918?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/80/cb/58/80cb58aa-9a7b-fb8b-fa3a-fa6ccddec068/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/kingdom-rush-6-genesis-td/id6759664029?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "AUD",
-        "formatted": "$9.99"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Games"
-      },
-      "releaseDate": "24 Sep 2026"
-    },
-    {
-      "rank": 21,
-      "previousRank": 26,
-      "rankChange": 5,
-      "isNew": false,
-      "appleId": "6449003064",
-      "name": "Goblin Tools",
-      "developer": "Skyhook",
-      "developerUrl": "https://apps.apple.com/au/developer/skyhook/id1695118263?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/78/bf/c9/78bfc938-dc36-764d-16a7-46bc36731f2b/AppIcon-1x_U007epad-0-1-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/goblin-tools/id6449003064?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "AUD",
-        "formatted": "$1.99"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "31 May 2023"
-    },
-    {
-      "rank": 22,
-      "previousRank": 31,
-      "rankChange": 9,
+      "previousRank": 22,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "1631859420",
       "name": "After Inc.",
@@ -508,82 +420,16 @@
       "releaseDate": "26 Nov 2024"
     },
     {
-      "rank": 23,
-      "previousRank": 17,
-      "rankChange": -6,
+      "rank": 19,
+      "previousRank": 16,
+      "rankChange": -3,
       "isNew": false,
-      "appleId": "549105915",
-      "name": "True Skate",
-      "developer": "True Axis",
-      "developerUrl": "https://apps.apple.com/au/developer/true-axis/id337866373?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/46/8a/3e468a34-207c-3093-8fec-49919232f7e1/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/true-skate/id549105915?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "AUD",
-        "formatted": "$2.99"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Games"
-      },
-      "releaseDate": "18 Oct 2012"
-    },
-    {
-      "rank": 24,
-      "previousRank": 22,
-      "rankChange": -2,
-      "isNew": false,
-      "appleId": "6801113954",
-      "name": "Booster Pack Heroes",
-      "developer": "Funday Games ApS",
-      "developerUrl": "https://apps.apple.com/au/developer/funday-games-aps/id455929771?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/85/30/408530b2-5bbf-34d2-c706-93a0e7521893/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/booster-pack-heroes/id6801113954?uo=2",
-      "price": {
-        "amount": 14,
-        "currency": "AUD",
-        "formatted": "$14.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Games"
-      },
-      "releaseDate": "10 Nov 2026"
-    },
-    {
-      "rank": 25,
-      "previousRank": 23,
-      "rankChange": -2,
-      "isNew": false,
-      "appleId": "824305459",
-      "name": "Papa's Freezeria To Go!",
-      "developer": "Flipline Studios",
-      "developerUrl": "https://apps.apple.com/au/developer/flipline-studios/id514634238?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/44/d1/bb/44d1bb03-8871-ff83-c212-5c55b0f335a6/AppIcon-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-6.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/papas-freezeria-to-go/id824305459?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "AUD",
-        "formatted": "$1.99"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Games"
-      },
-      "releaseDate": "26 Feb 2014"
-    },
-    {
-      "rank": 26,
-      "previousRank": 21,
-      "rankChange": -5,
-      "isNew": false,
-      "appleId": "640364616",
-      "name": "Terraria",
-      "developer": "505 Games (US), Inc.",
-      "developerUrl": "https://apps.apple.com/au/developer/505-games-us-inc/id392990484?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/a1/b5/d3a1b5b8-883f-bd91-7813-95e7b81a3adf/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/terraria/id640364616?uo=2",
+      "appleId": "6833548041",
+      "name": "Zombies Aren't Real",
+      "developer": "Jordan O'Leary",
+      "developerUrl": "https://apps.apple.com/au/developer/jordan-oleary/id1875617636?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/86/07/07/860707c9-943f-23b4-799c-71e61558bcaa/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/zombies-arent-real/id6833548041?uo=2",
       "price": {
         "amount": 7.99,
         "currency": "AUD",
@@ -593,254 +439,12 @@
         "id": "6014",
         "name": "Games"
       },
-      "releaseDate": "28 Aug 2013"
+      "releaseDate": "23 Nov 2026"
     },
     {
-      "rank": 27,
-      "previousRank": 29,
-      "rankChange": 2,
-      "isNew": false,
-      "appleId": "582584117",
-      "name": "Solocator - GPS Field Camera",
-      "developer": "Civi Corp",
-      "developerUrl": "https://apps.apple.com/au/developer/civi-corp/id505154738?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/15/61/c015618b-35e8-a2cb-0cbc-a51b9b74fdf5/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/solocator-gps-field-camera/id582584117?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "AUD",
-        "formatted": "$1.99"
-      },
-      "primaryCategory": {
-        "id": "6010",
-        "name": "Navigation"
-      },
-      "releaseDate": "09 Dec 2012"
-    },
-    {
-      "rank": 28,
-      "previousRank": 28,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "700740791",
-      "name": "Squeezy",
-      "developer": "Living With Ltd",
-      "developerUrl": "https://apps.apple.com/au/developer/living-with-ltd/id1407197501?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/60/df/5660df58-4904-776f-fe82-3c6f65c9f6af/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/squeezy/id700740791?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "AUD",
-        "formatted": "$5.99"
-      },
-      "primaryCategory": {
-        "id": "6020",
-        "name": "Medical"
-      },
-      "releaseDate": "16 May 2014"
-    },
-    {
-      "rank": 29,
-      "previousRank": 61,
-      "rankChange": 32,
-      "isNew": false,
-      "appleId": "1488456096",
-      "name": "CFS Warnings",
-      "developer": "Richard Simpson",
-      "developerUrl": "https://apps.apple.com/au/developer/richard-simpson/id1488455915?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/17/e6/8517e62a-600d-fc44-ebd5-ac444b9717e1/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/cfs-warnings/id1488456096?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "AUD",
-        "formatted": "$1.99"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "Utilities"
-      },
-      "releaseDate": "25 Nov 2019"
-    },
-    {
-      "rank": 30,
-      "previousRank": 42,
-      "rankChange": 12,
-      "isNew": false,
-      "appleId": "563718995",
-      "name": "Bloons TD 5",
-      "developer": "Ninja Kiwi",
-      "developerUrl": "https://apps.apple.com/au/developer/ninja-kiwi/id386241773?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/96/c7/1e/96c71e14-7687-960b-27a4-cf13ccffcccb/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/bloons-td-5/id563718995?uo=2",
-      "price": {
-        "amount": 4.99,
-        "currency": "AUD",
-        "formatted": "$4.99"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Games"
-      },
-      "releaseDate": "15 Nov 2012"
-    },
-    {
-      "rank": 31,
-      "previousRank": 90,
-      "rankChange": 59,
-      "isNew": false,
-      "appleId": "1389752090",
-      "name": "Dead Cells",
-      "developer": "Playdigious",
-      "developerUrl": "https://apps.apple.com/au/developer/playdigious/id1041387229?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/ab/60/04ab6088-ae26-0721-6a18-3fcece1bdec5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/dead-cells/id1389752090?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "AUD",
-        "formatted": "$5.99"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Games"
-      },
-      "releaseDate": "17 Jul 2019"
-    },
-    {
-      "rank": 32,
-      "previousRank": 53,
-      "rankChange": 21,
-      "isNew": false,
-      "appleId": "6823045499",
-      "name": "IvyPod",
-      "developer": "Jeremy Siegel",
-      "developerUrl": "https://apps.apple.com/au/developer/jeremy-siegel/id1679205677?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/a0/c7/dea0c7a4-d4e3-1438-0b59-a1f6120f559c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/ivypod/id6823045499?uo=2",
-      "price": {
-        "amount": 4.99,
-        "currency": "AUD",
-        "formatted": "$4.99"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Music"
-      },
-      "releaseDate": "06 Nov 2026"
-    },
-    {
-      "rank": 33,
-      "previousRank": 39,
-      "rankChange": 6,
-      "isNew": false,
-      "appleId": "6813841355",
-      "name": "Toastie: grilled cheese game",
-      "developer": "Tomasz Szykulski",
-      "developerUrl": "https://apps.apple.com/au/developer/tomasz-szykulski/id6792512347?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/c1/b4/d7c1b4fd-b793-c5f2-63fa-4b1016d8641c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/toastie-grilled-cheese-game/id6813841355?uo=2",
-      "price": {
-        "amount": 4.99,
-        "currency": "AUD",
-        "formatted": "$4.99"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Games"
-      },
-      "releaseDate": "09 Oct 2026"
-    },
-    {
-      "rank": 34,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "647038074",
-      "name": "Anxiety Release based on EMDR",
-      "developer": "trauma and pain management services pty ltd",
-      "developerUrl": "https://apps.apple.com/au/developer/trauma-and-pain-management-services-pty-ltd/id647038077?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cf/4b/e5/cf4be555-ad72-78f8-4e9e-824665b1ef06/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.jpeg/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/anxiety-release-based-on-emdr/id647038074?uo=2",
-      "price": {
-        "amount": 7.99,
-        "currency": "AUD",
-        "formatted": "$7.99"
-      },
-      "primaryCategory": {
-        "id": "6013",
-        "name": "Health & Fitness"
-      },
-      "releaseDate": "17 Jun 2013"
-    },
-    {
-      "rank": 35,
-      "previousRank": 84,
-      "rankChange": 49,
-      "isNew": false,
-      "appleId": "6777792345",
-      "name": "Blueprint 4-Track",
-      "developer": "MAX B HELGEMO",
-      "developerUrl": "https://apps.apple.com/au/developer/max-b-helgemo/id6777792347?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/4e/f4/294ef4e6-39a9-a203-0ba9-db779a4fab6e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/blueprint-4-track/id6777792345?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "AUD",
-        "formatted": "$9.99"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Music"
-      },
-      "releaseDate": "17 Jul 2026"
-    },
-    {
-      "rank": 36,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "352740821",
-      "name": "SA Fires",
-      "developer": "P4G Pty Ltd",
-      "developerUrl": "https://apps.apple.com/au/developer/p4g-pty-ltd/id296948831?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/9d/01/da9d01c8-b5bc-983a-9d86-de1890447ea9/AppIcon-4-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/sa-fires/id352740821?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "AUD",
-        "formatted": "$1.99"
-      },
-      "primaryCategory": {
-        "id": "6009",
-        "name": "News"
-      },
-      "releaseDate": "17 Feb 2010"
-    },
-    {
-      "rank": 37,
-      "previousRank": 36,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "6783953753",
-      "name": "Batomon Showdown",
-      "developer": "EKA Games",
-      "developerUrl": "https://apps.apple.com/au/developer/eka-games/id6826221277?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/12/ab/a2/12aba2a7-7060-0ece-df3d-6f3ad6b3b4ca/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/batomon-showdown/id6783953753?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "AUD",
-        "formatted": "$9.99"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Games"
-      },
-      "releaseDate": "30 Oct 2026"
-    },
-    {
-      "rank": 38,
-      "previousRank": 30,
-      "rankChange": -8,
+      "rank": 20,
+      "previousRank": 38,
+      "rankChange": 18,
       "isNew": false,
       "appleId": "6837904348",
       "name": "Platt's Pipe Pro",
@@ -860,412 +464,82 @@
       "releaseDate": "29 Nov 2026"
     },
     {
-      "rank": 39,
-      "previousRank": 24,
-      "rankChange": -15,
+      "rank": 21,
+      "previousRank": 18,
+      "rankChange": -3,
       "isNew": false,
-      "appleId": "6816896250",
-      "name": "Tiny Computers",
-      "developer": "Fountain Interactive Ltd",
-      "developerUrl": "https://apps.apple.com/au/developer/fountain-interactive-ltd/id1449755670?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/5e/cc/6b5ecc9b-361f-8cdf-800f-3237a2ef1e39/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/tiny-computers/id6816896250?uo=2",
+      "appleId": "578448682",
+      "name": "Grand Theft Auto: Vice City",
+      "developer": "Rockstar Games",
+      "developerUrl": "https://apps.apple.com/au/developer/rockstar-games/id330049731?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/57/01/fd/5701fd72-a6a2-35db-0710-30a0fb014cc6/AppIcon-0-1x_U007emarketing-85-220-4.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/grand-theft-auto-vice-city/id578448682?uo=2",
+      "price": {
+        "amount": 7.99,
+        "currency": "AUD",
+        "formatted": "$7.99"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Games"
+      },
+      "releaseDate": "05 Dec 2012"
+    },
+    {
+      "rank": 22,
+      "previousRank": 26,
+      "rankChange": 4,
+      "isNew": false,
+      "appleId": "640364616",
+      "name": "Terraria",
+      "developer": "505 Games (US), Inc.",
+      "developerUrl": "https://apps.apple.com/au/developer/505-games-us-inc/id392990484?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/a1/b5/d3a1b5b8-883f-bd91-7813-95e7b81a3adf/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/terraria/id640364616?uo=2",
+      "price": {
+        "amount": 7.99,
+        "currency": "AUD",
+        "formatted": "$7.99"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Games"
+      },
+      "releaseDate": "28 Aug 2013"
+    },
+    {
+      "rank": 23,
+      "previousRank": 28,
+      "rankChange": 5,
+      "isNew": false,
+      "appleId": "700740791",
+      "name": "Squeezy",
+      "developer": "Living With Ltd",
+      "developerUrl": "https://apps.apple.com/au/developer/living-with-ltd/id1407197501?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/60/df/5660df58-4904-776f-fe82-3c6f65c9f6af/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/squeezy/id700740791?uo=2",
       "price": {
         "amount": 5.99,
         "currency": "AUD",
         "formatted": "$5.99"
       },
       "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
+        "id": "6020",
+        "name": "Medical"
       },
-      "releaseDate": "23 Oct 2026"
+      "releaseDate": "16 May 2014"
     },
     {
-      "rank": 40,
-      "previousRank": 41,
+      "rank": 24,
+      "previousRank": 25,
       "rankChange": 1,
       "isNew": false,
-      "appleId": "6822738484",
-      "name": "Face Witness",
-      "developer": "Denis Michkarev",
-      "developerUrl": "https://apps.apple.com/au/developer/denis-michkarev/id6822738486?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/8c/f6/f38cf69e-f421-034d-76a1-612becd169af/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/face-witness/id6822738484?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "AUD",
-        "formatted": "$1.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "06 Nov 2026"
-    },
-    {
-      "rank": 41,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6793744610",
-      "name": "2AM CAM",
-      "developer": "Aiden Magarian",
-      "developerUrl": "https://apps.apple.com/au/developer/aiden-magarian/id1885616736?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/ed/04/feed046c-6f7e-0be9-8df7-57ad443b1397/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/2am-cam/id6793744610?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "AUD",
-        "formatted": "$1.99"
-      },
-      "primaryCategory": {
-        "id": "6008",
-        "name": "Photo & Video"
-      },
-      "releaseDate": "01 Sep 2026"
-    },
-    {
-      "rank": 42,
-      "previousRank": 49,
-      "rankChange": 7,
-      "isNew": false,
-      "appleId": "1062745479",
-      "name": "HeartWatch: Heart Rate Monitor",
-      "developer": "Tantsissa",
-      "developerUrl": "https://apps.apple.com/au/developer/tantsissa/id861650887?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/06/9b/94069b9f-c96c-279a-6d34-8fecf4aa7f9d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/heartwatch-heart-rate-monitor/id1062745479?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "AUD",
-        "formatted": "$9.99"
-      },
-      "primaryCategory": {
-        "id": "6013",
-        "name": "Health & Fitness"
-      },
-      "releaseDate": "07 Dec 2015"
-    },
-    {
-      "rank": 43,
-      "previousRank": 87,
-      "rankChange": 44,
-      "isNew": false,
-      "appleId": "6747752407",
-      "name": "Gambonanza",
-      "developer": "Stray Fawn Studio",
-      "developerUrl": "https://apps.apple.com/au/developer/stray-fawn-studio/id1539018462?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b9/2b/14/b92b147e-0aa5-cf58-8bd1-946774d623e0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/gambonanza/id6747752407?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "AUD",
-        "formatted": "$9.99"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Games"
-      },
-      "releaseDate": "01 May 2026"
-    },
-    {
-      "rank": 44,
-      "previousRank": 76,
-      "rankChange": 32,
-      "isNew": false,
-      "appleId": "449735650",
-      "name": "Where's My Water?",
-      "developer": "Disney",
-      "developerUrl": "https://apps.apple.com/au/developer/disney/id284888248?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/3b/61/31/3b61311b-af40-6af9-83c6-c8eb7ca4ad93/AppIcon-0-0-1x_U007emarketing-0-0-0-9-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/wheres-my-water/id449735650?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "AUD",
-        "formatted": "$2.99"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Games"
-      },
-      "releaseDate": "21 Sep 2011"
-    },
-    {
-      "rank": 45,
-      "previousRank": 66,
-      "rankChange": 21,
-      "isNew": false,
-      "appleId": "1114320457",
-      "name": "Baby Led Weaning Recipes",
-      "developer": "Natalie Peall",
-      "developerUrl": "https://apps.apple.com/au/developer/natalie-peall/id1114320456?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/38/d4/21/38d42162-75a9-1360-6b8e-3a006ba7fc5a/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/baby-led-weaning-recipes/id1114320457?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "AUD",
-        "formatted": "$9.99"
-      },
-      "primaryCategory": {
-        "id": "6012",
-        "name": "Lifestyle"
-      },
-      "releaseDate": "17 May 2016"
-    },
-    {
-      "rank": 46,
-      "previousRank": 67,
-      "rankChange": 21,
-      "isNew": false,
-      "appleId": "6803329435",
-      "name": "Chromagraph Camera",
-      "developer": "Chromatic Applications LLC",
-      "developerUrl": "https://apps.apple.com/au/developer/chromatic-applications-llc/id1599969700?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/f5/2a/75f52a45-f9e1-abdd-18d3-9c2483b4dc5f/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/chromagraph-camera/id6803329435?uo=2",
-      "price": {
-        "amount": 19.99,
-        "currency": "AUD",
-        "formatted": "$19.99"
-      },
-      "primaryCategory": {
-        "id": "6008",
-        "name": "Photo & Video"
-      },
-      "releaseDate": "20 Oct 2026"
-    },
-    {
-      "rank": 47,
-      "previousRank": 69,
-      "rankChange": 22,
-      "isNew": false,
-      "appleId": "432850619",
-      "name": "FL Studio Mobile",
-      "developer": "Image Line Software",
-      "developerUrl": "https://apps.apple.com/au/developer/image-line-software/id432850147?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/31/35/4a31350a-850b-92a5-9e51-3aaffabe1e80/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/fl-studio-mobile/id432850619?uo=2",
-      "price": {
-        "amount": 7.49,
-        "currency": "AUD",
-        "formatted": "$7.49"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Music"
-      },
-      "releaseDate": "21 Jun 2011"
-    },
-    {
-      "rank": 48,
-      "previousRank": 47,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "963034692",
-      "name": "Streaks",
-      "developer": "Crunchy Bagel",
-      "developerUrl": "https://apps.apple.com/au/developer/crunchy-bagel/id1084571682?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/45/49/e54549c4-3a60-e1df-3033-6deb56a97872/orange_normal-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/streaks/id963034692?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "AUD",
-        "formatted": "$9.99"
-      },
-      "primaryCategory": {
-        "id": "6013",
-        "name": "Health & Fitness"
-      },
-      "releaseDate": "31 May 2015"
-    },
-    {
-      "rank": 49,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1533979882",
-      "name": "Northgard",
-      "developer": "Playdigious",
-      "developerUrl": "https://apps.apple.com/au/developer/playdigious/id1041387229?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ae/4a/31/ae4a3114-091d-169e-ddbc-9275a47684fe/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/northgard/id1533979882?uo=2",
-      "price": {
-        "amount": 4.99,
-        "currency": "AUD",
-        "formatted": "$4.99"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Games"
-      },
-      "releaseDate": "13 Apr 2021"
-    },
-    {
-      "rank": 50,
-      "previousRank": 91,
-      "rankChange": 41,
-      "isNew": false,
-      "appleId": "284942719",
-      "name": "Universalis",
-      "developer": "Universalis Publishing",
-      "developerUrl": "https://apps.apple.com/au/developer/universalis-publishing/id284942722?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/70/bd/d370bd4e-3863-c7f0-f98e-1ca5951342b6/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/universalis/id284942719?uo=2",
-      "price": {
-        "amount": 14.99,
-        "currency": "AUD",
-        "formatted": "$14.99"
-      },
-      "primaryCategory": {
-        "id": "6012",
-        "name": "Lifestyle"
-      },
-      "releaseDate": "31 Jan 2019"
-    },
-    {
-      "rank": 51,
-      "previousRank": 32,
-      "rankChange": -19,
-      "isNew": false,
-      "appleId": "1596736236",
-      "name": "Red's First Flight",
-      "developer": "Rovio Entertainment Oyj",
-      "developerUrl": "https://apps.apple.com/au/developer/rovio-entertainment-oyj/id298910979?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/86/b7/4c86b75c-b454-06fd-c854-1517ddfac1c7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/reds-first-flight/id1596736236?uo=2",
-      "price": {
-        "amount": 7.99,
-        "currency": "AUD",
-        "formatted": "$7.99"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Games"
-      },
-      "releaseDate": "31 Mar 2022"
-    },
-    {
-      "rank": 52,
-      "previousRank": 25,
-      "rankChange": -27,
-      "isNew": false,
-      "appleId": "6748056918",
-      "name": "Farming Simulator 26 Mobile",
-      "developer": "GIANTS Software GmbH",
-      "developerUrl": "https://apps.apple.com/au/developer/giants-software-gmbh/id502494443?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/ed/69/a9ed6939-1cdb-5c98-bece-7d322905b3e7/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/farming-simulator-26-mobile/id6748056918?uo=2",
-      "price": {
-        "amount": 7.99,
-        "currency": "AUD",
-        "formatted": "$7.99"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Games"
-      },
-      "releaseDate": "19 May 2026"
-    },
-    {
-      "rank": 53,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6762803589",
-      "name": "Slots & Daggers",
-      "developer": "Future Friends Games",
-      "developerUrl": "https://apps.apple.com/au/developer/future-friends-games/id1850799748?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/85/a2/7c/85a27cac-3117-0225-bb77-9a5940865e5b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/slots-daggers/id6762803589?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "AUD",
-        "formatted": "$5.99"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Games"
-      },
-      "releaseDate": "17 Aug 2026"
-    },
-    {
-      "rank": 54,
-      "previousRank": 54,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "6822194774",
-      "name": "TypeDraw",
-      "developer": "Trautmann & Dorre GbR Shaped Agency",
-      "developerUrl": "https://apps.apple.com/au/developer/trautmann-dorre-gbr-shaped-agency/id1784286059?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/10/9d/4f109d11-7f32-9444-b3f3-9d13d7f4baf4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/typedraw/id6822194774?uo=2",
-      "price": {
-        "amount": 7.99,
-        "currency": "AUD",
-        "formatted": "$7.99"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "20 Oct 2026"
-    },
-    {
-      "rank": 55,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6746390893",
-      "name": "Red Dead Redemption",
-      "developer": "Rockstar Games",
-      "developerUrl": "https://apps.apple.com/au/developer/rockstar-games/id330049731?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6f/8a/32/6f8a3229-8cba-326d-624a-55e900774f64/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/red-dead-redemption/id6746390893?uo=2",
-      "price": {
-        "amount": 59.95,
-        "currency": "AUD",
-        "formatted": "$59.95"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Games"
-      },
-      "releaseDate": "02 Dec 2025"
-    },
-    {
-      "rank": 56,
-      "previousRank": 34,
-      "rankChange": -22,
-      "isNew": false,
-      "appleId": "837860959",
-      "name": "Mini Metro",
-      "developer": "Dinosaur Polo Club",
-      "developerUrl": "https://apps.apple.com/au/developer/dinosaur-polo-club/id1119391227?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/51/c8/f851c84d-1e54-e03e-5eb3-d9f187a5d284/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/mini-metro/id837860959?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "AUD",
-        "formatted": "$5.99"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Games"
-      },
-      "releaseDate": "25 Dec 2015"
-    },
-    {
-      "rank": 57,
-      "previousRank": 70,
-      "rankChange": 13,
-      "isNew": false,
-      "appleId": "313199385",
-      "name": "Sunday Lawn",
-      "developer": "Donut Games",
-      "developerUrl": "https://apps.apple.com/au/developer/donut-games/id310068844?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/55/5c/bb/555cbbea-6fd7-897d-8f2b-f9d22371b38f/AppIcon028-0-1x_U007emarketing-0-85-220-6.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/sunday-lawn/id313199385?uo=2",
+      "appleId": "824305459",
+      "name": "Papa's Freezeria To Go!",
+      "developer": "Flipline Studios",
+      "developerUrl": "https://apps.apple.com/au/developer/flipline-studios/id514634238?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/44/d1/bb/44d1bb03-8871-ff83-c212-5c55b0f335a6/AppIcon-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-6.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/papas-freezeria-to-go/id824305459?uo=2",
       "price": {
         "amount": 1.99,
         "currency": "AUD",
@@ -1275,415 +549,41 @@
         "id": "6014",
         "name": "Games"
       },
-      "releaseDate": "26 Apr 2009"
+      "releaseDate": "26 Feb 2014"
     },
     {
-      "rank": 58,
-      "previousRank": 33,
-      "rankChange": -25,
+      "rank": 25,
+      "previousRank": 17,
+      "rankChange": -8,
       "isNew": false,
-      "appleId": "6461311115",
-      "name": "The Great White App",
-      "developer": "Sustainable Oceans Society",
-      "developerUrl": "https://apps.apple.com/au/developer/sustainable-oceans-society/id1702450351?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/ef/eb/38efebcf-18fa-b182-72d0-a0507d839a1e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/the-great-white-app/id6461311115?uo=2",
-      "price": {
-        "amount": 4.99,
-        "currency": "AUD",
-        "formatted": "$4.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "15 Aug 2023"
-    },
-    {
-      "rank": 59,
-      "previousRank": 46,
-      "rankChange": -13,
-      "isNew": false,
-      "appleId": "364876095",
-      "name": "Jump Desktop (RDP, VNC, Fluid)",
-      "developer": "Phase Five Systems",
-      "developerUrl": "https://apps.apple.com/au/developer/phase-five-systems/id364876098?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/20/8d/59208d93-c00c-a804-4cbf-5767e045da03/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/jump-desktop-rdp-vnc-fluid/id364876095?uo=2",
-      "price": {
-        "amount": 22.99,
-        "currency": "AUD",
-        "formatted": "$22.99"
-      },
-      "primaryCategory": {
-        "id": "6000",
-        "name": "Business"
-      },
-      "releaseDate": "01 Apr 2010"
-    },
-    {
-      "rank": 60,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1182456409",
-      "name": "Alto's Odyssey",
-      "developer": "Snowman",
-      "developerUrl": "https://apps.apple.com/au/developer/snowman/id524873456?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d8/10/ce/d810ce7e-ee72-998b-2a48-9365cc219515/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/altos-odyssey/id1182456409?uo=2",
-      "price": {
-        "amount": 7.99,
-        "currency": "AUD",
-        "formatted": "$7.99"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Games"
-      },
-      "releaseDate": "21 Feb 2018"
-    },
-    {
-      "rank": 61,
-      "previousRank": 38,
-      "rankChange": -23,
-      "isNew": false,
-      "appleId": "430234732",
-      "name": "Site Audit Pro",
-      "developer": "Veam Studios Ltd",
-      "developerUrl": "https://apps.apple.com/au/developer/veam-studios-ltd/id410336935?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/1a/79/451a794f-61ac-64fe-44f4-46c3e8c01919/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/site-audit-pro/id430234732?uo=2",
-      "price": {
-        "amount": 19.9,
-        "currency": "AUD",
-        "formatted": "$19.90"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "26 Apr 2011"
-    },
-    {
-      "rank": 62,
-      "previousRank": 40,
-      "rankChange": -22,
-      "isNew": false,
-      "appleId": "1164801111",
-      "name": "AutoSleep: Watch Sleep Tracker",
-      "developer": "Tantsissa",
-      "developerUrl": "https://apps.apple.com/au/developer/tantsissa/id861650887?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/00/cc/3b00ccbb-dfa7-03f5-744e-93a514fcc58d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/autosleep-watch-sleep-tracker/id1164801111?uo=2",
+      "appleId": "1477966166",
+      "name": "MONOPOLY",
+      "developer": "Marmalade Game Studio",
+      "developerUrl": "https://apps.apple.com/au/developer/marmalade-game-studio/id988365603?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/23/4b/bf234bef-ca37-d05c-3ad2-63b8be86e4d9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/monopoly/id1477966166?uo=2",
       "price": {
         "amount": 9.99,
         "currency": "AUD",
         "formatted": "$9.99"
       },
       "primaryCategory": {
-        "id": "6013",
-        "name": "Health & Fitness"
-      },
-      "releaseDate": "19 Dec 2016"
-    },
-    {
-      "rank": 63,
-      "previousRank": 100,
-      "rankChange": 37,
-      "isNew": false,
-      "appleId": "904237743",
-      "name": "Things 3",
-      "developer": "Cultured Code GmbH & Co. KG",
-      "developerUrl": "https://apps.apple.com/au/developer/cultured-code-gmbh-co-kg/id284971784?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/3c/8d/783c8d18-e284-9a0c-3cc5-9907be288273/AppIcon-0-0-1x_U007ephone-0-0-0-1-0-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/things-3/id904237743?uo=2",
-      "price": {
-        "amount": 14.99,
-        "currency": "AUD",
-        "formatted": "$14.99"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "18 May 2017"
-    },
-    {
-      "rank": 64,
-      "previousRank": 44,
-      "rankChange": -20,
-      "isNew": false,
-      "appleId": "935216956",
-      "name": "Papers, Please",
-      "developer": "3909",
-      "developerUrl": "https://apps.apple.com/au/developer/3909/id541419307?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/97/3f/c1/973fc1ac-d8d0-028d-055d-db313fe3bd86/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/papers-please/id935216956?uo=2",
-      "price": {
-        "amount": 7.99,
-        "currency": "AUD",
-        "formatted": "$7.99"
-      },
-      "primaryCategory": {
         "id": "6014",
         "name": "Games"
       },
-      "releaseDate": "12 Dec 2014"
+      "releaseDate": "04 Dec 2019"
     },
     {
-      "rank": 65,
+      "rank": 26,
       "previousRank": null,
       "rankChange": null,
       "isNew": true,
-      "appleId": "640564761",
-      "name": "Stop Motion Studio Pro",
-      "developer": "CATEATER, LLC",
-      "developerUrl": "https://apps.apple.com/au/developer/cateater-llc/id388444973?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dd/c7/92/ddc7926e-b712-d8d4-a0bd-033a453cc705/Stop_Motion_Studio_Pro_AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/stop-motion-studio-pro/id640564761?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "AUD",
-        "formatted": "$9.99"
-      },
-      "primaryCategory": {
-        "id": "6008",
-        "name": "Photo & Video"
-      },
-      "releaseDate": "05 Jul 2013"
-    },
-    {
-      "rank": 66,
-      "previousRank": 92,
-      "rankChange": 26,
-      "isNew": false,
-      "appleId": "961611581",
-      "name": "Calm Harm",
-      "developer": "Stem4",
-      "developerUrl": "https://apps.apple.com/au/developer/stem4/id961611580?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/54/b3/d6/54b3d63e-bc10-e7d9-fc6f-1ec6e0e03eba/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/calm-harm/id961611581?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "AUD",
-        "formatted": "$2.99"
-      },
-      "primaryCategory": {
-        "id": "6013",
-        "name": "Health & Fitness"
-      },
-      "releaseDate": "20 Feb 2015"
-    },
-    {
-      "rank": 67,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1261834568",
-      "name": "Shadow Fight 2 Special Edition",
-      "developer": "Nekki Limited",
-      "developerUrl": "https://apps.apple.com/au/developer/nekki-limited/id1101320102?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e3/d2/b6/e3d2b654-94fe-791d-3b2d-89456ed039d1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/shadow-fight-2-special-edition/id1261834568?uo=2",
-      "price": {
-        "amount": 7.99,
-        "currency": "AUD",
-        "formatted": "$7.99"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Games"
-      },
-      "releaseDate": "22 Aug 2017"
-    },
-    {
-      "rank": 68,
-      "previousRank": 89,
-      "rankChange": 21,
-      "isNew": false,
-      "appleId": "1479608271",
-      "name": "Arcadia - Watch Games",
-      "developer": "Raffaele D'Amato",
-      "developerUrl": "https://apps.apple.com/au/developer/raffaele-damato/id529947655?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/b9/ff/61b9ff97-65de-19aa-b886-9ffc493e77c8/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/arcadia-watch-games/id1479608271?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "AUD",
-        "formatted": "$2.99"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Games"
-      },
-      "releaseDate": "18 Dec 2019"
-    },
-    {
-      "rank": 69,
-      "previousRank": 55,
-      "rankChange": -14,
-      "isNew": false,
-      "appleId": "330247123",
-      "name": "Sun Seeker - Tracker & Compass",
-      "developer": "ozPDA",
-      "developerUrl": "https://apps.apple.com/au/developer/ozpda/id295147488?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/0d/e5/cf0de549-7dc3-4fa5-5574-7c9f9f09e71c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/sun-seeker-tracker-compass/id330247123?uo=2",
-      "price": {
-        "amount": 19.99,
-        "currency": "AUD",
-        "formatted": "$19.99"
-      },
-      "primaryCategory": {
-        "id": "6010",
-        "name": "Navigation"
-      },
-      "releaseDate": "04 Oct 2009"
-    },
-    {
-      "rank": 70,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "662559044",
-      "name": "Context Camera",
-      "developer": "Cascode Labs Pty Ltd",
-      "developerUrl": "https://apps.apple.com/au/developer/cascode-labs-pty-ltd/id895755095?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/f7/7a/9af77a1a-2c01-68f7-d370-72259797c381/Icon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/context-camera/id662559044?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "AUD",
-        "formatted": "$9.99"
-      },
-      "primaryCategory": {
-        "id": "6008",
-        "name": "Photo & Video"
-      },
-      "releaseDate": "25 Jun 2013"
-    },
-    {
-      "rank": 71,
-      "previousRank": 45,
-      "rankChange": -26,
-      "isNew": false,
-      "appleId": "912536422",
-      "name": "Five Nights at Freddy's",
-      "developer": "CLICKTEAM LLC USA",
-      "developerUrl": "https://apps.apple.com/au/developer/clickteam-llc-usa/id1438432084?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/77/03/9b77034f-5ade-ddf5-9c2d-48fd8a546c62/AppIcon-1x_U007epad-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/five-nights-at-freddys/id912536422?uo=2",
-      "price": {
-        "amount": 4.99,
-        "currency": "AUD",
-        "formatted": "$4.99"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Games"
-      },
-      "releaseDate": "11 Sep 2014"
-    },
-    {
-      "rank": 72,
-      "previousRank": 58,
-      "rankChange": -14,
-      "isNew": false,
-      "appleId": "6763737180",
-      "name": "YoungPhoto - Aesthetic Camera",
-      "developer": "Seungyun Kim",
-      "developerUrl": "https://apps.apple.com/au/developer/seungyun-kim/id1637477427?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/0c/d7/d50cd7e9-d343-27f7-36ab-aab94c52de07/Ophoto-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/youngphoto-aesthetic-camera/id6763737180?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "AUD",
-        "formatted": "$2.99"
-      },
-      "primaryCategory": {
-        "id": "6008",
-        "name": "Photo & Video"
-      },
-      "releaseDate": "26 Jun 2026"
-    },
-    {
-      "rank": 73,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "497716362",
-      "name": "TonalEnergy Tuner & Metronome",
-      "developer": "TonalEnergy, Inc",
-      "developerUrl": "https://apps.apple.com/au/developer/tonalenergy-inc/id1448604955?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d0/66/4b/d0664b44-47f6-bc30-6c32-58d8592299cc/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/tonalenergy-tuner-metronome/id497716362?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "AUD",
-        "formatted": "$9.99"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Music"
-      },
-      "releaseDate": "17 Feb 2012"
-    },
-    {
-      "rank": 74,
-      "previousRank": 56,
-      "rankChange": -18,
-      "isNew": false,
-      "appleId": "465639977",
-      "name": "4WD Maps - Offline Topo Maps",
-      "developer": "Hema Maps Pty Ltd",
-      "developerUrl": "https://apps.apple.com/au/developer/hema-maps-pty-ltd/id420014626?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/1d/92/2c/1d922cd9-b0d8-be4c-08b2-338f6d0a47b0/AppIcon-Hema4WD-0-0-1x_U007emarketing-0-0-0-10-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/4wd-maps-offline-topo-maps/id465639977?uo=2",
-      "price": {
-        "amount": 99.99,
-        "currency": "AUD",
-        "formatted": "$99.99"
-      },
-      "primaryCategory": {
-        "id": "6010",
-        "name": "Navigation"
-      },
-      "releaseDate": "22 Nov 2011"
-    },
-    {
-      "rank": 75,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6468845068",
-      "name": "GTA: San Andreas – Definitive",
-      "developer": "Rockstar Games",
-      "developerUrl": "https://apps.apple.com/au/developer/rockstar-games/id330049731?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/40/e0/b1/40e0b18c-4b67-dccf-46e3-fd558202adad/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/gta-san-andreas-definitive/id6468845068?uo=2",
-      "price": {
-        "amount": 31.99,
-        "currency": "AUD",
-        "formatted": "$31.99"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Games"
-      },
-      "releaseDate": "14 Dec 2023"
-    },
-    {
-      "rank": 76,
-      "previousRank": 37,
-      "rankChange": -39,
-      "isNew": false,
-      "appleId": "891194610",
-      "name": "Earn to Die 2",
-      "developer": "Not Doppler",
-      "developerUrl": "https://apps.apple.com/au/developer/not-doppler/id554937502?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/cc/ab/feccab35-76b9-2ffa-7a6a-40ea9af24707/AppIcon-1x_U007emarketing-0-7-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/earn-to-die-2/id891194610?uo=2",
+      "appleId": "6832066524",
+      "name": "Three Kingdoms: Warlords",
+      "developer": "WOO GEUN KIM",
+      "developerUrl": "https://apps.apple.com/au/developer/woo-geun-kim/id1895651459?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7d/3f/12/7d3f123d-7876-247e-0c22-ee9a343fcc08/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/three-kingdoms-warlords/id6832066524?uo=2",
       "price": {
         "amount": 0.49,
         "currency": "AUD",
@@ -1693,386 +593,78 @@
         "id": "6014",
         "name": "Games"
       },
-      "releaseDate": "20 Nov 2014"
+      "releaseDate": "01 Dec 2026"
     },
     {
-      "rank": 77,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "348142406",
-      "name": "VIC Fires",
-      "developer": "P4G Pty Ltd",
-      "developerUrl": "https://apps.apple.com/au/developer/p4g-pty-ltd/id296948831?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/51/d9/58/51d958a8-cc32-0267-a593-de2098d63fca/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/vic-fires/id348142406?uo=2",
+      "rank": 27,
+      "previousRank": 21,
+      "rankChange": -6,
+      "isNew": false,
+      "appleId": "6449003064",
+      "name": "Goblin Tools",
+      "developer": "Skyhook",
+      "developerUrl": "https://apps.apple.com/au/developer/skyhook/id1695118263?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/78/bf/c9/78bfc938-dc36-764d-16a7-46bc36731f2b/AppIcon-1x_U007epad-0-1-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/goblin-tools/id6449003064?uo=2",
       "price": {
         "amount": 1.99,
         "currency": "AUD",
         "formatted": "$1.99"
-      },
-      "primaryCategory": {
-        "id": "6009",
-        "name": "News"
-      },
-      "releaseDate": "28 Dec 2009"
-    },
-    {
-      "rank": 78,
-      "previousRank": 78,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "1551207253",
-      "name": "Papa's Mocharia To Go!",
-      "developer": "Flipline Studios",
-      "developerUrl": "https://apps.apple.com/au/developer/flipline-studios/id514634238?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/48/f8/a9/48f8a98b-33d4-6e2f-39e8-0a80de180631/AppIcon-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-6.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/papas-mocharia-to-go/id1551207253?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "AUD",
-        "formatted": "$2.99"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Games"
-      },
-      "releaseDate": "01 Mar 2021"
-    },
-    {
-      "rank": 79,
-      "previousRank": 35,
-      "rankChange": -44,
-      "isNew": false,
-      "appleId": "911872373",
-      "name": "Rain Parrot",
-      "developer": "Mobile Technology (WA) Pty Ltd",
-      "developerUrl": "https://apps.apple.com/au/developer/mobile-technology-wa-pty-ltd/id802057891?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e6/5a/54/e65a54b5-7dab-bf7c-3d14-0538d6677d43/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/rain-parrot/id911872373?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "AUD",
-        "formatted": "$5.99"
-      },
-      "primaryCategory": {
-        "id": "6001",
-        "name": "Weather"
-      },
-      "releaseDate": "25 Apr 2015"
-    },
-    {
-      "rank": 80,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "444844790",
-      "name": "Scribblenauts Remix",
-      "developer": "Warner Bros.",
-      "developerUrl": "https://apps.apple.com/au/developer/warner-bros/id298372283?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/3c/75/a7/3c75a7da-fdd3-3d8a-a2bc-121c47a1302f/mzl.oyovosxr.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/scribblenauts-remix/id444844790?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "AUD",
-        "formatted": "$1.99"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Games"
-      },
-      "releaseDate": "12 Oct 2011"
-    },
-    {
-      "rank": 81,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1438245901",
-      "name": "Papa's Pancakeria To Go!",
-      "developer": "Flipline Studios",
-      "developerUrl": "https://apps.apple.com/au/developer/flipline-studios/id514634238?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/d8/cf/ae/d8cfaec7-0fe8-dc80-8d1e-367a1a3fd6f5/AppIcon-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-6.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/papas-pancakeria-to-go/id1438245901?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "AUD",
-        "formatted": "$2.99"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Games"
-      },
-      "releaseDate": "29 Oct 2018"
-    },
-    {
-      "rank": 82,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1661419573",
-      "name": "atvTools",
-      "developer": "Oleksandr Hamlii",
-      "developerUrl": "https://apps.apple.com/au/developer/oleksandr-hamlii/id1661419575?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/eb/7c/94eb7ca7-b324-3f6a-94af-9a180ffa74b0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/atvtools/id1661419573?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "AUD",
-        "formatted": "$1.99"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "Utilities"
-      },
-      "releaseDate": "08 Jan 2023"
-    },
-    {
-      "rank": 83,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6764105268",
-      "name": "Battery Health - For Tesla",
-      "developer": "TezLabApp",
-      "developerUrl": "https://apps.apple.com/au/developer/tezlabapp/id1749595316?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/46/c0/d346c0d5-120b-bed5-bcb9-0c97b6b4fe64/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/battery-health-for-tesla/id6764105268?uo=2",
-      "price": {
-        "amount": 3.99,
-        "currency": "AUD",
-        "formatted": "$3.99"
-      },
-      "primaryCategory": {
-        "id": "6012",
-        "name": "Lifestyle"
-      },
-      "releaseDate": "06 May 2026"
-    },
-    {
-      "rank": 84,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6749456796",
-      "name": "Vampire Crawlers",
-      "developer": "Poncle",
-      "developerUrl": "https://apps.apple.com/au/developer/poncle/id1655125278?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/6e/45/066e45b9-9c49-561d-7cdf-cc818d030730/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/vampire-crawlers/id6749456796?uo=2",
-      "price": {
-        "amount": 12.99,
-        "currency": "AUD",
-        "formatted": "$12.99"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Games"
-      },
-      "releaseDate": "12 Oct 2026"
-    },
-    {
-      "rank": 85,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1392608717",
-      "name": "Papa's Scooperia To Go!",
-      "developer": "Flipline Studios",
-      "developerUrl": "https://apps.apple.com/au/developer/flipline-studios/id514634238?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/ed/e0/6f/ede06fd5-fd4e-963a-d639-92ca492fb096/AppIcon-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-6.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/papas-scooperia-to-go/id1392608717?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "AUD",
-        "formatted": "$2.99"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Games"
-      },
-      "releaseDate": "02 Aug 2018"
-    },
-    {
-      "rank": 86,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1447509164",
-      "name": "Freya • Surge Timer",
-      "developer": "The Positive Birth Company Ltd.",
-      "developerUrl": "https://apps.apple.com/au/developer/the-positive-birth-company-ltd/id1137760588?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/c7/b4/cdc7b4a9-02cd-39f9-c1ed-aae7979aa0f5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/freya-surge-timer/id1447509164?uo=2",
-      "price": {
-        "amount": 7.99,
-        "currency": "AUD",
-        "formatted": "$7.99"
-      },
-      "primaryCategory": {
-        "id": "6020",
-        "name": "Medical"
-      },
-      "releaseDate": "08 Feb 2019"
-    },
-    {
-      "rank": 87,
-      "previousRank": 85,
-      "rankChange": -2,
-      "isNew": false,
-      "appleId": "459313476",
-      "name": "Tenuto",
-      "developer": "musictheory.net",
-      "developerUrl": "https://apps.apple.com/au/developer/musictheory-net/id459313479?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/32/65/7f326508-2494-1e8f-7c26-f0a448a8ae2d/AppIcon-0-0-1x_U007epad-0-7-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/tenuto/id459313476?uo=2",
-      "price": {
-        "amount": 7.99,
-        "currency": "AUD",
-        "formatted": "$7.99"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Music"
-      },
-      "releaseDate": "30 Aug 2011"
-    },
-    {
-      "rank": 88,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1319618742",
-      "name": "Getting Over It",
-      "developer": "Bennett Foddy",
-      "developerUrl": "https://apps.apple.com/au/developer/bennett-foddy/id289213177?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/5e/1e/40/5e1e40d4-45fc-94d8-fbc6-f35f4fbf6fb7/AppIcon-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/getting-over-it/id1319618742?uo=2",
-      "price": {
-        "amount": 7.99,
-        "currency": "AUD",
-        "formatted": "$7.99"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Games"
-      },
-      "releaseDate": "06 Dec 2017"
-    },
-    {
-      "rank": 89,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6447090616",
-      "name": "Whisper Notes - Speech to Text",
-      "developer": "SmashMelon LLC",
-      "developerUrl": "https://apps.apple.com/au/developer/smashmelon-llc/id1895995887?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/0e/6d/330e6dfa-e7b1-9415-260f-fc2d50dade38/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/whisper-notes-speech-to-text/id6447090616?uo=2",
-      "price": {
-        "amount": 10.99,
-        "currency": "AUD",
-        "formatted": "$10.99"
       },
       "primaryCategory": {
         "id": "6007",
         "name": "Productivity"
       },
-      "releaseDate": "04 Apr 2023"
+      "releaseDate": "31 May 2023"
     },
     {
-      "rank": 90,
-      "previousRank": 43,
-      "rankChange": -47,
+      "rank": 28,
+      "previousRank": 19,
+      "rankChange": -9,
       "isNew": false,
-      "appleId": "892347083",
-      "name": "FORScan Lite - for Ford, Mazda",
-      "developer": "Aleksei Savin",
-      "developerUrl": "https://apps.apple.com/au/developer/aleksei-savin/id892347086?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/4b/59/054b5916-9ac4-578e-f0b7-06730ecf0e83/AppIcon-0-0-1x_U007emarketing-0-6-0-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/forscan-lite-for-ford-mazda/id892347083?uo=2",
+      "appleId": "1491530147",
+      "name": "Slay the Spire",
+      "developer": "Balor Games",
+      "developerUrl": "https://apps.apple.com/au/developer/balor-games/id1896756778?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/91/0c/92/910c920a-0ab6-1939-e297-083995b640c7/AppIcon-1x_U007emarketing-0-11-0-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/slay-the-spire/id1491530147?uo=2",
       "price": {
-        "amount": 9.99,
+        "amount": 14.99,
         "currency": "AUD",
-        "formatted": "$9.99"
+        "formatted": "$14.99"
       },
       "primaryCategory": {
-        "id": "6002",
-        "name": "Utilities"
+        "id": "6014",
+        "name": "Games"
       },
-      "releaseDate": "02 Nov 2014"
+      "releaseDate": "13 Jun 2020"
     },
     {
-      "rank": 91,
-      "previousRank": 98,
-      "rankChange": 7,
+      "rank": 29,
+      "previousRank": 52,
+      "rankChange": 23,
       "isNew": false,
-      "appleId": "385684649",
-      "name": "Gluten Free Ingredient List",
-      "developer": "The Coeliac Society of Australia Inc",
-      "developerUrl": "https://apps.apple.com/au/developer/the-coeliac-society-of-australia-inc/id385684652?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/7c/2c/f5/7c2cf5aa-f2ff-b7c2-bf83-7bcccee4840b/AppIcon-1x_U007emarketing-0-7-0-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/gluten-free-ingredient-list/id385684649?uo=2",
+      "appleId": "6748056918",
+      "name": "Farming Simulator 26 Mobile",
+      "developer": "GIANTS Software GmbH",
+      "developerUrl": "https://apps.apple.com/au/developer/giants-software-gmbh/id502494443?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/ed/69/a9ed6939-1cdb-5c98-bece-7d322905b3e7/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/farming-simulator-26-mobile/id6748056918?uo=2",
       "price": {
-        "amount": 9.99,
+        "amount": 13.49,
         "currency": "AUD",
-        "formatted": "$9.99"
+        "formatted": "$13.49"
       },
       "primaryCategory": {
-        "id": "6013",
-        "name": "Health & Fitness"
+        "id": "6014",
+        "name": "Games"
       },
-      "releaseDate": "12 Aug 2010"
+      "releaseDate": "19 May 2026"
     },
     {
-      "rank": 92,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "477094081",
-      "name": "MapOut",
-      "developer": "Valnova",
-      "developerUrl": "https://apps.apple.com/au/developer/valnova/id312297700?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/2c/57/8e2c57b9-c79c-f555-b006-c76b80ef68c2/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/mapout/id477094081?uo=2",
-      "price": {
-        "amount": 7.99,
-        "currency": "AUD",
-        "formatted": "$7.99"
-      },
-      "primaryCategory": {
-        "id": "6010",
-        "name": "Navigation"
-      },
-      "releaseDate": "19 Mar 2012"
-    },
-    {
-      "rank": 93,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1081707515",
-      "name": "Recognise Hand",
-      "developer": "noigroup",
-      "developerUrl": "https://apps.apple.com/au/developer/noigroup/id470824375?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/63/12/fc631213-8306-ad84-8c3c-b28299a89788/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/recognise-hand/id1081707515?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "AUD",
-        "formatted": "$9.99"
-      },
-      "primaryCategory": {
-        "id": "6020",
-        "name": "Medical"
-      },
-      "releaseDate": "10 Feb 2016"
-    },
-    {
-      "rank": 94,
-      "previousRank": 72,
-      "rankChange": -22,
+      "rank": 30,
+      "previousRank": 94,
+      "rankChange": 64,
       "isNew": false,
       "appleId": "1039219870",
       "name": "Opioid Calculator",
@@ -2092,53 +684,339 @@
       "releaseDate": "09 Nov 2015"
     },
     {
-      "rank": 95,
-      "previousRank": 74,
-      "rankChange": -21,
+      "rank": 31,
+      "previousRank": 31,
+      "rankChange": 0,
       "isNew": false,
-      "appleId": "469026022",
-      "name": "Logbook Checker",
-      "developer": "Logbook Checker Pty Ltd",
-      "developerUrl": "https://apps.apple.com/au/developer/logbook-checker-pty-ltd/id469026025?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/f2/85/21/f2852137-5e8e-5a75-278e-fb11aaf2b60f/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/logbook-checker/id469026022?uo=2",
+      "appleId": "1389752090",
+      "name": "Dead Cells",
+      "developer": "Playdigious",
+      "developerUrl": "https://apps.apple.com/au/developer/playdigious/id1041387229?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/ab/60/04ab6088-ae26-0721-6a18-3fcece1bdec5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/dead-cells/id1389752090?uo=2",
+      "price": {
+        "amount": 14.99,
+        "currency": "AUD",
+        "formatted": "$14.99"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Games"
+      },
+      "releaseDate": "17 Jul 2019"
+    },
+    {
+      "rank": 32,
+      "previousRank": 27,
+      "rankChange": -5,
+      "isNew": false,
+      "appleId": "582584117",
+      "name": "Solocator - GPS Field Camera",
+      "developer": "Civi Corp",
+      "developerUrl": "https://apps.apple.com/au/developer/civi-corp/id505154738?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/15/61/c015618b-35e8-a2cb-0cbc-a51b9b74fdf5/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/solocator-gps-field-camera/id582584117?uo=2",
       "price": {
         "amount": 1.99,
         "currency": "AUD",
         "formatted": "$1.99"
       },
       "primaryCategory": {
-        "id": "6000",
-        "name": "Business"
+        "id": "6010",
+        "name": "Navigation"
       },
-      "releaseDate": "06 Oct 2011"
+      "releaseDate": "09 Dec 2012"
     },
     {
-      "rank": 96,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "355524910",
-      "name": "Worms 2: Armageddon",
-      "developer": "Team17 Digital Limited",
-      "developerUrl": "https://apps.apple.com/au/developer/team17-digital-limited/id321369234?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple111/v4/4a/9a/00/4a9a0055-79fd-b2b1-fa2f-6b6f75309a9e/mzl.djvtchmi.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/worms-2-armageddon/id355524910?uo=2",
+      "rank": 33,
+      "previousRank": 56,
+      "rankChange": 23,
+      "isNew": false,
+      "appleId": "837860959",
+      "name": "Mini Metro",
+      "developer": "Dinosaur Polo Club",
+      "developerUrl": "https://apps.apple.com/au/developer/dinosaur-polo-club/id1119391227?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/51/c8/f851c84d-1e54-e03e-5eb3-d9f187a5d284/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/mini-metro/id837860959?uo=2",
       "price": {
-        "amount": 7.99,
+        "amount": 5.99,
         "currency": "AUD",
-        "formatted": "$7.99"
+        "formatted": "$5.99"
       },
       "primaryCategory": {
         "id": "6014",
         "name": "Games"
       },
-      "releaseDate": "27 Oct 2010"
+      "releaseDate": "25 Dec 2015"
     },
     {
-      "rank": 97,
-      "previousRank": 50,
-      "rankChange": -47,
+      "rank": 34,
+      "previousRank": 47,
+      "rankChange": 13,
+      "isNew": false,
+      "appleId": "432850619",
+      "name": "FL Studio Mobile",
+      "developer": "Image Line Software",
+      "developerUrl": "https://apps.apple.com/au/developer/image-line-software/id432850147?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/31/35/4a31350a-850b-92a5-9e51-3aaffabe1e80/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/fl-studio-mobile/id432850619?uo=2",
+      "price": {
+        "amount": 14.99,
+        "currency": "AUD",
+        "formatted": "$14.99"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Music"
+      },
+      "releaseDate": "21 Jun 2011"
+    },
+    {
+      "rank": 35,
+      "previousRank": 33,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "6813841355",
+      "name": "Toastie: grilled cheese game",
+      "developer": "Tomasz Szykulski",
+      "developerUrl": "https://apps.apple.com/au/developer/tomasz-szykulski/id6792512347?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/c1/b4/d7c1b4fd-b793-c5f2-63fa-4b1016d8641c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/toastie-grilled-cheese-game/id6813841355?uo=2",
+      "price": {
+        "amount": 4.99,
+        "currency": "AUD",
+        "formatted": "$4.99"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Games"
+      },
+      "releaseDate": "09 Oct 2026"
+    },
+    {
+      "rank": 36,
+      "previousRank": 30,
+      "rankChange": -6,
+      "isNew": false,
+      "appleId": "563718995",
+      "name": "Bloons TD 5",
+      "developer": "Ninja Kiwi",
+      "developerUrl": "https://apps.apple.com/au/developer/ninja-kiwi/id386241773?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/96/c7/1e/96c71e14-7687-960b-27a4-cf13ccffcccb/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/bloons-td-5/id563718995?uo=2",
+      "price": {
+        "amount": 4.99,
+        "currency": "AUD",
+        "formatted": "$4.99"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Games"
+      },
+      "releaseDate": "15 Nov 2012"
+    },
+    {
+      "rank": 37,
+      "previousRank": 32,
+      "rankChange": -5,
+      "isNew": false,
+      "appleId": "6823045499",
+      "name": "IvyPod",
+      "developer": "Jeremy Siegel",
+      "developerUrl": "https://apps.apple.com/au/developer/jeremy-siegel/id1679205677?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/a0/c7/dea0c7a4-d4e3-1438-0b59-a1f6120f559c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/ivypod/id6823045499?uo=2",
+      "price": {
+        "amount": 4.99,
+        "currency": "AUD",
+        "formatted": "$4.99"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Music"
+      },
+      "releaseDate": "06 Nov 2026"
+    },
+    {
+      "rank": 38,
+      "previousRank": 76,
+      "rankChange": 38,
+      "isNew": false,
+      "appleId": "891194610",
+      "name": "Earn to Die 2",
+      "developer": "Not Doppler",
+      "developerUrl": "https://apps.apple.com/au/developer/not-doppler/id554937502?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/cc/ab/feccab35-76b9-2ffa-7a6a-40ea9af24707/AppIcon-1x_U007emarketing-0-7-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/earn-to-die-2/id891194610?uo=2",
+      "price": {
+        "amount": 0.49,
+        "currency": "AUD",
+        "formatted": "$0.49"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Games"
+      },
+      "releaseDate": "20 Nov 2014"
+    },
+    {
+      "rank": 39,
+      "previousRank": 35,
+      "rankChange": -4,
+      "isNew": false,
+      "appleId": "6777792345",
+      "name": "Blueprint 4-Track",
+      "developer": "MAX B HELGEMO",
+      "developerUrl": "https://apps.apple.com/au/developer/max-b-helgemo/id6777792347?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/4e/f4/294ef4e6-39a9-a203-0ba9-db779a4fab6e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/blueprint-4-track/id6777792345?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "AUD",
+        "formatted": "$9.99"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Music"
+      },
+      "releaseDate": "17 Jul 2026"
+    },
+    {
+      "rank": 40,
+      "previousRank": 37,
+      "rankChange": -3,
+      "isNew": false,
+      "appleId": "6783953753",
+      "name": "Batomon Showdown",
+      "developer": "EKA Games",
+      "developerUrl": "https://apps.apple.com/au/developer/eka-games/id6826221277?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/12/ab/a2/12aba2a7-7060-0ece-df3d-6f3ad6b3b4ca/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/batomon-showdown/id6783953753?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "AUD",
+        "formatted": "$9.99"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Games"
+      },
+      "releaseDate": "30 Oct 2026"
+    },
+    {
+      "rank": 41,
+      "previousRank": 46,
+      "rankChange": 5,
+      "isNew": false,
+      "appleId": "6803329435",
+      "name": "Chromagraph Camera",
+      "developer": "Chromatic Applications LLC",
+      "developerUrl": "https://apps.apple.com/au/developer/chromatic-applications-llc/id1599969700?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/f5/2a/75f52a45-f9e1-abdd-18d3-9c2483b4dc5f/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/chromagraph-camera/id6803329435?uo=2",
+      "price": {
+        "amount": 19.99,
+        "currency": "AUD",
+        "formatted": "$19.99"
+      },
+      "primaryCategory": {
+        "id": "6008",
+        "name": "Photo & Video"
+      },
+      "releaseDate": "20 Oct 2026"
+    },
+    {
+      "rank": 42,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6752607219",
+      "name": "Warhammer Survivors",
+      "developer": "Auroch Digital Ltd",
+      "developerUrl": "https://apps.apple.com/au/developer/auroch-digital-ltd/id580792964?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/b2/a9/4ab2a994-1b11-4d04-66f3-50fe4ac3c0d5/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/warhammer-survivors/id6752607219?uo=2",
+      "price": {
+        "amount": 12.99,
+        "currency": "AUD",
+        "formatted": "$12.99"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Games"
+      },
+      "releaseDate": "10 Nov 2026"
+    },
+    {
+      "rank": 43,
+      "previousRank": 63,
+      "rankChange": 20,
+      "isNew": false,
+      "appleId": "904237743",
+      "name": "Things 3",
+      "developer": "Cultured Code GmbH & Co. KG",
+      "developerUrl": "https://apps.apple.com/au/developer/cultured-code-gmbh-co-kg/id284971784?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/3c/8d/783c8d18-e284-9a0c-3cc5-9907be288273/AppIcon-0-0-1x_U007ephone-0-0-0-1-0-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/things-3/id904237743?uo=2",
+      "price": {
+        "amount": 14.99,
+        "currency": "AUD",
+        "formatted": "$14.99"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "18 May 2017"
+    },
+    {
+      "rank": 44,
+      "previousRank": 40,
+      "rankChange": -4,
+      "isNew": false,
+      "appleId": "6822738484",
+      "name": "Face Witness",
+      "developer": "Denis Michkarev",
+      "developerUrl": "https://apps.apple.com/au/developer/denis-michkarev/id6822738486?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/8c/f6/f38cf69e-f421-034d-76a1-612becd169af/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/face-witness/id6822738484?uo=2",
+      "price": {
+        "amount": 1.99,
+        "currency": "AUD",
+        "formatted": "$1.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "06 Nov 2026"
+    },
+    {
+      "rank": 45,
+      "previousRank": 41,
+      "rankChange": -4,
+      "isNew": false,
+      "appleId": "6793744610",
+      "name": "2AM CAM",
+      "developer": "Aiden Magarian",
+      "developerUrl": "https://apps.apple.com/au/developer/aiden-magarian/id1885616736?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/11/59/161159cd-09f3-8df0-409f-ea732bee2617/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/2am-cam/id6793744610?uo=2",
+      "price": {
+        "amount": 1.99,
+        "currency": "AUD",
+        "formatted": "$1.99"
+      },
+      "primaryCategory": {
+        "id": "6008",
+        "name": "Photo & Video"
+      },
+      "releaseDate": "01 Sep 2026"
+    },
+    {
+      "rank": 46,
+      "previousRank": 97,
+      "rankChange": 51,
       "isNew": false,
       "appleId": "487344701",
       "name": "GTA III: Australian Edition",
@@ -2158,9 +1036,273 @@
       "releaseDate": "14 Dec 2011"
     },
     {
-      "rank": 98,
-      "previousRank": 51,
-      "rankChange": -47,
+      "rank": 47,
+      "previousRank": 48,
+      "rankChange": 1,
+      "isNew": false,
+      "appleId": "963034692",
+      "name": "Streaks",
+      "developer": "Crunchy Bagel",
+      "developerUrl": "https://apps.apple.com/au/developer/crunchy-bagel/id1084571682?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/45/49/e54549c4-3a60-e1df-3033-6deb56a97872/orange_normal-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/streaks/id963034692?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "AUD",
+        "formatted": "$9.99"
+      },
+      "primaryCategory": {
+        "id": "6013",
+        "name": "Health & Fitness"
+      },
+      "releaseDate": "31 May 2015"
+    },
+    {
+      "rank": 48,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6817019580",
+      "name": "Door Kickers 2",
+      "developer": "KILLHOUSE GAMES SRL",
+      "developerUrl": "https://apps.apple.com/au/developer/killhouse-games-srl/id975683985?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ce/6e/18/ce6e1816-f9c1-3785-3eb7-84a862c29e16/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/door-kickers-2/id6817019580?uo=2",
+      "price": {
+        "amount": 14.99,
+        "currency": "AUD",
+        "formatted": "$14.99"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Games"
+      },
+      "releaseDate": "03 Dec 2026"
+    },
+    {
+      "rank": 49,
+      "previousRank": 50,
+      "rankChange": 1,
+      "isNew": false,
+      "appleId": "284942719",
+      "name": "Universalis",
+      "developer": "Universalis Publishing",
+      "developerUrl": "https://apps.apple.com/au/developer/universalis-publishing/id284942722?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/26/70/dc267096-850e-3635-3806-d5d739410300/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/universalis/id284942719?uo=2",
+      "price": {
+        "amount": 14.99,
+        "currency": "AUD",
+        "formatted": "$14.99"
+      },
+      "primaryCategory": {
+        "id": "6012",
+        "name": "Lifestyle"
+      },
+      "releaseDate": "31 Jan 2019"
+    },
+    {
+      "rank": 50,
+      "previousRank": 91,
+      "rankChange": 41,
+      "isNew": false,
+      "appleId": "385684649",
+      "name": "Gluten Free Ingredient List",
+      "developer": "The Coeliac Society of Australia Inc",
+      "developerUrl": "https://apps.apple.com/au/developer/the-coeliac-society-of-australia-inc/id385684652?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/7c/2c/f5/7c2cf5aa-f2ff-b7c2-bf83-7bcccee4840b/AppIcon-1x_U007emarketing-0-7-0-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/gluten-free-ingredient-list/id385684649?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "AUD",
+        "formatted": "$9.99"
+      },
+      "primaryCategory": {
+        "id": "6013",
+        "name": "Health & Fitness"
+      },
+      "releaseDate": "12 Aug 2010"
+    },
+    {
+      "rank": 51,
+      "previousRank": 49,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "1533979882",
+      "name": "Northgard",
+      "developer": "Playdigious",
+      "developerUrl": "https://apps.apple.com/au/developer/playdigious/id1041387229?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ae/4a/31/ae4a3114-091d-169e-ddbc-9275a47684fe/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/northgard/id1533979882?uo=2",
+      "price": {
+        "amount": 4.99,
+        "currency": "AUD",
+        "formatted": "$4.99"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Games"
+      },
+      "releaseDate": "13 Apr 2021"
+    },
+    {
+      "rank": 52,
+      "previousRank": 61,
+      "rankChange": 9,
+      "isNew": false,
+      "appleId": "430234732",
+      "name": "Site Audit Pro",
+      "developer": "Veam Studios Ltd",
+      "developerUrl": "https://apps.apple.com/au/developer/veam-studios-ltd/id410336935?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/1a/79/451a794f-61ac-64fe-44f4-46c3e8c01919/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/site-audit-pro/id430234732?uo=2",
+      "price": {
+        "amount": 19.9,
+        "currency": "AUD",
+        "formatted": "$19.90"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "26 Apr 2011"
+    },
+    {
+      "rank": 53,
+      "previousRank": 54,
+      "rankChange": 1,
+      "isNew": false,
+      "appleId": "6822194774",
+      "name": "TypeDraw",
+      "developer": "Trautmann & Dorre GbR Shaped Agency",
+      "developerUrl": "https://apps.apple.com/au/developer/trautmann-dorre-gbr-shaped-agency/id1784286059?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/d6/89/8ed6897c-4b30-17e4-e291-a5609dafe2e8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/typedraw/id6822194774?uo=2",
+      "price": {
+        "amount": 7.99,
+        "currency": "AUD",
+        "formatted": "$7.99"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "20 Oct 2026"
+    },
+    {
+      "rank": 54,
+      "previousRank": 86,
+      "rankChange": 32,
+      "isNew": false,
+      "appleId": "1447509164",
+      "name": "Freya • Surge Timer",
+      "developer": "The Positive Birth Company Ltd.",
+      "developerUrl": "https://apps.apple.com/au/developer/the-positive-birth-company-ltd/id1137760588?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/c7/b4/cdc7b4a9-02cd-39f9-c1ed-aae7979aa0f5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/freya-surge-timer/id1447509164?uo=2",
+      "price": {
+        "amount": 7.99,
+        "currency": "AUD",
+        "formatted": "$7.99"
+      },
+      "primaryCategory": {
+        "id": "6020",
+        "name": "Medical"
+      },
+      "releaseDate": "08 Feb 2019"
+    },
+    {
+      "rank": 55,
+      "previousRank": 78,
+      "rankChange": 23,
+      "isNew": false,
+      "appleId": "1551207253",
+      "name": "Papa's Mocharia To Go!",
+      "developer": "Flipline Studios",
+      "developerUrl": "https://apps.apple.com/au/developer/flipline-studios/id514634238?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/48/f8/a9/48f8a98b-33d4-6e2f-39e8-0a80de180631/AppIcon-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-6.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/papas-mocharia-to-go/id1551207253?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "AUD",
+        "formatted": "$2.99"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Games"
+      },
+      "releaseDate": "01 Mar 2021"
+    },
+    {
+      "rank": 56,
+      "previousRank": 66,
+      "rankChange": 10,
+      "isNew": false,
+      "appleId": "961611581",
+      "name": "Calm Harm",
+      "developer": "Stem4",
+      "developerUrl": "https://apps.apple.com/au/developer/stem4/id961611580?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/54/b3/d6/54b3d63e-bc10-e7d9-fc6f-1ec6e0e03eba/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/calm-harm/id961611581?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "AUD",
+        "formatted": "$2.99"
+      },
+      "primaryCategory": {
+        "id": "6013",
+        "name": "Health & Fitness"
+      },
+      "releaseDate": "20 Feb 2015"
+    },
+    {
+      "rank": 57,
+      "previousRank": 24,
+      "rankChange": -33,
+      "isNew": false,
+      "appleId": "6801113954",
+      "name": "Booster Pack Heroes",
+      "developer": "Funday Games ApS",
+      "developerUrl": "https://apps.apple.com/au/developer/funday-games-aps/id455929771?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/85/30/408530b2-5bbf-34d2-c706-93a0e7521893/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/booster-pack-heroes/id6801113954?uo=2",
+      "price": {
+        "amount": 14,
+        "currency": "AUD",
+        "formatted": "$14.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Games"
+      },
+      "releaseDate": "10 Nov 2026"
+    },
+    {
+      "rank": 58,
+      "previousRank": 71,
+      "rankChange": 13,
+      "isNew": false,
+      "appleId": "912536422",
+      "name": "Five Nights at Freddy's",
+      "developer": "CLICKTEAM LLC USA",
+      "developerUrl": "https://apps.apple.com/au/developer/clickteam-llc-usa/id1438432084?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/77/03/9b77034f-5ade-ddf5-9c2d-48fd8a546c62/AppIcon-1x_U007epad-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/five-nights-at-freddys/id912536422?uo=2",
+      "price": {
+        "amount": 4.99,
+        "currency": "AUD",
+        "formatted": "$4.99"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Games"
+      },
+      "releaseDate": "11 Sep 2014"
+    },
+    {
+      "rank": 59,
+      "previousRank": 98,
+      "rankChange": 39,
       "isNew": false,
       "appleId": "1093131935",
       "name": "Incredibox",
@@ -2180,16 +1322,676 @@
       "releaseDate": "27 Mar 2016"
     },
     {
-      "rank": 99,
+      "rank": 60,
+      "previousRank": 42,
+      "rankChange": -18,
+      "isNew": false,
+      "appleId": "1062745479",
+      "name": "HeartWatch: Heart Rate Monitor",
+      "developer": "Tantsissa",
+      "developerUrl": "https://apps.apple.com/au/developer/tantsissa/id861650887?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/06/9b/94069b9f-c96c-279a-6d34-8fecf4aa7f9d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/heartwatch-heart-rate-monitor/id1062745479?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "AUD",
+        "formatted": "$9.99"
+      },
+      "primaryCategory": {
+        "id": "6013",
+        "name": "Health & Fitness"
+      },
+      "releaseDate": "07 Dec 2015"
+    },
+    {
+      "rank": 61,
       "previousRank": null,
       "rankChange": null,
       "isNew": true,
-      "appleId": "503092422",
-      "name": "Ski Safari",
-      "developer": "Defiant Development",
-      "developerUrl": "https://apps.apple.com/au/developer/defiant-development/id494163311?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/0f/1a/14/0f1a141f-8cb7-0d70-5ece-e832b16021da/AppIcon-1x_U007emarketing-85-220-5.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/ski-safari/id503092422?uo=2",
+      "appleId": "1029932207",
+      "name": "Papa's Cupcakeria To Go!",
+      "developer": "Flipline Studios",
+      "developerUrl": "https://apps.apple.com/au/developer/flipline-studios/id514634238?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/a8/cb/8e/a8cb8e88-9ab8-d8da-f81a-fa92323a9f37/AppIcon-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-6.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/papas-cupcakeria-to-go/id1029932207?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "AUD",
+        "formatted": "$2.99"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Games"
+      },
+      "releaseDate": "13 Sep 2015"
+    },
+    {
+      "rank": 62,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "435871950",
+      "name": "HappyCow - Vegan Food Near You",
+      "developer": "HappyCow",
+      "developerUrl": "https://apps.apple.com/au/developer/happycow/id879706735?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/4e/d2/004ed25e-ca6b-0bc9-5f95-ddd61a277ffb/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/happycow-vegan-food-near-you/id435871950?uo=2",
+      "price": {
+        "amount": 7.99,
+        "currency": "AUD",
+        "formatted": "$7.99"
+      },
+      "primaryCategory": {
+        "id": "6003",
+        "name": "Travel"
+      },
+      "releaseDate": "11 May 2011"
+    },
+    {
+      "rank": 63,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1504952058",
+      "name": "Papa's Sushiria To Go!",
+      "developer": "Flipline Studios",
+      "developerUrl": "https://apps.apple.com/au/developer/flipline-studios/id514634238?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/fa/eb/01/faeb0149-1797-7be7-21be-579ba1dcf779/AppIcon-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-6.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/papas-sushiria-to-go/id1504952058?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "AUD",
+        "formatted": "$2.99"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Games"
+      },
+      "releaseDate": "21 Apr 2020"
+    },
+    {
+      "rank": 64,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6741474933",
+      "name": "BerryFilm - Korean Style Cam",
+      "developer": "Seungyun Kim",
+      "developerUrl": "https://apps.apple.com/au/developer/seungyun-kim/id1637477427?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/2a/0e/542a0e93-88e5-a70c-1ab5-9b40ee01b9cd/berryfilm-0-0-1x_U007ephone-0-1-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/berryfilm-korean-style-cam/id6741474933?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "AUD",
+        "formatted": "$2.99"
+      },
+      "primaryCategory": {
+        "id": "6008",
+        "name": "Photo & Video"
+      },
+      "releaseDate": "27 Feb 2025"
+    },
+    {
+      "rank": 65,
+      "previousRank": 59,
+      "rankChange": -6,
+      "isNew": false,
+      "appleId": "364876095",
+      "name": "Jump Desktop (RDP, VNC, Fluid)",
+      "developer": "Phase Five Systems",
+      "developerUrl": "https://apps.apple.com/au/developer/phase-five-systems/id364876098?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/20/8d/59208d93-c00c-a804-4cbf-5767e045da03/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/jump-desktop-rdp-vnc-fluid/id364876095?uo=2",
+      "price": {
+        "amount": 22.99,
+        "currency": "AUD",
+        "formatted": "$22.99"
+      },
+      "primaryCategory": {
+        "id": "6000",
+        "name": "Business"
+      },
+      "releaseDate": "01 Apr 2010"
+    },
+    {
+      "rank": 66,
+      "previousRank": 34,
+      "rankChange": -32,
+      "isNew": false,
+      "appleId": "647038074",
+      "name": "Anxiety Release based on EMDR",
+      "developer": "trauma and pain management services pty ltd",
+      "developerUrl": "https://apps.apple.com/au/developer/trauma-and-pain-management-services-pty-ltd/id647038077?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cf/4b/e5/cf4be555-ad72-78f8-4e9e-824665b1ef06/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.jpeg/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/anxiety-release-based-on-emdr/id647038074?uo=2",
+      "price": {
+        "amount": 7.99,
+        "currency": "AUD",
+        "formatted": "$7.99"
+      },
+      "primaryCategory": {
+        "id": "6013",
+        "name": "Health & Fitness"
+      },
+      "releaseDate": "17 Jun 2013"
+    },
+    {
+      "rank": 67,
+      "previousRank": 36,
+      "rankChange": -31,
+      "isNew": false,
+      "appleId": "352740821",
+      "name": "SA Fires",
+      "developer": "P4G Pty Ltd",
+      "developerUrl": "https://apps.apple.com/au/developer/p4g-pty-ltd/id296948831?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/9d/01/da9d01c8-b5bc-983a-9d86-de1890447ea9/AppIcon-4-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/sa-fires/id352740821?uo=2",
+      "price": {
+        "amount": 1.99,
+        "currency": "AUD",
+        "formatted": "$1.99"
+      },
+      "primaryCategory": {
+        "id": "6009",
+        "name": "News"
+      },
+      "releaseDate": "17 Feb 2010"
+    },
+    {
+      "rank": 68,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6748751735",
+      "name": "Servant of the Lake",
+      "developer": "Rusty Lake",
+      "developerUrl": "https://apps.apple.com/au/developer/rusty-lake/id979777164?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/d2/d4/80d2d4b4-80b2-3117-ca0b-0317d5593a40/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/servant-of-the-lake/id6748751735?uo=2",
+      "price": {
+        "amount": 7.99,
+        "currency": "AUD",
+        "formatted": "$7.99"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Games"
+      },
+      "releaseDate": "13 Aug 2026"
+    },
+    {
+      "rank": 69,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1238247658",
+      "name": "Cluedo: Classic Edition",
+      "developer": "Marmalade Game Studio",
+      "developerUrl": "https://apps.apple.com/au/developer/marmalade-game-studio/id988365603?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fb/4e/f8/fb4ef821-28f8-69a5-8579-7ec6d212bec2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/cluedo-classic-edition/id1238247658?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "AUD",
+        "formatted": "$9.99"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Games"
+      },
+      "releaseDate": "26 May 2017"
+    },
+    {
+      "rank": 70,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1449584007",
+      "name": "Koala Sampler • Beat Maker",
+      "developer": "Mazbox Limited",
+      "developerUrl": "https://apps.apple.com/au/developer/mazbox-limited/id329604853?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ba/99/55/ba99554d-0882-3bf6-4249-6d11e950183a/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/koala-sampler-beat-maker/id1449584007?uo=2",
+      "price": {
+        "amount": 7.99,
+        "currency": "AUD",
+        "formatted": "$7.99"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Music"
+      },
+      "releaseDate": "28 Feb 2019"
+    },
+    {
+      "rank": 71,
+      "previousRank": 51,
+      "rankChange": -20,
+      "isNew": false,
+      "appleId": "1596736236",
+      "name": "Red's First Flight",
+      "developer": "Rovio Entertainment Oyj",
+      "developerUrl": "https://apps.apple.com/au/developer/rovio-entertainment-oyj/id298910979?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/86/b7/4c86b75c-b454-06fd-c854-1517ddfac1c7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/reds-first-flight/id1596736236?uo=2",
+      "price": {
+        "amount": 7.99,
+        "currency": "AUD",
+        "formatted": "$7.99"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Games"
+      },
+      "releaseDate": "31 Mar 2022"
+    },
+    {
+      "rank": 72,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6477835115",
+      "name": "Papa's Paleteria To Go!",
+      "developer": "Flipline Studios",
+      "developerUrl": "https://apps.apple.com/au/developer/flipline-studios/id514634238?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/35/d2/1f/35d21fd6-16b8-0ce5-e084-6176c24d3c62/AppIcon-0-0-1x_U007epad-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/papas-paleteria-to-go/id6477835115?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "AUD",
+        "formatted": "$2.99"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Games"
+      },
+      "releaseDate": "06 Mar 2024"
+    },
+    {
+      "rank": 73,
+      "previousRank": 68,
+      "rankChange": -5,
+      "isNew": false,
+      "appleId": "1479608271",
+      "name": "Arcadia - Watch Games",
+      "developer": "Raffaele D'Amato",
+      "developerUrl": "https://apps.apple.com/au/developer/raffaele-damato/id529947655?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/b9/ff/61b9ff97-65de-19aa-b886-9ffc493e77c8/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/arcadia-watch-games/id1479608271?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "AUD",
+        "formatted": "$2.99"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Games"
+      },
+      "releaseDate": "18 Dec 2019"
+    },
+    {
+      "rank": 74,
+      "previousRank": 90,
+      "rankChange": 16,
+      "isNew": false,
+      "appleId": "892347083",
+      "name": "FORScan Lite - for Ford, Mazda",
+      "developer": "Aleksei Savin",
+      "developerUrl": "https://apps.apple.com/au/developer/aleksei-savin/id892347086?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/4b/59/054b5916-9ac4-578e-f0b7-06730ecf0e83/AppIcon-0-0-1x_U007emarketing-0-6-0-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/forscan-lite-for-ford-mazda/id892347083?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "AUD",
+        "formatted": "$9.99"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "Utilities"
+      },
+      "releaseDate": "02 Nov 2014"
+    },
+    {
+      "rank": 75,
+      "previousRank": 29,
+      "rankChange": -46,
+      "isNew": false,
+      "appleId": "1488456096",
+      "name": "CFS Warnings",
+      "developer": "Richard Simpson",
+      "developerUrl": "https://apps.apple.com/au/developer/richard-simpson/id1488455915?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/08/48/8a08486a-9e1f-c773-3955-8374dc11468d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/cfs-warnings/id1488456096?uo=2",
+      "price": {
+        "amount": 1.99,
+        "currency": "AUD",
+        "formatted": "$1.99"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "Utilities"
+      },
+      "releaseDate": "25 Nov 2019"
+    },
+    {
+      "rank": 76,
+      "previousRank": 45,
+      "rankChange": -31,
+      "isNew": false,
+      "appleId": "1114320457",
+      "name": "Baby Led Weaning Recipes",
+      "developer": "Natalie Peall",
+      "developerUrl": "https://apps.apple.com/au/developer/natalie-peall/id1114320456?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/38/d4/21/38d42162-75a9-1360-6b8e-3a006ba7fc5a/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/baby-led-weaning-recipes/id1114320457?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "AUD",
+        "formatted": "$9.99"
+      },
+      "primaryCategory": {
+        "id": "6012",
+        "name": "Lifestyle"
+      },
+      "releaseDate": "17 May 2016"
+    },
+    {
+      "rank": 77,
+      "previousRank": 62,
+      "rankChange": -15,
+      "isNew": false,
+      "appleId": "1164801111",
+      "name": "AutoSleep: Watch Sleep Tracker",
+      "developer": "Tantsissa",
+      "developerUrl": "https://apps.apple.com/au/developer/tantsissa/id861650887?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/b8/2e/33b82e2d-8824-30f9-78a9-9dd70fa0384f/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/autosleep-watch-sleep-tracker/id1164801111?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "AUD",
+        "formatted": "$9.99"
+      },
+      "primaryCategory": {
+        "id": "6013",
+        "name": "Health & Fitness"
+      },
+      "releaseDate": "19 Dec 2016"
+    },
+    {
+      "rank": 78,
+      "previousRank": 82,
+      "rankChange": 4,
+      "isNew": false,
+      "appleId": "1661419573",
+      "name": "atvTools",
+      "developer": "Oleksandr Hamlii",
+      "developerUrl": "https://apps.apple.com/au/developer/oleksandr-hamlii/id1661419575?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/eb/7c/94eb7ca7-b324-3f6a-94af-9a180ffa74b0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/atvtools/id1661419573?uo=2",
+      "price": {
+        "amount": 1.99,
+        "currency": "AUD",
+        "formatted": "$1.99"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "Utilities"
+      },
+      "releaseDate": "08 Jan 2023"
+    },
+    {
+      "rank": 79,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6763063611",
+      "name": "Bills Must Be Paid",
+      "developer": "Rike Games",
+      "developerUrl": "https://apps.apple.com/au/developer/rike-games/id1478430278?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dc/ad/ce/dcadce0c-0210-d03c-ac89-2b9ad76fbb97/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/bills-must-be-paid/id6763063611?uo=2",
+      "price": {
+        "amount": 7.99,
+        "currency": "AUD",
+        "formatted": "$7.99"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Games"
+      },
+      "releaseDate": "01 Nov 2026"
+    },
+    {
+      "rank": 80,
+      "previousRank": 53,
+      "rankChange": -27,
+      "isNew": false,
+      "appleId": "6762803589",
+      "name": "Slots & Daggers",
+      "developer": "Future Friends Games",
+      "developerUrl": "https://apps.apple.com/au/developer/future-friends-games/id1850799748?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/85/a2/7c/85a27cac-3117-0225-bb77-9a5940865e5b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/slots-daggers/id6762803589?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "AUD",
+        "formatted": "$5.99"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Games"
+      },
+      "releaseDate": "17 Aug 2026"
+    },
+    {
+      "rank": 81,
+      "previousRank": 39,
+      "rankChange": -42,
+      "isNew": false,
+      "appleId": "6816896250",
+      "name": "Tiny Computers",
+      "developer": "Fountain Interactive Ltd",
+      "developerUrl": "https://apps.apple.com/au/developer/fountain-interactive-ltd/id1449755670?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/b7/a0/bfb7a08d-99b3-1efe-0cd2-93865f41598a/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/tiny-computers/id6816896250?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "AUD",
+        "formatted": "$5.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "23 Oct 2026"
+    },
+    {
+      "rank": 82,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1457398900",
+      "name": "Fussy Vegan Pro",
+      "developer": "Fussy Vegan Pty Ltd",
+      "developerUrl": "https://apps.apple.com/au/developer/fussy-vegan-pty-ltd/id1412717273?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f8/84/47/f8844715-ce1b-caa8-c214-9cabe56bfcc3/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/fussy-vegan-pro/id1457398900?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "AUD",
+        "formatted": "$5.99"
+      },
+      "primaryCategory": {
+        "id": "6023",
+        "name": "Food & Drink"
+      },
+      "releaseDate": "24 Mar 2019"
+    },
+    {
+      "rank": 83,
+      "previousRank": 64,
+      "rankChange": -19,
+      "isNew": false,
+      "appleId": "935216956",
+      "name": "Papers, Please",
+      "developer": "3909",
+      "developerUrl": "https://apps.apple.com/au/developer/3909/id541419307?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/97/3f/c1/973fc1ac-d8d0-028d-055d-db313fe3bd86/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/papers-please/id935216956?uo=2",
+      "price": {
+        "amount": 7.99,
+        "currency": "AUD",
+        "formatted": "$7.99"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Games"
+      },
+      "releaseDate": "12 Dec 2014"
+    },
+    {
+      "rank": 84,
+      "previousRank": 58,
+      "rankChange": -26,
+      "isNew": false,
+      "appleId": "6461311115",
+      "name": "The Great White App",
+      "developer": "Sustainable Oceans Society",
+      "developerUrl": "https://apps.apple.com/au/developer/sustainable-oceans-society/id1702450351?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/ef/eb/38efebcf-18fa-b182-72d0-a0507d839a1e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/the-great-white-app/id6461311115?uo=2",
+      "price": {
+        "amount": 4.99,
+        "currency": "AUD",
+        "formatted": "$4.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "15 Aug 2023"
+    },
+    {
+      "rank": 85,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1207867591",
+      "name": "Papa's Taco Mia To Go!",
+      "developer": "Flipline Studios",
+      "developerUrl": "https://apps.apple.com/au/developer/flipline-studios/id514634238?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/2f/cb/5c/2fcb5cb3-7159-4944-a9a1-296c7d6c4876/AppIcon-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-6.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/papas-taco-mia-to-go/id1207867591?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "AUD",
+        "formatted": "$2.99"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Games"
+      },
+      "releaseDate": "20 Mar 2017"
+    },
+    {
+      "rank": 86,
+      "previousRank": 95,
+      "rankChange": 9,
+      "isNew": false,
+      "appleId": "469026022",
+      "name": "Logbook Checker",
+      "developer": "Logbook Checker Pty Ltd",
+      "developerUrl": "https://apps.apple.com/au/developer/logbook-checker-pty-ltd/id469026025?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/f2/85/21/f2852137-5e8e-5a75-278e-fb11aaf2b60f/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/logbook-checker/id469026022?uo=2",
+      "price": {
+        "amount": 1.99,
+        "currency": "AUD",
+        "formatted": "$1.99"
+      },
+      "primaryCategory": {
+        "id": "6000",
+        "name": "Business"
+      },
+      "releaseDate": "06 Oct 2011"
+    },
+    {
+      "rank": 87,
+      "previousRank": 65,
+      "rankChange": -22,
+      "isNew": false,
+      "appleId": "640564761",
+      "name": "Stop Motion Studio Pro",
+      "developer": "CATEATER, LLC",
+      "developerUrl": "https://apps.apple.com/au/developer/cateater-llc/id388444973?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dd/c7/92/ddc7926e-b712-d8d4-a0bd-033a453cc705/Stop_Motion_Studio_Pro_AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/stop-motion-studio-pro/id640564761?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "AUD",
+        "formatted": "$9.99"
+      },
+      "primaryCategory": {
+        "id": "6008",
+        "name": "Photo & Video"
+      },
+      "releaseDate": "05 Jul 2013"
+    },
+    {
+      "rank": 88,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "362009731",
+      "name": "Gardenate",
+      "developer": "Hutchinson Software Pty Ltd",
+      "developerUrl": "https://apps.apple.com/au/developer/hutchinson-software-pty-ltd/id362009734?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/45/bc/fc/45bcfcca-af0f-e4db-95b7-00a99555a1a8/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/gardenate/id362009731?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "AUD",
+        "formatted": "$2.99"
+      },
+      "primaryCategory": {
+        "id": "6012",
+        "name": "Lifestyle"
+      },
+      "releaseDate": "16 Mar 2010"
+    },
+    {
+      "rank": 89,
+      "previousRank": 67,
+      "rankChange": -22,
+      "isNew": false,
+      "appleId": "1261834568",
+      "name": "Shadow Fight 2 Special Edition",
+      "developer": "Nekki Limited",
+      "developerUrl": "https://apps.apple.com/au/developer/nekki-limited/id1101320102?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e3/d2/b6/e3d2b654-94fe-791d-3b2d-89456ed039d1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/shadow-fight-2-special-edition/id1261834568?uo=2",
+      "price": {
+        "amount": 7.99,
+        "currency": "AUD",
+        "formatted": "$7.99"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Games"
+      },
+      "releaseDate": "22 Aug 2017"
+    },
+    {
+      "rank": 90,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1439886655",
+      "name": "Cultist Simulator",
+      "developer": "Playdigious",
+      "developerUrl": "https://apps.apple.com/au/developer/playdigious/id1041387229?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/3c/54/613c54da-6dd5-d7db-512d-10b9dd56f6da/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/cultist-simulator/id1439886655?uo=2",
       "price": {
         "amount": 1.99,
         "currency": "AUD",
@@ -2199,29 +2001,205 @@
         "id": "6014",
         "name": "Games"
       },
-      "releaseDate": "26 Apr 2012"
+      "releaseDate": "01 Apr 2019"
     },
     {
-      "rank": 100,
-      "previousRank": 71,
-      "rankChange": -29,
-      "isNew": false,
-      "appleId": "1505065609",
-      "name": "Love, Manuela",
-      "developer": "Passion For Baking AS",
-      "developerUrl": "https://apps.apple.com/au/developer/passion-for-baking-as/id1505065608?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/03/76/fd/0376fddd-bb34-fe2c-0a73-f0e6fad68cb8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/love-manuela/id1505065609?uo=2",
+      "rank": 91,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1440996640",
+      "name": "Flat Earth Sun, Moon & Zodiac",
+      "developer": "Blue Water Bay",
+      "developerUrl": "https://apps.apple.com/au/developer/blue-water-bay/id1440996639?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/d6/39/8dd63946-f330-565e-ae60-70e324245369/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/flat-earth-sun-moon-zodiac/id1440996640?uo=2",
       "price": {
-        "amount": 19.99,
+        "amount": 9.99,
         "currency": "AUD",
-        "formatted": "$19.99"
+        "formatted": "$9.99"
       },
       "primaryCategory": {
-        "id": "6023",
-        "name": "Food & Drink"
+        "id": "6002",
+        "name": "Utilities"
       },
-      "releaseDate": "22 Apr 2020"
+      "releaseDate": "14 Nov 2018"
+    },
+    {
+      "rank": 92,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6790417429",
+      "name": "Cut the Rope Remastered",
+      "developer": "ZeptoLab UK Limited",
+      "developerUrl": "https://apps.apple.com/au/developer/zeptolab-uk-limited/id450542236?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/42/f0/c542f0f8-4e38-88eb-d24d-772f499e0b4b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/cut-the-rope-remastered/id6790417429?uo=2",
+      "price": {
+        "amount": 4.99,
+        "currency": "AUD",
+        "formatted": "$4.99"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Games"
+      },
+      "releaseDate": "03 Dec 2026"
+    },
+    {
+      "rank": 93,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1505636751",
+      "name": "TeleGuard",
+      "developer": "Swisscows AG",
+      "developerUrl": "https://apps.apple.com/au/developer/swisscows-ag/id1013972705?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/88/d1/22/88d12239-c862-2498-357c-bec92746b254/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/teleguard/id1505636751?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "AUD",
+        "formatted": "$5.99"
+      },
+      "primaryCategory": {
+        "id": "6005",
+        "name": "Social Networking"
+      },
+      "releaseDate": "19 Jan 2021"
+    },
+    {
+      "rank": 94,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6786246807",
+      "name": "Fashion Mall Story",
+      "developer": "Kairosoft Co.,Ltd",
+      "developerUrl": "https://apps.apple.com/au/developer/kairosoft-co-ltd/id381477233?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3a/52/67/3a526786-f052-1aad-a163-57ab69c99cf8/AppIcon-0-0-1x_U007emarketing-0-6-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/fashion-mall-story/id6786246807?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "AUD",
+        "formatted": "$9.99"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Games"
+      },
+      "releaseDate": "30 Sep 2026"
+    },
+    {
+      "rank": 95,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "731781859",
+      "name": "Oz Weather Plus",
+      "developer": "ozPDA",
+      "developerUrl": "https://apps.apple.com/au/developer/ozpda/id295147488?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/37/9b/66/379b660d-06d4-430c-8e0a-cbcbe8b72b4c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/oz-weather-plus/id731781859?uo=2",
+      "price": {
+        "amount": 4.99,
+        "currency": "AUD",
+        "formatted": "$4.99"
+      },
+      "primaryCategory": {
+        "id": "6001",
+        "name": "Weather"
+      },
+      "releaseDate": "21 Nov 2013"
+    },
+    {
+      "rank": 96,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6818995696",
+      "name": "SuperFine!",
+      "developer": "Brendan Cholakian",
+      "developerUrl": "https://apps.apple.com/au/developer/brendan-cholakian/id6787352523?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/28/4d/0c/284d0cc7-8bec-503a-f56c-cac371f9231b/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/superfine/id6818995696?uo=2",
+      "price": {
+        "amount": 4.99,
+        "currency": "AUD",
+        "formatted": "$4.99"
+      },
+      "primaryCategory": {
+        "id": "6004",
+        "name": "Sports"
+      },
+      "releaseDate": "21 Oct 2026"
+    },
+    {
+      "rank": 97,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6778099993",
+      "name": "Manager for Scooters",
+      "developer": "Radoslaw Marciniak",
+      "developerUrl": "https://apps.apple.com/au/developer/radoslaw-marciniak/id6778099995?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2a/5e/c2/2a5ec264-4bb3-9438-9765-d5316676cb88/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/manager-for-scooters/id6778099993?uo=2",
+      "price": {
+        "amount": 1.99,
+        "currency": "AUD",
+        "formatted": "$1.99"
+      },
+      "primaryCategory": {
+        "id": "6003",
+        "name": "Travel"
+      },
+      "releaseDate": "09 Jun 2026"
+    },
+    {
+      "rank": 98,
+      "previousRank": 93,
+      "rankChange": -5,
+      "isNew": false,
+      "appleId": "1081707515",
+      "name": "Recognise Hand",
+      "developer": "noigroup",
+      "developerUrl": "https://apps.apple.com/au/developer/noigroup/id470824375?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/63/12/fc631213-8306-ad84-8c3c-b28299a89788/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/recognise-hand/id1081707515?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "AUD",
+        "formatted": "$9.99"
+      },
+      "primaryCategory": {
+        "id": "6020",
+        "name": "Medical"
+      },
+      "releaseDate": "10 Feb 2016"
+    },
+    {
+      "rank": 99,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6825181273",
+      "name": "AltoPaint: Oil & Watercolor",
+      "developer": "High Line Labs LLC",
+      "developerUrl": "https://apps.apple.com/au/developer/high-line-labs-llc/id919557120?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7d/3a/04/7d3a0466-43ab-fc03-d258-a4f821a82425/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/altopaint-oil-watercolor/id6825181273?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "AUD",
+        "formatted": "$9.99"
+      },
+      "primaryCategory": {
+        "id": "6027",
+        "name": "Graphics & Design"
+      },
+      "releaseDate": "23 Oct 2026"
     }
   ]
 }

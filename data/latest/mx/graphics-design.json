@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "snapshotDate": "2026-12-03",
-  "collectedAt": "2026-12-02T22:32:49.563Z",
-  "sourceUpdatedAt": "2026-12-02T14:32:48-07:00",
+  "snapshotDate": "2026-12-04",
+  "collectedAt": "2026-12-04T01:52:54.891Z",
+  "sourceUpdatedAt": "2026-12-03T17:52:54-07:00",
   "source": "Apple iTunes RSS",
   "sourceUrl": "https://itunes.apple.com/mx/rss/toppaidapplications/limit=100/genre=6027/json",
   "chartType": "paid",
@@ -17,11 +17,11 @@
     "name": "图形与设计"
   },
   "requestedLimit": 100,
-  "expectedCount": 100,
-  "actualCount": 100,
+  "expectedCount": 99,
+  "actualCount": 99,
   "status": "complete",
   "issues": [],
-  "previousSnapshotDate": "2026-12-02",
+  "previousSnapshotDate": "2026-12-03",
   "apps": [
     {
       "rank": 1,
@@ -47,8 +47,8 @@
     },
     {
       "rank": 2,
-      "previousRank": 6,
-      "rankChange": 4,
+      "previousRank": 2,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6825181273",
       "name": "AltoPaint: Oil & Watercolor",
@@ -69,30 +69,52 @@
     },
     {
       "rank": 3,
-      "previousRank": 8,
-      "rankChange": 5,
+      "previousRank": 65,
+      "rankChange": 62,
       "isNew": false,
-      "appleId": "385454903",
-      "name": "Percolator: Drippy Mosaics",
-      "developer": "Tinrocket, LLC",
-      "developerUrl": "https://apps.apple.com/mx/developer/tinrocket-llc/id327054542?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/65/bf/25/65bf2596-82bb-ef1e-66e3-be4414f35ea2/Percolator2-AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/mx/app/percolator-drippy-mosaics/id385454903?uo=2",
+      "appleId": "1454153126",
+      "name": "Looom",
+      "developer": "IORAMA AB",
+      "developerUrl": "https://apps.apple.com/mx/developer/iorama-ab/id933451747?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/9f/fa/4e/9ffa4e62-8520-fdad-8f71-d2187cfcc7ac/AppIcon-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/mx/app/looom/id1454153126?uo=2",
       "price": {
-        "amount": 69,
+        "amount": 199,
         "currency": "MXN",
-        "formatted": "$69.00"
+        "formatted": "$199.00"
       },
       "primaryCategory": {
         "id": "6027",
         "name": "Diseño gráfico"
       },
-      "releaseDate": "09/08/2010"
+      "releaseDate": "28/02/2020"
     },
     {
       "rank": 4,
-      "previousRank": 2,
-      "rankChange": -2,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6757115174",
+      "name": "Sticker Maker Keyboard",
+      "developer": "Thanh Hai Le",
+      "developerUrl": "https://apps.apple.com/mx/developer/thanh-hai-le/id1788896743?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/f0/a0/4af0a0e2-6ebe-ac95-3c10-14378481a821/MainAppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/mx/app/sticker-maker-keyboard/id6757115174?uo=2",
+      "price": {
+        "amount": 89,
+        "currency": "MXN",
+        "formatted": "$89.00"
+      },
+      "primaryCategory": {
+        "id": "6027",
+        "name": "Diseño gráfico"
+      },
+      "releaseDate": "04/03/2026"
+    },
+    {
+      "rank": 5,
+      "previousRank": 4,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "441179131",
       "name": "ibis Paint",
@@ -112,8 +134,30 @@
       "releaseDate": "21/06/2011"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "previousRank": 3,
+      "rankChange": -3,
+      "isNew": false,
+      "appleId": "385454903",
+      "name": "Percolator: Drippy Mosaics",
+      "developer": "Tinrocket, LLC",
+      "developerUrl": "https://apps.apple.com/mx/developer/tinrocket-llc/id327054542?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/65/bf/25/65bf2596-82bb-ef1e-66e3-be4414f35ea2/Percolator2-AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/mx/app/percolator-drippy-mosaics/id385454903?uo=2",
+      "price": {
+        "amount": 69,
+        "currency": "MXN",
+        "formatted": "$69.00"
+      },
+      "primaryCategory": {
+        "id": "6027",
+        "name": "Diseño gráfico"
+      },
+      "releaseDate": "09/08/2010"
+    },
+    {
+      "rank": 7,
+      "previousRank": 5,
       "rankChange": -2,
       "isNew": false,
       "appleId": "1519508653",
@@ -134,8 +178,8 @@
       "releaseDate": "04/08/2020"
     },
     {
-      "rank": 6,
-      "previousRank": 4,
+      "rank": 8,
+      "previousRank": 6,
       "rankChange": -2,
       "isNew": false,
       "appleId": "6825501265",
@@ -156,31 +200,9 @@
       "releaseDate": "04/11/2026"
     },
     {
-      "rank": 7,
-      "previousRank": 5,
-      "rankChange": -2,
-      "isNew": false,
-      "appleId": "6823732925",
-      "name": "Wada Sanzo Color Palettes",
-      "developer": "Kurt Higa",
-      "developerUrl": "https://apps.apple.com/mx/developer/kurt-higa/id1735394078?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/b9/ff/9ab9ffcf-7d5e-a724-e7ec-7bf5bf7cbdfa/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/mx/app/wada-sanzo-color-palettes/id6823732925?uo=2",
-      "price": {
-        "amount": 49,
-        "currency": "MXN",
-        "formatted": "$49.00"
-      },
-      "primaryCategory": {
-        "id": "6027",
-        "name": "Diseño gráfico"
-      },
-      "releaseDate": "19/10/2026"
-    },
-    {
-      "rank": 8,
-      "previousRank": 9,
-      "rankChange": 1,
+      "rank": 9,
+      "previousRank": 8,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "404414176",
       "name": "SketchClub: Dibuja y pinta",
@@ -200,9 +222,9 @@
       "releaseDate": "23/11/2010"
     },
     {
-      "rank": 9,
-      "previousRank": 10,
-      "rankChange": 1,
+      "rank": 10,
+      "previousRank": 9,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1106374233",
       "name": "Miyako libro para colorear",
@@ -222,31 +244,9 @@
       "releaseDate": "13/07/2016"
     },
     {
-      "rank": 10,
-      "previousRank": 11,
-      "rankChange": 1,
-      "isNew": false,
-      "appleId": "1449736609",
-      "name": "Color Wheel",
-      "developer": "Roman Sevastyanov",
-      "developerUrl": "https://apps.apple.com/mx/developer/roman-sevastyanov/id1448837134?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/1f/b7/7f1fb7b5-e17f-ac0e-4827-22829b656333/ios-app-icon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/mx/app/color-wheel/id1449736609?uo=2",
-      "price": {
-        "amount": 69,
-        "currency": "MXN",
-        "formatted": "$69.00"
-      },
-      "primaryCategory": {
-        "id": "6027",
-        "name": "Diseño gráfico"
-      },
-      "releaseDate": "06/05/2019"
-    },
-    {
       "rank": 11,
-      "previousRank": 12,
-      "rankChange": 1,
+      "previousRank": 11,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "362499096",
       "name": "Camera Lucida™: AR Drawing",
@@ -267,8 +267,8 @@
     },
     {
       "rank": 12,
-      "previousRank": 13,
-      "rankChange": 1,
+      "previousRank": 12,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "570448397",
       "name": "Usted Doodle Pro-Image Editor",
@@ -289,8 +289,8 @@
     },
     {
       "rank": 13,
-      "previousRank": 14,
-      "rankChange": 1,
+      "previousRank": 13,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "954718244",
       "name": "RoughAnimator - animation app",
@@ -311,8 +311,8 @@
     },
     {
       "rank": 14,
-      "previousRank": 15,
-      "rankChange": 1,
+      "previousRank": 14,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1533210346",
       "name": "Transparent App Icons",
@@ -333,8 +333,8 @@
     },
     {
       "rank": 15,
-      "previousRank": 16,
-      "rankChange": 1,
+      "previousRank": 15,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "315556628",
       "name": "Inspire",
@@ -355,8 +355,8 @@
     },
     {
       "rank": 16,
-      "previousRank": 17,
-      "rankChange": 1,
+      "previousRank": 16,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "371723593",
       "name": "Asketch",
@@ -377,8 +377,8 @@
     },
     {
       "rank": 17,
-      "previousRank": 18,
-      "rankChange": 1,
+      "previousRank": 17,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6468807438",
       "name": "Editor de Cocina 3D",
@@ -399,8 +399,8 @@
     },
     {
       "rank": 18,
-      "previousRank": 19,
-      "rankChange": 1,
+      "previousRank": 18,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1502216965",
       "name": "VizRef Lite",
@@ -421,8 +421,8 @@
     },
     {
       "rank": 19,
-      "previousRank": 20,
-      "rankChange": 1,
+      "previousRank": 19,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1512679630",
       "name": "Círculo Cromático: Color Gear",
@@ -443,8 +443,8 @@
     },
     {
       "rank": 20,
-      "previousRank": 21,
-      "rankChange": 1,
+      "previousRank": 20,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "525117691",
       "name": "StitchSketch",
@@ -465,8 +465,8 @@
     },
     {
       "rank": 21,
-      "previousRank": 22,
-      "rankChange": 1,
+      "previousRank": 21,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "543995959",
       "name": "Poetics",
@@ -487,8 +487,8 @@
     },
     {
       "rank": 22,
-      "previousRank": 23,
-      "rankChange": 1,
+      "previousRank": 22,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6447179702",
       "name": "Focus Line",
@@ -509,8 +509,8 @@
     },
     {
       "rank": 23,
-      "previousRank": 24,
-      "rankChange": 1,
+      "previousRank": 23,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6502952180",
       "name": "Callipeg mini: Animación 2D",
@@ -531,8 +531,8 @@
     },
     {
       "rank": 24,
-      "previousRank": 26,
-      "rankChange": 2,
+      "previousRank": 24,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6472942395",
       "name": "Explorer for Sketchfab",
@@ -575,8 +575,8 @@
     },
     {
       "rank": 26,
-      "previousRank": 28,
-      "rankChange": 2,
+      "previousRank": 26,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1450937082",
       "name": "Escáner 3D Qlone Educación",
@@ -597,52 +597,8 @@
     },
     {
       "rank": 27,
-      "previousRank": 27,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "1582701490",
-      "name": "Color Harmony by Powsty",
-      "developer": "Wojciech Walczyszyn",
-      "developerUrl": "https://apps.apple.com/mx/developer/wojciech-walczyszyn/id1550734961?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/17/82/f1/1782f1a8-0277-7163-5c89-83ed3308567c/icon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/mx/app/color-harmony-by-powsty/id1582701490?uo=2",
-      "price": {
-        "amount": 39,
-        "currency": "MXN",
-        "formatted": "$39.00"
-      },
-      "primaryCategory": {
-        "id": "6027",
-        "name": "Diseño gráfico"
-      },
-      "releaseDate": "27/10/2021"
-    },
-    {
-      "rank": 28,
-      "previousRank": 7,
-      "rankChange": -21,
-      "isNew": false,
-      "appleId": "6787018312",
-      "name": "Preview3D",
-      "developer": "Michal Fanta",
-      "developerUrl": "https://apps.apple.com/mx/developer/michal-fanta/id6787018314?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/20/75/7f/20757fef-45a7-64f6-66d8-d864b760fa61/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/mx/app/preview3d/id6787018312?uo=2",
-      "price": {
-        "amount": 199,
-        "currency": "MXN",
-        "formatted": "$199.00"
-      },
-      "primaryCategory": {
-        "id": "6027",
-        "name": "Diseño gráfico"
-      },
-      "releaseDate": "15/07/2026"
-    },
-    {
-      "rank": 29,
-      "previousRank": 30,
-      "rankChange": 1,
+      "previousRank": 29,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "6446203280",
       "name": "Graffiti Spray Can Art - KING",
@@ -662,9 +618,31 @@
       "releaseDate": "11/05/2023"
     },
     {
-      "rank": 30,
-      "previousRank": 32,
-      "rankChange": 2,
+      "rank": 28,
+      "previousRank": 27,
+      "rankChange": -1,
+      "isNew": false,
+      "appleId": "1582701490",
+      "name": "Color Harmony by Powsty",
+      "developer": "Wojciech Walczyszyn",
+      "developerUrl": "https://apps.apple.com/mx/developer/wojciech-walczyszyn/id1550734961?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/17/82/f1/1782f1a8-0277-7163-5c89-83ed3308567c/icon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/mx/app/color-harmony-by-powsty/id1582701490?uo=2",
+      "price": {
+        "amount": 39,
+        "currency": "MXN",
+        "formatted": "$39.00"
+      },
+      "primaryCategory": {
+        "id": "6027",
+        "name": "Diseño gráfico"
+      },
+      "releaseDate": "27/10/2021"
+    },
+    {
+      "rank": 29,
+      "previousRank": 30,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1534052981",
       "name": "Icono de aplicación estética",
@@ -684,9 +662,9 @@
       "releaseDate": "06/10/2020"
     },
     {
-      "rank": 31,
-      "previousRank": 33,
-      "rankChange": 2,
+      "rank": 30,
+      "previousRank": 31,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1459219370",
       "name": "Rueda de Colores  + Osmosi AI",
@@ -694,28 +672,6 @@
       "developerUrl": "https://apps.apple.com/mx/developer/studio-schematics-llc/id1121754820?uo=2",
       "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/6b/60/8b6b60f5-44f2-5838-72ca-d009ea97668a/AppIcon-0-0-1x_U007epad-0-1-0-GLES2_U002c0-85-220.png/100x100bb.png",
       "storeUrl": "https://apps.apple.com/mx/app/rueda-de-colores-osmosi-ai/id1459219370?uo=2",
-      "price": {
-        "amount": 99,
-        "currency": "MXN",
-        "formatted": "$99.00"
-      },
-      "primaryCategory": {
-        "id": "6027",
-        "name": "Diseño gráfico"
-      },
-      "releaseDate": "11/04/2019"
-    },
-    {
-      "rank": 32,
-      "previousRank": 29,
-      "rankChange": -3,
-      "isNew": false,
-      "appleId": "6830708921",
-      "name": "Affont Pocket: Crea fuentes",
-      "developer": "Emmanuel Rehbani",
-      "developerUrl": "https://apps.apple.com/mx/developer/emmanuel-rehbani/id6823011346?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/3d/07/173d0781-9b8a-cfb4-6c14-2af2822b1743/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/mx/app/affont-pocket-crea-fuentes/id6830708921?uo=2",
       "price": {
         "amount": 199,
         "currency": "MXN",
@@ -725,34 +681,12 @@
         "id": "6027",
         "name": "Diseño gráfico"
       },
-      "releaseDate": "06/11/2026"
+      "releaseDate": "11/04/2019"
     },
     {
-      "rank": 33,
-      "previousRank": 31,
-      "rankChange": -2,
-      "isNew": false,
-      "appleId": "6449518113",
-      "name": "Sci-Fi Themes",
-      "developer": "NSTE, LLC",
-      "developerUrl": "https://apps.apple.com/mx/developer/nste-llc/id1671708345?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/77/a1/c977a13e-233d-a481-0be4-412ab45ad639/AppIcon-1x_U007epad-0-9-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/mx/app/sci-fi-themes/id6449518113?uo=2",
-      "price": {
-        "amount": 89,
-        "currency": "MXN",
-        "formatted": "$89.00"
-      },
-      "primaryCategory": {
-        "id": "6027",
-        "name": "Diseño gráfico"
-      },
-      "releaseDate": "27/05/2023"
-    },
-    {
-      "rank": 34,
+      "rank": 31,
       "previousRank": 34,
-      "rankChange": 0,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "6677058414",
       "name": "DynamicMe",
@@ -772,9 +706,9 @@
       "releaseDate": "16/09/2024"
     },
     {
-      "rank": 35,
+      "rank": 32,
       "previousRank": 35,
-      "rankChange": 0,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "6479220262",
       "name": "ChromaMagic",
@@ -794,9 +728,9 @@
       "releaseDate": "15/03/2024"
     },
     {
-      "rank": 36,
+      "rank": 33,
       "previousRank": 36,
-      "rankChange": 0,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "1271805173",
       "name": "Art Model - Pose y morfología",
@@ -816,9 +750,9 @@
       "releaseDate": "04/09/2017"
     },
     {
-      "rank": 37,
+      "rank": 34,
       "previousRank": 37,
-      "rankChange": 0,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "425073498",
       "name": "Procreate",
@@ -838,9 +772,9 @@
       "releaseDate": "16/03/2011"
     },
     {
-      "rank": 38,
-      "previousRank": 39,
-      "rankChange": 1,
+      "rank": 35,
+      "previousRank": 38,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "6447545075",
       "name": "Easy Sketch - Line Art",
@@ -860,9 +794,31 @@
       "releaseDate": "17/09/2023"
     },
     {
-      "rank": 39,
-      "previousRank": 40,
-      "rankChange": 1,
+      "rank": 36,
+      "previousRank": 28,
+      "rankChange": -8,
+      "isNew": false,
+      "appleId": "6787018312",
+      "name": "Preview3D",
+      "developer": "Michal Fanta",
+      "developerUrl": "https://apps.apple.com/mx/developer/michal-fanta/id6787018314?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/20/75/7f/20757fef-45a7-64f6-66d8-d864b760fa61/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/mx/app/preview3d/id6787018312?uo=2",
+      "price": {
+        "amount": 199,
+        "currency": "MXN",
+        "formatted": "$199.00"
+      },
+      "primaryCategory": {
+        "id": "6027",
+        "name": "Diseño gráfico"
+      },
+      "releaseDate": "15/07/2026"
+    },
+    {
+      "rank": 37,
+      "previousRank": 39,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "6444320997",
       "name": "SvgTrace Classic",
@@ -882,9 +838,9 @@
       "releaseDate": "05/12/2022"
     },
     {
-      "rank": 40,
-      "previousRank": 41,
-      "rankChange": 1,
+      "rank": 38,
+      "previousRank": 40,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "1531841731",
       "name": "Zen Brush 3",
@@ -904,9 +860,9 @@
       "releaseDate": "29/09/2020"
     },
     {
-      "rank": 41,
-      "previousRank": 42,
-      "rankChange": 1,
+      "rank": 39,
+      "previousRank": 41,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "1527385328",
       "name": "Sanzo Color Palettes",
@@ -926,9 +882,9 @@
       "releaseDate": "07/09/2020"
     },
     {
-      "rank": 42,
-      "previousRank": 43,
-      "rankChange": 1,
+      "rank": 40,
+      "previousRank": 42,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "1454088469",
       "name": "Object Removal Pro Remove Text",
@@ -948,9 +904,9 @@
       "releaseDate": "09/03/2019"
     },
     {
-      "rank": 43,
-      "previousRank": 46,
-      "rankChange": 3,
+      "rank": 41,
+      "previousRank": 43,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "329021851",
       "name": "EDGE touch (pixel art tool)",
@@ -970,9 +926,9 @@
       "releaseDate": "08/09/2009"
     },
     {
-      "rank": 44,
-      "previousRank": 47,
-      "rankChange": 3,
+      "rank": 42,
+      "previousRank": 44,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "1565379256",
       "name": "Convertui - Pixel a Cm a Ppp",
@@ -992,31 +948,9 @@
       "releaseDate": "30/04/2021"
     },
     {
-      "rank": 45,
-      "previousRank": 38,
-      "rankChange": -7,
-      "isNew": false,
-      "appleId": "6832943911",
-      "name": "Invite Studio: Wedding Cards",
-      "developer": "春城 贾",
-      "developerUrl": "https://apps.apple.com/mx/developer/%E6%98%A5%E5%9F%8E-%E8%B4%BE/id1501061855?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/d0/97/ffd097b6-0fc3-3f63-3fc9-288045ab0ef5/AppIcon-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/mx/app/invite-studio-wedding-cards/id6832943911?uo=2",
-      "price": {
-        "amount": 599,
-        "currency": "MXN",
-        "formatted": "$599.00"
-      },
-      "primaryCategory": {
-        "id": "6027",
-        "name": "Diseño gráfico"
-      },
-      "releaseDate": "11/11/2026"
-    },
-    {
-      "rank": 46,
-      "previousRank": 48,
-      "rankChange": 2,
+      "rank": 43,
+      "previousRank": 46,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "6444587295",
       "name": "SigridDraw",
@@ -1036,9 +970,9 @@
       "releaseDate": "06/02/2023"
     },
     {
-      "rank": 47,
-      "previousRank": 49,
-      "rankChange": 2,
+      "rank": 44,
+      "previousRank": 47,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "1587486837",
       "name": "Fuentes para Stories & Chats",
@@ -1058,9 +992,9 @@
       "releaseDate": "30/09/2021"
     },
     {
-      "rank": 48,
-      "previousRank": 50,
-      "rankChange": 2,
+      "rank": 45,
+      "previousRank": 48,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "1544707791",
       "name": "ArtPics",
@@ -1080,38 +1014,16 @@
       "releaseDate": "29/12/2020"
     },
     {
-      "rank": 49,
-      "previousRank": 45,
-      "rankChange": -4,
+      "rank": 46,
+      "previousRank": 32,
+      "rankChange": -14,
       "isNew": false,
-      "appleId": "6821610088",
-      "name": "Miniature Studio",
-      "developer": "Jake Ellis",
-      "developerUrl": "https://apps.apple.com/mx/developer/jake-ellis/id1851284372?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c0/9e/c9/c09ec98b-7fd9-71a0-8658-407e47b9fd42/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/mx/app/miniature-studio/id6821610088?uo=2",
-      "price": {
-        "amount": 69,
-        "currency": "MXN",
-        "formatted": "$69.00"
-      },
-      "primaryCategory": {
-        "id": "6027",
-        "name": "Diseño gráfico"
-      },
-      "releaseDate": "22/10/2026"
-    },
-    {
-      "rank": 50,
-      "previousRank": 44,
-      "rankChange": -6,
-      "isNew": false,
-      "appleId": "6807807280",
-      "name": "CAD Dibujo - 2D Diseño Técnico",
-      "developer": "玉英 张",
-      "developerUrl": "https://apps.apple.com/mx/developer/%E7%8E%89%E8%8B%B1-%E5%BC%A0/id6804231366?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/ce/64/45ce6403-20a7-9acc-82e3-69960f36a14e/AppIcon-1x_U007epad-0-1-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/mx/app/cad-dibujo-2d-dise%C3%B1o-t%C3%A9cnico/id6807807280?uo=2",
+      "appleId": "6830708921",
+      "name": "Affont Pocket: Crea fuentes",
+      "developer": "Emmanuel Rehbani",
+      "developerUrl": "https://apps.apple.com/mx/developer/emmanuel-rehbani/id6823011346?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/3d/07/173d0781-9b8a-cfb4-6c14-2af2822b1743/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/mx/app/affont-pocket-crea-fuentes/id6830708921?uo=2",
       "price": {
         "amount": 199,
         "currency": "MXN",
@@ -1121,12 +1033,34 @@
         "id": "6027",
         "name": "Diseño gráfico"
       },
-      "releaseDate": "13/09/2026"
+      "releaseDate": "06/11/2026"
     },
     {
-      "rank": 51,
+      "rank": 47,
+      "previousRank": 33,
+      "rankChange": -14,
+      "isNew": false,
+      "appleId": "6449518113",
+      "name": "Sci-Fi Themes",
+      "developer": "NSTE, LLC",
+      "developerUrl": "https://apps.apple.com/mx/developer/nste-llc/id1671708345?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/77/a1/c977a13e-233d-a481-0be4-412ab45ad639/AppIcon-1x_U007epad-0-9-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/mx/app/sci-fi-themes/id6449518113?uo=2",
+      "price": {
+        "amount": 89,
+        "currency": "MXN",
+        "formatted": "$89.00"
+      },
+      "primaryCategory": {
+        "id": "6027",
+        "name": "Diseño gráfico"
+      },
+      "releaseDate": "27/05/2023"
+    },
+    {
+      "rank": 48,
       "previousRank": 51,
-      "rankChange": 0,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "6759757911",
       "name": "Diccionario de colores de Wada",
@@ -1146,9 +1080,9 @@
       "releaseDate": "02/03/2026"
     },
     {
-      "rank": 52,
+      "rank": 49,
       "previousRank": 52,
-      "rankChange": 0,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "6503905918",
       "name": "LineGlow - Get line from pic",
@@ -1168,9 +1102,9 @@
       "releaseDate": "12/06/2024"
     },
     {
-      "rank": 53,
+      "rank": 50,
       "previousRank": 53,
-      "rankChange": 0,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "6761327593",
       "name": "VirtuCamera 2",
@@ -1190,9 +1124,9 @@
       "releaseDate": "23/04/2026"
     },
     {
-      "rank": 54,
+      "rank": 51,
       "previousRank": 54,
-      "rankChange": 0,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "1555948560",
       "name": "Abduzeedo App",
@@ -1212,9 +1146,9 @@
       "releaseDate": "24/03/2021"
     },
     {
-      "rank": 55,
+      "rank": 52,
       "previousRank": 55,
-      "rankChange": 0,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "1487096693",
       "name": "Litur - Color Library",
@@ -1234,9 +1168,9 @@
       "releaseDate": "28/11/2019"
     },
     {
-      "rank": 56,
+      "rank": 53,
       "previousRank": 56,
-      "rankChange": 0,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "6469345177",
       "name": "Pixelate - Pixel Maker",
@@ -1256,9 +1190,9 @@
       "releaseDate": "20/10/2023"
     },
     {
-      "rank": 57,
+      "rank": 54,
       "previousRank": 57,
-      "rankChange": 0,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "6450205342",
       "name": "KiCAD PCB Viewer",
@@ -1278,9 +1212,9 @@
       "releaseDate": "29/06/2023"
     },
     {
-      "rank": 58,
+      "rank": 55,
       "previousRank": 58,
-      "rankChange": 0,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "6449164281",
       "name": "El Pintor - Dibuja y Esboza",
@@ -1300,9 +1234,9 @@
       "releaseDate": "15/05/2023"
     },
     {
-      "rank": 59,
+      "rank": 56,
       "previousRank": 59,
-      "rankChange": 0,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "6449098473",
       "name": "Palette Hunt: Color de fotos",
@@ -1322,9 +1256,9 @@
       "releaseDate": "18/06/2023"
     },
     {
-      "rank": 60,
+      "rank": 57,
       "previousRank": 60,
-      "rankChange": 0,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "1476932307",
       "name": "Pixel Studio PRO for pixel art",
@@ -1344,9 +1278,9 @@
       "releaseDate": "19/08/2019"
     },
     {
-      "rank": 61,
+      "rank": 58,
       "previousRank": 61,
-      "rankChange": 0,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "1442352186",
       "name": "Voxel Max: 3D Art & Animation",
@@ -1366,9 +1300,9 @@
       "releaseDate": "20/10/2020"
     },
     {
-      "rank": 62,
+      "rank": 59,
       "previousRank": 62,
-      "rankChange": 0,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "6474502720",
       "name": "Dark Aura - Aurora Dark Themes",
@@ -1388,9 +1322,9 @@
       "releaseDate": "20/12/2023"
     },
     {
-      "rank": 63,
+      "rank": 60,
       "previousRank": 63,
-      "rankChange": 0,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "1521959252",
       "name": "ArtRage Vitae Mobile Painting",
@@ -1410,9 +1344,9 @@
       "releaseDate": "11/04/2021"
     },
     {
-      "rank": 64,
+      "rank": 61,
       "previousRank": 64,
-      "rankChange": 0,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "1277602139",
       "name": "Face Model: Cabeza 3D Ref.",
@@ -1432,16 +1366,38 @@
       "releaseDate": "02/09/2017"
     },
     {
-      "rank": 65,
-      "previousRank": 65,
-      "rankChange": 0,
+      "rank": 62,
+      "previousRank": 45,
+      "rankChange": -17,
       "isNew": false,
-      "appleId": "1454153126",
-      "name": "Looom",
-      "developer": "IORAMA AB",
-      "developerUrl": "https://apps.apple.com/mx/developer/iorama-ab/id933451747?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/9f/fa/4e/9ffa4e62-8520-fdad-8f71-d2187cfcc7ac/AppIcon-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/mx/app/looom/id1454153126?uo=2",
+      "appleId": "6832943911",
+      "name": "Invite Studio: Wedding Cards",
+      "developer": "春城 贾",
+      "developerUrl": "https://apps.apple.com/mx/developer/%E6%98%A5%E5%9F%8E-%E8%B4%BE/id1501061855?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/d0/97/ffd097b6-0fc3-3f63-3fc9-288045ab0ef5/AppIcon-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/mx/app/invite-studio-wedding-cards/id6832943911?uo=2",
+      "price": {
+        "amount": 599,
+        "currency": "MXN",
+        "formatted": "$599.00"
+      },
+      "primaryCategory": {
+        "id": "6027",
+        "name": "Diseño gráfico"
+      },
+      "releaseDate": "11/11/2026"
+    },
+    {
+      "rank": 63,
+      "previousRank": 50,
+      "rankChange": -13,
+      "isNew": false,
+      "appleId": "6807807280",
+      "name": "CAD Dibujo - 2D Diseño Técnico",
+      "developer": "玉英 张",
+      "developerUrl": "https://apps.apple.com/mx/developer/%E7%8E%89%E8%8B%B1-%E5%BC%A0/id6804231366?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/ce/64/45ce6403-20a7-9acc-82e3-69960f36a14e/AppIcon-1x_U007epad-0-1-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/mx/app/cad-dibujo-2d-dise%C3%B1o-t%C3%A9cnico/id6807807280?uo=2",
       "price": {
         "amount": 199,
         "currency": "MXN",
@@ -1451,12 +1407,12 @@
         "id": "6027",
         "name": "Diseño gráfico"
       },
-      "releaseDate": "28/02/2020"
+      "releaseDate": "13/09/2026"
     },
     {
-      "rank": 66,
+      "rank": 64,
       "previousRank": 66,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "6781623417",
       "name": "Slice - Stencil Print",
@@ -1476,9 +1432,9 @@
       "releaseDate": "29/06/2026"
     },
     {
-      "rank": 67,
+      "rank": 65,
       "previousRank": 67,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "1575265935",
       "name": "PieChart Maker",
@@ -1498,9 +1454,9 @@
       "releaseDate": "06/07/2021"
     },
     {
-      "rank": 68,
+      "rank": 66,
       "previousRank": 68,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "1380326509",
       "name": "Sketch Tree Pro - My Art Pad",
@@ -1520,9 +1476,31 @@
       "releaseDate": "14/05/2018"
     },
     {
-      "rank": 69,
+      "rank": 67,
+      "previousRank": 49,
+      "rankChange": -18,
+      "isNew": false,
+      "appleId": "6821610088",
+      "name": "Miniature Studio",
+      "developer": "Jake Ellis",
+      "developerUrl": "https://apps.apple.com/mx/developer/jake-ellis/id1851284372?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c0/9e/c9/c09ec98b-7fd9-71a0-8658-407e47b9fd42/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/mx/app/miniature-studio/id6821610088?uo=2",
+      "price": {
+        "amount": 69,
+        "currency": "MXN",
+        "formatted": "$69.00"
+      },
+      "primaryCategory": {
+        "id": "6027",
+        "name": "Diseño gráfico"
+      },
+      "releaseDate": "22/10/2026"
+    },
+    {
+      "rank": 68,
       "previousRank": 69,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "6502478442",
       "name": "PixelMaster - Arte Pixel",
@@ -1542,9 +1520,9 @@
       "releaseDate": "10/05/2024"
     },
     {
-      "rank": 70,
+      "rank": 69,
       "previousRank": 70,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "592599278",
       "name": "VOSC Visual Particle Synth",
@@ -1564,8 +1542,8 @@
       "releaseDate": "23/01/2013"
     },
     {
-      "rank": 71,
-      "previousRank": 72,
+      "rank": 70,
+      "previousRank": 71,
       "rankChange": 1,
       "isNew": false,
       "appleId": "6740813845",
@@ -1586,8 +1564,8 @@
       "releaseDate": "01/07/2025"
     },
     {
-      "rank": 72,
-      "previousRank": 73,
+      "rank": 71,
+      "previousRank": 72,
       "rankChange": 1,
       "isNew": false,
       "appleId": "1587272880",
@@ -1608,8 +1586,8 @@
       "releaseDate": "17/10/2021"
     },
     {
-      "rank": 73,
-      "previousRank": 74,
+      "rank": 72,
+      "previousRank": 73,
       "rankChange": 1,
       "isNew": false,
       "appleId": "6468666357",
@@ -1630,8 +1608,8 @@
       "releaseDate": "04/10/2023"
     },
     {
-      "rank": 74,
-      "previousRank": 75,
+      "rank": 73,
+      "previousRank": 74,
       "rankChange": 1,
       "isNew": false,
       "appleId": "1456248929",
@@ -1652,31 +1630,9 @@
       "releaseDate": "21/03/2019"
     },
     {
-      "rank": 75,
-      "previousRank": 71,
-      "rankChange": -4,
-      "isNew": false,
-      "appleId": "6759159660",
-      "name": "Reference Board: Mood Board",
-      "developer": "Jordan Ruchtie",
-      "developerUrl": "https://apps.apple.com/mx/developer/jordan-ruchtie/id1530155367?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/11/c8/5611c8b8-7774-999f-a825-6c445bedf7dd/logo-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/mx/app/reference-board-mood-board/id6759159660?uo=2",
-      "price": {
-        "amount": 129,
-        "currency": "MXN",
-        "formatted": "$129.00"
-      },
-      "primaryCategory": {
-        "id": "6027",
-        "name": "Diseño gráfico"
-      },
-      "releaseDate": "19/03/2026"
-    },
-    {
-      "rank": 76,
-      "previousRank": 77,
-      "rankChange": 1,
+      "rank": 74,
+      "previousRank": 76,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "6761403347",
       "name": "PixelPhoto",
@@ -1696,9 +1652,9 @@
       "releaseDate": "02/04/2026"
     },
     {
-      "rank": 77,
-      "previousRank": 78,
-      "rankChange": 1,
+      "rank": 75,
+      "previousRank": 77,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "6480251529",
       "name": "Creador de tarjetas deportivas",
@@ -1718,9 +1674,9 @@
       "releaseDate": "01/04/2024"
     },
     {
-      "rank": 78,
-      "previousRank": 79,
-      "rankChange": 1,
+      "rank": 76,
+      "previousRank": 78,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "6444010798",
       "name": "Quick3DPlan Studio",
@@ -1740,31 +1696,9 @@
       "releaseDate": "05/11/2022"
     },
     {
-      "rank": 79,
-      "previousRank": 76,
-      "rankChange": -3,
-      "isNew": false,
-      "appleId": "6816100087",
-      "name": "Paint Anytime",
-      "developer": "Denis Kolchev",
-      "developerUrl": "https://apps.apple.com/mx/developer/denis-kolchev/id6815982472?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/e8/7d/30e87d95-4965-5315-959b-1ab4e4240c4b/Paint-Anytime-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/mx/app/paint-anytime/id6816100087?uo=2",
-      "price": {
-        "amount": 69,
-        "currency": "MXN",
-        "formatted": "$69.00"
-      },
-      "primaryCategory": {
-        "id": "6027",
-        "name": "Diseño gráfico"
-      },
-      "releaseDate": "15/10/2026"
-    },
-    {
-      "rank": 80,
-      "previousRank": 82,
-      "rankChange": 2,
+      "rank": 77,
+      "previousRank": 80,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "6468965114",
       "name": "Resume Maker",
@@ -1784,9 +1718,9 @@
       "releaseDate": "24/10/2023"
     },
     {
-      "rank": 81,
-      "previousRank": 83,
-      "rankChange": 2,
+      "rank": 78,
+      "previousRank": 81,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "6467719987",
       "name": "ColorPlanets!",
@@ -1806,9 +1740,9 @@
       "releaseDate": "05/11/2023"
     },
     {
-      "rank": 82,
-      "previousRank": 84,
-      "rankChange": 2,
+      "rank": 79,
+      "previousRank": 82,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "6451358191",
       "name": "Selector de Colores: Paletas",
@@ -1828,9 +1762,9 @@
       "releaseDate": "18/07/2023"
     },
     {
-      "rank": 83,
-      "previousRank": 85,
-      "rankChange": 2,
+      "rank": 80,
+      "previousRank": 83,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "1636363961",
       "name": "Collage Art - Become an Artist",
@@ -1850,9 +1784,9 @@
       "releaseDate": "13/09/2022"
     },
     {
-      "rank": 84,
-      "previousRank": 86,
-      "rankChange": 2,
+      "rank": 81,
+      "previousRank": 84,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "1525524448",
       "name": "Patternica",
@@ -1872,9 +1806,9 @@
       "releaseDate": "13/09/2020"
     },
     {
-      "rank": 85,
-      "previousRank": 87,
-      "rankChange": 2,
+      "rank": 82,
+      "previousRank": 85,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "1095217158",
       "name": "blur image background editor",
@@ -1894,9 +1828,9 @@
       "releaseDate": "31/03/2016"
     },
     {
-      "rank": 86,
-      "previousRank": 88,
-      "rankChange": 2,
+      "rank": 83,
+      "previousRank": 86,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "764527771",
       "name": "Pixel Art Maker - Qixel",
@@ -1916,9 +1850,9 @@
       "releaseDate": "27/11/2013"
     },
     {
-      "rank": 87,
-      "previousRank": 89,
-      "rankChange": 2,
+      "rank": 84,
+      "previousRank": 87,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "573334305",
       "name": "Sketch Grid",
@@ -1938,31 +1872,31 @@
       "releaseDate": "10/11/2012"
     },
     {
-      "rank": 88,
-      "previousRank": 80,
-      "rankChange": -8,
+      "rank": 85,
+      "previousRank": 75,
+      "rankChange": -10,
       "isNew": false,
-      "appleId": "6814333814",
-      "name": "FaceRef Studio",
-      "developer": "Namson Digital",
-      "developerUrl": "https://apps.apple.com/mx/developer/namson-digital/id6814333816?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/e7/c8/1fe7c86e-00c5-6c97-4e00-b5f6783ef546/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/mx/app/faceref-studio/id6814333814?uo=2",
+      "appleId": "6759159660",
+      "name": "Reference Board: Mood Board",
+      "developer": "Jordan Ruchtie",
+      "developerUrl": "https://apps.apple.com/mx/developer/jordan-ruchtie/id1530155367?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/11/c8/5611c8b8-7774-999f-a825-6c445bedf7dd/logo-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/mx/app/reference-board-mood-board/id6759159660?uo=2",
       "price": {
-        "amount": 99,
+        "amount": 129,
         "currency": "MXN",
-        "formatted": "$99.00"
+        "formatted": "$129.00"
       },
       "primaryCategory": {
         "id": "6027",
         "name": "Diseño gráfico"
       },
-      "releaseDate": "22/09/2026"
+      "releaseDate": "19/03/2026"
     },
     {
-      "rank": 89,
-      "previousRank": 90,
-      "rankChange": 1,
+      "rank": 86,
+      "previousRank": 89,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "1667080047",
       "name": "StitchSketchEx mobile",
@@ -1982,9 +1916,9 @@
       "releaseDate": "15/02/2023"
     },
     {
-      "rank": 90,
-      "previousRank": 91,
-      "rankChange": 1,
+      "rank": 87,
+      "previousRank": 90,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "1431308757",
       "name": "Real Paint mixing tools",
@@ -2004,9 +1938,9 @@
       "releaseDate": "25/08/2018"
     },
     {
-      "rank": 91,
-      "previousRank": 92,
-      "rankChange": 1,
+      "rank": 88,
+      "previousRank": 91,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "6747405708",
       "name": "Quick Draw: AR Tracing",
@@ -2026,9 +1960,9 @@
       "releaseDate": "22/06/2025"
     },
     {
-      "rank": 92,
-      "previousRank": 93,
-      "rankChange": 1,
+      "rank": 89,
+      "previousRank": 92,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "6741844734",
       "name": "照片拼图 - 拼贴画与照片墙九宫格排版",
@@ -2048,10 +1982,10 @@
       "releaseDate": "06/06/2025"
     },
     {
-      "rank": 93,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
+      "rank": 90,
+      "previousRank": 93,
+      "rankChange": 3,
+      "isNew": false,
       "appleId": "6502953049",
       "name": "Business Card Maker",
       "developer": "Le Giang Nam",
@@ -2070,9 +2004,9 @@
       "releaseDate": "23/05/2024"
     },
     {
-      "rank": 94,
+      "rank": 91,
       "previousRank": 94,
-      "rankChange": 0,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "6446984601",
       "name": "TREK: Icons",
@@ -2092,9 +2026,9 @@
       "releaseDate": "07/04/2023"
     },
     {
-      "rank": 95,
+      "rank": 92,
       "previousRank": 95,
-      "rankChange": 0,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "1631334188",
       "name": "Mesh Gradient",
@@ -2114,9 +2048,9 @@
       "releaseDate": "29/06/2022"
     },
     {
-      "rank": 96,
+      "rank": 93,
       "previousRank": 96,
-      "rankChange": 0,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "1565681050",
       "name": "Retouch Pro: Object Removal",
@@ -2136,9 +2070,9 @@
       "releaseDate": "07/06/2021"
     },
     {
-      "rank": 97,
+      "rank": 94,
       "previousRank": 97,
-      "rankChange": 0,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "1548431648",
       "name": "logol - Add Watermark and Logo",
@@ -2158,9 +2092,9 @@
       "releaseDate": "12/01/2021"
     },
     {
-      "rank": 98,
+      "rank": 95,
       "previousRank": 98,
-      "rankChange": 0,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "1291880284",
       "name": "Picopus",
@@ -2180,9 +2114,9 @@
       "releaseDate": "03/10/2017"
     },
     {
-      "rank": 99,
+      "rank": 96,
       "previousRank": 99,
-      "rankChange": 0,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "988114672",
       "name": "ColorHints Mosaic",
@@ -2202,9 +2136,9 @@
       "releaseDate": "19/05/2015"
     },
     {
-      "rank": 100,
+      "rank": 97,
       "previousRank": 100,
-      "rankChange": 0,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "6757385306",
       "name": "DrawVibe",
@@ -2222,6 +2156,50 @@
         "name": "Diseño gráfico"
       },
       "releaseDate": "13/01/2026"
+    },
+    {
+      "rank": 98,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6746666185",
+      "name": "Gradient Background: GradientX",
+      "developer": "Muhammad Junaid",
+      "developerUrl": "https://apps.apple.com/mx/developer/muhammad-junaid/id1770473488?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/bf/80/6bbf8017-f687-a771-f36a-13ba66f4213c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/mx/app/gradient-background-gradientx/id6746666185?uo=2",
+      "price": {
+        "amount": 19,
+        "currency": "MXN",
+        "formatted": "$19.00"
+      },
+      "primaryCategory": {
+        "id": "6027",
+        "name": "Diseño gráfico"
+      },
+      "releaseDate": "02/06/2025"
+    },
+    {
+      "rank": 99,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6739287338",
+      "name": "Isometric Drawing",
+      "developer": "Natalia Obukhova",
+      "developerUrl": "https://apps.apple.com/mx/developer/natalia-obukhova/id1527876286?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/98/67/d8/9867d8ef-fb64-8364-3bb9-72b6942d9523/AppIcon-0-0-1x_U007epad-0-1-0-P3-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/mx/app/isometric-drawing/id6739287338?uo=2",
+      "price": {
+        "amount": 149,
+        "currency": "MXN",
+        "formatted": "$149.00"
+      },
+      "primaryCategory": {
+        "id": "6027",
+        "name": "Diseño gráfico"
+      },
+      "releaseDate": "12/12/2024"
     }
   ]
 }
