@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "snapshotDate": "2026-12-05",
-  "collectedAt": "2026-12-05T08:54:28.726Z",
-  "sourceUpdatedAt": "2026-12-05T00:54:28-07:00",
+  "snapshotDate": "2026-12-06",
+  "collectedAt": "2026-12-06T08:40:19.859Z",
+  "sourceUpdatedAt": "2026-12-06T00:40:19-07:00",
   "source": "Apple iTunes RSS",
   "sourceUrl": "https://itunes.apple.com/hk/rss/toppaidapplications/limit=100/genre=6026/json",
   "chartType": "paid",
@@ -21,12 +21,34 @@
   "actualCount": 99,
   "status": "complete",
   "issues": [],
-  "previousSnapshotDate": "2026-12-04",
+  "previousSnapshotDate": "2026-12-05",
   "apps": [
     {
       "rank": 1,
+      "previousRank": 17,
+      "rankChange": 16,
+      "isNew": false,
+      "appleId": "593757593",
+      "name": "DraftCode for PHP IDE",
+      "developer": "Solesignal Limited",
+      "developerUrl": "https://apps.apple.com/hk/developer/solesignal-limited/id402984346?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/64/89/46648990-0679-8af9-f367-9cec314d213c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/draftcode-for-php-ide/id593757593?uo=2",
+      "price": {
+        "amount": 38,
+        "currency": "HKD",
+        "formatted": "HK$ 38.00"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開發人員工具"
+      },
+      "releaseDate": "2013年02月12日"
+    },
+    {
+      "rank": 2,
       "previousRank": 1,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6834809690",
       "name": "DeepHarness",
@@ -46,9 +68,9 @@
       "releaseDate": "2026年11月15日"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "previousRank": 2,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6743685377",
       "name": "Termix Pro: SSH & SFTP Client",
@@ -68,9 +90,9 @@
       "releaseDate": "2025年03月24日"
     },
     {
-      "rank": 3,
-      "previousRank": 4,
-      "rankChange": 1,
+      "rank": 4,
+      "previousRank": 3,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1314212521",
       "name": "PPHub For GitHub - Developer",
@@ -90,9 +112,9 @@
       "releaseDate": "2017年11月20日"
     },
     {
-      "rank": 4,
-      "previousRank": 5,
-      "rankChange": 1,
+      "rank": 5,
+      "previousRank": 4,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1512938504",
       "name": "Code App",
@@ -112,31 +134,9 @@
       "releaseDate": "2020年05月28日"
     },
     {
-      "rank": 5,
-      "previousRank": 6,
-      "rankChange": 1,
-      "isNew": false,
-      "appleId": "6758669847",
-      "name": "Echo - SSH + Mosh Client",
-      "developer": "Replay Software Limited",
-      "developerUrl": "https://apps.apple.com/hk/developer/replay-software-limited/id602201895?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/f5/29/5ef5299f-08af-3aa6-a497-cf2cd5526d0c/App_Icon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/echo-ssh-mosh-client/id6758669847?uo=2",
-      "price": {
-        "amount": 22,
-        "currency": "HKD",
-        "formatted": "HK$ 22.00"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開發人員工具"
-      },
-      "releaseDate": "2026年02月07日"
-    },
-    {
       "rank": 6,
-      "previousRank": 7,
-      "rankChange": 1,
+      "previousRank": 6,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1463315864",
       "name": "iHTTP Tracker -Network monitor",
@@ -157,8 +157,30 @@
     },
     {
       "rank": 7,
-      "previousRank": 8,
-      "rankChange": 1,
+      "previousRank": 5,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "6758669847",
+      "name": "Echo - SSH + Mosh Client",
+      "developer": "Replay Software Limited",
+      "developerUrl": "https://apps.apple.com/hk/developer/replay-software-limited/id602201895?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/f5/29/5ef5299f-08af-3aa6-a497-cf2cd5526d0c/App_Icon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/echo-ssh-mosh-client/id6758669847?uo=2",
+      "price": {
+        "amount": 22,
+        "currency": "HKD",
+        "formatted": "HK$ 22.00"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開發人員工具"
+      },
+      "releaseDate": "2026年02月07日"
+    },
+    {
+      "rank": 8,
+      "previousRank": 7,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1260223542",
       "name": "SSH Tunnel：VPN 與 SOCKS5 代理",
@@ -176,28 +198,6 @@
         "name": "開發人員工具"
       },
       "releaseDate": "2017年07月24日"
-    },
-    {
-      "rank": 8,
-      "previousRank": 3,
-      "rankChange": -5,
-      "isNew": false,
-      "appleId": "6787238415",
-      "name": "Nextpad++",
-      "developer": "Andrey Letov",
-      "developerUrl": "https://apps.apple.com/hk/developer/andrey-letov/id6787238417?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/3c/49/ab3c493d-b5e3-0733-dd49-60da8850aa26/npp-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/nextpad/id6787238415?uo=2",
-      "price": {
-        "amount": 68,
-        "currency": "HKD",
-        "formatted": "HK$ 68.00"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開發人員工具"
-      },
-      "releaseDate": "2026年11月11日"
     },
     {
       "rank": 9,
@@ -245,8 +245,30 @@
     },
     {
       "rank": 11,
-      "previousRank": 12,
-      "rankChange": 1,
+      "previousRank": 8,
+      "rankChange": -3,
+      "isNew": false,
+      "appleId": "6787238415",
+      "name": "Nextpad++",
+      "developer": "Andrey Letov",
+      "developerUrl": "https://apps.apple.com/hk/developer/andrey-letov/id6787238417?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/3c/49/ab3c493d-b5e3-0733-dd49-60da8850aa26/npp-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/nextpad/id6787238415?uo=2",
+      "price": {
+        "amount": 68,
+        "currency": "HKD",
+        "formatted": "HK$ 68.00"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開發人員工具"
+      },
+      "releaseDate": "2026年11月11日"
+    },
+    {
+      "rank": 12,
+      "previousRank": 11,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1203594958",
       "name": "Inspect Browser",
@@ -264,28 +286,6 @@
         "name": "開發人員工具"
       },
       "releaseDate": "2017年06月06日"
-    },
-    {
-      "rank": 12,
-      "previousRank": 11,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "1532669250",
-      "name": "Scarlet",
-      "developer": "Steven Troughton-Smith",
-      "developerUrl": "https://apps.apple.com/hk/developer/steven-troughton-smith/id286133549?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/22/96/8d22967f-5861-d969-6de1-3187ce9bd1e6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/scarlet/id1532669250?uo=2",
-      "price": {
-        "amount": 22,
-        "currency": "HKD",
-        "formatted": "HK$ 22.00"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開發人員工具"
-      },
-      "releaseDate": "2021年06月02日"
     },
     {
       "rank": 13,
@@ -311,8 +311,30 @@
     },
     {
       "rank": 14,
+      "previousRank": 12,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "1532669250",
+      "name": "Scarlet",
+      "developer": "Steven Troughton-Smith",
+      "developerUrl": "https://apps.apple.com/hk/developer/steven-troughton-smith/id286133549?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/22/96/8d22967f-5861-d969-6de1-3187ce9bd1e6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/scarlet/id1532669250?uo=2",
+      "price": {
+        "amount": 22,
+        "currency": "HKD",
+        "formatted": "HK$ 22.00"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開發人員工具"
+      },
+      "releaseDate": "2021年06月02日"
+    },
+    {
+      "rank": 15,
       "previousRank": 14,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1253599389",
       "name": "App Icon Generator",
@@ -332,9 +354,9 @@
       "releaseDate": "2017年06月29日"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "previousRank": 15,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1558236648",
       "name": "Packet Sender - UDP/TCP/HTTP",
@@ -354,9 +376,9 @@
       "releaseDate": "2021年03月20日"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "previousRank": 16,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1579612767",
       "name": "Giteer For Gitee（码云）- 国内开发者必备",
@@ -374,28 +396,6 @@
         "name": "開發人員工具"
       },
       "releaseDate": "2021年09月10日"
-    },
-    {
-      "rank": 17,
-      "previousRank": 17,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "593757593",
-      "name": "DraftCode for PHP IDE",
-      "developer": "Solesignal Limited",
-      "developerUrl": "https://apps.apple.com/hk/developer/solesignal-limited/id402984346?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/64/89/46648990-0679-8af9-f367-9cec314d213c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/draftcode-for-php-ide/id593757593?uo=2",
-      "price": {
-        "amount": 38,
-        "currency": "HKD",
-        "formatted": "HK$ 38.00"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開發人員工具"
-      },
-      "releaseDate": "2013年02月12日"
     },
     {
       "rank": 18,
@@ -421,8 +421,8 @@
     },
     {
       "rank": 19,
-      "previousRank": 20,
-      "rankChange": 1,
+      "previousRank": 19,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6443893597",
       "name": "Simple Server: HTTP Server",
@@ -443,8 +443,8 @@
     },
     {
       "rank": 20,
-      "previousRank": 21,
-      "rankChange": 1,
+      "previousRank": 20,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1296588408",
       "name": "AirTerminal - BLE Terminal",
@@ -465,8 +465,30 @@
     },
     {
       "rank": 21,
-      "previousRank": 22,
-      "rankChange": 1,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "704834976",
+      "name": "FTP On The Go PRO",
+      "developer": "Headlight Software, Inc.",
+      "developerUrl": "https://apps.apple.com/hk/developer/headlight-software-inc/id286479939?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/05/75/580575eb-dbc1-e71a-f4e5-4658d8788fa2/FTPProAppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/ftp-on-the-go-pro/id704834976?uo=2",
+      "price": {
+        "amount": 88,
+        "currency": "HKD",
+        "formatted": "HK$ 88.00"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開發人員工具"
+      },
+      "releaseDate": "2013年09月25日"
+    },
+    {
+      "rank": 22,
+      "previousRank": 21,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6596729064",
       "name": "Nezha Mobile",
@@ -486,9 +508,9 @@
       "releaseDate": "2024年08月01日"
     },
     {
-      "rank": 22,
-      "previousRank": 23,
-      "rankChange": 1,
+      "rank": 23,
+      "previousRank": 22,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1461666739",
       "name": "Kuber - Kubernetes Dashboard",
@@ -508,9 +530,9 @@
       "releaseDate": "2019年05月03日"
     },
     {
-      "rank": 23,
-      "previousRank": 24,
-      "rankChange": 1,
+      "rank": 24,
+      "previousRank": 23,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "475312085",
       "name": "SQLed - SQL Database Manager",
@@ -530,9 +552,9 @@
       "releaseDate": "2011年11月15日"
     },
     {
-      "rank": 24,
-      "previousRank": 25,
-      "rankChange": 1,
+      "rank": 25,
+      "previousRank": 24,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6744430250",
       "name": "Python 學習計劃",
@@ -552,9 +574,9 @@
       "releaseDate": "2025年04月14日"
     },
     {
-      "rank": 25,
-      "previousRank": 26,
-      "rankChange": 1,
+      "rank": 26,
+      "previousRank": 25,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1315744137",
       "name": "Juno Connect: Jupyter Client",
@@ -574,31 +596,9 @@
       "releaseDate": "2018年01月23日"
     },
     {
-      "rank": 26,
-      "previousRank": 19,
-      "rankChange": -7,
-      "isNew": false,
-      "appleId": "6758898098",
-      "name": "Vanta: Local AI & Self-Hosted",
-      "developer": "EZEL BAYRAKTAR",
-      "developerUrl": "https://apps.apple.com/hk/developer/ezel-bayraktar/id1838464635?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/2b/5c/d52b5c47-df39-7328-f7a0-8abcb7f62bcb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/vanta-local-ai-self-hosted/id6758898098?uo=2",
-      "price": {
-        "amount": 48,
-        "currency": "HKD",
-        "formatted": "HK$ 48.00"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開發人員工具"
-      },
-      "releaseDate": "2026年03月18日"
-    },
-    {
       "rank": 27,
-      "previousRank": 28,
-      "rankChange": 1,
+      "previousRank": 27,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1095213378",
       "name": "Continuous .NET C# and F# IDE",
@@ -619,8 +619,8 @@
     },
     {
       "rank": 28,
-      "previousRank": 31,
-      "rankChange": 3,
+      "previousRank": 28,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6446626905",
       "name": "Cookie Editor For Safari",
@@ -641,8 +641,8 @@
     },
     {
       "rank": 29,
-      "previousRank": 32,
-      "rankChange": 3,
+      "previousRank": 29,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6443973448",
       "name": "CodeViewer - 代码查看工具",
@@ -663,30 +663,30 @@
     },
     {
       "rank": 30,
-      "previousRank": 27,
-      "rankChange": -3,
+      "previousRank": 26,
+      "rankChange": -4,
       "isNew": false,
-      "appleId": "6790650582",
-      "name": "Site Monitor - 網站監控",
-      "developer": "Moca LLC",
-      "developerUrl": "https://apps.apple.com/hk/developer/moca-llc/id1442554084?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ca/b7/41/cab74172-4ab2-5948-665a-f3e2dd6ab9dd/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/site-monitor-%E7%B6%B2%E7%AB%99%E7%9B%A3%E6%8E%A7/id6790650582?uo=2",
+      "appleId": "6758898098",
+      "name": "Vanta: Local AI & Self-Hosted",
+      "developer": "EZEL BAYRAKTAR",
+      "developerUrl": "https://apps.apple.com/hk/developer/ezel-bayraktar/id1838464635?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/2b/5c/d52b5c47-df39-7328-f7a0-8abcb7f62bcb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/vanta-local-ai-self-hosted/id6758898098?uo=2",
       "price": {
-        "amount": 8,
+        "amount": 48,
         "currency": "HKD",
-        "formatted": "HK$ 8.00"
+        "formatted": "HK$ 48.00"
       },
       "primaryCategory": {
         "id": "6026",
         "name": "開發人員工具"
       },
-      "releaseDate": "2026年07月18日"
+      "releaseDate": "2026年03月18日"
     },
     {
       "rank": 31,
-      "previousRank": 33,
-      "rankChange": 2,
+      "previousRank": 31,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1481149807",
       "name": "OpenTerm",
@@ -707,52 +707,8 @@
     },
     {
       "rank": 32,
-      "previousRank": 29,
-      "rankChange": -3,
-      "isNew": false,
-      "appleId": "6811290737",
-      "name": "Shell Keyboard",
-      "developer": "Nguyen Nguyen",
-      "developerUrl": "https://apps.apple.com/hk/developer/nguyen-nguyen/id1071455830?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/32/e2/cd32e272-0268-ab0c-f34d-f825bfc1e6dc/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/shell-keyboard/id6811290737?uo=2",
-      "price": {
-        "amount": 18,
-        "currency": "HKD",
-        "formatted": "HK$ 18.00"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開發人員工具"
-      },
-      "releaseDate": "2026年09月16日"
-    },
-    {
-      "rank": 33,
-      "previousRank": 30,
-      "rankChange": -3,
-      "isNew": false,
-      "appleId": "638219114",
-      "name": "Lua IDE - Learn Lua Coding",
-      "developer": "盼军 崔",
-      "developerUrl": "https://apps.apple.com/hk/developer/%E7%9B%BC%E5%86%9B-%E5%B4%94/id567286451?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d9/43/ef/d943ef68-97a7-3ecb-b032-0c7c8972774d/AppIcon360-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/lua-ide-learn-lua-coding/id638219114?uo=2",
-      "price": {
-        "amount": 8,
-        "currency": "HKD",
-        "formatted": "HK$ 8.00"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開發人員工具"
-      },
-      "releaseDate": "2013年04月25日"
-    },
-    {
-      "rank": 34,
       "previousRank": 34,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "932296259",
       "name": "websta$-learn html css and js",
@@ -772,8 +728,30 @@
       "releaseDate": "2014年11月12日"
     },
     {
-      "rank": 35,
-      "previousRank": 36,
+      "rank": 33,
+      "previousRank": 30,
+      "rankChange": -3,
+      "isNew": false,
+      "appleId": "6790650582",
+      "name": "Site Monitor - 網站監控",
+      "developer": "Moca LLC",
+      "developerUrl": "https://apps.apple.com/hk/developer/moca-llc/id1442554084?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ca/b7/41/cab74172-4ab2-5948-665a-f3e2dd6ab9dd/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/site-monitor-%E7%B6%B2%E7%AB%99%E7%9B%A3%E6%8E%A7/id6790650582?uo=2",
+      "price": {
+        "amount": 8,
+        "currency": "HKD",
+        "formatted": "HK$ 8.00"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開發人員工具"
+      },
+      "releaseDate": "2026年07月18日"
+    },
+    {
+      "rank": 34,
+      "previousRank": 35,
       "rankChange": 1,
       "isNew": false,
       "appleId": "1252988123",
@@ -794,26 +772,48 @@
       "releaseDate": "2017年07月26日"
     },
     {
-      "rank": 36,
-      "previousRank": 35,
-      "rankChange": -1,
+      "rank": 35,
+      "previousRank": 32,
+      "rankChange": -3,
       "isNew": false,
-      "appleId": "6775851661",
-      "name": "Agent Limbo: AI Coding",
-      "developer": "雨川 甘",
-      "developerUrl": "https://apps.apple.com/hk/developer/%E9%9B%A8%E5%B7%9D-%E7%94%98/id1163104740?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/20/68/0d/20680d93-5a80-316d-5326-b9dc45dd7a68/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/agent-limbo-ai-coding/id6775851661?uo=2",
+      "appleId": "6811290737",
+      "name": "Shell Keyboard",
+      "developer": "Nguyen Nguyen",
+      "developerUrl": "https://apps.apple.com/hk/developer/nguyen-nguyen/id1071455830?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/32/e2/cd32e272-0268-ab0c-f34d-f825bfc1e6dc/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/shell-keyboard/id6811290737?uo=2",
       "price": {
-        "amount": 38,
+        "amount": 18,
         "currency": "HKD",
-        "formatted": "HK$ 38.00"
+        "formatted": "HK$ 18.00"
       },
       "primaryCategory": {
         "id": "6026",
         "name": "開發人員工具"
       },
-      "releaseDate": "2026年09月01日"
+      "releaseDate": "2026年09月16日"
+    },
+    {
+      "rank": 36,
+      "previousRank": 33,
+      "rankChange": -3,
+      "isNew": false,
+      "appleId": "638219114",
+      "name": "Lua IDE - Learn Lua Coding",
+      "developer": "盼军 崔",
+      "developerUrl": "https://apps.apple.com/hk/developer/%E7%9B%BC%E5%86%9B-%E5%B4%94/id567286451?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d9/43/ef/d943ef68-97a7-3ecb-b032-0c7c8972774d/AppIcon360-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/lua-ide-learn-lua-coding/id638219114?uo=2",
+      "price": {
+        "amount": 8,
+        "currency": "HKD",
+        "formatted": "HK$ 8.00"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開發人員工具"
+      },
+      "releaseDate": "2013年04月25日"
     },
     {
       "rank": 37,
@@ -861,8 +861,30 @@
     },
     {
       "rank": 39,
+      "previousRank": 36,
+      "rankChange": -3,
+      "isNew": false,
+      "appleId": "6775851661",
+      "name": "Agent Limbo: AI Coding",
+      "developer": "雨川 甘",
+      "developerUrl": "https://apps.apple.com/hk/developer/%E9%9B%A8%E5%B7%9D-%E7%94%98/id1163104740?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/20/68/0d/20680d93-5a80-316d-5326-b9dc45dd7a68/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/agent-limbo-ai-coding/id6775851661?uo=2",
+      "price": {
+        "amount": 38,
+        "currency": "HKD",
+        "formatted": "HK$ 38.00"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開發人員工具"
+      },
+      "releaseDate": "2026年09月01日"
+    },
+    {
+      "rank": 40,
       "previousRank": 39,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6478643561",
       "name": "WebTraffic - Inspect network",
@@ -882,9 +904,9 @@
       "releaseDate": "2024年02月29日"
     },
     {
-      "rank": 40,
+      "rank": 41,
       "previousRank": 40,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1582439659",
       "name": "Harbour - Docker Manager",
@@ -904,9 +926,9 @@
       "releaseDate": "2024年04月06日"
     },
     {
-      "rank": 41,
+      "rank": 42,
       "previousRank": 41,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1526052028",
       "name": "Zeitgeist",
@@ -926,9 +948,9 @@
       "releaseDate": "2020年12月02日"
     },
     {
-      "rank": 42,
+      "rank": 43,
       "previousRank": 42,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6757485881",
       "name": "Assembly Lab: 8086 NASM IDE",
@@ -948,9 +970,9 @@
       "releaseDate": "2026年01月09日"
     },
     {
-      "rank": 43,
+      "rank": 44,
       "previousRank": 43,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6474695786",
       "name": "iPulse - Monitor Your Device",
@@ -970,15 +992,15 @@
       "releaseDate": "2024年03月12日"
     },
     {
-      "rank": 44,
+      "rank": 45,
       "previousRank": 44,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1581312955",
       "name": "MermaidEditor",
       "developer": "基伟 徐",
       "developerUrl": "https://apps.apple.com/hk/developer/%E5%9F%BA%E4%BC%9F-%E5%BE%90/id391905315?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d2/e4/3e/d2e43ead-f951-e130-bad2-94918b909318/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/c9/4f/16c94f68-54db-ae08-1d42-ede39f135336/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "storeUrl": "https://apps.apple.com/hk/app/mermaideditor/id1581312955?uo=2",
       "price": {
         "amount": 32,
@@ -992,9 +1014,9 @@
       "releaseDate": "2021年08月15日"
     },
     {
-      "rank": 45,
+      "rank": 46,
       "previousRank": 45,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1551344923",
       "name": "UCoW - Ultimate Code Wrapper",
@@ -1014,9 +1036,9 @@
       "releaseDate": "2021年08月23日"
     },
     {
-      "rank": 46,
+      "rank": 47,
       "previousRank": 46,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1534470128",
       "name": "Node-PAD",
@@ -1036,9 +1058,9 @@
       "releaseDate": "2020年10月14日"
     },
     {
-      "rank": 47,
+      "rank": 48,
       "previousRank": 47,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1515506950",
       "name": "Code - Compile & Run Program",
@@ -1058,9 +1080,9 @@
       "releaseDate": "2020年06月09日"
     },
     {
-      "rank": 48,
+      "rank": 49,
       "previousRank": 48,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1490043916",
       "name": "Http Traffic pro - sniffer",
@@ -1080,9 +1102,9 @@
       "releaseDate": "2019年12月03日"
     },
     {
-      "rank": 49,
+      "rank": 50,
       "previousRank": 49,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1661026537",
       "name": "HTMLSource",
@@ -1102,9 +1124,9 @@
       "releaseDate": "2022年12月24日"
     },
     {
-      "rank": 50,
+      "rank": 51,
       "previousRank": 50,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1468880337",
       "name": "Hexer — Hex File Viewer",
@@ -1124,9 +1146,9 @@
       "releaseDate": "2019年10月01日"
     },
     {
-      "rank": 51,
+      "rank": 52,
       "previousRank": 51,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1425213172",
       "name": "View Source Premier",
@@ -1146,9 +1168,9 @@
       "releaseDate": "2018年08月18日"
     },
     {
-      "rank": 52,
+      "rank": 53,
       "previousRank": 52,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "585637688",
       "name": "python3$",
@@ -1168,9 +1190,9 @@
       "releaseDate": "2013年01月16日"
     },
     {
-      "rank": 53,
+      "rank": 54,
       "previousRank": 53,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1611554653",
       "name": "Logger for Shortcuts",
@@ -1190,9 +1212,9 @@
       "releaseDate": "2022年03月10日"
     },
     {
-      "rank": 54,
+      "rank": 55,
       "previousRank": 54,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1525322870",
       "name": "Netdata server monitoring",
@@ -1212,9 +1234,9 @@
       "releaseDate": "2020年09月16日"
     },
     {
-      "rank": 55,
+      "rank": 56,
       "previousRank": 55,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1517211662",
       "name": "TinyServer",
@@ -1234,9 +1256,9 @@
       "releaseDate": "2020年06月07日"
     },
     {
-      "rank": 56,
+      "rank": 57,
       "previousRank": 56,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1469009452",
       "name": "MQTT Terminal Pro",
@@ -1256,9 +1278,9 @@
       "releaseDate": "2019年09月03日"
     },
     {
-      "rank": 57,
+      "rank": 58,
       "previousRank": 57,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1347743213",
       "name": "SSL Checker",
@@ -1278,9 +1300,9 @@
       "releaseDate": "2018年02月20日"
     },
     {
-      "rank": 58,
+      "rank": 59,
       "previousRank": 58,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1054670022",
       "name": "Adaptivity (A)",
@@ -1300,9 +1322,9 @@
       "releaseDate": "2015年11月16日"
     },
     {
-      "rank": 59,
+      "rank": 60,
       "previousRank": 59,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "908937788",
       "name": "C/C++$-LLVM Clang",
@@ -1322,9 +1344,9 @@
       "releaseDate": "2015年06月12日"
     },
     {
-      "rank": 60,
+      "rank": 61,
       "previousRank": 60,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6762788059",
       "name": "Openrouter Tracker",
@@ -1344,9 +1366,9 @@
       "releaseDate": "2026年06月07日"
     },
     {
-      "rank": 61,
+      "rank": 62,
       "previousRank": 61,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6759057599",
       "name": "Mdly – Markdown閱讀器",
@@ -1366,9 +1388,9 @@
       "releaseDate": "2026年02月26日"
     },
     {
-      "rank": 62,
+      "rank": 63,
       "previousRank": 62,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6738126761",
       "name": "PyPocket",
@@ -1388,9 +1410,9 @@
       "releaseDate": "2024年11月13日"
     },
     {
-      "rank": 63,
+      "rank": 64,
       "previousRank": 63,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1661684144",
       "name": "Bee - Cookie Editor For Safari",
@@ -1410,9 +1432,9 @@
       "releaseDate": "2023年01月25日"
     },
     {
-      "rank": 64,
+      "rank": 65,
       "previousRank": 64,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1608053878",
       "name": "UDevice - Dev Assistant",
@@ -1432,9 +1454,9 @@
       "releaseDate": "2022年02月02日"
     },
     {
-      "rank": 65,
+      "rank": 66,
       "previousRank": 65,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1583770274",
       "name": "Matplotlib教程",
@@ -1454,9 +1476,9 @@
       "releaseDate": "2021年09月01日"
     },
     {
-      "rank": 66,
+      "rank": 67,
       "previousRank": 66,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1553621603",
       "name": "Jockey OSC & MIDI",
@@ -1476,9 +1498,9 @@
       "releaseDate": "2021年02月13日"
     },
     {
-      "rank": 67,
+      "rank": 68,
       "previousRank": 67,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1548808907",
       "name": "SecurityKit - Developer Tools",
@@ -1498,9 +1520,9 @@
       "releaseDate": "2021年01月14日"
     },
     {
-      "rank": 68,
+      "rank": 69,
       "previousRank": 68,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1534485108",
       "name": "Nan - Packet Capture",
@@ -1520,9 +1542,9 @@
       "releaseDate": "2020年11月06日"
     },
     {
-      "rank": 69,
+      "rank": 70,
       "previousRank": 69,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1503486606",
       "name": "C Code Develop",
@@ -1542,9 +1564,9 @@
       "releaseDate": "2021年01月06日"
     },
     {
-      "rank": 70,
+      "rank": 71,
       "previousRank": 70,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1245341806",
       "name": "My Lisp",
@@ -1564,9 +1586,9 @@
       "releaseDate": "2017年11月07日"
     },
     {
-      "rank": 71,
+      "rank": 72,
       "previousRank": 71,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "511639148",
       "name": "Source Code Reader",
@@ -1586,383 +1608,9 @@
       "releaseDate": "2012年03月25日"
     },
     {
-      "rank": 72,
-      "previousRank": 72,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "6764783164",
-      "name": "OpenCodeM",
-      "developer": "CometDust Technology (Guangzhou) Co., Ltd",
-      "developerUrl": "https://apps.apple.com/hk/developer/cometdust-technology-guangzhou-co-ltd/id1763733479?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bb/04/70/bb04701e-8848-85cd-d562-240a007366b1/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/opencodem/id6764783164?uo=2",
-      "price": {
-        "amount": 8,
-        "currency": "HKD",
-        "formatted": "HK$ 8.00"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開發人員工具"
-      },
-      "releaseDate": "2026年04月30日"
-    },
-    {
       "rank": 73,
-      "previousRank": 73,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "6763822893",
-      "name": "HTTP Debugger+",
-      "developer": "凯祺 王",
-      "developerUrl": "https://apps.apple.com/hk/developer/%E5%87%AF%E7%A5%BA-%E7%8E%8B/id1891534947?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/76/40/41764025-c1dc-293d-182e-00e6055c4962/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/http-debugger/id6763822893?uo=2",
-      "price": {
-        "amount": 18,
-        "currency": "HKD",
-        "formatted": "HK$ 18.00"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開發人員工具"
-      },
-      "releaseDate": "2026年05月02日"
-    },
-    {
-      "rank": 74,
-      "previousRank": 74,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "6759969606",
-      "name": "PocketHog: All Your Projects",
-      "developer": "Rebecca Spitzer",
-      "developerUrl": "https://apps.apple.com/hk/developer/rebecca-spitzer/id1860383633?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/90/ef/ef90ef5b-107e-cf48-f1d8-92274235ae98/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/pockethog-all-your-projects/id6759969606?uo=2",
-      "price": {
-        "amount": 38,
-        "currency": "HKD",
-        "formatted": "HK$ 38.00"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開發人員工具"
-      },
-      "releaseDate": "2026年03月23日"
-    },
-    {
-      "rank": 75,
-      "previousRank": 75,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "6754510277",
-      "name": "GrafanaUI",
-      "developer": "Roman Senchuk",
-      "developerUrl": "https://apps.apple.com/hk/developer/roman-senchuk/id1848366090?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/2f/67/472f673e-6aeb-7a6b-ce65-faaaed2a2452/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/grafanaui/id6754510277?uo=2",
-      "price": {
-        "amount": 18,
-        "currency": "HKD",
-        "formatted": "HK$ 18.00"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開發人員工具"
-      },
-      "releaseDate": "2025年11月07日"
-    },
-    {
-      "rank": 76,
-      "previousRank": 76,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "6745445528",
-      "name": "Format JSON for Safari",
-      "developer": "Pierre Stanislas",
-      "developerUrl": "https://apps.apple.com/hk/developer/pierre-stanislas/id1261009329?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/99/25/339925ad-f070-dac9-df37-f0e3fa026df2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/format-json-for-safari/id6745445528?uo=2",
-      "price": {
-        "amount": 18,
-        "currency": "HKD",
-        "formatted": "HK$ 18.00"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開發人員工具"
-      },
-      "releaseDate": "2025年05月05日"
-    },
-    {
-      "rank": 77,
-      "previousRank": 77,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "6501961979",
-      "name": "iCardVerify - Card Validator",
-      "developer": "Adel Abdelmaseih",
-      "developerUrl": "https://apps.apple.com/hk/developer/adel-abdelmaseih/id955372059?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/0d/8f/dc0d8f0d-925e-6558-3782-b7782c5ac635/AppIcon-0-0-1x_U007epad-0-1-85-220.jpeg/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/icardverify-card-validator/id6501961979?uo=2",
-      "price": {
-        "amount": 18,
-        "currency": "HKD",
-        "formatted": "HK$ 18.00"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開發人員工具"
-      },
-      "releaseDate": "2024年05月09日"
-    },
-    {
-      "rank": 78,
-      "previousRank": 78,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "6467449236",
-      "name": "Learn Python (Step-By-Step)",
-      "developer": "Paulo Narra",
-      "developerUrl": "https://apps.apple.com/hk/developer/paulo-narra/id1251717382?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7a/6c/0d/7a6c0ddd-a961-74f9-51bd-56df7b9a7768/AppIcon-1x_U007emarketing-0-7-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/learn-python-step-by-step/id6467449236?uo=2",
-      "price": {
-        "amount": 38,
-        "currency": "HKD",
-        "formatted": "HK$ 38.00"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開發人員工具"
-      },
-      "releaseDate": "2023年09月24日"
-    },
-    {
-      "rank": 79,
-      "previousRank": 79,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "6450539608",
-      "name": "Web Inspector & Dev Tools",
-      "developer": "VISUAL MOBILE SOFTWARE S.R.L.",
-      "developerUrl": "https://apps.apple.com/hk/developer/visual-mobile-software-s-r-l/id1566097252?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fa/a8/a9/faa8a91c-6d57-73c4-d1f5-e006093a2292/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/web-inspector-dev-tools/id6450539608?uo=2",
-      "price": {
-        "amount": 48,
-        "currency": "HKD",
-        "formatted": "HK$ 48.00"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開發人員工具"
-      },
-      "releaseDate": "2023年06月22日"
-    },
-    {
-      "rank": 80,
-      "previousRank": 80,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "6444493151",
-      "name": "VSCoW - Code Wrapper",
-      "developer": "Christoph Gogolin",
-      "developerUrl": "https://apps.apple.com/hk/developer/christoph-gogolin/id511901280?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/15/03/9f/15039ffa-5155-d5ef-97f4-915b096eb28b/AppIconVSDev-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/vscow-code-wrapper/id6444493151?uo=2",
-      "price": {
-        "amount": 22,
-        "currency": "HKD",
-        "formatted": "HK$ 22.00"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開發人員工具"
-      },
-      "releaseDate": "2023年03月15日"
-    },
-    {
-      "rank": 81,
-      "previousRank": 81,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "1627882950",
-      "name": "Networking Activity Monitor",
-      "developer": "TxThinking, Inc.",
-      "developerUrl": "https://apps.apple.com/hk/developer/txthinking-inc/id1634589596?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/00/2d/ed002de9-11a6-006f-ac0a-74eb79dc2081/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/networking-activity-monitor/id1627882950?uo=2",
-      "price": {
-        "amount": 148,
-        "currency": "HKD",
-        "formatted": "HK$ 148.00"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開發人員工具"
-      },
-      "releaseDate": "2023年03月15日"
-    },
-    {
-      "rank": 82,
-      "previousRank": 82,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "1540244170",
-      "name": "BASIC: programming language",
-      "developer": "Nikolay Denislamov",
-      "developerUrl": "https://apps.apple.com/hk/developer/nikolay-denislamov/id505796639?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/d3/e5/73/d3e573c7-3fc2-884c-4106-d87227005d21/AppIcon-1x_U007emarketing-0-10-0-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/basic-programming-language/id1540244170?uo=2",
-      "price": {
-        "amount": 88,
-        "currency": "HKD",
-        "formatted": "HK$ 88.00"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開發人員工具"
-      },
-      "releaseDate": "2020年11月16日"
-    },
-    {
-      "rank": 83,
-      "previousRank": 83,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "1526081216",
-      "name": "JSON Tools：檢視器與格式化",
-      "developer": "Mohammed Aadhil",
-      "developerUrl": "https://apps.apple.com/hk/developer/mohammed-aadhil/id1526081218?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cb/a5/f1/cba5f10a-35a5-1c9f-2625-b351a9ec1043/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/json-tools-%E6%AA%A2%E8%A6%96%E5%99%A8%E8%88%87%E6%A0%BC%E5%BC%8F%E5%8C%96/id1526081216?uo=2",
-      "price": {
-        "amount": 8,
-        "currency": "HKD",
-        "formatted": "HK$ 8.00"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開發人員工具"
-      },
-      "releaseDate": "2020年08月30日"
-    },
-    {
-      "rank": 84,
-      "previousRank": 84,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "1521671915",
-      "name": "Learn SQL for MySQL",
-      "developer": "Paulo Narra",
-      "developerUrl": "https://apps.apple.com/hk/developer/paulo-narra/id1251717382?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/d2/19/7dd21985-042f-ec27-e58b-6b8f97f9365b/AppIcon-1x_U007emarketing-0-7-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/learn-sql-for-mysql/id1521671915?uo=2",
-      "price": {
-        "amount": 38,
-        "currency": "HKD",
-        "formatted": "HK$ 38.00"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開發人員工具"
-      },
-      "releaseDate": "2020年07月02日"
-    },
-    {
-      "rank": 85,
-      "previousRank": 85,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "1517487743",
-      "name": "DNS Client: Lookup & Query",
-      "developer": "Sergii Kryvoblotskyi",
-      "developerUrl": "https://apps.apple.com/hk/developer/sergii-kryvoblotskyi/id1451846243?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/93/6b/2a/936b2a5e-12c2-6c27-a517-a789cbcd6a9e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.jpeg/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/dns-client-lookup-query/id1517487743?uo=2",
-      "price": {
-        "amount": 8,
-        "currency": "HKD",
-        "formatted": "HK$ 8.00"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開發人員工具"
-      },
-      "releaseDate": "2020年07月29日"
-    },
-    {
-      "rank": 86,
-      "previousRank": 86,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "1356241530",
-      "name": "a11yTools - Web Accessibility",
-      "developer": "PaulJAdam.com",
-      "developerUrl": "https://apps.apple.com/hk/developer/pauljadam-com/id436696931?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/e0/67/f9e067a5-5283-1a47-2515-03d6affc4b07/AppIcon-0-0-1x_U007emarketing-0-5-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/a11ytools-web-accessibility/id1356241530?uo=2",
-      "price": {
-        "amount": 88,
-        "currency": "HKD",
-        "formatted": "HK$ 88.00"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開發人員工具"
-      },
-      "releaseDate": "2018年03月14日"
-    },
-    {
-      "rank": 87,
-      "previousRank": 87,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "1061486140",
-      "name": "Code Recipes Pro",
-      "developer": "Fedor Obraztsov",
-      "developerUrl": "https://apps.apple.com/hk/developer/fedor-obraztsov/id1012115119?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/5e/d7/9e5ed7fe-ed22-4595-e18c-a9df096a33af/AppIcon_universal_pro-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/code-recipes-pro/id1061486140?uo=2",
-      "price": {
-        "amount": 38,
-        "currency": "HKD",
-        "formatted": "HK$ 38.00"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開發人員工具"
-      },
-      "releaseDate": "2015年12月19日"
-    },
-    {
-      "rank": 88,
-      "previousRank": 88,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "6807917079",
-      "name": "Herdy - Your herdr companion",
-      "developer": "WEM Creative Studio, S.A. de C.V.",
-      "developerUrl": "https://apps.apple.com/hk/developer/wem-creative-studio-s-a-de-c-v/id384322853?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/82/be/55/82be551f-9831-138a-4a2b-1c57fafbb6b8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/herdy-your-herdr-companion/id6807917079?uo=2",
-      "price": {
-        "amount": 35,
-        "currency": "HKD",
-        "formatted": "HK$ 35.00"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開發人員工具"
-      },
-      "releaseDate": "2026年09月15日"
-    },
-    {
-      "rank": 89,
       "previousRank": 89,
-      "rankChange": 0,
+      "rankChange": 16,
       "isNew": false,
       "appleId": "6805699104",
       "name": "HAPI: vibe coding anywhere",
@@ -1982,9 +1630,383 @@
       "releaseDate": "2026年09月16日"
     },
     {
+      "rank": 74,
+      "previousRank": 72,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "6764783164",
+      "name": "OpenCodeM",
+      "developer": "CometDust Technology (Guangzhou) Co., Ltd",
+      "developerUrl": "https://apps.apple.com/hk/developer/cometdust-technology-guangzhou-co-ltd/id1763733479?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bb/04/70/bb04701e-8848-85cd-d562-240a007366b1/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/opencodem/id6764783164?uo=2",
+      "price": {
+        "amount": 8,
+        "currency": "HKD",
+        "formatted": "HK$ 8.00"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開發人員工具"
+      },
+      "releaseDate": "2026年04月30日"
+    },
+    {
+      "rank": 75,
+      "previousRank": 73,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "6763822893",
+      "name": "HTTP Debugger+",
+      "developer": "凯祺 王",
+      "developerUrl": "https://apps.apple.com/hk/developer/%E5%87%AF%E7%A5%BA-%E7%8E%8B/id1891534947?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/76/40/41764025-c1dc-293d-182e-00e6055c4962/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/http-debugger/id6763822893?uo=2",
+      "price": {
+        "amount": 18,
+        "currency": "HKD",
+        "formatted": "HK$ 18.00"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開發人員工具"
+      },
+      "releaseDate": "2026年05月02日"
+    },
+    {
+      "rank": 76,
+      "previousRank": 74,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "6759969606",
+      "name": "PocketHog: All Your Projects",
+      "developer": "Rebecca Spitzer",
+      "developerUrl": "https://apps.apple.com/hk/developer/rebecca-spitzer/id1860383633?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/90/ef/ef90ef5b-107e-cf48-f1d8-92274235ae98/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/pockethog-all-your-projects/id6759969606?uo=2",
+      "price": {
+        "amount": 38,
+        "currency": "HKD",
+        "formatted": "HK$ 38.00"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開發人員工具"
+      },
+      "releaseDate": "2026年03月23日"
+    },
+    {
+      "rank": 77,
+      "previousRank": 75,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "6754510277",
+      "name": "GrafanaUI",
+      "developer": "Roman Senchuk",
+      "developerUrl": "https://apps.apple.com/hk/developer/roman-senchuk/id1848366090?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/2f/67/472f673e-6aeb-7a6b-ce65-faaaed2a2452/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/grafanaui/id6754510277?uo=2",
+      "price": {
+        "amount": 18,
+        "currency": "HKD",
+        "formatted": "HK$ 18.00"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開發人員工具"
+      },
+      "releaseDate": "2025年11月07日"
+    },
+    {
+      "rank": 78,
+      "previousRank": 76,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "6745445528",
+      "name": "Format JSON for Safari",
+      "developer": "Pierre Stanislas",
+      "developerUrl": "https://apps.apple.com/hk/developer/pierre-stanislas/id1261009329?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/99/25/339925ad-f070-dac9-df37-f0e3fa026df2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/format-json-for-safari/id6745445528?uo=2",
+      "price": {
+        "amount": 18,
+        "currency": "HKD",
+        "formatted": "HK$ 18.00"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開發人員工具"
+      },
+      "releaseDate": "2025年05月05日"
+    },
+    {
+      "rank": 79,
+      "previousRank": 77,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "6501961979",
+      "name": "iCardVerify - Card Validator",
+      "developer": "Adel Abdelmaseih",
+      "developerUrl": "https://apps.apple.com/hk/developer/adel-abdelmaseih/id955372059?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/0d/8f/dc0d8f0d-925e-6558-3782-b7782c5ac635/AppIcon-0-0-1x_U007epad-0-1-85-220.jpeg/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/icardverify-card-validator/id6501961979?uo=2",
+      "price": {
+        "amount": 18,
+        "currency": "HKD",
+        "formatted": "HK$ 18.00"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開發人員工具"
+      },
+      "releaseDate": "2024年05月09日"
+    },
+    {
+      "rank": 80,
+      "previousRank": 78,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "6467449236",
+      "name": "Learn Python (Step-By-Step)",
+      "developer": "Paulo Narra",
+      "developerUrl": "https://apps.apple.com/hk/developer/paulo-narra/id1251717382?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7a/6c/0d/7a6c0ddd-a961-74f9-51bd-56df7b9a7768/AppIcon-1x_U007emarketing-0-7-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/learn-python-step-by-step/id6467449236?uo=2",
+      "price": {
+        "amount": 38,
+        "currency": "HKD",
+        "formatted": "HK$ 38.00"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開發人員工具"
+      },
+      "releaseDate": "2023年09月24日"
+    },
+    {
+      "rank": 81,
+      "previousRank": 79,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "6450539608",
+      "name": "Web Inspector & Dev Tools",
+      "developer": "VISUAL MOBILE SOFTWARE S.R.L.",
+      "developerUrl": "https://apps.apple.com/hk/developer/visual-mobile-software-s-r-l/id1566097252?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fa/a8/a9/faa8a91c-6d57-73c4-d1f5-e006093a2292/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/web-inspector-dev-tools/id6450539608?uo=2",
+      "price": {
+        "amount": 48,
+        "currency": "HKD",
+        "formatted": "HK$ 48.00"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開發人員工具"
+      },
+      "releaseDate": "2023年06月22日"
+    },
+    {
+      "rank": 82,
+      "previousRank": 80,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "6444493151",
+      "name": "VSCoW - Code Wrapper",
+      "developer": "Christoph Gogolin",
+      "developerUrl": "https://apps.apple.com/hk/developer/christoph-gogolin/id511901280?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/15/03/9f/15039ffa-5155-d5ef-97f4-915b096eb28b/AppIconVSDev-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/vscow-code-wrapper/id6444493151?uo=2",
+      "price": {
+        "amount": 22,
+        "currency": "HKD",
+        "formatted": "HK$ 22.00"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開發人員工具"
+      },
+      "releaseDate": "2023年03月15日"
+    },
+    {
+      "rank": 83,
+      "previousRank": 81,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "1627882950",
+      "name": "Networking Activity Monitor",
+      "developer": "TxThinking, Inc.",
+      "developerUrl": "https://apps.apple.com/hk/developer/txthinking-inc/id1634589596?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/00/2d/ed002de9-11a6-006f-ac0a-74eb79dc2081/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/networking-activity-monitor/id1627882950?uo=2",
+      "price": {
+        "amount": 148,
+        "currency": "HKD",
+        "formatted": "HK$ 148.00"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開發人員工具"
+      },
+      "releaseDate": "2023年03月15日"
+    },
+    {
+      "rank": 84,
+      "previousRank": 82,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "1540244170",
+      "name": "BASIC: programming language",
+      "developer": "Nikolay Denislamov",
+      "developerUrl": "https://apps.apple.com/hk/developer/nikolay-denislamov/id505796639?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/d3/e5/73/d3e573c7-3fc2-884c-4106-d87227005d21/AppIcon-1x_U007emarketing-0-10-0-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/basic-programming-language/id1540244170?uo=2",
+      "price": {
+        "amount": 88,
+        "currency": "HKD",
+        "formatted": "HK$ 88.00"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開發人員工具"
+      },
+      "releaseDate": "2020年11月16日"
+    },
+    {
+      "rank": 85,
+      "previousRank": 83,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "1526081216",
+      "name": "JSON Tools：檢視器與格式化",
+      "developer": "Mohammed Aadhil",
+      "developerUrl": "https://apps.apple.com/hk/developer/mohammed-aadhil/id1526081218?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cb/a5/f1/cba5f10a-35a5-1c9f-2625-b351a9ec1043/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/json-tools-%E6%AA%A2%E8%A6%96%E5%99%A8%E8%88%87%E6%A0%BC%E5%BC%8F%E5%8C%96/id1526081216?uo=2",
+      "price": {
+        "amount": 8,
+        "currency": "HKD",
+        "formatted": "HK$ 8.00"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開發人員工具"
+      },
+      "releaseDate": "2020年08月30日"
+    },
+    {
+      "rank": 86,
+      "previousRank": 84,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "1521671915",
+      "name": "Learn SQL for MySQL",
+      "developer": "Paulo Narra",
+      "developerUrl": "https://apps.apple.com/hk/developer/paulo-narra/id1251717382?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/d2/19/7dd21985-042f-ec27-e58b-6b8f97f9365b/AppIcon-1x_U007emarketing-0-7-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/learn-sql-for-mysql/id1521671915?uo=2",
+      "price": {
+        "amount": 38,
+        "currency": "HKD",
+        "formatted": "HK$ 38.00"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開發人員工具"
+      },
+      "releaseDate": "2020年07月02日"
+    },
+    {
+      "rank": 87,
+      "previousRank": 85,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "1517487743",
+      "name": "DNS Client: Lookup & Query",
+      "developer": "Sergii Kryvoblotskyi",
+      "developerUrl": "https://apps.apple.com/hk/developer/sergii-kryvoblotskyi/id1451846243?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/93/6b/2a/936b2a5e-12c2-6c27-a517-a789cbcd6a9e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.jpeg/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/dns-client-lookup-query/id1517487743?uo=2",
+      "price": {
+        "amount": 8,
+        "currency": "HKD",
+        "formatted": "HK$ 8.00"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開發人員工具"
+      },
+      "releaseDate": "2020年07月29日"
+    },
+    {
+      "rank": 88,
+      "previousRank": 86,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "1356241530",
+      "name": "a11yTools - Web Accessibility",
+      "developer": "PaulJAdam.com",
+      "developerUrl": "https://apps.apple.com/hk/developer/pauljadam-com/id436696931?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/e0/67/f9e067a5-5283-1a47-2515-03d6affc4b07/AppIcon-0-0-1x_U007emarketing-0-5-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/a11ytools-web-accessibility/id1356241530?uo=2",
+      "price": {
+        "amount": 88,
+        "currency": "HKD",
+        "formatted": "HK$ 88.00"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開發人員工具"
+      },
+      "releaseDate": "2018年03月14日"
+    },
+    {
+      "rank": 89,
+      "previousRank": 87,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "1061486140",
+      "name": "Code Recipes Pro",
+      "developer": "Fedor Obraztsov",
+      "developerUrl": "https://apps.apple.com/hk/developer/fedor-obraztsov/id1012115119?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/5e/d7/9e5ed7fe-ed22-4595-e18c-a9df096a33af/AppIcon_universal_pro-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/code-recipes-pro/id1061486140?uo=2",
+      "price": {
+        "amount": 38,
+        "currency": "HKD",
+        "formatted": "HK$ 38.00"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開發人員工具"
+      },
+      "releaseDate": "2015年12月19日"
+    },
+    {
       "rank": 90,
+      "previousRank": 88,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "6807917079",
+      "name": "Herdy - Your herdr companion",
+      "developer": "WEM Creative Studio, S.A. de C.V.",
+      "developerUrl": "https://apps.apple.com/hk/developer/wem-creative-studio-s-a-de-c-v/id384322853?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/82/be/55/82be551f-9831-138a-4a2b-1c57fafbb6b8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/herdy-your-herdr-companion/id6807917079?uo=2",
+      "price": {
+        "amount": 35,
+        "currency": "HKD",
+        "formatted": "HK$ 35.00"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開發人員工具"
+      },
+      "releaseDate": "2026年09月15日"
+    },
+    {
+      "rank": 91,
       "previousRank": 90,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6799927158",
       "name": "iperf3 - Network Tools",
@@ -2004,9 +2026,9 @@
       "releaseDate": "2026年08月11日"
     },
     {
-      "rank": 91,
+      "rank": 92,
       "previousRank": 91,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6790868681",
       "name": "Runlow: AI Usage Meter",
@@ -2026,9 +2048,9 @@
       "releaseDate": "2026年07月28日"
     },
     {
-      "rank": 92,
+      "rank": 93,
       "previousRank": 92,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6789029918",
       "name": "iRTSP",
@@ -2048,9 +2070,9 @@
       "releaseDate": "2026年07月15日"
     },
     {
-      "rank": 93,
+      "rank": 94,
       "previousRank": 93,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6783412415",
       "name": "PromptMind",
@@ -2070,9 +2092,9 @@
       "releaseDate": "2026年06月26日"
     },
     {
-      "rank": 94,
+      "rank": 95,
       "previousRank": 94,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6781150715",
       "name": "FRP Console",
@@ -2092,9 +2114,9 @@
       "releaseDate": "2026年06月24日"
     },
     {
-      "rank": 95,
+      "rank": 96,
       "previousRank": 95,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6770432142",
       "name": "DraftCode：離線程式碼編輯器與Markdown",
@@ -2114,9 +2136,9 @@
       "releaseDate": "2026年05月26日"
     },
     {
-      "rank": 96,
+      "rank": 97,
       "previousRank": 96,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6761951280",
       "name": "GizmoSQL",
@@ -2136,9 +2158,9 @@
       "releaseDate": "2026年04月13日"
     },
     {
-      "rank": 97,
+      "rank": 98,
       "previousRank": 97,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6759821977",
       "name": "PoBase - PocketBase Manager",
@@ -2158,9 +2180,9 @@
       "releaseDate": "2026年03月17日"
     },
     {
-      "rank": 98,
+      "rank": 99,
       "previousRank": 98,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6759809062",
       "name": "CodeMan - VSCode",
@@ -2178,28 +2200,6 @@
         "name": "開發人員工具"
       },
       "releaseDate": "2026年03月16日"
-    },
-    {
-      "rank": 99,
-      "previousRank": 99,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "6759762105",
-      "name": "EnjoyCoding",
-      "developer": "杰 贾",
-      "developerUrl": "https://apps.apple.com/hk/developer/%E6%9D%B0-%E8%B4%BE/id1801090685?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9a/b2/28/9ab2280a-c3eb-85c9-5ff1-7d120f55069e/AppIcon-0-1x_U007epad-0-1-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/enjoycoding/id6759762105?uo=2",
-      "price": {
-        "amount": 18,
-        "currency": "HKD",
-        "formatted": "HK$ 18.00"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開發人員工具"
-      },
-      "releaseDate": "2026年03月18日"
     }
   ]
 }
