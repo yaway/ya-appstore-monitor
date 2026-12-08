@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "snapshotDate": "2026-12-07",
-  "collectedAt": "2026-12-07T09:37:08.735Z",
-  "sourceUpdatedAt": "2026-12-07T01:37:08-07:00",
+  "snapshotDate": "2026-12-08",
+  "collectedAt": "2026-12-08T11:45:05.486Z",
+  "sourceUpdatedAt": "2026-12-08T03:45:04-07:00",
   "source": "Apple iTunes RSS",
   "sourceUrl": "https://itunes.apple.com/au/rss/toppaidapplications/limit=100/genre=6016/json",
   "chartType": "paid",
@@ -21,13 +21,13 @@
   "actualCount": 100,
   "status": "complete",
   "issues": [],
-  "previousSnapshotDate": "2026-12-06",
+  "previousSnapshotDate": "2026-12-07",
   "apps": [
     {
       "rank": 1,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
+      "previousRank": 1,
+      "rankChange": 0,
+      "isNew": false,
       "appleId": "1447069492",
       "name": "Dog Optics",
       "developer": "Risbeck LLC",
@@ -47,8 +47,8 @@
     },
     {
       "rank": 2,
-      "previousRank": 1,
-      "rankChange": -1,
+      "previousRank": 2,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6816896250",
       "name": "Tiny Computers",
@@ -69,8 +69,30 @@
     },
     {
       "rank": 3,
-      "previousRank": 12,
-      "rankChange": 9,
+      "previousRank": 9,
+      "rankChange": 6,
+      "isNew": false,
+      "appleId": "6822738484",
+      "name": "Face Witness",
+      "developer": "Denis Michkarev",
+      "developerUrl": "https://apps.apple.com/au/developer/denis-michkarev/id6822738486?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/af/84/7c/af847c06-9300-6c1d-f88a-3fd4c77d77f6/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/face-witness/id6822738484?uo=2",
+      "price": {
+        "amount": 1.99,
+        "currency": "AUD",
+        "formatted": "$1.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "06 Nov 2026"
+    },
+    {
+      "rank": 4,
+      "previousRank": 3,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6461311115",
       "name": "The Great White App",
@@ -90,31 +112,9 @@
       "releaseDate": "15 Aug 2023"
     },
     {
-      "rank": 4,
-      "previousRank": 15,
-      "rankChange": 11,
-      "isNew": false,
-      "appleId": "6821710782",
-      "name": "Satisfy: ASMR Fidget Toys",
-      "developer": "Pietro Messineo (CZ)",
-      "developerUrl": "https://apps.apple.com/au/developer/pietro-messineo-cz/id1555229303?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6d/00/26/6d0026d3-ccf5-f120-02e1-cf600aa4c81a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/satisfy-asmr-fidget-toys/id6821710782?uo=2",
-      "price": {
-        "amount": 4.99,
-        "currency": "AUD",
-        "formatted": "$4.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "04 Nov 2026"
-    },
-    {
       "rank": 5,
-      "previousRank": 3,
-      "rankChange": -2,
+      "previousRank": 5,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1556671822",
       "name": "Merge Watermelon for watch",
@@ -138,6 +138,226 @@
       "previousRank": 4,
       "rankChange": -2,
       "isNew": false,
+      "appleId": "6821710782",
+      "name": "Satisfy: ASMR Fidget Toys",
+      "developer": "Pietro Messineo (CZ)",
+      "developerUrl": "https://apps.apple.com/au/developer/pietro-messineo-cz/id1555229303?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6d/00/26/6d0026d3-ccf5-f120-02e1-cf600aa4c81a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/satisfy-asmr-fidget-toys/id6821710782?uo=2",
+      "price": {
+        "amount": 4.99,
+        "currency": "AUD",
+        "formatted": "$4.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "04 Nov 2026"
+    },
+    {
+      "rank": 7,
+      "previousRank": 17,
+      "rankChange": 10,
+      "isNew": false,
+      "appleId": "6836381482",
+      "name": "Rudolph, Snowman and Santa",
+      "developer": "Cristian Loloiu",
+      "developerUrl": "https://apps.apple.com/au/developer/cristian-loloiu/id1714457989?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a7/57/fc/a757fc46-8e17-7130-f224-07724623f71d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/rudolph-snowman-and-santa/id6836381482?uo=2",
+      "price": {
+        "amount": 1.99,
+        "currency": "AUD",
+        "formatted": "$1.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "18 Nov 2026"
+    },
+    {
+      "rank": 8,
+      "previousRank": 65,
+      "rankChange": 57,
+      "isNew": false,
+      "appleId": "6448477521",
+      "name": "PewPewPew - Fingergun",
+      "developer": "承远 李",
+      "developerUrl": "https://apps.apple.com/au/developer/%E6%89%BF%E8%BF%9C-%E6%9D%8E/id1491801494?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/4c/97/4f4c9774-476b-89ec-e101-9cc2049af44a/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/pewpewpew-fingergun/id6448477521?uo=2",
+      "price": {
+        "amount": 1.99,
+        "currency": "AUD",
+        "formatted": "$1.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "13 May 2023"
+    },
+    {
+      "rank": 9,
+      "previousRank": 93,
+      "rankChange": 84,
+      "isNew": false,
+      "appleId": "439628153",
+      "name": "My PlayHome",
+      "developer": "PlayHome Software Ltd",
+      "developerUrl": "https://apps.apple.com/au/developer/playhome-software-ltd/id879928013?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/8d/15/568d15c7-7e43-c80f-8a57-d92b2d38f08c/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/my-playhome/id439628153?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "AUD",
+        "formatted": "$5.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "27 May 2011"
+    },
+    {
+      "rank": 10,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1078705809",
+      "name": "I Dig It Remastered",
+      "developer": "InMotion Software, LLC",
+      "developerUrl": "https://apps.apple.com/au/developer/inmotion-software-llc/id290538274?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple71/v4/f3/70/ad/f370ada4-a216-c784-7b21-f842800d1c41/mzl.rtjtswpf.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/i-dig-it-remastered/id1078705809?uo=2",
+      "price": {
+        "amount": 4.99,
+        "currency": "AUD",
+        "formatted": "$4.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "15 Mar 2016"
+    },
+    {
+      "rank": 11,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6446367701",
+      "name": "SubZone",
+      "developer": "Sonic Baume LTD",
+      "developerUrl": "https://apps.apple.com/au/developer/sonic-baume-ltd/id1677577779?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f7/20/83/f72083de-30ed-a311-c300-34f5f13004a0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/subzone/id6446367701?uo=2",
+      "price": {
+        "amount": 14.99,
+        "currency": "AUD",
+        "formatted": "$14.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "20 Jul 2023"
+    },
+    {
+      "rank": 12,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1458588909",
+      "name": "HeartSpeak",
+      "developer": "HeartSpeak International",
+      "developerUrl": "https://apps.apple.com/au/developer/heartspeak-international/id1458588908?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/02/21/84022132-133e-d27f-1224-03820c7e44a2/AppIcon-0-0-1x_U007epad-0-7-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/heartspeak/id1458588909?uo=2",
+      "price": {
+        "amount": 1.99,
+        "currency": "AUD",
+        "formatted": "$1.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "10 May 2019"
+    },
+    {
+      "rank": 13,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6798535320",
+      "name": "Line Distribution",
+      "developer": "新科 张",
+      "developerUrl": "https://apps.apple.com/au/developer/%E6%96%B0%E7%A7%91-%E5%BC%A0/id6777209483?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/5e/4b/d55e4b0b-59e2-9aab-2b8a-dd5aca732e3e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/line-distribution/id6798535320?uo=2",
+      "price": {
+        "amount": 14.99,
+        "currency": "AUD",
+        "formatted": "$14.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "12 Aug 2026"
+    },
+    {
+      "rank": 14,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "949445911",
+      "name": "Note Blaster",
+      "developer": "Gerard Grundy",
+      "developerUrl": "https://apps.apple.com/au/developer/gerard-grundy/id714855075?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/68/22/ae/6822ae74-0c9f-854d-673e-0727495581ce/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/note-blaster/id949445911?uo=2",
+      "price": {
+        "amount": 14.99,
+        "currency": "AUD",
+        "formatted": "$14.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "30 Dec 2014"
+    },
+    {
+      "rank": 15,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6758269011",
+      "name": "YL Killer Sudoku",
+      "developer": "又瑞 韦",
+      "developerUrl": "https://apps.apple.com/au/developer/%E5%8F%88%E7%91%9E-%E9%9F%A6/id1625836878?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c3/8d/ba/c38dbaf7-8318-f6d1-79df-19c13cb18db9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/yl-killer-sudoku/id6758269011?uo=2",
+      "price": {
+        "amount": 1.99,
+        "currency": "AUD",
+        "formatted": "$1.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "30 Jan 2026"
+    },
+    {
+      "rank": 16,
+      "previousRank": 6,
+      "rankChange": -10,
+      "isNew": false,
       "appleId": "301387274",
       "name": "Pocket God",
       "developer": "Bolt Creative",
@@ -156,16 +376,16 @@
       "releaseDate": "09 Jan 2009"
     },
     {
-      "rank": 7,
-      "previousRank": 22,
-      "rankChange": 15,
+      "rank": 17,
+      "previousRank": 26,
+      "rankChange": 9,
       "isNew": false,
-      "appleId": "346513173",
-      "name": "Big Button Box - Sound Effects",
-      "developer": "Shaved Labs Ltd",
-      "developerUrl": "https://apps.apple.com/au/developer/shaved-labs-ltd/id316000762?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/4b/3b/2e/4b3b2e5e-c494-f140-e208-b81d719f91dd/AppIcon-0-0-1x_U007emarketing-0-7-0-P3-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/big-button-box-sound-effects/id346513173?uo=2",
+      "appleId": "1578203914",
+      "name": "Peggy Cat - A Virtual Pet",
+      "developer": "Funsora LIMITED",
+      "developerUrl": "https://apps.apple.com/au/developer/funsora-limited/id1182878500?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/8a/01/218a0116-cd69-b155-855b-893e29afa284/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/peggy-cat-a-virtual-pet/id1578203914?uo=2",
       "price": {
         "amount": 2.99,
         "currency": "AUD",
@@ -175,166 +395,12 @@
         "id": "6016",
         "name": "Entertainment"
       },
-      "releaseDate": "18 Dec 2009"
+      "releaseDate": "28 Jul 2021"
     },
     {
-      "rank": 8,
-      "previousRank": 55,
-      "rankChange": 47,
-      "isNew": false,
-      "appleId": "6756781787",
-      "name": "Block Blast Watch Games",
-      "developer": "秀云 刘",
-      "developerUrl": "https://apps.apple.com/au/developer/%E7%A7%80%E4%BA%91-%E5%88%98/id1826661580?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/df/c3/dbdfc3e6-c1ec-7996-739d-8582c68426c2/AppIcon-0-0-1x_U007ewatch-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/block-blast-watch-games/id6756781787?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "AUD",
-        "formatted": "$1.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "28 Dec 2025"
-    },
-    {
-      "rank": 9,
-      "previousRank": 5,
-      "rankChange": -4,
-      "isNew": false,
-      "appleId": "6822738484",
-      "name": "Face Witness",
-      "developer": "Denis Michkarev",
-      "developerUrl": "https://apps.apple.com/au/developer/denis-michkarev/id6822738486?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/8c/f6/f38cf69e-f421-034d-76a1-612becd169af/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/face-witness/id6822738484?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "AUD",
-        "formatted": "$1.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "06 Nov 2026"
-    },
-    {
-      "rank": 10,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6456886656",
-      "name": "Layla",
-      "developer": "Layla Network Pty Ltd",
-      "developerUrl": "https://apps.apple.com/au/developer/layla-network-pty-ltd/id1700641179?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c8/6b/ea/c86bea3c-7f15-1f8c-bc50-65552539024c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/layla/id6456886656?uo=2",
-      "price": {
-        "amount": 29.99,
-        "currency": "AUD",
-        "formatted": "$29.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "09 Aug 2023"
-    },
-    {
-      "rank": 11,
-      "previousRank": 18,
-      "rankChange": 7,
-      "isNew": false,
-      "appleId": "6648776878",
-      "name": "Vidi · Media Center",
-      "developer": "Plata o Plomo AB",
-      "developerUrl": "https://apps.apple.com/au/developer/plata-o-plomo-ab/id1557914713?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5a/80/50/5a805033-1fd4-1609-1f2c-ad843277e6e4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/vidi-media-center/id6648776878?uo=2",
-      "price": {
-        "amount": 7.99,
-        "currency": "AUD",
-        "formatted": "$7.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "22 Aug 2024"
-    },
-    {
-      "rank": 12,
-      "previousRank": 43,
-      "rankChange": 31,
-      "isNew": false,
-      "appleId": "6840914221",
-      "name": "Every Last Grain!",
-      "developer": "Zaner Geste",
-      "developerUrl": "https://apps.apple.com/au/developer/zaner-geste/id6840914373?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/98/a2/df98a291-a38b-8ec6-cf7f-4976de243e89/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/every-last-grain/id6840914221?uo=2",
-      "price": {
-        "amount": 4.99,
-        "currency": "AUD",
-        "formatted": "$4.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "01 Dec 2026"
-    },
-    {
-      "rank": 13,
-      "previousRank": 44,
-      "rankChange": 31,
-      "isNew": false,
-      "appleId": "6754315964",
-      "name": "Plezy: Media Server Client",
-      "developer": "Edvard Wikhall",
-      "developerUrl": "https://apps.apple.com/au/developer/edvard-wikhall/id1847830664?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/5e/4e/555e4ee4-142d-a56c-0281-55957add9ac2/plezy-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/plezy-media-server-client/id6754315964?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "AUD",
-        "formatted": "$9.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "30 Oct 2025"
-    },
-    {
-      "rank": 14,
-      "previousRank": 6,
-      "rankChange": -8,
-      "isNew": false,
-      "appleId": "6498623389",
-      "name": "Folium",
-      "developer": "Jarrod Norwell",
-      "developerUrl": "https://apps.apple.com/au/developer/jarrod-norwell/id1449237747?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/9c/07/729c0785-cf12-b2ef-5920-dbec8bbf428a/App_Icon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/folium/id6498623389?uo=2",
-      "price": {
-        "amount": 4.99,
-        "currency": "AUD",
-        "formatted": "$4.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "31 May 2024"
-    },
-    {
-      "rank": 15,
-      "previousRank": 2,
-      "rankChange": -13,
+      "rank": 18,
+      "previousRank": 15,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "6748243845",
       "name": "Cozmo Robot",
@@ -354,8 +420,8 @@
       "releaseDate": "17 Jul 2025"
     },
     {
-      "rank": 16,
-      "previousRank": 13,
+      "rank": 19,
+      "previousRank": 16,
       "rankChange": -3,
       "isNew": false,
       "appleId": "6838253292",
@@ -376,75 +442,9 @@
       "releaseDate": "25 Nov 2026"
     },
     {
-      "rank": 17,
-      "previousRank": 14,
-      "rankChange": -3,
-      "isNew": false,
-      "appleId": "6836381482",
-      "name": "Rudolph, Snowman and Santa",
-      "developer": "Cristian Loloiu",
-      "developerUrl": "https://apps.apple.com/au/developer/cristian-loloiu/id1714457989?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/33/61/0733610b-3f17-7185-190c-79d165bec94f/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/rudolph-snowman-and-santa/id6836381482?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "AUD",
-        "formatted": "$1.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "18 Nov 2026"
-    },
-    {
-      "rank": 18,
-      "previousRank": 17,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "6822789179",
-      "name": "Fold & Squish: Butterfly Paint",
-      "developer": "Fountain Interactive Ltd",
-      "developerUrl": "https://apps.apple.com/au/developer/fountain-interactive-ltd/id1449755670?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5e/ef/8c/5eef8c59-b352-8d1d-e2eb-ef2048d80548/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/fold-squish-butterfly-paint/id6822789179?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "AUD",
-        "formatted": "$2.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "22 Oct 2026"
-    },
-    {
-      "rank": 19,
-      "previousRank": 64,
-      "rankChange": 45,
-      "isNew": false,
-      "appleId": "1483376397",
-      "name": "Sticker Babai: Telugu Stickers",
-      "developer": "tarun kurapati",
-      "developerUrl": "https://apps.apple.com/au/developer/tarun-kurapati/id1441198822?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/66/75/0f6675b5-c615-db4a-c600-0d5efb598962/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/sticker-babai-telugu-stickers/id1483376397?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "AUD",
-        "formatted": "$1.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "20 Oct 2019"
-    },
-    {
       "rank": 20,
-      "previousRank": 67,
-      "rankChange": 47,
+      "previousRank": 20,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "553145544",
       "name": "FlashFace Full",
@@ -465,8 +465,448 @@
     },
     {
       "rank": 21,
-      "previousRank": 77,
-      "rankChange": 56,
+      "previousRank": 34,
+      "rankChange": 13,
+      "isNew": false,
+      "appleId": "1360656789",
+      "name": "Ghost Science M3",
+      "developer": "Michael Weber",
+      "developerUrl": "https://apps.apple.com/au/developer/michael-weber/id349078052?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c2/47/7a/c2477a69-c396-eb96-4339-ffe153b0283f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/ghost-science-m3/id1360656789?uo=2",
+      "price": {
+        "amount": 14.99,
+        "currency": "AUD",
+        "formatted": "$14.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "28 Mar 2018"
+    },
+    {
+      "rank": 22,
+      "previousRank": 7,
+      "rankChange": -15,
+      "isNew": false,
+      "appleId": "346513173",
+      "name": "Big Button Box - Sound Effects",
+      "developer": "Shaved Labs Ltd",
+      "developerUrl": "https://apps.apple.com/au/developer/shaved-labs-ltd/id316000762?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/4b/3b/2e/4b3b2e5e-c494-f140-e208-b81d719f91dd/AppIcon-0-0-1x_U007emarketing-0-7-0-P3-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/big-button-box-sound-effects/id346513173?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "AUD",
+        "formatted": "$2.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "18 Dec 2009"
+    },
+    {
+      "rank": 23,
+      "previousRank": 37,
+      "rankChange": 14,
+      "isNew": false,
+      "appleId": "1497473331",
+      "name": "iSTB",
+      "developer": "Nihal Ahmed",
+      "developerUrl": "https://apps.apple.com/au/developer/nihal-ahmed/id1497473330?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/85/56/3e/85563e97-91ab-d42c-a2ea-11981c952db3/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/istb/id1497473331?uo=2",
+      "price": {
+        "amount": 22.99,
+        "currency": "AUD",
+        "formatted": "$22.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "14 Feb 2020"
+    },
+    {
+      "rank": 24,
+      "previousRank": 8,
+      "rankChange": -16,
+      "isNew": false,
+      "appleId": "6756781787",
+      "name": "Block Blast Watch Games",
+      "developer": "秀云 刘",
+      "developerUrl": "https://apps.apple.com/au/developer/%E7%A7%80%E4%BA%91-%E5%88%98/id1826661580?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/df/c3/dbdfc3e6-c1ec-7996-739d-8582c68426c2/AppIcon-0-0-1x_U007ewatch-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/block-blast-watch-games/id6756781787?uo=2",
+      "price": {
+        "amount": 1.99,
+        "currency": "AUD",
+        "formatted": "$1.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "28 Dec 2025"
+    },
+    {
+      "rank": 25,
+      "previousRank": 10,
+      "rankChange": -15,
+      "isNew": false,
+      "appleId": "6456886656",
+      "name": "Layla",
+      "developer": "Layla Network Pty Ltd",
+      "developerUrl": "https://apps.apple.com/au/developer/layla-network-pty-ltd/id1700641179?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c8/6b/ea/c86bea3c-7f15-1f8c-bc50-65552539024c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/layla/id6456886656?uo=2",
+      "price": {
+        "amount": 29.99,
+        "currency": "AUD",
+        "formatted": "$29.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "09 Aug 2023"
+    },
+    {
+      "rank": 26,
+      "previousRank": 95,
+      "rankChange": 69,
+      "isNew": false,
+      "appleId": "447588825",
+      "name": "Wreck This App",
+      "developer": "Penguin Group USA",
+      "developerUrl": "https://apps.apple.com/au/developer/penguin-group-usa/id297541127?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/e8/fc/7c/e8fc7c58-047b-362a-2c40-579a37341c51/AppIcon-1x_U007emarketing-85-220-6.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/wreck-this-app/id447588825?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "AUD",
+        "formatted": "$5.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "19 Jul 2011"
+    },
+    {
+      "rank": 27,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "878619723",
+      "name": "In the Night Garden Activities",
+      "developer": "P2 Entertainment Ltd",
+      "developerUrl": "https://apps.apple.com/au/developer/p2-entertainment-ltd/id668576860?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/2e/03/2b/2e032b8a-a398-d60b-fce7-d4978098e129/mzl.qplttfxt.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/in-the-night-garden-activities/id878619723?uo=2",
+      "price": {
+        "amount": 4.99,
+        "currency": "AUD",
+        "formatted": "$4.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "12 Jun 2014"
+    },
+    {
+      "rank": 28,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1135477272",
+      "name": "Catch Your Cheating Spouse: Spy Tools & Info 2017",
+      "developer": "MAJ Apps and Games LLC",
+      "developerUrl": "https://apps.apple.com/au/developer/maj-apps-and-games-llc/id1493141734?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/e1/d3/e7/e1d3e75f-481a-acbf-ffeb-ad4344c6de71/mzl.osdvtugc.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/catch-your-cheating-spouse-spy-tools-info-2017/id1135477272?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "AUD",
+        "formatted": "$2.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "19 Jul 2016"
+    },
+    {
+      "rank": 29,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6444409103",
+      "name": "Dice Pro",
+      "developer": "Lukas Lubbe",
+      "developerUrl": "https://apps.apple.com/au/developer/lukas-lubbe/id357370470?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/c0/68/09c068c0-ca5e-84f4-f122-7b10832c60a3/AppIcon-0-1x_U007epad-0-5-0-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/dice-pro/id6444409103?uo=2",
+      "price": {
+        "amount": 4.99,
+        "currency": "AUD",
+        "formatted": "$4.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "15 Nov 2022"
+    },
+    {
+      "rank": 30,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6474423599",
+      "name": "DeckFilter",
+      "developer": "WEBGEHEUER OU",
+      "developerUrl": "https://apps.apple.com/au/developer/webgeheuer-ou/id1683810460?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/7f/21/f27f211c-5907-194d-2639-8bb02e7b8350/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/deckfilter/id6474423599?uo=2",
+      "price": {
+        "amount": 7.99,
+        "currency": "AUD",
+        "formatted": "$7.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "02 Feb 2024"
+    },
+    {
+      "rank": 31,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6741732766",
+      "name": "Omnitrix Simulator Pro",
+      "developer": "MUHAMMED GUVEN",
+      "developerUrl": "https://apps.apple.com/au/developer/muhammed-guven/id1780498583?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/5c/ad/415cadf3-65c4-3d4d-6755-92023b59ff6b/PhoneAppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/omnitrix-simulator-pro/id6741732766?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "AUD",
+        "formatted": "$5.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "12 Feb 2025"
+    },
+    {
+      "rank": 32,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6826204263",
+      "name": "Fart Together!",
+      "developer": "Lilliana Horton Bethany",
+      "developerUrl": "https://apps.apple.com/au/developer/lilliana-horton-bethany/id6826204265?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/82/09/1f/82091f5a-0f98-1d01-17e9-0eef3e83ac57/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/fart-together/id6826204263?uo=2",
+      "price": {
+        "amount": 7.99,
+        "currency": "AUD",
+        "formatted": "$7.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "10 Nov 2026"
+    },
+    {
+      "rank": 33,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6764654784",
+      "name": "DVD COLLECT",
+      "developer": "William Fuentes",
+      "developerUrl": "https://apps.apple.com/au/developer/william-fuentes/id1882071434?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1d/fa/d0/1dfad038-ea78-27b3-1883-0ae973e4e388/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/dvd-collect/id6764654784?uo=2",
+      "price": {
+        "amount": 4.99,
+        "currency": "AUD",
+        "formatted": "$4.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "05 May 2026"
+    },
+    {
+      "rank": 34,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6834964364",
+      "name": "茶物語",
+      "developer": "Yuan Zhao Chen",
+      "developerUrl": "https://apps.apple.com/au/developer/yuan-zhao-chen/id6834964366?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/8a/36/218a36bb-040a-64b7-c14b-74f99e58bdd4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/%E8%8C%B6%E7%89%A9%E8%AA%9E/id6834964364?uo=2",
+      "price": {
+        "amount": 4.99,
+        "currency": "AUD",
+        "formatted": "$4.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "21 Nov 2026"
+    },
+    {
+      "rank": 35,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6826842856",
+      "name": "Old Flip Phone: Retro Y2K",
+      "developer": "Rane Neto",
+      "developerUrl": "https://apps.apple.com/au/developer/rane-neto/id1861939888?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/1b/be/8d1bbee2-5a0d-d4a2-c6e4-bcf88dc84df8/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/old-flip-phone-retro-y2k/id6826842856?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "AUD",
+        "formatted": "$2.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "27 Oct 2026"
+    },
+    {
+      "rank": 36,
+      "previousRank": 11,
+      "rankChange": -25,
+      "isNew": false,
+      "appleId": "6648776878",
+      "name": "Vidi · Media Center",
+      "developer": "Plata o Plomo AB",
+      "developerUrl": "https://apps.apple.com/au/developer/plata-o-plomo-ab/id1557914713?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5a/80/50/5a805033-1fd4-1609-1f2c-ad843277e6e4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/vidi-media-center/id6648776878?uo=2",
+      "price": {
+        "amount": 7.99,
+        "currency": "AUD",
+        "formatted": "$7.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "22 Aug 2024"
+    },
+    {
+      "rank": 37,
+      "previousRank": 12,
+      "rankChange": -25,
+      "isNew": false,
+      "appleId": "6840914221",
+      "name": "Every Last Grain!",
+      "developer": "Zaner Geste",
+      "developerUrl": "https://apps.apple.com/au/developer/zaner-geste/id6840914373?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/98/a2/df98a291-a38b-8ec6-cf7f-4976de243e89/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/every-last-grain/id6840914221?uo=2",
+      "price": {
+        "amount": 4.99,
+        "currency": "AUD",
+        "formatted": "$4.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "01 Dec 2026"
+    },
+    {
+      "rank": 38,
+      "previousRank": 13,
+      "rankChange": -25,
+      "isNew": false,
+      "appleId": "6754315964",
+      "name": "Plezy: Media Server Client",
+      "developer": "Edvard Wikhall",
+      "developerUrl": "https://apps.apple.com/au/developer/edvard-wikhall/id1847830664?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/5e/4e/555e4ee4-142d-a56c-0281-55957add9ac2/plezy-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/plezy-media-server-client/id6754315964?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "AUD",
+        "formatted": "$9.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "30 Oct 2025"
+    },
+    {
+      "rank": 39,
+      "previousRank": 14,
+      "rankChange": -25,
+      "isNew": false,
+      "appleId": "6498623389",
+      "name": "Folium",
+      "developer": "Jarrod Norwell",
+      "developerUrl": "https://apps.apple.com/au/developer/jarrod-norwell/id1449237747?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/9c/07/729c0785-cf12-b2ef-5920-dbec8bbf428a/App_Icon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/folium/id6498623389?uo=2",
+      "price": {
+        "amount": 4.99,
+        "currency": "AUD",
+        "formatted": "$4.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "31 May 2024"
+    },
+    {
+      "rank": 40,
+      "previousRank": 18,
+      "rankChange": -22,
+      "isNew": false,
+      "appleId": "6822789179",
+      "name": "Fold & Squish: Butterfly Paint",
+      "developer": "Fountain Interactive Ltd",
+      "developerUrl": "https://apps.apple.com/au/developer/fountain-interactive-ltd/id1449755670?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5e/ef/8c/5eef8c59-b352-8d1d-e2eb-ef2048d80548/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/fold-squish-butterfly-paint/id6822789179?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "AUD",
+        "formatted": "$2.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "22 Oct 2026"
+    },
+    {
+      "rank": 41,
+      "previousRank": 21,
+      "rankChange": -20,
       "isNew": false,
       "appleId": "484090401",
       "name": "Akinator VIP",
@@ -486,9 +926,31 @@
       "releaseDate": "07 Dec 2011"
     },
     {
-      "rank": 22,
-      "previousRank": 84,
-      "rankChange": 62,
+      "rank": 42,
+      "previousRank": 19,
+      "rankChange": -23,
+      "isNew": false,
+      "appleId": "1483376397",
+      "name": "Sticker Babai: Telugu Stickers",
+      "developer": "tarun kurapati",
+      "developerUrl": "https://apps.apple.com/au/developer/tarun-kurapati/id1441198822?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/66/75/0f6675b5-c615-db4a-c600-0d5efb598962/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/sticker-babai-telugu-stickers/id1483376397?uo=2",
+      "price": {
+        "amount": 1.99,
+        "currency": "AUD",
+        "formatted": "$1.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "20 Oct 2019"
+    },
+    {
+      "rank": 43,
+      "previousRank": 22,
+      "rankChange": -21,
       "isNew": false,
       "appleId": "730873197",
       "name": "Toca Hair Salon Me",
@@ -508,9 +970,9 @@
       "releaseDate": "27 Nov 2013"
     },
     {
-      "rank": 23,
-      "previousRank": 7,
-      "rankChange": -16,
+      "rank": 44,
+      "previousRank": 23,
+      "rankChange": -21,
       "isNew": false,
       "appleId": "1522425038",
       "name": "Alien10",
@@ -530,9 +992,9 @@
       "releaseDate": "13 Oct 2020"
     },
     {
-      "rank": 24,
-      "previousRank": 95,
-      "rankChange": 71,
+      "rank": 45,
+      "previousRank": 24,
+      "rankChange": -21,
       "isNew": false,
       "appleId": "323283939",
       "name": "Animation Creator",
@@ -552,9 +1014,9 @@
       "releaseDate": "27 Jul 2009"
     },
     {
-      "rank": 25,
-      "previousRank": 8,
-      "rankChange": -17,
+      "rank": 46,
+      "previousRank": 25,
+      "rankChange": -21,
       "isNew": false,
       "appleId": "6815635082",
       "name": "Needle In A Haystack Simulator",
@@ -574,32 +1036,10 @@
       "releaseDate": "22 Nov 2026"
     },
     {
-      "rank": 26,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1578203914",
-      "name": "Peggy Cat - A Virtual Pet",
-      "developer": "Funsora LIMITED",
-      "developerUrl": "https://apps.apple.com/au/developer/funsora-limited/id1182878500?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/8a/01/218a0116-cd69-b155-855b-893e29afa284/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/peggy-cat-a-virtual-pet/id1578203914?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "AUD",
-        "formatted": "$2.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "28 Jul 2021"
-    },
-    {
-      "rank": 27,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
+      "rank": 47,
+      "previousRank": 27,
+      "rankChange": -20,
+      "isNew": false,
       "appleId": "309728603",
       "name": "iPregnancyTest",
       "developer": "Steve Ehrenberg",
@@ -618,10 +1058,10 @@
       "releaseDate": "05 Apr 2009"
     },
     {
-      "rank": 28,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
+      "rank": 48,
+      "previousRank": 28,
+      "rankChange": -20,
+      "isNew": false,
       "appleId": "879731050",
       "name": "Quartermaster",
       "developer": "Sean Rogers",
@@ -640,8 +1080,8 @@
       "releaseDate": "15 Dec 2015"
     },
     {
-      "rank": 29,
-      "previousRank": 9,
+      "rank": 49,
+      "previousRank": 29,
       "rankChange": -20,
       "isNew": false,
       "appleId": "316770635",
@@ -662,10 +1102,10 @@
       "releaseDate": "04 Jun 2009"
     },
     {
-      "rank": 30,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
+      "rank": 50,
+      "previousRank": 30,
+      "rankChange": -20,
+      "isNew": false,
       "appleId": "337679831",
       "name": "Reefs: Reef Aquarium & Coral",
       "developer": "Manhattan Reefs LLC",
@@ -684,9 +1124,9 @@
       "releaseDate": "09 Dec 2009"
     },
     {
-      "rank": 31,
-      "previousRank": 10,
-      "rankChange": -21,
+      "rank": 51,
+      "previousRank": 31,
+      "rankChange": -20,
       "isNew": false,
       "appleId": "1063831247",
       "name": "Swipe Keyboard Pro",
@@ -706,10 +1146,10 @@
       "releaseDate": "09 Dec 2015"
     },
     {
-      "rank": 32,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
+      "rank": 52,
+      "previousRank": 32,
+      "rankChange": -20,
+      "isNew": false,
       "appleId": "6816441326",
       "name": "Izzera: MTG Life Counter",
       "developer": "Snow Ridge Studios LLC",
@@ -728,10 +1168,10 @@
       "releaseDate": "07 Nov 2026"
     },
     {
-      "rank": 33,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
+      "rank": 53,
+      "previousRank": 33,
+      "rankChange": -20,
+      "isNew": false,
       "appleId": "6800994672",
       "name": "BassMap: Acoustic Visualizer",
       "developer": "ExpoWizard",
@@ -750,30 +1190,8 @@
       "releaseDate": "08 Sep 2026"
     },
     {
-      "rank": 34,
-      "previousRank": 11,
-      "rankChange": -23,
-      "isNew": false,
-      "appleId": "1360656789",
-      "name": "Ghost Science M3",
-      "developer": "Michael Weber",
-      "developerUrl": "https://apps.apple.com/au/developer/michael-weber/id349078052?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c2/47/7a/c2477a69-c396-eb96-4339-ffe153b0283f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/ghost-science-m3/id1360656789?uo=2",
-      "price": {
-        "amount": 14.99,
-        "currency": "AUD",
-        "formatted": "$14.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "28 Mar 2018"
-    },
-    {
-      "rank": 35,
-      "previousRank": 16,
+      "rank": 54,
+      "previousRank": 35,
       "rankChange": -19,
       "isNew": false,
       "appleId": "311658127",
@@ -794,9 +1212,9 @@
       "releaseDate": "16 Apr 2009"
     },
     {
-      "rank": 36,
-      "previousRank": 20,
-      "rankChange": -16,
+      "rank": 55,
+      "previousRank": 36,
+      "rankChange": -19,
       "isNew": false,
       "appleId": "464955893",
       "name": "Custom Alert Tones & Sounds",
@@ -816,53 +1234,9 @@
       "releaseDate": "14 Oct 2011"
     },
     {
-      "rank": 37,
-      "previousRank": 19,
-      "rankChange": -18,
-      "isNew": false,
-      "appleId": "1497473331",
-      "name": "iSTB",
-      "developer": "Nihal Ahmed",
-      "developerUrl": "https://apps.apple.com/au/developer/nihal-ahmed/id1497473330?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/85/56/3e/85563e97-91ab-d42c-a2ea-11981c952db3/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/istb/id1497473331?uo=2",
-      "price": {
-        "amount": 22.99,
-        "currency": "AUD",
-        "formatted": "$22.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "14 Feb 2020"
-    },
-    {
-      "rank": 38,
-      "previousRank": 21,
+      "rank": 56,
+      "previousRank": 39,
       "rankChange": -17,
-      "isNew": false,
-      "appleId": "941641061",
-      "name": "Christmas Elf Voice Booth - Elf-ify Your Voice",
-      "developer": "Rocket Splash Games",
-      "developerUrl": "https://apps.apple.com/au/developer/rocket-splash-games/id471267937?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple71/v4/ca/04/33/ca04332f-60f3-31b8-35b3-b16664f979dd/contsched.awnewkmf.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/christmas-elf-voice-booth-elf-ify-your-voice/id941641061?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "AUD",
-        "formatted": "$1.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "27 Nov 2014"
-    },
-    {
-      "rank": 39,
-      "previousRank": 23,
-      "rankChange": -16,
       "isNew": false,
       "appleId": "344784375",
       "name": "OPlayer - video player",
@@ -882,16 +1256,16 @@
       "releaseDate": "14 Jan 2010"
     },
     {
-      "rank": 40,
-      "previousRank": 25,
-      "rankChange": -15,
+      "rank": 57,
+      "previousRank": 38,
+      "rankChange": -19,
       "isNew": false,
-      "appleId": "909538136",
-      "name": "Ferve Tickets ScanTix",
-      "developer": "eFirst Group",
-      "developerUrl": "https://apps.apple.com/au/developer/efirst-group/id368588138?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/73/18/f07318bf-21a6-12d5-48a0-149a6053f847/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/ferve-tickets-scantix/id909538136?uo=2",
+      "appleId": "941641061",
+      "name": "Christmas Elf Voice Booth - Elf-ify Your Voice",
+      "developer": "Rocket Splash Games",
+      "developerUrl": "https://apps.apple.com/au/developer/rocket-splash-games/id471267937?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple71/v4/ca/04/33/ca04332f-60f3-31b8-35b3-b16664f979dd/contsched.awnewkmf.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/christmas-elf-voice-booth-elf-ify-your-voice/id941641061?uo=2",
       "price": {
         "amount": 1.99,
         "currency": "AUD",
@@ -901,12 +1275,12 @@
         "id": "6016",
         "name": "Entertainment"
       },
-      "releaseDate": "25 Aug 2014"
+      "releaseDate": "27 Nov 2014"
     },
     {
-      "rank": 41,
-      "previousRank": 26,
-      "rankChange": -15,
+      "rank": 58,
+      "previousRank": 41,
+      "rankChange": -17,
       "isNew": false,
       "appleId": "539397400",
       "name": "nPlayer Plus",
@@ -926,31 +1300,31 @@
       "releaseDate": "23 Jul 2012"
     },
     {
-      "rank": 42,
-      "previousRank": 24,
-      "rankChange": -18,
+      "rank": 59,
+      "previousRank": 40,
+      "rankChange": -19,
       "isNew": false,
-      "appleId": "1309134227",
-      "name": "Little Hospital For Kids",
-      "developer": "Fox and Sheep GmbH",
-      "developerUrl": "https://apps.apple.com/au/developer/fox-and-sheep-gmbh/id666759463?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bd/63/b6/bd63b685-1094-b8b5-e6bf-5c74cec4c4ab/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/little-hospital-for-kids/id1309134227?uo=2",
+      "appleId": "909538136",
+      "name": "Ferve Tickets ScanTix",
+      "developer": "eFirst Group",
+      "developerUrl": "https://apps.apple.com/au/developer/efirst-group/id368588138?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/73/18/f07318bf-21a6-12d5-48a0-149a6053f847/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/ferve-tickets-scantix/id909538136?uo=2",
       "price": {
-        "amount": 5.99,
+        "amount": 1.99,
         "currency": "AUD",
-        "formatted": "$5.99"
+        "formatted": "$1.99"
       },
       "primaryCategory": {
         "id": "6016",
         "name": "Entertainment"
       },
-      "releaseDate": "08 Jan 2018"
+      "releaseDate": "25 Aug 2014"
     },
     {
-      "rank": 43,
-      "previousRank": 27,
-      "rankChange": -16,
+      "rank": 60,
+      "previousRank": 43,
+      "rankChange": -17,
       "isNew": false,
       "appleId": "302588695",
       "name": "DeLoraen Time Circuit",
@@ -970,9 +1344,9 @@
       "releaseDate": "22 Jan 2009"
     },
     {
-      "rank": 44,
-      "previousRank": 28,
-      "rankChange": -16,
+      "rank": 61,
+      "previousRank": 44,
+      "rankChange": -17,
       "isNew": false,
       "appleId": "1169971902",
       "name": "Hey Duggee: We Love Animals",
@@ -992,9 +1366,31 @@
       "releaseDate": "23 Nov 2016"
     },
     {
-      "rank": 45,
-      "previousRank": 29,
-      "rankChange": -16,
+      "rank": 62,
+      "previousRank": 42,
+      "rankChange": -20,
+      "isNew": false,
+      "appleId": "1309134227",
+      "name": "Little Hospital For Kids",
+      "developer": "Fox and Sheep GmbH",
+      "developerUrl": "https://apps.apple.com/au/developer/fox-and-sheep-gmbh/id666759463?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bd/63/b6/bd63b685-1094-b8b5-e6bf-5c74cec4c4ab/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/little-hospital-for-kids/id1309134227?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "AUD",
+        "formatted": "$5.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "08 Jan 2018"
+    },
+    {
+      "rank": 63,
+      "previousRank": 45,
+      "rankChange": -18,
       "isNew": false,
       "appleId": "1244468950",
       "name": "BombJacke",
@@ -1014,9 +1410,9 @@
       "releaseDate": "04 Jun 2017"
     },
     {
-      "rank": 46,
-      "previousRank": 30,
-      "rankChange": -16,
+      "rank": 64,
+      "previousRank": 46,
+      "rankChange": -18,
       "isNew": false,
       "appleId": "1316970583",
       "name": "Speed Radar Gun PRO",
@@ -1036,9 +1432,9 @@
       "releaseDate": "22 May 2018"
     },
     {
-      "rank": 47,
-      "previousRank": 31,
-      "rankChange": -16,
+      "rank": 65,
+      "previousRank": 47,
+      "rankChange": -18,
       "isNew": false,
       "appleId": "1318230573",
       "name": "Digital Force Bag",
@@ -1058,9 +1454,9 @@
       "releaseDate": "07 Jan 2018"
     },
     {
-      "rank": 48,
-      "previousRank": 32,
-      "rankChange": -16,
+      "rank": 66,
+      "previousRank": 48,
+      "rankChange": -18,
       "isNew": false,
       "appleId": "411298450",
       "name": "Ghost Board",
@@ -1080,9 +1476,9 @@
       "releaseDate": "21 Dec 2010"
     },
     {
-      "rank": 49,
-      "previousRank": 33,
-      "rankChange": -16,
+      "rank": 67,
+      "previousRank": 49,
+      "rankChange": -18,
       "isNew": false,
       "appleId": "1341626484",
       "name": "Analog Radio",
@@ -1102,9 +1498,9 @@
       "releaseDate": "20 Feb 2018"
     },
     {
-      "rank": 50,
-      "previousRank": 34,
-      "rankChange": -16,
+      "rank": 68,
+      "previousRank": 50,
+      "rankChange": -18,
       "isNew": false,
       "appleId": "1570996001",
       "name": "EmergeNYC Sirens & Horns Pro",
@@ -1124,9 +1520,9 @@
       "releaseDate": "09 Jun 2021"
     },
     {
-      "rank": 51,
-      "previousRank": 35,
-      "rankChange": -16,
+      "rank": 69,
+      "previousRank": 51,
+      "rankChange": -18,
       "isNew": false,
       "appleId": "974680169",
       "name": "HDPlayer Pro - Video and audio player",
@@ -1146,9 +1542,9 @@
       "releaseDate": "13 Nov 2015"
     },
     {
-      "rank": 52,
-      "previousRank": 36,
-      "rankChange": -16,
+      "rank": 70,
+      "previousRank": 52,
+      "rankChange": -18,
       "isNew": false,
       "appleId": "1080219235",
       "name": "Feng Shui Ruler Pro",
@@ -1168,9 +1564,9 @@
       "releaseDate": "03 Feb 2016"
     },
     {
-      "rank": 53,
-      "previousRank": 37,
-      "rankChange": -16,
+      "rank": 71,
+      "previousRank": 53,
+      "rankChange": -18,
       "isNew": false,
       "appleId": "6762364455",
       "name": "Island Designer",
@@ -1190,9 +1586,9 @@
       "releaseDate": "20 Apr 2026"
     },
     {
-      "rank": 54,
-      "previousRank": 38,
-      "rankChange": -16,
+      "rank": 72,
+      "previousRank": 54,
+      "rankChange": -18,
       "isNew": false,
       "appleId": "6740155930",
       "name": "Glow Stick Plus",
@@ -1212,31 +1608,9 @@
       "releaseDate": "07 Jan 2025"
     },
     {
-      "rank": 55,
-      "previousRank": 39,
-      "rankChange": -16,
-      "isNew": false,
-      "appleId": "6830231836",
-      "name": "Tortuga Player",
-      "developer": "Edvard Wikhall",
-      "developerUrl": "https://apps.apple.com/au/developer/edvard-wikhall/id1847830664?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4b/b6/ea/4bb6ea1c-cfcd-1dee-bdbd-4d86e5f510c1/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/tortuga-player/id6830231836?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "AUD",
-        "formatted": "$5.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "06 Nov 2026"
-    },
-    {
-      "rank": 56,
-      "previousRank": 40,
-      "rankChange": -16,
+      "rank": 73,
+      "previousRank": 56,
+      "rankChange": -17,
       "isNew": false,
       "appleId": "6813801773",
       "name": "JumpJump Watch",
@@ -1256,9 +1630,9 @@
       "releaseDate": "22 Sep 2026"
     },
     {
-      "rank": 57,
-      "previousRank": 41,
-      "rankChange": -16,
+      "rank": 74,
+      "previousRank": 57,
+      "rankChange": -17,
       "isNew": false,
       "appleId": "6812902939",
       "name": "Money Away!",
@@ -1278,15 +1652,15 @@
       "releaseDate": "21 Sep 2026"
     },
     {
-      "rank": 58,
-      "previousRank": 42,
-      "rankChange": -16,
+      "rank": 75,
+      "previousRank": 58,
+      "rankChange": -17,
       "isNew": false,
       "appleId": "6819150080",
       "name": "Duo Aquarium",
       "developer": "Kendal Slack",
       "developerUrl": "https://apps.apple.com/au/developer/kendal-slack/id1183263943?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bd/1c/bc/bd1cbc66-0ae5-5d49-2dd6-25bf81aea2fa/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/66/c4/90/66c490c2-0d29-b165-470c-7aaa564d2fbd/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
       "storeUrl": "https://apps.apple.com/au/app/duo-aquarium/id6819150080?uo=2",
       "price": {
         "amount": 1.99,
@@ -1300,9 +1674,9 @@
       "releaseDate": "14 Oct 2026"
     },
     {
-      "rank": 59,
-      "previousRank": 45,
-      "rankChange": -14,
+      "rank": 76,
+      "previousRank": 59,
+      "rankChange": -17,
       "isNew": false,
       "appleId": "434756152",
       "name": "Nighty Night!",
@@ -1322,317 +1696,9 @@
       "releaseDate": "06 May 2011"
     },
     {
-      "rank": 60,
-      "previousRank": 46,
-      "rankChange": -14,
-      "isNew": false,
-      "appleId": "524402839",
-      "name": "Scourby YouBible",
-      "developer": "Litchfield Associates Ltd, Inc",
-      "developerUrl": "https://apps.apple.com/au/developer/litchfield-associates-ltd-inc/id320838094?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/92/8f/bf/928fbf6e-d64a-5cc5-7e62-53f28a8c8946/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/scourby-youbible/id524402839?uo=2",
-      "price": {
-        "amount": 29.99,
-        "currency": "AUD",
-        "formatted": "$29.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "16 May 2012"
-    },
-    {
-      "rank": 61,
-      "previousRank": 47,
-      "rankChange": -14,
-      "isNew": false,
-      "appleId": "410031728",
-      "name": "VLC Streamer Pro",
-      "developer": "Hobbyist Software Limited",
-      "developerUrl": "https://apps.apple.com/au/developer/hobbyist-software-limited/id291218199?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/d3/94/09/d394097e-22af-cc93-e574-513ad3ea0229/AppIcon-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/vlc-streamer-pro/id410031728?uo=2",
-      "price": {
-        "amount": 12.99,
-        "currency": "AUD",
-        "formatted": "$12.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "21 Dec 2010"
-    },
-    {
-      "rank": 62,
-      "previousRank": 48,
-      "rankChange": -14,
-      "isNew": false,
-      "appleId": "335862325",
-      "name": "Blower",
-      "developer": "Qneo",
-      "developerUrl": "https://apps.apple.com/au/developer/qneo/id319839998?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fb/f4/b2/fbf4b2bb-ccf2-028f-45ea-90c1393ccaf2/AppIcon-0-1x_U007epad-0-1-sRGB-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/blower/id335862325?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "AUD",
-        "formatted": "$2.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "14 Nov 2009"
-    },
-    {
-      "rank": 63,
-      "previousRank": 49,
-      "rankChange": -14,
-      "isNew": false,
-      "appleId": "1553774029",
-      "name": "Taskmaster The App",
-      "developer": "Avalon Television",
-      "developerUrl": "https://apps.apple.com/au/developer/avalon-television/id1553774031?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0d/ca/19/0dca1966-fa3b-10e8-7fb3-6c5097ee9410/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/taskmaster-the-app/id1553774029?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "AUD",
-        "formatted": "$2.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "22 Sep 2021"
-    },
-    {
-      "rank": 64,
-      "previousRank": 50,
-      "rankChange": -14,
-      "isNew": false,
-      "appleId": "433511122",
-      "name": "Sound Effects Boards Pro",
-      "developer": "iGreenEarth",
-      "developerUrl": "https://apps.apple.com/au/developer/igreenearth/id351081815?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/40/0c/b7/400cb7bb-e3b0-9fdc-417a-a0d00793aca5/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/sound-effects-boards-pro/id433511122?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "AUD",
-        "formatted": "$5.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "26 Apr 2011"
-    },
-    {
-      "rank": 65,
-      "previousRank": 51,
-      "rankChange": -14,
-      "isNew": false,
-      "appleId": "6448477521",
-      "name": "PewPewPew - Fingergun",
-      "developer": "承远 李",
-      "developerUrl": "https://apps.apple.com/au/developer/%E6%89%BF%E8%BF%9C-%E6%9D%8E/id1491801494?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/4c/97/4f4c9774-476b-89ec-e101-9cc2049af44a/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/pewpewpew-fingergun/id6448477521?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "AUD",
-        "formatted": "$1.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "13 May 2023"
-    },
-    {
-      "rank": 66,
-      "previousRank": 52,
-      "rankChange": -14,
-      "isNew": false,
-      "appleId": "402186528",
-      "name": "Christmas Slideshow Wallpapers",
-      "developer": "Przemyslaw Perkowski",
-      "developerUrl": "https://apps.apple.com/au/developer/przemyslaw-perkowski/id566320619?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/86/d2/c7/86d2c79c-8070-54fe-75f7-c6956e595377/mzl.rymbsqvk.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/christmas-slideshow-wallpapers/id402186528?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "AUD",
-        "formatted": "$2.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "04 Dec 2010"
-    },
-    {
-      "rank": 67,
-      "previousRank": 53,
-      "rankChange": -14,
-      "isNew": false,
-      "appleId": "1555857229",
-      "name": "2048_watch",
-      "developer": "Funsora LIMITED",
-      "developerUrl": "https://apps.apple.com/au/developer/funsora-limited/id1182878500?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/8d/3d/d4/8d3dd4ba-1602-c985-a335-2f1e02d52a78/AppIcon-1x_U007emarketing-0-9-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/2048-watch/id1555857229?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "AUD",
-        "formatted": "$1.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "27 Feb 2021"
-    },
-    {
-      "rank": 68,
-      "previousRank": 54,
-      "rankChange": -14,
-      "isNew": false,
-      "appleId": "1608703471",
-      "name": "Cloudpad",
-      "developer": "Laszlo Gergely",
-      "developerUrl": "https://apps.apple.com/au/developer/laszlo-gergely/id1459337627?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/2e/2e/1e/2e2e1e69-99f3-b479-da8b-6087e04c7e15/AppIcon-1x_U007emarketing-0-0-0-7-0-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/cloudpad/id1608703471?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "AUD",
-        "formatted": "$1.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "30 May 2022"
-    },
-    {
-      "rank": 69,
-      "previousRank": 56,
-      "rankChange": -13,
-      "isNew": false,
-      "appleId": "6801812592",
-      "name": "Pixel Wash",
-      "developer": "Craig Smith",
-      "developerUrl": "https://apps.apple.com/au/developer/craig-smith/id1891571917?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/70/6f/ae/706fae39-6df4-2aeb-444d-380dbd33ccd0/PixelwashIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/pixel-wash/id6801812592?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "AUD",
-        "formatted": "$1.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "03 Dec 2026"
-    },
-    {
-      "rank": 70,
-      "previousRank": 57,
-      "rankChange": -13,
-      "isNew": false,
-      "appleId": "6753646386",
-      "name": "Widget Face",
-      "developer": "Dominik Hauser",
-      "developerUrl": "https://apps.apple.com/au/developer/dominik-hauser/id325836858?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fa/08/09/fa08097a-6988-6e05-a10b-7e569a17528a/AppIcon-0-0-1x_U007epad-0-1-85-220.jpeg/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/widget-face/id6753646386?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "AUD",
-        "formatted": "$1.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "02 Jan 2026"
-    },
-    {
-      "rank": 71,
-      "previousRank": 58,
-      "rankChange": -13,
-      "isNew": false,
-      "appleId": "1335260043",
-      "name": "Ombi",
-      "developer": "Jamie Rees",
-      "developerUrl": "https://apps.apple.com/au/developer/jamie-rees/id1335260042?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/e0/d5/eee0d597-baca-5464-086f-1aaa56c03ef7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/ombi/id1335260043?uo=2",
-      "price": {
-        "amount": 4.99,
-        "currency": "AUD",
-        "formatted": "$4.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "18 May 2018"
-    },
-    {
-      "rank": 72,
-      "previousRank": 59,
-      "rankChange": -13,
-      "isNew": false,
-      "appleId": "366246466",
-      "name": "BOV Turbo",
-      "developer": "Raffaele Albanese",
-      "developerUrl": "https://apps.apple.com/au/developer/raffaele-albanese/id476463376?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/9b/71/85/9b7185f9-ef9f-79c5-effc-082414bb806a/AppIcon-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-4.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/bov-turbo/id366246466?uo=2",
-      "price": {
-        "amount": 4.99,
-        "currency": "AUD",
-        "formatted": "$4.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "09 Apr 2010"
-    },
-    {
-      "rank": 73,
-      "previousRank": 60,
-      "rankChange": -13,
-      "isNew": false,
-      "appleId": "621561671",
-      "name": "Oldify - Old Face App",
-      "developer": "Apptly LLC",
-      "developerUrl": "https://apps.apple.com/au/developer/apptly-llc/id480016024?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d7/c2/b7/d7c2b717-b554-c920-c9dc-64773099aa25/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/oldify-old-face-app/id621561671?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "AUD",
-        "formatted": "$1.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "22 May 2013"
-    },
-    {
-      "rank": 74,
-      "previousRank": 78,
-      "rankChange": 4,
+      "rank": 77,
+      "previousRank": 74,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "320171764",
       "name": "1500 Ringtones Unlimited - Download the best iPhone Ringtones",
@@ -1652,9 +1718,31 @@
       "releaseDate": "09 Jul 2009"
     },
     {
-      "rank": 75,
-      "previousRank": 79,
-      "rankChange": 4,
+      "rank": 78,
+      "previousRank": 73,
+      "rankChange": -5,
+      "isNew": false,
+      "appleId": "621561671",
+      "name": "Oldify - Old Face App",
+      "developer": "Apptly LLC",
+      "developerUrl": "https://apps.apple.com/au/developer/apptly-llc/id480016024?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d7/c2/b7/d7c2b717-b554-c920-c9dc-64773099aa25/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/oldify-old-face-app/id621561671?uo=2",
+      "price": {
+        "amount": 1.99,
+        "currency": "AUD",
+        "formatted": "$1.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "22 May 2013"
+    },
+    {
+      "rank": 79,
+      "previousRank": 75,
+      "rankChange": -4,
       "isNew": false,
       "appleId": "329506639",
       "name": "iSpy Cameras",
@@ -1674,9 +1762,9 @@
       "releaseDate": "10 Sep 2009"
     },
     {
-      "rank": 76,
-      "previousRank": 80,
-      "rankChange": 4,
+      "rank": 80,
+      "previousRank": 76,
+      "rankChange": -4,
       "isNew": false,
       "appleId": "383010873",
       "name": "Cleverbot",
@@ -1696,9 +1784,9 @@
       "releaseDate": "26 Jul 2010"
     },
     {
-      "rank": 77,
-      "previousRank": 81,
-      "rankChange": 4,
+      "rank": 81,
+      "previousRank": 77,
+      "rankChange": -4,
       "isNew": false,
       "appleId": "348124237",
       "name": "Fish Fingers! 3D Interactive Aquarium",
@@ -1718,9 +1806,9 @@
       "releaseDate": "22 Jan 2010"
     },
     {
-      "rank": 78,
-      "previousRank": 82,
-      "rankChange": 4,
+      "rank": 82,
+      "previousRank": 78,
+      "rankChange": -4,
       "isNew": false,
       "appleId": "395680819",
       "name": "AVPlayer",
@@ -1740,9 +1828,31 @@
       "releaseDate": "15 Nov 2010"
     },
     {
-      "rank": 79,
-      "previousRank": 83,
-      "rankChange": 4,
+      "rank": 83,
+      "previousRank": 61,
+      "rankChange": -22,
+      "isNew": false,
+      "appleId": "410031728",
+      "name": "VLC Streamer Pro",
+      "developer": "Hobbyist Software Limited",
+      "developerUrl": "https://apps.apple.com/au/developer/hobbyist-software-limited/id291218199?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/d3/94/09/d394097e-22af-cc93-e574-513ad3ea0229/AppIcon-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/vlc-streamer-pro/id410031728?uo=2",
+      "price": {
+        "amount": 12.99,
+        "currency": "AUD",
+        "formatted": "$12.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "21 Dec 2010"
+    },
+    {
+      "rank": 84,
+      "previousRank": 79,
+      "rankChange": -5,
       "isNew": false,
       "appleId": "333212643",
       "name": "Truth or Dare - 18+",
@@ -1762,9 +1872,9 @@
       "releaseDate": "07 Oct 2009"
     },
     {
-      "rank": 80,
-      "previousRank": 85,
-      "rankChange": 5,
+      "rank": 85,
+      "previousRank": 80,
+      "rankChange": -5,
       "isNew": false,
       "appleId": "417373312",
       "name": "Talking Carl",
@@ -1784,9 +1894,9 @@
       "releaseDate": "06 Mar 2011"
     },
     {
-      "rank": 81,
-      "previousRank": 86,
-      "rankChange": 5,
+      "rank": 86,
+      "previousRank": 81,
+      "rankChange": -5,
       "isNew": false,
       "appleId": "293760823",
       "name": "iFart - Fart Sounds App",
@@ -1806,9 +1916,9 @@
       "releaseDate": "12 Dec 2008"
     },
     {
-      "rank": 82,
-      "previousRank": 87,
-      "rankChange": 5,
+      "rank": 87,
+      "previousRank": 82,
+      "rankChange": -5,
       "isNew": false,
       "appleId": "329886711",
       "name": "EyeTV",
@@ -1828,9 +1938,9 @@
       "releaseDate": "28 Sep 2009"
     },
     {
-      "rank": 83,
-      "previousRank": 88,
-      "rankChange": 5,
+      "rank": 88,
+      "previousRank": 83,
+      "rankChange": -5,
       "isNew": false,
       "appleId": "480018989",
       "name": "Baldify - Go Bald",
@@ -1850,9 +1960,9 @@
       "releaseDate": "12 Dec 2011"
     },
     {
-      "rank": 84,
-      "previousRank": 89,
-      "rankChange": 5,
+      "rank": 89,
+      "previousRank": 84,
+      "rankChange": -5,
       "isNew": false,
       "appleId": "297244048",
       "name": "VLC Remote Pro!",
@@ -1872,9 +1982,9 @@
       "releaseDate": "28 Nov 2008"
     },
     {
-      "rank": 85,
-      "previousRank": 90,
-      "rankChange": 5,
+      "rank": 90,
+      "previousRank": 85,
+      "rankChange": -5,
       "isNew": false,
       "appleId": "380090605",
       "name": "Let's create! Pottery HD",
@@ -1894,9 +2004,9 @@
       "releaseDate": "15 Jul 2010"
     },
     {
-      "rank": 86,
-      "previousRank": 91,
-      "rankChange": 5,
+      "rank": 91,
+      "previousRank": 86,
+      "rankChange": -5,
       "isNew": false,
       "appleId": "294415285",
       "name": "Fake-A-Call ™",
@@ -1916,9 +2026,9 @@
       "releaseDate": "09 Nov 2008"
     },
     {
-      "rank": 87,
-      "previousRank": 92,
-      "rankChange": 5,
+      "rank": 92,
+      "previousRank": 87,
+      "rankChange": -5,
       "isNew": false,
       "appleId": "668576857",
       "name": "Mister Maker: Let’s Make It!",
@@ -1938,9 +2048,31 @@
       "releaseDate": "07 Aug 2013"
     },
     {
-      "rank": 88,
-      "previousRank": 93,
-      "rankChange": 5,
+      "rank": 93,
+      "previousRank": 72,
+      "rankChange": -21,
+      "isNew": false,
+      "appleId": "366246466",
+      "name": "BOV Turbo",
+      "developer": "Raffaele Albanese",
+      "developerUrl": "https://apps.apple.com/au/developer/raffaele-albanese/id476463376?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/9b/71/85/9b7185f9-ef9f-79c5-effc-082414bb806a/AppIcon-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-4.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/bov-turbo/id366246466?uo=2",
+      "price": {
+        "amount": 4.99,
+        "currency": "AUD",
+        "formatted": "$4.99"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "09 Apr 2010"
+    },
+    {
+      "rank": 94,
+      "previousRank": 88,
+      "rankChange": -6,
       "isNew": false,
       "appleId": "336802765",
       "name": "Glow Doodle",
@@ -1960,9 +2092,9 @@
       "releaseDate": "03 Nov 2009"
     },
     {
-      "rank": 89,
-      "previousRank": 94,
-      "rankChange": 5,
+      "rank": 95,
+      "previousRank": 89,
+      "rankChange": -6,
       "isNew": false,
       "appleId": "381671841",
       "name": "Big Button Box 2 sound effects",
@@ -1982,9 +2114,9 @@
       "releaseDate": "21 Aug 2010"
     },
     {
-      "rank": 90,
-      "previousRank": 96,
-      "rankChange": 6,
+      "rank": 96,
+      "previousRank": 90,
+      "rankChange": -6,
       "isNew": false,
       "appleId": "581983831",
       "name": "Beardify - Beard Photo Booth",
@@ -2004,9 +2136,9 @@
       "releaseDate": "11 Dec 2012"
     },
     {
-      "rank": 91,
-      "previousRank": 97,
-      "rankChange": 6,
+      "rank": 97,
+      "previousRank": 91,
+      "rankChange": -6,
       "isNew": false,
       "appleId": "284288607",
       "name": "Bubbles",
@@ -2026,9 +2158,9 @@
       "releaseDate": "12 Feb 2019"
     },
     {
-      "rank": 92,
-      "previousRank": 62,
-      "rankChange": -30,
+      "rank": 98,
+      "previousRank": 92,
+      "rankChange": -6,
       "isNew": false,
       "appleId": "1019167420",
       "name": "Hey Duggee: The Big Badge App",
@@ -2048,31 +2180,9 @@
       "releaseDate": "30 Jul 2015"
     },
     {
-      "rank": 93,
-      "previousRank": 98,
-      "rankChange": 5,
-      "isNew": false,
-      "appleId": "439628153",
-      "name": "My PlayHome",
-      "developer": "PlayHome Software Ltd",
-      "developerUrl": "https://apps.apple.com/au/developer/playhome-software-ltd/id879928013?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/8d/15/568d15c7-7e43-c80f-8a57-d92b2d38f08c/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/my-playhome/id439628153?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "AUD",
-        "formatted": "$5.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "27 May 2011"
-    },
-    {
-      "rank": 94,
-      "previousRank": 99,
-      "rankChange": 5,
+      "rank": 99,
+      "previousRank": 94,
+      "rankChange": -5,
       "isNew": false,
       "appleId": "635252156",
       "name": "Speak to Santa™ - Pro Edition",
@@ -2092,32 +2202,10 @@
       "releaseDate": "18 Jun 2013"
     },
     {
-      "rank": 95,
-      "previousRank": 100,
-      "rankChange": 5,
+      "rank": 100,
+      "previousRank": 96,
+      "rankChange": -4,
       "isNew": false,
-      "appleId": "447588825",
-      "name": "Wreck This App",
-      "developer": "Penguin Group USA",
-      "developerUrl": "https://apps.apple.com/au/developer/penguin-group-usa/id297541127?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/e8/fc/7c/e8fc7c58-047b-362a-2c40-579a37341c51/AppIcon-1x_U007emarketing-85-220-6.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/wreck-this-app/id447588825?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "AUD",
-        "formatted": "$5.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "19 Jul 2011"
-    },
-    {
-      "rank": 96,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
       "appleId": "417603889",
       "name": "Laser Lights",
       "developer": "PDJ Apps",
@@ -2134,94 +2222,6 @@
         "name": "Entertainment"
       },
       "releaseDate": "05 Feb 2011"
-    },
-    {
-      "rank": 97,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1317265106",
-      "name": "Die With Me",
-      "developer": "Dries Depoorter",
-      "developerUrl": "https://apps.apple.com/au/developer/dries-depoorter/id1317265105?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/12/c2/84/12c284ae-faf2-ba34-7689-5901e9677bf5/AppIcon-0-1x_U007emarketing-0-0-85-220-7.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/die-with-me/id1317265106?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "AUD",
-        "formatted": "$1.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "29 Dec 2017"
-    },
-    {
-      "rank": 98,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "567141387",
-      "name": "Vampify - Turn into a Vampire",
-      "developer": "Apptly LLC",
-      "developerUrl": "https://apps.apple.com/au/developer/apptly-llc/id480016024?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/35/0d/d5/350dd511-db3c-a1ac-1b34-df89b05b5b78/AppIcon-0-1x_U007emarketing-0-0-85-220-0-4.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/vampify-turn-into-a-vampire/id567141387?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "AUD",
-        "formatted": "$1.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "23 Oct 2012"
-    },
-    {
-      "rank": 99,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "529433904",
-      "name": "Gun Movie FX",
-      "developer": "Outerspacious Software LLC",
-      "developerUrl": "https://apps.apple.com/au/developer/outerspacious-software-llc/id529433907?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1c/fb/4a/1cfb4adf-5891-186d-38ce-b657de0efc2a/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/gun-movie-fx/id529433904?uo=2",
-      "price": {
-        "amount": 7.99,
-        "currency": "AUD",
-        "formatted": "$7.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "30 May 2012"
-    },
-    {
-      "rank": 100,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "395767185",
-      "name": "Tesla Toy",
-      "developer": "PDJ Apps",
-      "developerUrl": "https://apps.apple.com/au/developer/pdj-apps/id290231771?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/25/60/29/25602996-c563-1b78-c399-1d0f05c23e9e/AppIcon-1x_U007emarketing-85-220-0-5.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/tesla-toy/id395767185?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "AUD",
-        "formatted": "$2.99"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "07 Oct 2010"
     }
   ]
 }
