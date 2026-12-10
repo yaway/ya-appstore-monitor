@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "snapshotDate": "2026-12-09",
-  "collectedAt": "2026-12-09T12:29:23.819Z",
-  "sourceUpdatedAt": "2026-12-09T04:29:23-07:00",
+  "snapshotDate": "2026-12-10",
+  "collectedAt": "2026-12-10T15:11:44.572Z",
+  "sourceUpdatedAt": "2026-12-10T07:11:44-07:00",
   "source": "Apple iTunes RSS",
   "sourceUrl": "https://itunes.apple.com/in/rss/toppaidapplications/limit=100/genre=6001/json",
   "chartType": "paid",
@@ -17,16 +17,38 @@
     "name": "天气"
   },
   "requestedLimit": 100,
-  "expectedCount": 97,
-  "actualCount": 97,
+  "expectedCount": 96,
+  "actualCount": 96,
   "status": "complete",
   "issues": [],
-  "previousSnapshotDate": "2026-12-08",
+  "previousSnapshotDate": "2026-12-09",
   "apps": [
     {
       "rank": 1,
-      "previousRank": 64,
-      "rankChange": 63,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6746417309",
+      "name": "ridespot",
+      "developer": "Sven Schimmelpfennig",
+      "developerUrl": "https://apps.apple.com/in/developer/sven-schimmelpfennig/id1816738998?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2a/82/95/2a82951b-6e28-5a40-cde2-6f0ee1bb2110/AppIcon-0-1x_U007epad-0-1-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/ridespot/id6746417309?uo=2",
+      "price": {
+        "amount": 99,
+        "currency": "INR",
+        "formatted": "₹ 99"
+      },
+      "primaryCategory": {
+        "id": "6001",
+        "name": "Weather"
+      },
+      "releaseDate": "29 May 2025"
+    },
+    {
+      "rank": 2,
+      "previousRank": 1,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6499097141",
       "name": "Little Weather: Rain Radar",
@@ -46,10 +68,10 @@
       "releaseDate": "12 August 2024"
     },
     {
-      "rank": 2,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
+      "rank": 3,
+      "previousRank": 2,
+      "rankChange": -1,
+      "isNew": false,
       "appleId": "6785528266",
       "name": "Hyperlocal Weather & Radar",
       "developer": "Hyperlocal Weather App Yazilim Limited Sirketi",
@@ -68,53 +90,9 @@
       "releaseDate": "02 July 2026"
     },
     {
-      "rank": 3,
-      "previousRank": 1,
-      "rankChange": -2,
-      "isNew": false,
-      "appleId": "1437256011",
-      "name": "Live Weather Pro- Forecast",
-      "developer": "Zhi Sys Limited",
-      "developerUrl": "https://apps.apple.com/in/developer/zhi-sys-limited/id6776286013?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/58/ba/51/58ba5105-f299-f99d-ed32-12a1ce667ee3/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/live-weather-pro-forecast/id1437256011?uo=2",
-      "price": {
-        "amount": 99,
-        "currency": "INR",
-        "formatted": "₹ 99"
-      },
-      "primaryCategory": {
-        "id": "6001",
-        "name": "Weather"
-      },
-      "releaseDate": "29 September 2018"
-    },
-    {
       "rank": 4,
-      "previousRank": 2,
-      "rankChange": -2,
-      "isNew": false,
-      "appleId": "322811729",
-      "name": "Snowtam Lite",
-      "developer": "Brendan Wholihan",
-      "developerUrl": "https://apps.apple.com/in/developer/brendan-wholihan/id322811732?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple1/v4/55/87/d5/5587d512-615b-ddae-b042-3e55e9176ed7/pr_source.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/snowtam-lite/id322811729?uo=2",
-      "price": {
-        "amount": 99,
-        "currency": "INR",
-        "formatted": "₹ 99"
-      },
-      "primaryCategory": {
-        "id": "6001",
-        "name": "Weather"
-      },
-      "releaseDate": "17 July 2009"
-    },
-    {
-      "rank": 5,
-      "previousRank": 3,
-      "rankChange": -2,
+      "previousRank": 5,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "379869627",
       "name": "Living Earth - Clock & Weather",
@@ -134,9 +112,9 @@
       "releaseDate": "17 August 2010"
     },
     {
-      "rank": 6,
-      "previousRank": 4,
-      "rankChange": -2,
+      "rank": 5,
+      "previousRank": 6,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "294631159",
       "name": "WeatherPro",
@@ -156,9 +134,9 @@
       "releaseDate": "10 November 2008"
     },
     {
-      "rank": 7,
-      "previousRank": 5,
-      "rankChange": -2,
+      "rank": 6,
+      "previousRank": 7,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "378120971",
       "name": "AeroWeather Pro",
@@ -178,9 +156,31 @@
       "releaseDate": "30 June 2010"
     },
     {
+      "rank": 7,
+      "previousRank": 3,
+      "rankChange": -4,
+      "isNew": false,
+      "appleId": "1437256011",
+      "name": "Live Weather Pro- Forecast",
+      "developer": "Zhi Sys Limited",
+      "developerUrl": "https://apps.apple.com/in/developer/zhi-sys-limited/id6776286013?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/58/ba/51/58ba5105-f299-f99d-ed32-12a1ce667ee3/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/live-weather-pro-forecast/id1437256011?uo=2",
+      "price": {
+        "amount": 99,
+        "currency": "INR",
+        "formatted": "₹ 99"
+      },
+      "primaryCategory": {
+        "id": "6001",
+        "name": "Weather"
+      },
+      "releaseDate": "29 September 2018"
+    },
+    {
       "rank": 8,
-      "previousRank": 6,
-      "rankChange": -2,
+      "previousRank": 8,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1075462280",
       "name": "My Aurora Forecast Pro",
@@ -201,8 +201,8 @@
     },
     {
       "rank": 9,
-      "previousRank": 7,
-      "rankChange": -2,
+      "previousRank": 9,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1449893235",
       "name": "Earthquake Network",
@@ -223,8 +223,8 @@
     },
     {
       "rank": 10,
-      "previousRank": 8,
-      "rankChange": -2,
+      "previousRank": 10,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "401533966",
       "name": "eWeather HD - Weather & Alerts",
@@ -245,8 +245,8 @@
     },
     {
       "rank": 11,
-      "previousRank": 9,
-      "rankChange": -2,
+      "previousRank": 11,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "495546638",
       "name": "Thermo-hygrometer",
@@ -267,8 +267,8 @@
     },
     {
       "rank": 12,
-      "previousRank": 10,
-      "rankChange": -2,
+      "previousRank": 12,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "322814201",
       "name": "Snowtam",
@@ -289,8 +289,8 @@
     },
     {
       "rank": 13,
-      "previousRank": 11,
-      "rankChange": -2,
+      "previousRank": 13,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "639101137",
       "name": "Living Weather HD +",
@@ -311,8 +311,8 @@
     },
     {
       "rank": 14,
-      "previousRank": 12,
-      "rankChange": -2,
+      "previousRank": 14,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "975770717",
       "name": "My Earthquake Alerts Pro",
@@ -333,8 +333,8 @@
     },
     {
       "rank": 15,
-      "previousRank": 13,
-      "rankChange": -2,
+      "previousRank": 15,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "336901296",
       "name": "Windfinder Pro: Wind & Weather",
@@ -355,8 +355,8 @@
     },
     {
       "rank": 16,
-      "previousRank": 14,
-      "rankChange": -2,
+      "previousRank": 16,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1104649303",
       "name": "My Moon Phase Pro - Alerts",
@@ -377,8 +377,8 @@
     },
     {
       "rank": 17,
-      "previousRank": 15,
-      "rankChange": -2,
+      "previousRank": 17,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "608515289",
       "name": "Weather Mate Pro - Forecast",
@@ -399,8 +399,8 @@
     },
     {
       "rank": 18,
-      "previousRank": 16,
-      "rankChange": -2,
+      "previousRank": 18,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "488674899",
       "name": "Rain Radar Pro - Live Forecast",
@@ -421,8 +421,8 @@
     },
     {
       "rank": 19,
-      "previousRank": 17,
-      "rankChange": -2,
+      "previousRank": 19,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1608949422",
       "name": "Metar-Taf",
@@ -443,8 +443,8 @@
     },
     {
       "rank": 20,
-      "previousRank": 18,
-      "rankChange": -2,
+      "previousRank": 20,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "606193225",
       "name": "YoWindow Weather",
@@ -465,8 +465,30 @@
     },
     {
       "rank": 21,
-      "previousRank": 19,
-      "rankChange": -2,
+      "previousRank": 4,
+      "rankChange": -17,
+      "isNew": false,
+      "appleId": "322811729",
+      "name": "Snowtam Lite",
+      "developer": "Brendan Wholihan",
+      "developerUrl": "https://apps.apple.com/in/developer/brendan-wholihan/id322811732?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple1/v4/55/87/d5/5587d512-615b-ddae-b042-3e55e9176ed7/pr_source.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/snowtam-lite/id322811729?uo=2",
+      "price": {
+        "amount": 99,
+        "currency": "INR",
+        "formatted": "₹ 99"
+      },
+      "primaryCategory": {
+        "id": "6001",
+        "name": "Weather"
+      },
+      "releaseDate": "17 July 2009"
+    },
+    {
+      "rank": 22,
+      "previousRank": 21,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1224548795",
       "name": "SunPath",
@@ -486,9 +508,9 @@
       "releaseDate": "12 April 2017"
     },
     {
-      "rank": 22,
-      "previousRank": 20,
-      "rankChange": -2,
+      "rank": 23,
+      "previousRank": 22,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "491537291",
       "name": "Sol: Sun Clock",
@@ -508,9 +530,9 @@
       "releaseDate": "06 January 2012"
     },
     {
-      "rank": 23,
-      "previousRank": 21,
-      "rankChange": -2,
+      "rank": 24,
+      "previousRank": 23,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1080118736",
       "name": "Golden Hour One",
@@ -530,9 +552,9 @@
       "releaseDate": "02 September 2016"
     },
     {
-      "rank": 24,
-      "previousRank": 22,
-      "rankChange": -2,
+      "rank": 25,
+      "previousRank": 24,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "305728705",
       "name": "WeatherCyclopedia™ Premium",
@@ -552,9 +574,9 @@
       "releaseDate": "21 February 2009"
     },
     {
-      "rank": 25,
-      "previousRank": 23,
-      "rankChange": -2,
+      "rank": 26,
+      "previousRank": 25,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "314376561",
       "name": "AviationABB - Aviation Abbreviation and Airport Code",
@@ -574,9 +596,9 @@
       "releaseDate": "05 May 2009"
     },
     {
-      "rank": 26,
-      "previousRank": 24,
-      "rankChange": -2,
+      "rank": 27,
+      "previousRank": 26,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "473165402",
       "name": "Mooncast",
@@ -596,9 +618,9 @@
       "releaseDate": "27 October 2011"
     },
     {
-      "rank": 27,
-      "previousRank": 25,
-      "rankChange": -2,
+      "rank": 28,
+      "previousRank": 27,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1104486867",
       "name": "Partly Sunny",
@@ -618,9 +640,9 @@
       "releaseDate": "16 November 2016"
     },
     {
-      "rank": 28,
-      "previousRank": 26,
-      "rankChange": -2,
+      "rank": 29,
+      "previousRank": 28,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1278650505",
       "name": "Pixel Weather - Forecast",
@@ -640,9 +662,9 @@
       "releaseDate": "07 September 2017"
     },
     {
-      "rank": 29,
-      "previousRank": 27,
-      "rankChange": -2,
+      "rank": 30,
+      "previousRank": 29,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "294937581",
       "name": "Sun n Moon",
@@ -662,53 +684,9 @@
       "releaseDate": "30 October 2008"
     },
     {
-      "rank": 30,
-      "previousRank": 29,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "716023568",
-      "name": "Hygrometer - Air humidity",
-      "developer": "LionsApp di Nallbati Elton",
-      "developerUrl": "https://apps.apple.com/in/developer/lionsapp-di-nallbati-elton/id432915499?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/b6/80/39b6802a-209a-7d4c-afea-3c3b023e4b69/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/hygrometer-air-humidity/id716023568?uo=2",
-      "price": {
-        "amount": 299,
-        "currency": "INR",
-        "formatted": "₹ 299"
-      },
-      "primaryCategory": {
-        "id": "6001",
-        "name": "Weather"
-      },
-      "releaseDate": "16 October 2013"
-    },
-    {
       "rank": 31,
-      "previousRank": 28,
-      "rankChange": -3,
-      "isNew": false,
-      "appleId": "1309507749",
-      "name": "Thermometer X ++ Digital Temp",
-      "developer": "Christian Koch",
-      "developerUrl": "https://apps.apple.com/in/developer/christian-koch/id527984959?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/aa/e6/74/aae674c4-fea1-d012-878e-41d239ef1b45/AppIcon-0-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-10.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/thermometer-x-digital-temp/id1309507749?uo=2",
-      "price": {
-        "amount": 199,
-        "currency": "INR",
-        "formatted": "₹ 199"
-      },
-      "primaryCategory": {
-        "id": "6001",
-        "name": "Weather"
-      },
-      "releaseDate": "03 December 2017"
-    },
-    {
-      "rank": 32,
-      "previousRank": 30,
-      "rankChange": -2,
+      "previousRank": 32,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "409985317",
       "name": "Temperature App",
@@ -728,9 +706,53 @@
       "releaseDate": "19 December 2010"
     },
     {
+      "rank": 32,
+      "previousRank": 30,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "716023568",
+      "name": "Hygrometer - Air humidity",
+      "developer": "LionsApp di Nallbati Elton",
+      "developerUrl": "https://apps.apple.com/in/developer/lionsapp-di-nallbati-elton/id432915499?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/b6/80/39b6802a-209a-7d4c-afea-3c3b023e4b69/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/hygrometer-air-humidity/id716023568?uo=2",
+      "price": {
+        "amount": 299,
+        "currency": "INR",
+        "formatted": "₹ 299"
+      },
+      "primaryCategory": {
+        "id": "6001",
+        "name": "Weather"
+      },
+      "releaseDate": "16 October 2013"
+    },
+    {
       "rank": 33,
       "previousRank": 31,
       "rankChange": -2,
+      "isNew": false,
+      "appleId": "1309507749",
+      "name": "Thermometer X ++ Digital Temp",
+      "developer": "Christian Koch",
+      "developerUrl": "https://apps.apple.com/in/developer/christian-koch/id527984959?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/aa/e6/74/aae674c4-fea1-d012-878e-41d239ef1b45/AppIcon-0-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-10.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/thermometer-x-digital-temp/id1309507749?uo=2",
+      "price": {
+        "amount": 199,
+        "currency": "INR",
+        "formatted": "₹ 199"
+      },
+      "primaryCategory": {
+        "id": "6001",
+        "name": "Weather"
+      },
+      "releaseDate": "03 December 2017"
+    },
+    {
+      "rank": 34,
+      "previousRank": 33,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "804031883",
       "name": "My Tide Times Pro - Tide Chart",
@@ -750,9 +772,9 @@
       "releaseDate": "10 February 2014"
     },
     {
-      "rank": 34,
-      "previousRank": 32,
-      "rankChange": -2,
+      "rank": 35,
+      "previousRank": 34,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "610493235",
       "name": "World Now",
@@ -772,9 +794,9 @@
       "releaseDate": "07 March 2013"
     },
     {
-      "rank": 35,
-      "previousRank": 33,
-      "rankChange": -2,
+      "rank": 36,
+      "previousRank": 35,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "471629622",
       "name": "WeatherMap+",
@@ -794,9 +816,9 @@
       "releaseDate": "05 December 2011"
     },
     {
-      "rank": 36,
-      "previousRank": 34,
-      "rankChange": -2,
+      "rank": 37,
+      "previousRank": 36,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1016528618",
       "name": "Tides PRO - Tide Times",
@@ -816,9 +838,9 @@
       "releaseDate": "22 September 2015"
     },
     {
-      "rank": 37,
-      "previousRank": 35,
-      "rankChange": -2,
+      "rank": 38,
+      "previousRank": 37,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1229373235",
       "name": "Anemometer for phone",
@@ -838,9 +860,9 @@
       "releaseDate": "02 May 2017"
     },
     {
-      "rank": 38,
-      "previousRank": 36,
-      "rankChange": -2,
+      "rank": 39,
+      "previousRank": 38,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "945662966",
       "name": "Weather Radar Pro",
@@ -860,9 +882,9 @@
       "releaseDate": "16 December 2014"
     },
     {
-      "rank": 39,
-      "previousRank": 37,
-      "rankChange": -2,
+      "rank": 40,
+      "previousRank": 39,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "417401887",
       "name": "WeatherTrack GRIB",
@@ -882,31 +904,9 @@
       "releaseDate": "07 February 2011"
     },
     {
-      "rank": 40,
-      "previousRank": 38,
-      "rankChange": -2,
-      "isNew": false,
-      "appleId": "916760091",
-      "name": "Gismeteo",
-      "developer": "Roman Shmelkin",
-      "developerUrl": "https://apps.apple.com/in/developer/roman-shmelkin/id419371999?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/b4/ff/cdb4ff01-ef2b-b433-ddaa-6d26e34ab09e/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/gismeteo/id916760091?uo=2",
-      "price": {
-        "amount": 199,
-        "currency": "INR",
-        "formatted": "₹ 199"
-      },
-      "primaryCategory": {
-        "id": "6001",
-        "name": "Weather"
-      },
-      "releaseDate": "24 September 2014"
-    },
-    {
       "rank": 41,
-      "previousRank": 40,
-      "rankChange": -1,
+      "previousRank": 41,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1492559559",
       "name": "Northern Lights Forecast",
@@ -927,30 +927,30 @@
     },
     {
       "rank": 42,
-      "previousRank": 39,
-      "rankChange": -3,
+      "previousRank": 40,
+      "rankChange": -2,
       "isNew": false,
-      "appleId": "1314407112",
-      "name": "Fishing Barometer - Fishermen",
-      "developer": "LionsApp di Nallbati Elton",
-      "developerUrl": "https://apps.apple.com/in/developer/lionsapp-di-nallbati-elton/id432915499?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/52/4b/d5524b67-9b75-2c58-1c0f-f816c68ab3e8/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/fishing-barometer-fishermen/id1314407112?uo=2",
+      "appleId": "916760091",
+      "name": "Gismeteo",
+      "developer": "Roman Shmelkin",
+      "developerUrl": "https://apps.apple.com/in/developer/roman-shmelkin/id419371999?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/b4/ff/cdb4ff01-ef2b-b433-ddaa-6d26e34ab09e/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/gismeteo/id916760091?uo=2",
       "price": {
-        "amount": 499,
+        "amount": 199,
         "currency": "INR",
-        "formatted": "₹ 499"
+        "formatted": "₹ 199"
       },
       "primaryCategory": {
         "id": "6001",
         "name": "Weather"
       },
-      "releaseDate": "17 December 2017"
+      "releaseDate": "24 September 2014"
     },
     {
       "rank": 43,
-      "previousRank": 41,
-      "rankChange": -2,
+      "previousRank": 43,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "394199597",
       "name": "HF Weather Fax",
@@ -971,8 +971,8 @@
     },
     {
       "rank": 44,
-      "previousRank": 42,
-      "rankChange": -2,
+      "previousRank": 44,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "366765248",
       "name": "Wind Seeker",
@@ -993,8 +993,8 @@
     },
     {
       "rank": 45,
-      "previousRank": 43,
-      "rankChange": -2,
+      "previousRank": 45,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "558257741",
       "name": "Orbit: Sun Position",
@@ -1015,8 +1015,8 @@
     },
     {
       "rank": 46,
-      "previousRank": 44,
-      "rankChange": -2,
+      "previousRank": 46,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "540120977",
       "name": "Scope Nights Astronomy Weather",
@@ -1037,8 +1037,8 @@
     },
     {
       "rank": 47,
-      "previousRank": 45,
-      "rankChange": -2,
+      "previousRank": 47,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "299504833",
       "name": "WeatherOnline",
@@ -1059,8 +1059,30 @@
     },
     {
       "rank": 48,
-      "previousRank": 46,
-      "rankChange": -2,
+      "previousRank": 42,
+      "rankChange": -6,
+      "isNew": false,
+      "appleId": "1314407112",
+      "name": "Fishing Barometer - Fishermen",
+      "developer": "LionsApp di Nallbati Elton",
+      "developerUrl": "https://apps.apple.com/in/developer/lionsapp-di-nallbati-elton/id432915499?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/52/4b/d5524b67-9b75-2c58-1c0f-f816c68ab3e8/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/fishing-barometer-fishermen/id1314407112?uo=2",
+      "price": {
+        "amount": 499,
+        "currency": "INR",
+        "formatted": "₹ 499"
+      },
+      "primaryCategory": {
+        "id": "6001",
+        "name": "Weather"
+      },
+      "releaseDate": "17 December 2017"
+    },
+    {
+      "rank": 49,
+      "previousRank": 48,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "992351930",
       "name": "Rain Radar Live: Weather Map +",
@@ -1080,9 +1102,9 @@
       "releaseDate": "23 June 2015"
     },
     {
-      "rank": 49,
-      "previousRank": 47,
-      "rankChange": -2,
+      "rank": 50,
+      "previousRank": 49,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1032783648",
       "name": "Moon phases calendar and sky",
@@ -1102,9 +1124,9 @@
       "releaseDate": "03 October 2015"
     },
     {
-      "rank": 50,
-      "previousRank": 48,
-      "rankChange": -2,
+      "rank": 51,
+      "previousRank": 50,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "970644763",
       "name": "The Weather Station",
@@ -1124,15 +1146,15 @@
       "releaseDate": "10 May 2015"
     },
     {
-      "rank": 51,
-      "previousRank": 49,
-      "rankChange": -2,
+      "rank": 52,
+      "previousRank": 51,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "912237070",
       "name": "Anemometer: Wind speed",
       "developer": "LionsApp di Nallbati Elton",
       "developerUrl": "https://apps.apple.com/in/developer/lionsapp-di-nallbati-elton/id432915499?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/4c/ba/574cba40-cee3-9c47-24c8-50e75387abeb/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c1/3f/f9/c13ff9e2-affc-1e7f-fc20-16d9398566f5/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
       "storeUrl": "https://apps.apple.com/in/app/anemometer-wind-speed/id912237070?uo=2",
       "price": {
         "amount": 299,
@@ -1146,9 +1168,9 @@
       "releaseDate": "10 September 2014"
     },
     {
-      "rank": 52,
-      "previousRank": 50,
-      "rankChange": -2,
+      "rank": 53,
+      "previousRank": 52,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "807571731",
       "name": "Moon Phase & Sun Rise/Set",
@@ -1168,9 +1190,9 @@
       "releaseDate": "18 March 2014"
     },
     {
-      "rank": 53,
-      "previousRank": 51,
-      "rankChange": -2,
+      "rank": 54,
+      "previousRank": 53,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "323268113",
       "name": "NAIPS",
@@ -1190,9 +1212,9 @@
       "releaseDate": "20 July 2009"
     },
     {
-      "rank": 54,
-      "previousRank": 52,
-      "rankChange": -2,
+      "rank": 55,
+      "previousRank": 54,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1513961241",
       "name": "Crosswind Calculator Pro",
@@ -1212,9 +1234,9 @@
       "releaseDate": "19 May 2020"
     },
     {
-      "rank": 55,
-      "previousRank": 53,
-      "rankChange": -2,
+      "rank": 56,
+      "previousRank": 55,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1090670687",
       "name": "FLYR Preflight",
@@ -1234,9 +1256,9 @@
       "releaseDate": "10 May 2016"
     },
     {
-      "rank": 56,
-      "previousRank": 54,
-      "rankChange": -2,
+      "rank": 57,
+      "previousRank": 56,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1053736323",
       "name": "Xasteria Plus - Astro Weather",
@@ -1256,9 +1278,9 @@
       "releaseDate": "15 September 2020"
     },
     {
-      "rank": 57,
-      "previousRank": 55,
-      "rankChange": -2,
+      "rank": 58,
+      "previousRank": 57,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "769602146",
       "name": "Barometer - Air Pressure",
@@ -1278,8 +1300,8 @@
       "releaseDate": "11 December 2013"
     },
     {
-      "rank": 58,
-      "previousRank": 57,
+      "rank": 59,
+      "previousRank": 58,
       "rankChange": -1,
       "isNew": false,
       "appleId": "1481127656",
@@ -1300,8 +1322,8 @@
       "releaseDate": "02 October 2019"
     },
     {
-      "rank": 59,
-      "previousRank": 58,
+      "rank": 60,
+      "previousRank": 59,
       "rankChange": -1,
       "isNew": false,
       "appleId": "1422605014",
@@ -1322,8 +1344,8 @@
       "releaseDate": "24 August 2018"
     },
     {
-      "rank": 60,
-      "previousRank": 59,
+      "rank": 61,
+      "previousRank": 60,
       "rankChange": -1,
       "isNew": false,
       "appleId": "529677249",
@@ -1344,8 +1366,8 @@
       "releaseDate": "30 May 2012"
     },
     {
-      "rank": 61,
-      "previousRank": 60,
+      "rank": 62,
+      "previousRank": 61,
       "rankChange": -1,
       "isNew": false,
       "appleId": "368484454",
@@ -1366,31 +1388,9 @@
       "releaseDate": "23 April 2010"
     },
     {
-      "rank": 62,
-      "previousRank": 56,
-      "rankChange": -6,
-      "isNew": false,
-      "appleId": "6761026960",
-      "name": "Weather Time Widget",
-      "developer": "LaunchSpace LLC",
-      "developerUrl": "https://apps.apple.com/in/developer/launchspace-llc/id1879717108?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/35/aa/2535aa9c-7dd1-52bd-34f3-650a1065271b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/weather-time-widget/id6761026960?uo=2",
-      "price": {
-        "amount": 99,
-        "currency": "INR",
-        "formatted": "₹ 99"
-      },
-      "primaryCategory": {
-        "id": "6001",
-        "name": "Weather"
-      },
-      "releaseDate": "25 March 2026"
-    },
-    {
       "rank": 63,
-      "previousRank": 61,
-      "rankChange": -2,
+      "previousRank": 63,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "591672198",
       "name": "Aviation weather",
@@ -1411,8 +1411,8 @@
     },
     {
       "rank": 64,
-      "previousRank": 62,
-      "rankChange": -2,
+      "previousRank": 64,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "508064644",
       "name": "Earthquakes Pro",
@@ -1433,8 +1433,8 @@
     },
     {
       "rank": 65,
-      "previousRank": 63,
-      "rankChange": -2,
+      "previousRank": 65,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "429394638",
       "name": "PocketGrib",
@@ -1455,8 +1455,8 @@
     },
     {
       "rank": 66,
-      "previousRank": 65,
-      "rankChange": -1,
+      "previousRank": 66,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1439422081",
       "name": "Weather : Weather forecast Pro",
@@ -1477,8 +1477,8 @@
     },
     {
       "rank": 67,
-      "previousRank": 66,
-      "rankChange": -1,
+      "previousRank": 67,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1175757480",
       "name": "Thermo Hygrometer",
@@ -1499,8 +1499,8 @@
     },
     {
       "rank": 68,
-      "previousRank": 67,
-      "rankChange": -1,
+      "previousRank": 68,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1174281818",
       "name": "Barometer Plus - Altimeter PRO",
@@ -1521,7 +1521,29 @@
     },
     {
       "rank": 69,
-      "previousRank": 68,
+      "previousRank": 62,
+      "rankChange": -7,
+      "isNew": false,
+      "appleId": "6761026960",
+      "name": "Weather Time Widget",
+      "developer": "LaunchSpace LLC",
+      "developerUrl": "https://apps.apple.com/in/developer/launchspace-llc/id1879717108?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/35/aa/2535aa9c-7dd1-52bd-34f3-650a1065271b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/weather-time-widget/id6761026960?uo=2",
+      "price": {
+        "amount": 99,
+        "currency": "INR",
+        "formatted": "₹ 99"
+      },
+      "primaryCategory": {
+        "id": "6001",
+        "name": "Weather"
+      },
+      "releaseDate": "25 March 2026"
+    },
+    {
+      "rank": 70,
+      "previousRank": 69,
       "rankChange": -1,
       "isNew": false,
       "appleId": "1455218195",
@@ -1542,8 +1564,8 @@
       "releaseDate": "27 July 2019"
     },
     {
-      "rank": 70,
-      "previousRank": 69,
+      "rank": 71,
+      "previousRank": 70,
       "rankChange": -1,
       "isNew": false,
       "appleId": "1146608794",
@@ -1564,8 +1586,8 @@
       "releaseDate": "10 September 2016"
     },
     {
-      "rank": 71,
-      "previousRank": 70,
+      "rank": 72,
+      "previousRank": 71,
       "rankChange": -1,
       "isNew": false,
       "appleId": "1020486527",
@@ -1586,8 +1608,8 @@
       "releaseDate": "25 July 2015"
     },
     {
-      "rank": 72,
-      "previousRank": 71,
+      "rank": 73,
+      "previousRank": 72,
       "rankChange": -1,
       "isNew": false,
       "appleId": "1011499945",
@@ -1608,8 +1630,8 @@
       "releaseDate": "15 August 2015"
     },
     {
-      "rank": 73,
-      "previousRank": 72,
+      "rank": 74,
+      "previousRank": 73,
       "rankChange": -1,
       "isNew": false,
       "appleId": "897511324",
@@ -1630,8 +1652,8 @@
       "releaseDate": "19 July 2014"
     },
     {
-      "rank": 74,
-      "previousRank": 73,
+      "rank": 75,
+      "previousRank": 74,
       "rankChange": -1,
       "isNew": false,
       "appleId": "839923054",
@@ -1652,8 +1674,8 @@
       "releaseDate": "08 April 2014"
     },
     {
-      "rank": 75,
-      "previousRank": 74,
+      "rank": 76,
+      "previousRank": 75,
       "rankChange": -1,
       "isNew": false,
       "appleId": "414194259",
@@ -1674,8 +1696,8 @@
       "releaseDate": "23 January 2011"
     },
     {
-      "rank": 76,
-      "previousRank": 75,
+      "rank": 77,
+      "previousRank": 76,
       "rankChange": -1,
       "isNew": false,
       "appleId": "1439881811",
@@ -1696,8 +1718,8 @@
       "releaseDate": "26 May 2019"
     },
     {
-      "rank": 77,
-      "previousRank": 76,
+      "rank": 78,
+      "previousRank": 77,
       "rankChange": -1,
       "isNew": false,
       "appleId": "1000246864",
@@ -1718,8 +1740,8 @@
       "releaseDate": "05 February 2016"
     },
     {
-      "rank": 78,
-      "previousRank": 77,
+      "rank": 79,
+      "previousRank": 78,
       "rankChange": -1,
       "isNew": false,
       "appleId": "547934690",
@@ -1740,8 +1762,8 @@
       "releaseDate": "06 August 2012"
     },
     {
-      "rank": 79,
-      "previousRank": 78,
+      "rank": 80,
+      "previousRank": 79,
       "rankChange": -1,
       "isNew": false,
       "appleId": "455218380",
@@ -1762,8 +1784,8 @@
       "releaseDate": "08 August 2011"
     },
     {
-      "rank": 80,
-      "previousRank": 79,
+      "rank": 81,
+      "previousRank": 80,
       "rankChange": -1,
       "isNew": false,
       "appleId": "419841529",
@@ -1784,8 +1806,8 @@
       "releaseDate": "18 February 2011"
     },
     {
-      "rank": 81,
-      "previousRank": 80,
+      "rank": 82,
+      "previousRank": 81,
       "rankChange": -1,
       "isNew": false,
       "appleId": "1518841947",
@@ -1806,31 +1828,9 @@
       "releaseDate": "18 June 2020"
     },
     {
-      "rank": 82,
-      "previousRank": 81,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "1498504358",
-      "name": "Windsock: Wind and Weather",
-      "developer": "LionsApp di Nallbati Elton",
-      "developerUrl": "https://apps.apple.com/in/developer/lionsapp-di-nallbati-elton/id432915499?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/27/01/cf/2701cf1e-8c3c-0f51-506a-b4d2073385ac/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/windsock-wind-and-weather/id1498504358?uo=2",
-      "price": {
-        "amount": 299,
-        "currency": "INR",
-        "formatted": "₹ 299"
-      },
-      "primaryCategory": {
-        "id": "6001",
-        "name": "Weather"
-      },
-      "releaseDate": "25 March 2020"
-    },
-    {
       "rank": 83,
-      "previousRank": 82,
-      "rankChange": -1,
+      "previousRank": 83,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1341392811",
       "name": "InstantWeather: Local Forecast",
@@ -1851,8 +1851,8 @@
     },
     {
       "rank": 84,
-      "previousRank": 83,
-      "rankChange": -1,
+      "previousRank": 84,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1198962475",
       "name": "Sun & Moon 3D Planetarium Pro",
@@ -1873,8 +1873,8 @@
     },
     {
       "rank": 85,
-      "previousRank": 84,
-      "rankChange": -1,
+      "previousRank": 85,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1181171736",
       "name": "NOAA Aviation PRO Live Weather",
@@ -1895,8 +1895,8 @@
     },
     {
       "rank": 86,
-      "previousRank": 85,
-      "rankChange": -1,
+      "previousRank": 86,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1161371495",
       "name": "Power Outage - Live Monitor",
@@ -1917,8 +1917,8 @@
     },
     {
       "rank": 87,
-      "previousRank": 86,
-      "rankChange": -1,
+      "previousRank": 87,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "908649054",
       "name": "widget weather",
@@ -1939,8 +1939,8 @@
     },
     {
       "rank": 88,
-      "previousRank": 87,
-      "rankChange": -1,
+      "previousRank": 88,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "839999161",
       "name": "Thermometer: Local Temperature",
@@ -1961,8 +1961,8 @@
     },
     {
       "rank": 89,
-      "previousRank": 88,
-      "rankChange": -1,
+      "previousRank": 89,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "410148139",
       "name": "NOAA Weather Radio",
@@ -1983,8 +1983,8 @@
     },
     {
       "rank": 90,
-      "previousRank": 89,
-      "rankChange": -1,
+      "previousRank": 90,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1622064157",
       "name": "Sismo: Vibration Meter & Alert",
@@ -2005,8 +2005,8 @@
     },
     {
       "rank": 91,
-      "previousRank": 90,
-      "rankChange": -1,
+      "previousRank": 91,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "778610321",
       "name": "Madeira Weather",
@@ -2027,8 +2027,8 @@
     },
     {
       "rank": 92,
-      "previousRank": 91,
-      "rankChange": -1,
+      "previousRank": 92,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "643827868",
       "name": "Solar Exposure Lite",
@@ -2049,8 +2049,8 @@
     },
     {
       "rank": 93,
-      "previousRank": 92,
-      "rankChange": -1,
+      "previousRank": 93,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "419048258",
       "name": "Radar Pro",
@@ -2071,8 +2071,8 @@
     },
     {
       "rank": 94,
-      "previousRank": 93,
-      "rankChange": -1,
+      "previousRank": 94,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "389042852",
       "name": "Thunderstorm Calculator",
@@ -2093,8 +2093,8 @@
     },
     {
       "rank": 95,
-      "previousRank": 94,
-      "rankChange": -1,
+      "previousRank": 95,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6755781701",
       "name": "Aurora Tromsø",
@@ -2115,8 +2115,8 @@
     },
     {
       "rank": 96,
-      "previousRank": 95,
-      "rankChange": -1,
+      "previousRank": 96,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1434017554",
       "name": "WINDY PRO: wind forecast app",
@@ -2134,28 +2134,6 @@
         "name": "Weather"
       },
       "releaseDate": "20 November 2018"
-    },
-    {
-      "rank": 97,
-      "previousRank": 96,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "879946294",
-      "name": "UV Index: Safe Sun",
-      "developer": "LionsApp di Nallbati Elton",
-      "developerUrl": "https://apps.apple.com/in/developer/lionsapp-di-nallbati-elton/id432915499?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/33/70/2233703e-3ca8-2676-89b8-8c2ee27fa776/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/uv-index-safe-sun/id879946294?uo=2",
-      "price": {
-        "amount": 199,
-        "currency": "INR",
-        "formatted": "₹ 199"
-      },
-      "primaryCategory": {
-        "id": "6001",
-        "name": "Weather"
-      },
-      "releaseDate": "28 June 2014"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "snapshotDate": "2026-12-09",
-  "collectedAt": "2026-12-09T12:28:55.111Z",
-  "sourceUpdatedAt": "2026-12-09T04:28:54-07:00",
+  "snapshotDate": "2026-12-10",
+  "collectedAt": "2026-12-10T15:11:14.375Z",
+  "sourceUpdatedAt": "2026-12-10T07:11:13-07:00",
   "source": "Apple iTunes RSS",
   "sourceUrl": "https://itunes.apple.com/fr/rss/toppaidapplications/limit=100/genre=6003/json",
   "chartType": "paid",
@@ -17,16 +17,38 @@
     "name": "旅游"
   },
   "requestedLimit": 100,
-  "expectedCount": 100,
-  "actualCount": 100,
+  "expectedCount": 99,
+  "actualCount": 99,
   "status": "complete",
   "issues": [],
-  "previousSnapshotDate": "2026-12-08",
+  "previousSnapshotDate": "2026-12-09",
   "apps": [
     {
       "rank": 1,
+      "previousRank": 4,
+      "rankChange": 3,
+      "isNew": false,
+      "appleId": "505365608",
+      "name": "WikiCamps Australia",
+      "developer": "WikiCamps pty ltd",
+      "developerUrl": "https://apps.apple.com/fr/developer/wikicamps-pty-ltd/id469872262?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/45/76/8a457659-fadb-940c-04fc-f5bd59641923/au_productionAppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/wikicamps-australia/id505365608?uo=2",
+      "price": {
+        "amount": 6.99,
+        "currency": "EUR",
+        "formatted": "6,99 €"
+      },
+      "primaryCategory": {
+        "id": "6003",
+        "name": "Voyages"
+      },
+      "releaseDate": "1 01 2012"
+    },
+    {
+      "rank": 2,
       "previousRank": 1,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "357421934",
       "name": "PeakFinder",
@@ -44,28 +66,6 @@
         "name": "Voyages"
       },
       "releaseDate": "12 12 2010"
-    },
-    {
-      "rank": 2,
-      "previousRank": 4,
-      "rankChange": 2,
-      "isNew": false,
-      "appleId": "582527125",
-      "name": "WikiCamps New Zealand",
-      "developer": "WikiCamps pty ltd",
-      "developerUrl": "https://apps.apple.com/fr/developer/wikicamps-pty-ltd/id469872262?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/28/10/a5/2810a5c2-c0f5-1b6a-2fe4-cbeb6a4832df/nz_productionAppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/wikicamps-new-zealand/id582527125?uo=2",
-      "price": {
-        "amount": 4.99,
-        "currency": "EUR",
-        "formatted": "4,99 €"
-      },
-      "primaryCategory": {
-        "id": "6003",
-        "name": "Voyages"
-      },
-      "releaseDate": "17 17 2012"
     },
     {
       "rank": 3,
@@ -94,71 +94,27 @@
       "previousRank": 2,
       "rankChange": -2,
       "isNew": false,
-      "appleId": "505365608",
-      "name": "WikiCamps Australia",
+      "appleId": "582527125",
+      "name": "WikiCamps New Zealand",
       "developer": "WikiCamps pty ltd",
       "developerUrl": "https://apps.apple.com/fr/developer/wikicamps-pty-ltd/id469872262?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/45/76/8a457659-fadb-940c-04fc-f5bd59641923/au_productionAppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/wikicamps-australia/id505365608?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/28/10/a5/2810a5c2-c0f5-1b6a-2fe4-cbeb6a4832df/nz_productionAppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/wikicamps-new-zealand/id582527125?uo=2",
       "price": {
-        "amount": 6.99,
+        "amount": 4.99,
         "currency": "EUR",
-        "formatted": "6,99 €"
+        "formatted": "4,99 €"
       },
       "primaryCategory": {
         "id": "6003",
         "name": "Voyages"
       },
-      "releaseDate": "1 01 2012"
+      "releaseDate": "17 17 2012"
     },
     {
       "rank": 5,
-      "previousRank": 21,
-      "rankChange": 16,
-      "isNew": false,
-      "appleId": "6767013763",
-      "name": "Subwhere AR",
-      "developer": "Stefan Almqvist",
-      "developerUrl": "https://apps.apple.com/fr/developer/stefan-almqvist/id1896346636?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/28/10/5c2810c0-67db-bbb0-5731-7e36498fcb76/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/subwhere-ar/id6767013763?uo=2",
-      "price": {
-        "amount": 3.99,
-        "currency": "EUR",
-        "formatted": "3,99 €"
-      },
-      "primaryCategory": {
-        "id": "6003",
-        "name": "Voyages"
-      },
-      "releaseDate": "7 07 2026"
-    },
-    {
-      "rank": 6,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6755662791",
-      "name": "GEM Grand Egyptian Museum",
-      "developer": "Trishti Systems Ltd",
-      "developerUrl": "https://apps.apple.com/fr/developer/trishti-systems-ltd/id551275215?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/69/d2/ba/69d2ba08-d495-1246-0c61-344b573017a4/AppIcon-0-0-1x_U007emarketing-0-0-0-10-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/gem-grand-egyptian-museum/id6755662791?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "EUR",
-        "formatted": "1,99 €"
-      },
-      "primaryCategory": {
-        "id": "6003",
-        "name": "Voyages"
-      },
-      "releaseDate": "8 08 2026"
-    },
-    {
-      "rank": 7,
-      "previousRank": 5,
-      "rankChange": -2,
+      "previousRank": 7,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "650684932",
       "name": "OBD Fusion",
@@ -178,16 +134,60 @@
       "releaseDate": "1 01 2013"
     },
     {
+      "rank": 6,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6761301125",
+      "name": "Passeporté",
+      "developer": "Pavel Kanzelsberger",
+      "developerUrl": "https://apps.apple.com/fr/developer/pavel-kanzelsberger/id399288546?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/99/c1/cf99c119-a7ba-97f3-664e-8ca488d7d5f8/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/passeport%C3%A9/id6761301125?uo=2",
+      "price": {
+        "amount": 0.99,
+        "currency": "EUR",
+        "formatted": "0,99 €"
+      },
+      "primaryCategory": {
+        "id": "6003",
+        "name": "Voyages"
+      },
+      "releaseDate": "3 03 2026"
+    },
+    {
+      "rank": 7,
+      "previousRank": 5,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "6767013763",
+      "name": "Subwhere AR",
+      "developer": "Stefan Almqvist",
+      "developerUrl": "https://apps.apple.com/fr/developer/stefan-almqvist/id1896346636?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/28/10/5c2810c0-67db-bbb0-5731-7e36498fcb76/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/subwhere-ar/id6767013763?uo=2",
+      "price": {
+        "amount": 3.99,
+        "currency": "EUR",
+        "formatted": "3,99 €"
+      },
+      "primaryCategory": {
+        "id": "6003",
+        "name": "Voyages"
+      },
+      "releaseDate": "7 07 2026"
+    },
+    {
       "rank": 8,
       "previousRank": 6,
       "rankChange": -2,
       "isNew": false,
-      "appleId": "1585001263",
-      "name": "Legendex",
-      "developer": "Dylan Chandouineau",
-      "developerUrl": "https://apps.apple.com/fr/developer/dylan-chandouineau/id1585001265?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/64/3a/4c/643a4caf-b367-d53a-d01a-1af9c9c3a1e8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/legendex/id1585001263?uo=2",
+      "appleId": "6755662791",
+      "name": "GEM Grand Egyptian Museum",
+      "developer": "Trishti Systems Ltd",
+      "developerUrl": "https://apps.apple.com/fr/developer/trishti-systems-ltd/id551275215?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/69/d2/ba/69d2ba08-d495-1246-0c61-344b573017a4/AppIcon-0-0-1x_U007emarketing-0-0-0-10-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/gem-grand-egyptian-museum/id6755662791?uo=2",
       "price": {
         "amount": 1.99,
         "currency": "EUR",
@@ -197,12 +197,12 @@
         "id": "6003",
         "name": "Voyages"
       },
-      "releaseDate": "16 16 2021"
+      "releaseDate": "8 08 2026"
     },
     {
       "rank": 9,
-      "previousRank": 8,
-      "rankChange": -1,
+      "previousRank": 9,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "335063509",
       "name": "Paris ci la sortie du Métro",
@@ -223,8 +223,8 @@
     },
     {
       "rank": 10,
-      "previousRank": 7,
-      "rankChange": -3,
+      "previousRank": 10,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6446144423",
       "name": "Audioguide de Chichén Itzá",
@@ -245,8 +245,8 @@
     },
     {
       "rank": 11,
-      "previousRank": 9,
-      "rankChange": -2,
+      "previousRank": 11,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1260422375",
       "name": "360 NYC New York City AR Carte",
@@ -267,118 +267,8 @@
     },
     {
       "rank": 12,
-      "previousRank": 10,
-      "rankChange": -2,
-      "isNew": false,
-      "appleId": "896129224",
-      "name": "Vienne Guide du Métro",
-      "developer": "Discover Ukraine LLC",
-      "developerUrl": "https://apps.apple.com/fr/developer/discover-ukraine-llc/id524994913?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/a2/fb/21/a2fb2113-db22-05e8-c1d5-bf371c2490d5/mzl.ixrdsfaf.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/vienne-guide-du-m%C3%A9tro/id896129224?uo=2",
-      "price": {
-        "amount": 0.99,
-        "currency": "EUR",
-        "formatted": "0,99 €"
-      },
-      "primaryCategory": {
-        "id": "6003",
-        "name": "Voyages"
-      },
-      "releaseDate": "12 12 2014"
-    },
-    {
-      "rank": 13,
-      "previousRank": 11,
-      "rankChange": -2,
-      "isNew": false,
-      "appleId": "6759946984",
-      "name": "Père Lachaise",
-      "developer": "Marcel Petersen",
-      "developerUrl": "https://apps.apple.com/fr/developer/marcel-petersen/id1829216633?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/ce/e4/3fcee467-0de0-cdb6-fa23-88fc647b9ffe/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/p%C3%A8re-lachaise/id6759946984?uo=2",
-      "price": {
-        "amount": 0.99,
-        "currency": "EUR",
-        "formatted": "0,99 €"
-      },
-      "primaryCategory": {
-        "id": "6003",
-        "name": "Voyages"
-      },
-      "releaseDate": "5 05 2026"
-    },
-    {
-      "rank": 14,
-      "previousRank": 12,
-      "rankChange": -2,
-      "isNew": false,
-      "appleId": "6474623482",
-      "name": "London - The Hidden Sights",
-      "developer": "Waterline Software",
-      "developerUrl": "https://apps.apple.com/fr/developer/waterline-software/id1020941998?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/07/31/d1073170-7061-bf48-0c44-f9456b3679f9/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/london-the-hidden-sights/id6474623482?uo=2",
-      "price": {
-        "amount": 0.99,
-        "currency": "EUR",
-        "formatted": "0,99 €"
-      },
-      "primaryCategory": {
-        "id": "6003",
-        "name": "Voyages"
-      },
-      "releaseDate": "20 20 2023"
-    },
-    {
-      "rank": 15,
-      "previousRank": 13,
-      "rankChange": -2,
-      "isNew": false,
-      "appleId": "6788499579",
-      "name": "CampLevel",
-      "developer": "Ruddock BV",
-      "developerUrl": "https://apps.apple.com/fr/developer/ruddock-bv/id6788499581?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a0/46/0ba04655-16c7-9d6f-b30e-2cc03bc3ff4a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/camplevel/id6788499579?uo=2",
-      "price": {
-        "amount": 0.99,
-        "currency": "EUR",
-        "formatted": "0,99 €"
-      },
-      "primaryCategory": {
-        "id": "6003",
-        "name": "Voyages"
-      },
-      "releaseDate": "21 21 2026"
-    },
-    {
-      "rank": 16,
-      "previousRank": 14,
-      "rankChange": -2,
-      "isNew": false,
-      "appleId": "317809458",
-      "name": "LiveATC Air Radio",
-      "developer": "Dave Pascoe",
-      "developerUrl": "https://apps.apple.com/fr/developer/dave-pascoe/id317809461?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5f/e8/9e/5fe89eb9-fd91-1dc0-21bb-45e8592bcbf3/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/liveatc-air-radio/id317809458?uo=2",
-      "price": {
-        "amount": 6.99,
-        "currency": "EUR",
-        "formatted": "6,99 €"
-      },
-      "primaryCategory": {
-        "id": "6003",
-        "name": "Voyages"
-      },
-      "releaseDate": "9 09 2009"
-    },
-    {
-      "rank": 17,
-      "previousRank": 19,
-      "rankChange": 2,
+      "previousRank": 17,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "297404959",
       "name": "Métro Paris",
@@ -398,31 +288,9 @@
       "releaseDate": "22 22 2008"
     },
     {
-      "rank": 18,
-      "previousRank": 15,
-      "rankChange": -3,
-      "isNew": false,
-      "appleId": "6758859145",
-      "name": "Chouette Tour - Dijon",
-      "developer": "Benoit Baraille",
-      "developerUrl": "https://apps.apple.com/fr/developer/benoit-baraille/id1704017436?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/95/68/e2956857-2716-712e-c2ae-1198738ed4a5/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/chouette-tour-dijon/id6758859145?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "EUR",
-        "formatted": "2,99 €"
-      },
-      "primaryCategory": {
-        "id": "6003",
-        "name": "Voyages"
-      },
-      "releaseDate": "25 25 2026"
-    },
-    {
-      "rank": 19,
-      "previousRank": 16,
-      "rankChange": -3,
+      "rank": 13,
+      "previousRank": 19,
+      "rankChange": 6,
       "isNew": false,
       "appleId": "480151472",
       "name": "Bons Plans Voyage New York",
@@ -442,9 +310,9 @@
       "releaseDate": "22 22 2011"
     },
     {
-      "rank": 20,
-      "previousRank": 22,
-      "rankChange": 2,
+      "rank": 14,
+      "previousRank": 20,
+      "rankChange": 6,
       "isNew": false,
       "appleId": "327783342",
       "name": "CityMaps2Go Pro",
@@ -464,9 +332,31 @@
       "releaseDate": "3 03 2009"
     },
     {
-      "rank": 21,
-      "previousRank": 23,
-      "rankChange": 2,
+      "rank": 15,
+      "previousRank": 16,
+      "rankChange": 1,
+      "isNew": false,
+      "appleId": "317809458",
+      "name": "LiveATC Air Radio",
+      "developer": "Dave Pascoe",
+      "developerUrl": "https://apps.apple.com/fr/developer/dave-pascoe/id317809461?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5f/e8/9e/5fe89eb9-fd91-1dc0-21bb-45e8592bcbf3/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/liveatc-air-radio/id317809458?uo=2",
+      "price": {
+        "amount": 6.99,
+        "currency": "EUR",
+        "formatted": "6,99 €"
+      },
+      "primaryCategory": {
+        "id": "6003",
+        "name": "Voyages"
+      },
+      "releaseDate": "9 09 2009"
+    },
+    {
+      "rank": 16,
+      "previousRank": 21,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "310516332",
       "name": "eCurrency",
@@ -486,9 +376,9 @@
       "releaseDate": "8 08 2009"
     },
     {
-      "rank": 22,
-      "previousRank": 24,
-      "rankChange": 2,
+      "rank": 17,
+      "previousRank": 22,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "322962700",
       "name": "Dictionnaire Anglais +",
@@ -508,9 +398,9 @@
       "releaseDate": "29 29 2009"
     },
     {
-      "rank": 23,
-      "previousRank": 17,
-      "rankChange": -6,
+      "rank": 18,
+      "previousRank": 23,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "1622550520",
       "name": "RoadTrippin",
@@ -530,9 +420,9 @@
       "releaseDate": "7 07 2022"
     },
     {
-      "rank": 24,
-      "previousRank": 25,
-      "rankChange": 1,
+      "rank": 19,
+      "previousRank": 24,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "375524587",
       "name": "Une torche",
@@ -552,9 +442,9 @@
       "releaseDate": "7 07 2010"
     },
     {
-      "rank": 25,
-      "previousRank": 26,
-      "rankChange": 1,
+      "rank": 20,
+      "previousRank": 25,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "299216019",
       "name": "Translator with Voice",
@@ -574,9 +464,9 @@
       "releaseDate": "8 08 2008"
     },
     {
-      "rank": 26,
-      "previousRank": 27,
-      "rankChange": 1,
+      "rank": 21,
+      "previousRank": 26,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "406845187",
       "name": "Azul - Video Player for iPhone",
@@ -596,9 +486,9 @@
       "releaseDate": "10 10 2010"
     },
     {
-      "rank": 27,
-      "previousRank": 28,
-      "rankChange": 1,
+      "rank": 22,
+      "previousRank": 27,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "302761307",
       "name": "Times Square Live",
@@ -618,9 +508,9 @@
       "releaseDate": "16 16 2009"
     },
     {
-      "rank": 28,
-      "previousRank": 29,
-      "rankChange": 1,
+      "rank": 23,
+      "previousRank": 28,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "323470584",
       "name": "myLanguage Translator Pro",
@@ -640,9 +530,9 @@
       "releaseDate": "26 26 2009"
     },
     {
-      "rank": 29,
-      "previousRank": 30,
-      "rankChange": 1,
+      "rank": 24,
+      "previousRank": 29,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "348737462",
       "name": "Liste de Voyage",
@@ -662,9 +552,9 @@
       "releaseDate": "4 04 2010"
     },
     {
-      "rank": 30,
-      "previousRank": 31,
-      "rankChange": 1,
+      "rank": 25,
+      "previousRank": 30,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "1130542083",
       "name": "WiFox",
@@ -684,9 +574,9 @@
       "releaseDate": "8 08 2016"
     },
     {
-      "rank": 31,
-      "previousRank": 32,
-      "rankChange": 1,
+      "rank": 26,
+      "previousRank": 31,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "438401655",
       "name": "Hong Kong Taxi Translator",
@@ -706,9 +596,9 @@
       "releaseDate": "23 23 2011"
     },
     {
-      "rank": 32,
-      "previousRank": 33,
-      "rankChange": 1,
+      "rank": 27,
+      "previousRank": 32,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "525956148",
       "name": "Flight Tracker Pro | Fly Radar",
@@ -728,9 +618,9 @@
       "releaseDate": "22 22 2012"
     },
     {
-      "rank": 33,
-      "previousRank": 34,
-      "rankChange": 1,
+      "rank": 28,
+      "previousRank": 33,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "305352328",
       "name": "World Clockr",
@@ -750,15 +640,15 @@
       "releaseDate": "18 18 2009"
     },
     {
-      "rank": 34,
-      "previousRank": 35,
-      "rankChange": 1,
+      "rank": 29,
+      "previousRank": 34,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "933997029",
       "name": "Flight Radar Pro: Avion Direct",
       "developer": "Flight Tracker Apps Studio",
       "developerUrl": "https://apps.apple.com/fr/developer/flight-tracker-apps-studio/id1375444248?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/94/b9/af/94b9afce-fe7d-0709-4e59-78a0ec83e4fb/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/12/c7/2312c7e7-d1db-9b21-7105-19ae6c2f57ee/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
       "storeUrl": "https://apps.apple.com/fr/app/flight-radar-pro-avion-direct/id933997029?uo=2",
       "price": {
         "amount": 6.99,
@@ -772,9 +662,9 @@
       "releaseDate": "3 03 2015"
     },
     {
-      "rank": 35,
-      "previousRank": 36,
-      "rankChange": 1,
+      "rank": 30,
+      "previousRank": 35,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "1023659356",
       "name": "Baignades Sauvages France",
@@ -794,9 +684,9 @@
       "releaseDate": "5 05 2015"
     },
     {
-      "rank": 36,
-      "previousRank": 37,
-      "rankChange": 1,
+      "rank": 31,
+      "previousRank": 36,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "294730339",
       "name": "TripView",
@@ -816,9 +706,9 @@
       "releaseDate": "26 26 2009"
     },
     {
-      "rank": 37,
-      "previousRank": 38,
-      "rankChange": 1,
+      "rank": 32,
+      "previousRank": 37,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "288679348",
       "name": "myConvert – Currency & Units",
@@ -838,15 +728,15 @@
       "releaseDate": "11 11 2019"
     },
     {
-      "rank": 38,
-      "previousRank": 39,
-      "rankChange": 1,
+      "rank": 33,
+      "previousRank": 38,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "506760190",
       "name": "Jakdojade Premium",
       "developer": "CITY-NAV sp. z o.o.",
       "developerUrl": "https://apps.apple.com/fr/developer/city-nav-sp-z-o-o/id506760193?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/dd/bc/78ddbc54-5d8b-3241-7914-0f0346ccab4e/AppIcon-Production-Premium-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/a1/e5/86a1e589-026a-b50e-15e5-08ef1b85bc06/AppIcon-Production-Premium-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
       "storeUrl": "https://apps.apple.com/fr/app/jakdojade-premium/id506760190?uo=2",
       "price": {
         "amount": 9.99,
@@ -860,9 +750,9 @@
       "releaseDate": "22 22 2012"
     },
     {
-      "rank": 39,
-      "previousRank": 40,
-      "rankChange": 1,
+      "rank": 34,
+      "previousRank": 39,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "504292083",
       "name": "Traduire offline: Anglais Pro",
@@ -882,9 +772,9 @@
       "releaseDate": "1 01 2012"
     },
     {
-      "rank": 40,
-      "previousRank": 41,
-      "rankChange": 1,
+      "rank": 35,
+      "previousRank": 40,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "459403677",
       "name": "Paris By Metro",
@@ -904,9 +794,9 @@
       "releaseDate": "30 30 2011"
     },
     {
-      "rank": 41,
-      "previousRank": 42,
-      "rankChange": 1,
+      "rank": 36,
+      "previousRank": 41,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "294236771",
       "name": "ICOON le dictionnaire d'images",
@@ -926,9 +816,9 @@
       "releaseDate": "6 06 2008"
     },
     {
-      "rank": 42,
-      "previousRank": 43,
-      "rankChange": 1,
+      "rank": 37,
+      "previousRank": 42,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "308579423",
       "name": "Airport Codes",
@@ -948,9 +838,9 @@
       "releaseDate": "26 26 2009"
     },
     {
-      "rank": 43,
-      "previousRank": 44,
-      "rankChange": 1,
+      "rank": 38,
+      "previousRank": 43,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "498493962",
       "name": "Traducteur Offline Pro 8 lang",
@@ -970,9 +860,9 @@
       "releaseDate": "5 05 2012"
     },
     {
-      "rank": 44,
-      "previousRank": 45,
-      "rankChange": 1,
+      "rank": 39,
+      "previousRank": 44,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "430243601",
       "name": "Boarding Pass - Flight Checkin",
@@ -992,9 +882,9 @@
       "releaseDate": "8 08 2011"
     },
     {
-      "rank": 45,
-      "previousRank": 46,
-      "rankChange": 1,
+      "rank": 40,
+      "previousRank": 45,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "443913355",
       "name": "mijn GPS snelheidsmeter",
@@ -1014,9 +904,9 @@
       "releaseDate": "20 20 2011"
     },
     {
-      "rank": 46,
-      "previousRank": 47,
-      "rankChange": 1,
+      "rank": 41,
+      "previousRank": 46,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "1045268097",
       "name": "Inquire by Tamper",
@@ -1036,9 +926,9 @@
       "releaseDate": "7 07 2015"
     },
     {
-      "rank": 47,
-      "previousRank": 48,
-      "rankChange": 1,
+      "rank": 42,
+      "previousRank": 47,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "576934996",
       "name": "Palm Springs Modernism Tour",
@@ -1058,9 +948,9 @@
       "releaseDate": "16 16 2012"
     },
     {
-      "rank": 48,
-      "previousRank": 49,
-      "rankChange": 1,
+      "rank": 43,
+      "previousRank": 48,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "416442703",
       "name": "Appel d'urgence partout",
@@ -1080,9 +970,9 @@
       "releaseDate": "16 16 2011"
     },
     {
-      "rank": 49,
-      "previousRank": 50,
-      "rankChange": 1,
+      "rank": 44,
+      "previousRank": 49,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "721124996",
       "name": "Paris Airport CDG Info + Radar",
@@ -1102,9 +992,9 @@
       "releaseDate": "7 07 2013"
     },
     {
-      "rank": 50,
-      "previousRank": 51,
-      "rankChange": 1,
+      "rank": 45,
+      "previousRank": 50,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "296096468",
       "name": "Clothes Size",
@@ -1124,15 +1014,15 @@
       "releaseDate": "11 11 2008"
     },
     {
-      "rank": 51,
-      "previousRank": 52,
-      "rankChange": 1,
+      "rank": 46,
+      "previousRank": 51,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "505367096",
       "name": "Fog of World",
       "developer": "Ollix",
       "developerUrl": "https://apps.apple.com/fr/developer/ollix/id374932200?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/4e/dd/214edd78-646b-30ff-fcb6-19caffa0c489/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/60/81/f3/6081f373-926f-545c-b4b2-52f691052060/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
       "storeUrl": "https://apps.apple.com/fr/app/fog-of-world/id505367096?uo=2",
       "price": {
         "amount": 24.99,
@@ -1146,9 +1036,9 @@
       "releaseDate": "18 18 2012"
     },
     {
-      "rank": 52,
-      "previousRank": 53,
-      "rankChange": 1,
+      "rank": 47,
+      "previousRank": 52,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "1444681822",
       "name": "BorderWatcher",
@@ -1168,9 +1058,9 @@
       "releaseDate": "12 12 2018"
     },
     {
-      "rank": 53,
-      "previousRank": 54,
-      "rankChange": 1,
+      "rank": 48,
+      "previousRank": 53,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "291863430",
       "name": "License Plate",
@@ -1190,9 +1080,9 @@
       "releaseDate": "27 27 2008"
     },
     {
-      "rank": 54,
-      "previousRank": 55,
-      "rankChange": 1,
+      "rank": 49,
+      "previousRank": 54,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "954599668",
       "name": "Odomètre GPS Pro",
@@ -1212,9 +1102,9 @@
       "releaseDate": "16 16 2015"
     },
     {
-      "rank": 55,
-      "previousRank": 56,
-      "rankChange": 1,
+      "rank": 50,
+      "previousRank": 55,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "1045063030",
       "name": "Coaster-Count",
@@ -1234,31 +1124,9 @@
       "releaseDate": "23 23 2015"
     },
     {
-      "rank": 56,
-      "previousRank": 20,
-      "rankChange": -36,
-      "isNew": false,
-      "appleId": "683353582",
-      "name": "Hong Kong Taxi Cards",
-      "developer": "TechmaxApp",
-      "developerUrl": "https://apps.apple.com/fr/developer/techmaxapp/id617391262?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/b8/18/7c/b8187c6b-b104-9833-daaf-773476fcddbb/AppIcon-2-1x_U007emarketing-0-10-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/hong-kong-taxi-cards/id683353582?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "EUR",
-        "formatted": "1,99 €"
-      },
-      "primaryCategory": {
-        "id": "6003",
-        "name": "Voyages"
-      },
-      "releaseDate": "8 08 2013"
-    },
-    {
-      "rank": 57,
+      "rank": 51,
       "previousRank": 57,
-      "rankChange": 0,
+      "rankChange": 6,
       "isNew": false,
       "appleId": "1198499960",
       "name": "GPS Status & Toolbox",
@@ -1278,9 +1146,31 @@
       "releaseDate": "17 17 2017"
     },
     {
-      "rank": 58,
+      "rank": 52,
+      "previousRank": 56,
+      "rankChange": 4,
+      "isNew": false,
+      "appleId": "683353582",
+      "name": "Hong Kong Taxi Cards",
+      "developer": "TechmaxApp",
+      "developerUrl": "https://apps.apple.com/fr/developer/techmaxapp/id617391262?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/b8/18/7c/b8187c6b-b104-9833-daaf-773476fcddbb/AppIcon-2-1x_U007emarketing-0-10-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/hong-kong-taxi-cards/id683353582?uo=2",
+      "price": {
+        "amount": 1.99,
+        "currency": "EUR",
+        "formatted": "1,99 €"
+      },
+      "primaryCategory": {
+        "id": "6003",
+        "name": "Voyages"
+      },
+      "releaseDate": "8 08 2013"
+    },
+    {
+      "rank": 53,
       "previousRank": 58,
-      "rankChange": 0,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "423980130",
       "name": "Ambassades de France",
@@ -1300,9 +1190,9 @@
       "releaseDate": "11 11 2011"
     },
     {
-      "rank": 59,
+      "rank": 54,
       "previousRank": 59,
-      "rankChange": 0,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "727297302",
       "name": "Flight Board Pro Traqueur vol",
@@ -1322,9 +1212,9 @@
       "releaseDate": "11 11 2013"
     },
     {
-      "rank": 60,
+      "rank": 55,
       "previousRank": 60,
-      "rankChange": 0,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "1178703539",
       "name": "OpenADSB",
@@ -1344,9 +1234,9 @@
       "releaseDate": "19 19 2018"
     },
     {
-      "rank": 61,
+      "rank": 56,
       "previousRank": 61,
-      "rankChange": 0,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "364859644",
       "name": "Offline Pages",
@@ -1366,9 +1256,9 @@
       "releaseDate": "1 01 2010"
     },
     {
-      "rank": 62,
+      "rank": 57,
       "previousRank": 62,
-      "rankChange": 0,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "603577831",
       "name": "Liste bagage voyage",
@@ -1388,9 +1278,9 @@
       "releaseDate": "21 21 2013"
     },
     {
-      "rank": 63,
+      "rank": 58,
       "previousRank": 63,
-      "rankChange": 0,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "1262734151",
       "name": "DroneMate",
@@ -1410,9 +1300,9 @@
       "releaseDate": "24 24 2017"
     },
     {
-      "rank": 64,
+      "rank": 59,
       "previousRank": 64,
-      "rankChange": 0,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "981485539",
       "name": "Wise Pilgrim Camino del Norte",
@@ -1432,9 +1322,9 @@
       "releaseDate": "10 10 2015"
     },
     {
-      "rank": 65,
+      "rank": 60,
       "previousRank": 65,
-      "rankChange": 0,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "535960556",
       "name": "Wise Pilgrim Camino Francés",
@@ -1454,9 +1344,31 @@
       "releaseDate": "20 20 2012"
     },
     {
-      "rank": 66,
+      "rank": 61,
+      "previousRank": 18,
+      "rankChange": -43,
+      "isNew": false,
+      "appleId": "6758859145",
+      "name": "Chouette Tour - Dijon",
+      "developer": "Benoit Baraille",
+      "developerUrl": "https://apps.apple.com/fr/developer/benoit-baraille/id1704017436?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/95/68/e2956857-2716-712e-c2ae-1198738ed4a5/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/chouette-tour-dijon/id6758859145?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "EUR",
+        "formatted": "2,99 €"
+      },
+      "primaryCategory": {
+        "id": "6003",
+        "name": "Voyages"
+      },
+      "releaseDate": "25 25 2026"
+    },
+    {
+      "rank": 62,
       "previousRank": 66,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "630776793",
       "name": "Archiescampings",
@@ -1476,9 +1388,9 @@
       "releaseDate": "10 10 2013"
     },
     {
-      "rank": 67,
+      "rank": 63,
       "previousRank": 67,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "938105969",
       "name": "Real Alcázar de Sevilla",
@@ -1498,9 +1410,9 @@
       "releaseDate": "12 12 2014"
     },
     {
-      "rank": 68,
+      "rank": 64,
       "previousRank": 68,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "285345478",
       "name": "Pocket Luach Deluxe",
@@ -1520,9 +1432,9 @@
       "releaseDate": "12 12 2019"
     },
     {
-      "rank": 69,
+      "rank": 65,
       "previousRank": 69,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "1558758282",
       "name": "Trakų istorijos muziejus",
@@ -1542,9 +1454,9 @@
       "releaseDate": "25 25 2021"
     },
     {
-      "rank": 70,
+      "rank": 66,
       "previousRank": 70,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "896125047",
       "name": "Athènes Guide du Métro",
@@ -1564,9 +1476,9 @@
       "releaseDate": "12 12 2014"
     },
     {
-      "rank": 71,
+      "rank": 67,
       "previousRank": 71,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "1221399711",
       "name": "Chillon",
@@ -1586,9 +1498,9 @@
       "releaseDate": "11 11 2017"
     },
     {
-      "rank": 72,
+      "rank": 68,
       "previousRank": 72,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "1467351707",
       "name": "KrugerExplorer",
@@ -1608,9 +1520,9 @@
       "releaseDate": "19 19 2019"
     },
     {
-      "rank": 73,
+      "rank": 69,
       "previousRank": 73,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "535467020",
       "name": "Frankfurt – S Bahn & U Bahn",
@@ -1630,9 +1542,9 @@
       "releaseDate": "22 22 2012"
     },
     {
-      "rank": 74,
+      "rank": 70,
       "previousRank": 74,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "1415550737",
       "name": "Leap Card",
@@ -1652,9 +1564,9 @@
       "releaseDate": "1 01 2018"
     },
     {
-      "rank": 75,
+      "rank": 71,
       "previousRank": 75,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "953333522",
       "name": "PackPoint Premium : bagages",
@@ -1674,9 +1586,9 @@
       "releaseDate": "6 06 2015"
     },
     {
-      "rank": 76,
+      "rank": 72,
       "previousRank": 76,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "768160271",
       "name": "航旅纵横PRO-民航官方直销平台",
@@ -1696,9 +1608,9 @@
       "releaseDate": "18 18 2013"
     },
     {
-      "rank": 77,
+      "rank": 73,
       "previousRank": 77,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "1062688481",
       "name": "Tenerife transport en commun",
@@ -1718,9 +1630,9 @@
       "releaseDate": "4 04 2016"
     },
     {
-      "rank": 78,
+      "rank": 74,
       "previousRank": 78,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "1018580461",
       "name": "Wild Swimming France",
@@ -1740,9 +1652,9 @@
       "releaseDate": "5 05 2015"
     },
     {
-      "rank": 79,
+      "rank": 75,
       "previousRank": 79,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "1517061932",
       "name": "Sila Yolu Sevenler",
@@ -1762,9 +1674,9 @@
       "releaseDate": "10 10 2020"
     },
     {
-      "rank": 80,
+      "rank": 76,
       "previousRank": 80,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "555948748",
       "name": "Swiss3D Pro",
@@ -1784,9 +1696,9 @@
       "releaseDate": "24 24 2012"
     },
     {
-      "rank": 81,
+      "rank": 77,
       "previousRank": 81,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "352818407",
       "name": "Walmart Overnight Parking",
@@ -1806,9 +1718,9 @@
       "releaseDate": "29 29 2010"
     },
     {
-      "rank": 82,
+      "rank": 78,
       "previousRank": 82,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "1019139829",
       "name": "Londres Guide du Métro",
@@ -1828,9 +1740,9 @@
       "releaseDate": "17 17 2015"
     },
     {
-      "rank": 83,
+      "rank": 79,
       "previousRank": 83,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "983056779",
       "name": "Wise Pilgrim Camino Portugués",
@@ -1850,9 +1762,9 @@
       "releaseDate": "24 24 2016"
     },
     {
-      "rank": 84,
+      "rank": 80,
       "previousRank": 84,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "312273609",
       "name": "Whats Playing - UK TV Guide",
@@ -1872,9 +1784,9 @@
       "releaseDate": "22 22 2009"
     },
     {
-      "rank": 85,
+      "rank": 81,
       "previousRank": 85,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "995895082",
       "name": "Tide Table Chart",
@@ -1894,9 +1806,9 @@
       "releaseDate": "29 29 2015"
     },
     {
-      "rank": 86,
+      "rank": 82,
       "previousRank": 86,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "560779261",
       "name": "Vienne Metro",
@@ -1916,9 +1828,9 @@
       "releaseDate": "18 18 2012"
     },
     {
-      "rank": 87,
+      "rank": 83,
       "previousRank": 87,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "308638087",
       "name": "Find! TOKYO",
@@ -1938,9 +1850,9 @@
       "releaseDate": "17 17 2009"
     },
     {
-      "rank": 88,
+      "rank": 84,
       "previousRank": 88,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "347794048",
       "name": "London Map & Walks (F)",
@@ -1960,9 +1872,9 @@
       "releaseDate": "4 04 2010"
     },
     {
-      "rank": 89,
-      "previousRank": 90,
-      "rankChange": 1,
+      "rank": 85,
+      "previousRank": 89,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "305578954",
       "name": "GPS Log",
@@ -1982,9 +1894,9 @@
       "releaseDate": "27 27 2009"
     },
     {
-      "rank": 90,
-      "previousRank": 89,
-      "rankChange": -1,
+      "rank": 86,
+      "previousRank": 90,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "1139517656",
       "name": "je parle sakalava",
@@ -2004,9 +1916,9 @@
       "releaseDate": "2 02 2016"
     },
     {
-      "rank": 91,
+      "rank": 87,
       "previousRank": 91,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "6503205610",
       "name": "Albania Bus Timetable",
@@ -2026,9 +1938,9 @@
       "releaseDate": "5 05 2024"
     },
     {
-      "rank": 92,
+      "rank": 88,
       "previousRank": 92,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "1257573007",
       "name": "RV Dump Stations",
@@ -2048,9 +1960,9 @@
       "releaseDate": "10 10 2017"
     },
     {
-      "rank": 93,
+      "rank": 89,
       "previousRank": 93,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "594831690",
       "name": "Rio de Janeiro Metro",
@@ -2070,9 +1982,9 @@
       "releaseDate": "25 25 2013"
     },
     {
-      "rank": 94,
+      "rank": 90,
       "previousRank": 94,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "1018594182",
       "name": "EasyMetro Italy",
@@ -2092,9 +2004,9 @@
       "releaseDate": "20 20 2015"
     },
     {
-      "rank": 95,
+      "rank": 91,
       "previousRank": 95,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "1288787074",
       "name": "Flight Info Pro: FlightBoard",
@@ -2114,9 +2026,9 @@
       "releaseDate": "23 23 2017"
     },
     {
-      "rank": 96,
+      "rank": 92,
       "previousRank": 96,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "1222880998",
       "name": "Calculer le coût en carburant",
@@ -2136,9 +2048,9 @@
       "releaseDate": "11 11 2017"
     },
     {
-      "rank": 97,
+      "rank": 93,
       "previousRank": 97,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "347902753",
       "name": "Heathrow Airport iPlane",
@@ -2158,9 +2070,9 @@
       "releaseDate": "24 24 2009"
     },
     {
-      "rank": 98,
+      "rank": 94,
       "previousRank": 98,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "348233292",
       "name": "London Gatwick Airport iPlane",
@@ -2180,9 +2092,9 @@
       "releaseDate": "28 28 2009"
     },
     {
-      "rank": 99,
+      "rank": 95,
       "previousRank": 99,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "370900846",
       "name": "Bahamas- Petit Futé",
@@ -2202,9 +2114,9 @@
       "releaseDate": "11 11 2010"
     },
     {
-      "rank": 100,
+      "rank": 96,
       "previousRank": 100,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "605426048",
       "name": "Montreal Airport (YUL) + Radar",
@@ -2222,6 +2134,72 @@
         "name": "Voyages"
       },
       "releaseDate": "20 20 2013"
+    },
+    {
+      "rank": 97,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1095856653",
+      "name": "Road Trip Planner™",
+      "developer": "Kyle Modesitt",
+      "developerUrl": "https://apps.apple.com/fr/developer/kyle-modesitt/id1801852904?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/e8/8c/0be88ca1-a6f4-b5e9-566b-c64e6c6e423f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/road-trip-planner/id1095856653?uo=2",
+      "price": {
+        "amount": 3.99,
+        "currency": "EUR",
+        "formatted": "3,99 €"
+      },
+      "primaryCategory": {
+        "id": "6003",
+        "name": "Voyages"
+      },
+      "releaseDate": "31 31 2016"
+    },
+    {
+      "rank": 98,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "355523285",
+      "name": "Zurich Vol – iPlane",
+      "developer": "Shun Wan Tang",
+      "developerUrl": "https://apps.apple.com/fr/developer/shun-wan-tang/id337452586?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/b2/b9/06b2b9d6-7fe1-d73f-04af-405e8e22544d/AppIcon-ZRH-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/zurich-vol-iplane/id355523285?uo=2",
+      "price": {
+        "amount": 1.99,
+        "currency": "EUR",
+        "formatted": "1,99 €"
+      },
+      "primaryCategory": {
+        "id": "6003",
+        "name": "Voyages"
+      },
+      "releaseDate": "18 18 2010"
+    },
+    {
+      "rank": 99,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1038512289",
+      "name": "Route 66  Road Trip Guide",
+      "developer": "This Is His, LLC",
+      "developerUrl": "https://apps.apple.com/fr/developer/this-is-his-llc/id1038512288?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a4/6a/ba/a46aba3d-84ec-b31d-c90e-633818bd0bdb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/route-66-road-trip-guide/id1038512289?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "EUR",
+        "formatted": "2,99 €"
+      },
+      "primaryCategory": {
+        "id": "6003",
+        "name": "Voyages"
+      },
+      "releaseDate": "21 21 2015"
     }
   ]
 }
