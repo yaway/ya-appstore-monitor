@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "snapshotDate": "2026-12-10",
-  "collectedAt": "2026-12-10T15:11:27.830Z",
-  "sourceUpdatedAt": "2026-12-10T07:11:27-07:00",
+  "snapshotDate": "2026-12-12",
+  "collectedAt": "2026-12-11T16:12:40.702Z",
+  "sourceUpdatedAt": "2026-12-11T08:12:40-07:00",
   "source": "Apple iTunes RSS",
   "sourceUrl": "https://itunes.apple.com/au/rss/toppaidapplications/limit=100/genre=6021/json",
   "chartType": "paid",
@@ -17,18 +17,40 @@
     "name": "报刊杂志"
   },
   "requestedLimit": 100,
-  "expectedCount": 22,
-  "actualCount": 22,
+  "expectedCount": 23,
+  "actualCount": 23,
   "status": "partial",
   "issues": [
     "short_chart"
   ],
-  "previousSnapshotDate": "2026-12-09",
+  "previousSnapshotDate": "2026-12-10",
   "apps": [
     {
       "rank": 1,
+      "previousRank": 8,
+      "rankChange": 7,
+      "isNew": false,
+      "appleId": "636377390",
+      "name": "Hoofbeats Magazine",
+      "developer": "R H & S K Hannan",
+      "developerUrl": "https://apps.apple.com/au/developer/r-h-s-k-hannan/id636377393?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/ab/4a/42ab4ae0-e304-7c82-aa29-1cfa4eeaf4c4/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/hoofbeats-magazine/id636377390?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "AUD",
+        "formatted": "$5.99"
+      },
+      "primaryCategory": {
+        "id": "6018",
+        "name": "Books"
+      },
+      "releaseDate": "14 May 2013"
+    },
+    {
+      "rank": 2,
       "previousRank": 1,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1061473017",
       "name": "DocScanner - Scan Documents, Receipts, Biz Cards",
@@ -48,9 +70,9 @@
       "releaseDate": "30 Nov 2015"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "previousRank": 2,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "428498721",
       "name": "B&W Photography Magazine",
@@ -70,9 +92,9 @@
       "releaseDate": "29 Mar 2011"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "previousRank": 3,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "428912452",
       "name": "Outdoor Photography Magazine",
@@ -92,9 +114,9 @@
       "releaseDate": "29 Mar 2011"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "previousRank": 4,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "437194402",
       "name": "Furniture & Cabinetmaking",
@@ -114,9 +136,9 @@
       "releaseDate": "16 May 2011"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "previousRank": 5,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "434586971",
       "name": "Woodturning Magazine",
@@ -136,9 +158,9 @@
       "releaseDate": "03 May 2011"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "previousRank": 6,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "429886769",
       "name": "Woodworking Crafts Magazine",
@@ -158,9 +180,9 @@
       "releaseDate": "07 Apr 2011"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "previousRank": 7,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "428503818",
       "name": "Knitting Magazine",
@@ -178,28 +200,6 @@
         "name": "Lifestyle"
       },
       "releaseDate": "29 Mar 2011"
-    },
-    {
-      "rank": 8,
-      "previousRank": 8,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "636377390",
-      "name": "Hoofbeats Magazine",
-      "developer": "R H & S K Hannan",
-      "developerUrl": "https://apps.apple.com/au/developer/r-h-s-k-hannan/id636377393?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/ab/4a/42ab4ae0-e304-7c82-aa29-1cfa4eeaf4c4/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/au/app/hoofbeats-magazine/id636377390?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "AUD",
-        "formatted": "$5.99"
-      },
-      "primaryCategory": {
-        "id": "6018",
-        "name": "Books"
-      },
-      "releaseDate": "14 May 2013"
     },
     {
       "rank": 9,
@@ -269,8 +269,30 @@
     },
     {
       "rank": 12,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "955064947",
+      "name": "iHerd: Border Collie Magazine",
+      "developer": "Luke Goedecke",
+      "developerUrl": "https://apps.apple.com/au/developer/luke-goedecke/id953777870?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/55/da/8e/55da8e94-4dae-ffe9-e9c3-49410ab7f679/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/au/app/iherd-border-collie-magazine/id955064947?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "AUD",
+        "formatted": "$2.99"
+      },
+      "primaryCategory": {
+        "id": "6012",
+        "name": "Lifestyle"
+      },
+      "releaseDate": "03 Mar 2015"
+    },
+    {
+      "rank": 13,
       "previousRank": 12,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6775220909",
       "name": "Paperback Mobile",
@@ -290,9 +312,9 @@
       "releaseDate": "28 Oct 2026"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "previousRank": 13,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6737238435",
       "name": "Presidential & US Election Pro",
@@ -312,9 +334,9 @@
       "releaseDate": "25 Oct 2024"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "previousRank": 14,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6737512463",
       "name": "怦然心动的瞬间-轻科幻真人互动恋爱影游",
@@ -334,9 +356,9 @@
       "releaseDate": "09 Feb 2025"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "previousRank": 15,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6502944426",
       "name": "Power of Angels - Oracle Cards",
@@ -356,9 +378,9 @@
       "releaseDate": "21 May 2024"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "previousRank": 16,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1605173969",
       "name": "QuotesBySaints",
@@ -378,9 +400,9 @@
       "releaseDate": "04 Feb 2022"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "previousRank": 17,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "723706796",
       "name": "TextTV II",
@@ -400,9 +422,9 @@
       "releaseDate": "23 Oct 2013"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "previousRank": 18,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1065779915",
       "name": "Maple Magazine",
@@ -422,9 +444,9 @@
       "releaseDate": "13 Dec 2015"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "previousRank": 19,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6747604851",
       "name": "ReadLater: GoodLinks Pro",
@@ -444,9 +466,9 @@
       "releaseDate": "27 Jun 2025"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "previousRank": 20,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1607080654",
       "name": "Khabri Bai - My News Buddy",
@@ -466,9 +488,9 @@
       "releaseDate": "26 Jan 2022"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "previousRank": 21,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1543359328",
       "name": "iDaily · 2020 年度别册",
@@ -488,9 +510,9 @@
       "releaseDate": "29 Dec 2020"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "previousRank": 22,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "971959854",
       "name": "One Small World",

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "snapshotDate": "2026-12-10",
-  "collectedAt": "2026-12-10T15:12:01.923Z",
-  "sourceUpdatedAt": "2026-12-10T07:12:01-07:00",
+  "snapshotDate": "2026-12-12",
+  "collectedAt": "2026-12-11T16:13:13.807Z",
+  "sourceUpdatedAt": "2026-12-11T08:13:13-07:00",
   "source": "Apple iTunes RSS",
   "sourceUrl": "https://itunes.apple.com/tw/rss/toppaidapplications/limit=100/genre=6021/json",
   "chartType": "paid",
@@ -17,13 +17,13 @@
     "name": "报刊杂志"
   },
   "requestedLimit": 100,
-  "expectedCount": 15,
-  "actualCount": 15,
+  "expectedCount": 16,
+  "actualCount": 16,
   "status": "partial",
   "issues": [
     "short_chart"
   ],
-  "previousSnapshotDate": "2026-12-08",
+  "previousSnapshotDate": "2026-12-10",
   "apps": [
     {
       "rank": 1,
@@ -335,8 +335,30 @@
     },
     {
       "rank": 15,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "955064947",
+      "name": "iHerd: Border Collie Magazine",
+      "developer": "Luke Goedecke",
+      "developerUrl": "https://apps.apple.com/tw/developer/luke-goedecke/id953777870?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/55/da/8e/55da8e94-4dae-ffe9-e9c3-49410ab7f679/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/tw/app/iherd-border-collie-magazine/id955064947?uo=2",
+      "price": {
+        "amount": 60,
+        "currency": "TWD",
+        "formatted": "$60.00"
+      },
+      "primaryCategory": {
+        "id": "6012",
+        "name": "生活風格"
+      },
+      "releaseDate": "2015年03月03日"
+    },
+    {
+      "rank": 16,
       "previousRank": 15,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "530088968",
       "name": "Prehistoric Times Magazine",
