@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "snapshotDate": "2026-12-14",
-  "collectedAt": "2026-12-14T15:24:55.020Z",
-  "sourceUpdatedAt": "2026-12-14T07:24:54-07:00",
+  "snapshotDate": "2026-12-16",
+  "collectedAt": "2026-12-15T20:07:22.356Z",
+  "sourceUpdatedAt": "2026-12-15T12:07:21-07:00",
   "source": "Apple iTunes RSS",
   "sourceUrl": "https://itunes.apple.com/fr/rss/toppaidapplications/limit=100/json",
   "chartType": "paid",
@@ -17,11 +17,11 @@
     "name": "付费总榜"
   },
   "requestedLimit": 100,
-  "expectedCount": 98,
-  "actualCount": 98,
+  "expectedCount": 100,
+  "actualCount": 100,
   "status": "complete",
   "issues": [],
-  "previousSnapshotDate": "2026-12-13",
+  "previousSnapshotDate": "2026-12-14",
   "apps": [
     {
       "rank": 1,
@@ -32,7 +32,7 @@
       "name": "Minecraft",
       "developer": "Mojang",
       "developerUrl": "https://apps.apple.com/fr/developer/mojang/id479516146?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3a/e8/95/3ae8956b-169c-e9c8-97da-7f87c889d8be/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d6/db/8d/d6db8ddf-4c14-6966-97c8-8bca2e3fcb18/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
       "storeUrl": "https://apps.apple.com/fr/app/minecraft/id479516143?uo=2",
       "price": {
         "amount": 3.99,
@@ -47,52 +47,8 @@
     },
     {
       "rank": 2,
-      "previousRank": 3,
-      "rankChange": 1,
-      "isNew": false,
-      "appleId": "6502453075",
-      "name": "Balatro",
-      "developer": "Playstack Ltd",
-      "developerUrl": "https://apps.apple.com/fr/developer/playstack-ltd/id1133080356?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1a/a7/c0/1aa7c0eb-434a-5a6a-774c-b02a6b702fc1/iOS_AppIcon_Premium-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/balatro/id6502453075?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "EUR",
-        "formatted": "5,99 €"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Jeux"
-      },
-      "releaseDate": "26 26 2024"
-    },
-    {
-      "rank": 3,
-      "previousRank": 2,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "1312266285",
-      "name": "Devineuf: Jeu de Soirée Trivia",
-      "developer": "K8 APPTON G.P.",
-      "developerUrl": "https://apps.apple.com/fr/developer/k8-appton-g-p/id1896297580?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bd/a9/c9/bda9c9b1-49f9-0a0a-132c-39c933d8138d/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/devineuf-jeu-de-soir%C3%A9e-trivia/id1312266285?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "EUR",
-        "formatted": "2,99 €"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Jeux"
-      },
-      "releaseDate": "20 20 2018"
-    },
-    {
-      "rank": 4,
       "previousRank": 4,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "525818839",
       "name": "Plague Inc.",
@@ -112,9 +68,31 @@
       "releaseDate": "25 25 2012"
     },
     {
-      "rank": 5,
-      "previousRank": 7,
-      "rankChange": 2,
+      "rank": 3,
+      "previousRank": 2,
+      "rankChange": -1,
+      "isNew": false,
+      "appleId": "6502453075",
+      "name": "Balatro",
+      "developer": "Playstack Ltd",
+      "developerUrl": "https://apps.apple.com/fr/developer/playstack-ltd/id1133080356?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/e9/5b/15e95bce-1dee-47dc-30b7-29920a1b5e16/iOS_AppIcon_Premium-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/balatro/id6502453075?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "EUR",
+        "formatted": "5,99 €"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Jeux"
+      },
+      "releaseDate": "26 26 2024"
+    },
+    {
+      "rank": 4,
+      "previousRank": 5,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "373493387",
       "name": "AnkiMobile Flashcards",
@@ -134,9 +112,9 @@
       "releaseDate": "26 26 2010"
     },
     {
-      "rank": 6,
-      "previousRank": 5,
-      "rankChange": -1,
+      "rank": 5,
+      "previousRank": 6,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "625334537",
       "name": "Geometry Dash",
@@ -156,9 +134,31 @@
       "releaseDate": "13 13 2013"
     },
     {
+      "rank": 6,
+      "previousRank": 3,
+      "rankChange": -3,
+      "isNew": false,
+      "appleId": "1312266285",
+      "name": "Devineuf: Jeu de Soirée Trivia",
+      "developer": "K8 APPTON G.P.",
+      "developerUrl": "https://apps.apple.com/fr/developer/k8-appton-g-p/id1896297580?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bd/a9/c9/bda9c9b1-49f9-0a0a-132c-39c933d8138d/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/devineuf-jeu-de-soir%C3%A9e-trivia/id1312266285?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "EUR",
+        "formatted": "2,99 €"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Jeux"
+      },
+      "releaseDate": "20 20 2018"
+    },
+    {
       "rank": 7,
-      "previousRank": 8,
-      "rankChange": 1,
+      "previousRank": 7,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "763692274",
       "name": "Grand Theft Auto: San Andreas",
@@ -179,52 +179,8 @@
     },
     {
       "rank": 8,
-      "previousRank": 16,
-      "rankChange": 8,
-      "isNew": false,
-      "appleId": "932747118",
-      "name": "Shadowrocket",
-      "developer": "Shadow Launch Technology Limited",
-      "developerUrl": "https://apps.apple.com/fr/developer/shadow-launch-technology-limited/id687237009?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/4c/02/4f4c0272-2fe6-777f-be0e-f4fe43c30ce4/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/shadowrocket/id932747118?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "EUR",
-        "formatted": "2,99 €"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "Utilitaires"
-      },
-      "releaseDate": "13 13 2015"
-    },
-    {
-      "rank": 9,
-      "previousRank": 12,
-      "rankChange": 3,
-      "isNew": false,
-      "appleId": "891194610",
-      "name": "Earn to Die 2",
-      "developer": "Not Doppler",
-      "developerUrl": "https://apps.apple.com/fr/developer/not-doppler/id554937502?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/cc/ab/feccab35-76b9-2ffa-7a6a-40ea9af24707/AppIcon-1x_U007emarketing-0-7-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/earn-to-die-2/id891194610?uo=2",
-      "price": {
-        "amount": 0.29,
-        "currency": "EUR",
-        "formatted": "0,29 €"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Jeux"
-      },
-      "releaseDate": "20 20 2014"
-    },
-    {
-      "rank": 10,
-      "previousRank": 6,
-      "rankChange": -4,
+      "previousRank": 10,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "575154654",
       "name": "Pou",
@@ -244,8 +200,96 @@
       "releaseDate": "26 26 2012"
     },
     {
+      "rank": 9,
+      "previousRank": 8,
+      "rankChange": -1,
+      "isNew": false,
+      "appleId": "932747118",
+      "name": "Shadowrocket",
+      "developer": "Shadow Launch Technology Limited",
+      "developerUrl": "https://apps.apple.com/fr/developer/shadow-launch-technology-limited/id687237009?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/4c/02/4f4c0272-2fe6-777f-be0e-f4fe43c30ce4/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/shadowrocket/id932747118?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "EUR",
+        "formatted": "2,99 €"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "Utilitaires"
+      },
+      "releaseDate": "13 13 2015"
+    },
+    {
+      "rank": 10,
+      "previousRank": 13,
+      "rankChange": 3,
+      "isNew": false,
+      "appleId": "1089856777",
+      "name": "Fiches IDE",
+      "developer": "Julie Violet",
+      "developerUrl": "https://apps.apple.com/fr/developer/julie-violet/id1089856776?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/10/b8/fd10b876-1aa8-1e87-6b7c-2bf910de00f7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/fiches-ide/id1089856777?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "EUR",
+        "formatted": "5,99 €"
+      },
+      "primaryCategory": {
+        "id": "6017",
+        "name": "Éducation"
+      },
+      "releaseDate": "9 09 2016"
+    },
+    {
       "rank": 11,
+      "previousRank": 12,
+      "rankChange": 1,
+      "isNew": false,
+      "appleId": "498732510",
+      "name": "Blitzer.de PRO",
+      "developer": "Eifrig Media",
+      "developerUrl": "https://apps.apple.com/fr/developer/eifrig-media/id393860583?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/17/7a/c7/177ac7d9-cdbd-c25f-d1b5-47b869094996/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/blitzer-de-pro/id498732510?uo=2",
+      "price": {
+        "amount": 0.49,
+        "currency": "EUR",
+        "formatted": "0,49 €"
+      },
+      "primaryCategory": {
+        "id": "6010",
+        "name": "Navigation"
+      },
+      "releaseDate": "26 26 2023"
+    },
+    {
+      "rank": 12,
       "previousRank": 9,
+      "rankChange": -3,
+      "isNew": false,
+      "appleId": "891194610",
+      "name": "Earn to Die 2",
+      "developer": "Not Doppler",
+      "developerUrl": "https://apps.apple.com/fr/developer/not-doppler/id554937502?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/cc/ab/feccab35-76b9-2ffa-7a6a-40ea9af24707/AppIcon-1x_U007emarketing-0-7-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/earn-to-die-2/id891194610?uo=2",
+      "price": {
+        "amount": 0.29,
+        "currency": "EUR",
+        "formatted": "0,29 €"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Jeux"
+      },
+      "releaseDate": "20 20 2014"
+    },
+    {
+      "rank": 13,
+      "previousRank": 11,
       "rankChange": -2,
       "isNew": false,
       "appleId": "1477966166",
@@ -266,163 +310,31 @@
       "releaseDate": "4 04 2019"
     },
     {
-      "rank": 12,
-      "previousRank": 10,
-      "rankChange": -2,
+      "rank": 14,
+      "previousRank": 22,
+      "rankChange": 8,
       "isNew": false,
-      "appleId": "498732510",
-      "name": "Blitzer.de PRO",
-      "developer": "Eifrig Media",
-      "developerUrl": "https://apps.apple.com/fr/developer/eifrig-media/id393860583?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/10/b8/e2/10b8e20e-60dd-7a87-5f15-91eb404e6db9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/blitzer-de-pro/id498732510?uo=2",
-      "price": {
-        "amount": 0.49,
-        "currency": "EUR",
-        "formatted": "0,49 €"
-      },
-      "primaryCategory": {
-        "id": "6010",
-        "name": "Navigation"
-      },
-      "releaseDate": "26 26 2023"
-    },
-    {
-      "rank": 13,
-      "previousRank": 25,
-      "rankChange": 12,
-      "isNew": false,
-      "appleId": "1089856777",
-      "name": "Fiches IDE",
-      "developer": "Julie Violet",
-      "developerUrl": "https://apps.apple.com/fr/developer/julie-violet/id1089856776?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/10/b8/fd10b876-1aa8-1e87-6b7c-2bf910de00f7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/fiches-ide/id1089856777?uo=2",
+      "appleId": "1406710800",
+      "name": "Stardew Valley",
+      "developer": "ConcernedApe",
+      "developerUrl": "https://apps.apple.com/fr/developer/concernedape/id1620477446?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/df/12/0edf1230-3f6e-fbb3-7f72-f2aa844d100a/AppIcons-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/stardew-valley/id1406710800?uo=2",
       "price": {
         "amount": 5.99,
         "currency": "EUR",
         "formatted": "5,99 €"
       },
       "primaryCategory": {
-        "id": "6017",
-        "name": "Éducation"
+        "id": "6014",
+        "name": "Jeux"
       },
-      "releaseDate": "9 09 2016"
-    },
-    {
-      "rank": 14,
-      "previousRank": 13,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "6760764479",
-      "name": "Alpin Quest PRO – Outdoor GPS",
-      "developer": "mustafa pistofoglu",
-      "developerUrl": "https://apps.apple.com/fr/developer/mustafa-pistofoglu/id1696939796?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/e8/d2/6ee8d223-92b3-3c2f-1a1b-bea3a4803535/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/alpin-quest-pro-outdoor-gps/id6760764479?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "EUR",
-        "formatted": "9,99 €"
-      },
-      "primaryCategory": {
-        "id": "6010",
-        "name": "Navigation"
-      },
-      "releaseDate": "23 23 2026"
+      "releaseDate": "24 24 2018"
     },
     {
       "rank": 15,
-      "previousRank": 11,
-      "rankChange": -4,
-      "isNew": false,
-      "appleId": "1361525484",
-      "name": "Layton : l'étrange village HD",
-      "developer": "Level-5 Inc.",
-      "developerUrl": "https://apps.apple.com/fr/developer/level-5-inc/id555947952?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/85/e3/62/85e362dc-1b0d-63b6-7e2a-05f702b5273e/AppIcon-1x_U007emarketing-0-7-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/layton-l%C3%A9trange-village-hd/id1361525484?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "EUR",
-        "formatted": "9,99 €"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Jeux"
-      },
-      "releaseDate": "25 25 2018"
-    },
-    {
-      "rank": 16,
-      "previousRank": 15,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "505365608",
-      "name": "WikiCamps Australia",
-      "developer": "WikiCamps pty ltd",
-      "developerUrl": "https://apps.apple.com/fr/developer/wikicamps-pty-ltd/id469872262?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/45/76/8a457659-fadb-940c-04fc-f5bd59641923/au_productionAppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/wikicamps-australia/id505365608?uo=2",
-      "price": {
-        "amount": 6.99,
-        "currency": "EUR",
-        "formatted": "6,99 €"
-      },
-      "primaryCategory": {
-        "id": "6003",
-        "name": "Voyages"
-      },
-      "releaseDate": "1 01 2012"
-    },
-    {
-      "rank": 17,
-      "previousRank": 17,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "357421934",
-      "name": "PeakFinder",
-      "developer": "PeakFinder GmbH",
-      "developerUrl": "https://apps.apple.com/fr/developer/peakfinder-gmbh/id357421937?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/3a/55/b13a5537-f598-3b80-b73a-6eef7e932985/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/peakfinder/id357421934?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "EUR",
-        "formatted": "5,99 €"
-      },
-      "primaryCategory": {
-        "id": "6003",
-        "name": "Voyages"
-      },
-      "releaseDate": "12 12 2010"
-    },
-    {
-      "rank": 18,
-      "previousRank": 34,
-      "rankChange": 16,
-      "isNew": false,
-      "appleId": "6547834967",
-      "name": "Animal Crossing: Pocket Camp C",
-      "developer": "Nintendo Co., Ltd.",
-      "developerUrl": "https://apps.apple.com/fr/developer/nintendo-co-ltd/id1062496488?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/2d/5c/8e2d5cb5-de9a-4f0b-618d-696159bb922c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/animal-crossing-pocket-camp-c/id6547834967?uo=2",
-      "price": {
-        "amount": 19.99,
-        "currency": "EUR",
-        "formatted": "19,99 €"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Jeux"
-      },
-      "releaseDate": "2 02 2024"
-    },
-    {
-      "rank": 19,
-      "previousRank": 21,
-      "rankChange": 2,
+      "previousRank": 19,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "916366645",
       "name": "Procreate Pocket",
@@ -442,9 +354,97 @@
       "releaseDate": "17 17 2014"
     },
     {
+      "rank": 16,
+      "previousRank": 15,
+      "rankChange": -1,
+      "isNew": false,
+      "appleId": "1361525484",
+      "name": "Layton : l'étrange village HD",
+      "developer": "Level-5 Inc.",
+      "developerUrl": "https://apps.apple.com/fr/developer/level-5-inc/id555947952?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/85/e3/62/85e362dc-1b0d-63b6-7e2a-05f702b5273e/AppIcon-1x_U007emarketing-0-7-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/layton-l%C3%A9trange-village-hd/id1361525484?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "EUR",
+        "formatted": "9,99 €"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Jeux"
+      },
+      "releaseDate": "25 25 2018"
+    },
+    {
+      "rank": 17,
+      "previousRank": 43,
+      "rankChange": 26,
+      "isNew": false,
+      "appleId": "6805318319",
+      "name": "ROLLIE'S: Photo argentique",
+      "developer": "마야크루",
+      "developerUrl": "https://apps.apple.com/fr/developer/%EB%A7%88%EC%95%BC%ED%81%AC%EB%A3%A8/id1242322359?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/80/0b/3d800b63-4f5c-0083-d464-294ceda3e029/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/rollies-photo-argentique/id6805318319?uo=2",
+      "price": {
+        "amount": 7.99,
+        "currency": "EUR",
+        "formatted": "7,99 €"
+      },
+      "primaryCategory": {
+        "id": "6008",
+        "name": "Photo et vidéo"
+      },
+      "releaseDate": "28 28 2026"
+    },
+    {
+      "rank": 18,
+      "previousRank": 25,
+      "rankChange": 7,
+      "isNew": false,
+      "appleId": "6759664029",
+      "name": "Kingdom Rush 6: Genesis TD",
+      "developer": "Ironhide S.A.",
+      "developerUrl": "https://apps.apple.com/fr/developer/ironhide-s-a/id558612918?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bb/f2/30/bbf2303e-e977-4be5-830b-9d36f8dc853f/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/kingdom-rush-6-genesis-td/id6759664029?uo=2",
+      "price": {
+        "amount": 7.99,
+        "currency": "EUR",
+        "formatted": "7,99 €"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Jeux"
+      },
+      "releaseDate": "24 24 2026"
+    },
+    {
+      "rank": 19,
+      "previousRank": 21,
+      "rankChange": 2,
+      "isNew": false,
+      "appleId": "1491530147",
+      "name": "Slay the Spire",
+      "developer": "Balor Games",
+      "developerUrl": "https://apps.apple.com/fr/developer/balor-games/id1896756778?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/91/0c/92/910c920a-0ab6-1939-e297-083995b640c7/AppIcon-1x_U007emarketing-0-11-0-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/slay-the-spire/id1491530147?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "EUR",
+        "formatted": "9,99 €"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Jeux"
+      },
+      "releaseDate": "13 13 2020"
+    },
+    {
       "rank": 20,
-      "previousRank": 18,
-      "rankChange": -2,
+      "previousRank": 20,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1474716211",
       "name": "60 Seconds! Reatomized",
@@ -468,71 +468,71 @@
       "previousRank": 14,
       "rankChange": -7,
       "isNew": false,
-      "appleId": "1491530147",
-      "name": "Slay the Spire",
-      "developer": "Balor Games",
-      "developerUrl": "https://apps.apple.com/fr/developer/balor-games/id1896756778?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/91/0c/92/910c920a-0ab6-1939-e297-083995b640c7/AppIcon-1x_U007emarketing-0-11-0-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/slay-the-spire/id1491530147?uo=2",
+      "appleId": "6760764479",
+      "name": "Alpin Quest PRO – Outdoor GPS",
+      "developer": "mustafa pistofoglu",
+      "developerUrl": "https://apps.apple.com/fr/developer/mustafa-pistofoglu/id1696939796?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/e8/d2/6ee8d223-92b3-3c2f-1a1b-bea3a4803535/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/alpin-quest-pro-outdoor-gps/id6760764479?uo=2",
       "price": {
         "amount": 9.99,
         "currency": "EUR",
         "formatted": "9,99 €"
       },
       "primaryCategory": {
-        "id": "6014",
-        "name": "Jeux"
+        "id": "6010",
+        "name": "Navigation"
       },
-      "releaseDate": "13 13 2020"
+      "releaseDate": "23 23 2026"
     },
     {
       "rank": 22,
-      "previousRank": 31,
-      "rankChange": 9,
+      "previousRank": 41,
+      "rankChange": 19,
       "isNew": false,
-      "appleId": "1406710800",
-      "name": "Stardew Valley",
-      "developer": "ConcernedApe",
-      "developerUrl": "https://apps.apple.com/fr/developer/concernedape/id1620477446?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/df/12/0edf1230-3f6e-fbb3-7f72-f2aa844d100a/AppIcons-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/stardew-valley/id1406710800?uo=2",
+      "appleId": "6748056918",
+      "name": "Farming Simulator 26 Mobile",
+      "developer": "GIANTS Software GmbH",
+      "developerUrl": "https://apps.apple.com/fr/developer/giants-software-gmbh/id502494443?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/f7/8c/92f78cef-9cbd-b13f-ca8e-ba6250bb0f22/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/farming-simulator-26-mobile/id6748056918?uo=2",
       "price": {
-        "amount": 5.99,
+        "amount": 7.99,
         "currency": "EUR",
-        "formatted": "5,99 €"
+        "formatted": "7,99 €"
       },
       "primaryCategory": {
         "id": "6014",
         "name": "Jeux"
       },
-      "releaseDate": "24 24 2018"
+      "releaseDate": "19 19 2026"
     },
     {
       "rank": 23,
-      "previousRank": 27,
-      "rankChange": 4,
-      "isNew": false,
-      "appleId": "1093131935",
-      "name": "Incredibox",
-      "developer": "So Far So Good",
-      "developerUrl": "https://apps.apple.com/fr/developer/so-far-so-good/id1072153202?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/2b/6c/d02b6c61-94fe-4863-56ae-a2a522061147/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/incredibox/id1093131935?uo=2",
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "686923970",
+      "name": "HRV4Training",
+      "developer": "A.S.M.A. B.V.",
+      "developerUrl": "https://apps.apple.com/fr/developer/a-s-m-a-b-v/id1066843463?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/24/67/97/2467977a-2d09-c449-bab2-0f1a19b0366a/AppIcon-0-0-1x_U007ephone-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/hrv4training/id686923970?uo=2",
       "price": {
-        "amount": 4.99,
+        "amount": 11.99,
         "currency": "EUR",
-        "formatted": "4,99 €"
+        "formatted": "11,99 €"
       },
       "primaryCategory": {
-        "id": "6014",
-        "name": "Jeux"
+        "id": "6013",
+        "name": "Forme et santé"
       },
-      "releaseDate": "27 27 2016"
+      "releaseDate": "14 14 2013"
     },
     {
       "rank": 24,
-      "previousRank": 22,
-      "rankChange": -2,
+      "previousRank": 24,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1631859420",
       "name": "After Inc.",
@@ -553,37 +553,15 @@
     },
     {
       "rank": 25,
-      "previousRank": 29,
-      "rankChange": 4,
+      "previousRank": 23,
+      "rankChange": -2,
       "isNew": false,
-      "appleId": "6759664029",
-      "name": "Kingdom Rush 6: Genesis TD",
-      "developer": "Ironhide S.A.",
-      "developerUrl": "https://apps.apple.com/fr/developer/ironhide-s-a/id558612918?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bb/f2/30/bbf2303e-e977-4be5-830b-9d36f8dc853f/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/kingdom-rush-6-genesis-td/id6759664029?uo=2",
-      "price": {
-        "amount": 7.99,
-        "currency": "EUR",
-        "formatted": "7,99 €"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Jeux"
-      },
-      "releaseDate": "24 24 2026"
-    },
-    {
-      "rank": 26,
-      "previousRank": 95,
-      "rankChange": 69,
-      "isNew": false,
-      "appleId": "6748751735",
-      "name": "Servant of the Lake",
-      "developer": "Rusty Lake",
-      "developerUrl": "https://apps.apple.com/fr/developer/rusty-lake/id979777164?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/d2/d4/80d2d4b4-80b2-3117-ca0b-0317d5593a40/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/servant-of-the-lake/id6748751735?uo=2",
+      "appleId": "1093131935",
+      "name": "Incredibox",
+      "developer": "So Far So Good",
+      "developerUrl": "https://apps.apple.com/fr/developer/so-far-so-good/id1072153202?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/2b/6c/d02b6c61-94fe-4863-56ae-a2a522061147/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/incredibox/id1093131935?uo=2",
       "price": {
         "amount": 4.99,
         "currency": "EUR",
@@ -593,122 +571,56 @@
         "id": "6014",
         "name": "Jeux"
       },
-      "releaseDate": "13 13 2026"
+      "releaseDate": "27 27 2016"
+    },
+    {
+      "rank": 26,
+      "previousRank": 17,
+      "rankChange": -9,
+      "isNew": false,
+      "appleId": "357421934",
+      "name": "PeakFinder",
+      "developer": "PeakFinder GmbH",
+      "developerUrl": "https://apps.apple.com/fr/developer/peakfinder-gmbh/id357421937?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ac/0c/5a/ac0c5ace-a369-f25d-5658-2e3d6dd8c6d4/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/peakfinder/id357421934?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "EUR",
+        "formatted": "5,99 €"
+      },
+      "primaryCategory": {
+        "id": "6003",
+        "name": "Voyages"
+      },
+      "releaseDate": "12 12 2010"
     },
     {
       "rank": 27,
-      "previousRank": 40,
-      "rankChange": 13,
+      "previousRank": 16,
+      "rankChange": -11,
       "isNew": false,
-      "appleId": "1241909999",
-      "name": "WorkOutDoors",
-      "developer": "CCS Ltd",
-      "developerUrl": "https://apps.apple.com/fr/developer/ccs-ltd/id569489568?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/6e/51/4d6e5100-2cc9-d2c9-fbed-9cbc67ddd821/AppIcon-0-0-1x_U007emarketing-0-6-0-0-GLES2_U002c0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/workoutdoors/id1241909999?uo=2",
+      "appleId": "505365608",
+      "name": "WikiCamps Australia",
+      "developer": "WikiCamps pty ltd",
+      "developerUrl": "https://apps.apple.com/fr/developer/wikicamps-pty-ltd/id469872262?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/45/76/8a457659-fadb-940c-04fc-f5bd59641923/au_productionAppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/wikicamps-australia/id505365608?uo=2",
       "price": {
-        "amount": 9.99,
+        "amount": 6.99,
         "currency": "EUR",
-        "formatted": "9,99 €"
+        "formatted": "6,99 €"
       },
       "primaryCategory": {
-        "id": "6013",
-        "name": "Forme et santé"
+        "id": "6003",
+        "name": "Voyages"
       },
-      "releaseDate": "13 13 2017"
+      "releaseDate": "1 01 2012"
     },
     {
       "rank": 28,
-      "previousRank": 19,
-      "rankChange": -9,
-      "isNew": false,
-      "appleId": "1461751938",
-      "name": "Purple Place - Classic Games",
-      "developer": "Semyon Popov",
-      "developerUrl": "https://apps.apple.com/fr/developer/semyon-popov/id1036033298?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/5f/14/f6/5f14f6d0-d38a-2031-7b66-1f0e24528153/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/purple-place-classic-games/id1461751938?uo=2",
-      "price": {
-        "amount": 0.99,
-        "currency": "EUR",
-        "formatted": "0,99 €"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Jeux"
-      },
-      "releaseDate": "17 17 2019"
-    },
-    {
-      "rank": 29,
-      "previousRank": 61,
-      "rankChange": 32,
-      "isNew": false,
-      "appleId": "6822738484",
-      "name": "Face Witness",
-      "developer": "Denis Michkarev",
-      "developerUrl": "https://apps.apple.com/fr/developer/denis-michkarev/id6822738486?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/cd/bd/46cdbd14-2857-221d-27ed-3300416aea4a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/face-witness/id6822738484?uo=2",
-      "price": {
-        "amount": 0.99,
-        "currency": "EUR",
-        "formatted": "0,99 €"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Divertissement"
-      },
-      "releaseDate": "19 19 2026"
-    },
-    {
-      "rank": 30,
-      "previousRank": 44,
-      "rankChange": 14,
-      "isNew": false,
-      "appleId": "6752607219",
-      "name": "Warhammer Survivors",
-      "developer": "Auroch Digital Ltd",
-      "developerUrl": "https://apps.apple.com/fr/developer/auroch-digital-ltd/id580792964?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e7/f6/ac/e7f6accf-cc89-6097-fc0f-f1f48ff2f814/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/warhammer-survivors/id6752607219?uo=2",
-      "price": {
-        "amount": 7.49,
-        "currency": "EUR",
-        "formatted": "7,49 €"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Jeux"
-      },
-      "releaseDate": "10 10 2026"
-    },
-    {
-      "rank": 31,
-      "previousRank": 30,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "1164801111",
-      "name": "AutoSleep - Tracker de sommeil",
-      "developer": "Tantsissa",
-      "developerUrl": "https://apps.apple.com/fr/developer/tantsissa/id861650887?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/b8/2e/33b82e2d-8824-30f9-78a9-9dd70fa0384f/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/autosleep-tracker-de-sommeil/id1164801111?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "EUR",
-        "formatted": "9,99 €"
-      },
-      "primaryCategory": {
-        "id": "6013",
-        "name": "Forme et santé"
-      },
-      "releaseDate": "19 19 2016"
-    },
-    {
-      "rank": 32,
-      "previousRank": 33,
-      "rankChange": 1,
+      "previousRank": 32,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "1444761746",
       "name": "RFS - Real Flight Simulator",
@@ -728,207 +640,9 @@
       "releaseDate": "23 23 2019"
     },
     {
-      "rank": 33,
-      "previousRank": 26,
-      "rankChange": -7,
-      "isNew": false,
-      "appleId": "586149216",
-      "name": "Monash FODMAP Diet",
-      "developer": "Monash University",
-      "developerUrl": "https://apps.apple.com/fr/developer/monash-university/id427380448?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/a0/de/f9a0de97-1590-8605-fb78-72989678d250/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-85-220.jpeg/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/monash-fodmap-diet/id586149216?uo=2",
-      "price": {
-        "amount": 8.99,
-        "currency": "EUR",
-        "formatted": "8,99 €"
-      },
-      "primaryCategory": {
-        "id": "6020",
-        "name": "Médecine"
-      },
-      "releaseDate": "17 17 2012"
-    },
-    {
-      "rank": 34,
-      "previousRank": 37,
-      "rankChange": 3,
-      "isNew": false,
-      "appleId": "904237743",
-      "name": "Things 3",
-      "developer": "Cultured Code GmbH & Co. KG",
-      "developerUrl": "https://apps.apple.com/fr/developer/cultured-code-gmbh-co-kg/id284971784?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/3c/8d/783c8d18-e284-9a0c-3cc5-9907be288273/AppIcon-0-0-1x_U007ephone-0-0-0-1-0-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/things-3/id904237743?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "EUR",
-        "formatted": "9,99 €"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivité"
-      },
-      "releaseDate": "18 18 2017"
-    },
-    {
-      "rank": 35,
-      "previousRank": 45,
-      "rankChange": 10,
-      "isNew": false,
-      "appleId": "1596736236",
-      "name": "Rovio Classics: Angry Birds",
-      "developer": "Rovio Entertainment Oyj",
-      "developerUrl": "https://apps.apple.com/fr/developer/rovio-entertainment-oyj/id298910979?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/86/b7/4c86b75c-b454-06fd-c854-1517ddfac1c7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/rovio-classics-angry-birds/id1596736236?uo=2",
-      "price": {
-        "amount": 4.99,
-        "currency": "EUR",
-        "formatted": "4,99 €"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Jeux"
-      },
-      "releaseDate": "31 31 2022"
-    },
-    {
-      "rank": 36,
-      "previousRank": 73,
-      "rankChange": 37,
-      "isNew": false,
-      "appleId": "6468845068",
-      "name": "GTA: San Andreas – Definitive",
-      "developer": "Rockstar Games",
-      "developerUrl": "https://apps.apple.com/fr/developer/rockstar-games/id330049731?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/40/e0/b1/40e0b18c-4b67-dccf-46e3-fd558202adad/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/gta-san-andreas-definitive/id6468845068?uo=2",
-      "price": {
-        "amount": 19.99,
-        "currency": "EUR",
-        "formatted": "19,99 €"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Jeux"
-      },
-      "releaseDate": "14 14 2023"
-    },
-    {
-      "rank": 37,
-      "previousRank": 57,
-      "rankChange": 20,
-      "isNew": false,
-      "appleId": "1533979882",
-      "name": "Northgard",
-      "developer": "Playdigious",
-      "developerUrl": "https://apps.apple.com/fr/developer/playdigious/id1041387229?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ae/4a/31/ae4a3114-091d-169e-ddbc-9275a47684fe/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/northgard/id1533979882?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "EUR",
-        "formatted": "2,99 €"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Jeux"
-      },
-      "releaseDate": "13 13 2021"
-    },
-    {
-      "rank": 38,
-      "previousRank": 77,
-      "rankChange": 39,
-      "isNew": false,
-      "appleId": "837860959",
-      "name": "Mini Métro",
-      "developer": "Dinosaur Polo Club",
-      "developerUrl": "https://apps.apple.com/fr/developer/dinosaur-polo-club/id1119391227?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/51/c8/f851c84d-1e54-e03e-5eb3-d9f187a5d284/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/mini-m%C3%A9tro/id837860959?uo=2",
-      "price": {
-        "amount": 3.99,
-        "currency": "EUR",
-        "formatted": "3,99 €"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Jeux"
-      },
-      "releaseDate": "25 25 2015"
-    },
-    {
-      "rank": 39,
-      "previousRank": 91,
-      "rankChange": 52,
-      "isNew": false,
-      "appleId": "378503081",
-      "name": "Groundwire: VoIP SIP Softphone",
-      "developer": "Acrobits",
-      "developerUrl": "https://apps.apple.com/fr/developer/acrobits/id314192802?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/19/f0/b619f04e-cd7b-b674-3169-08babe04f379/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/groundwire-voip-sip-softphone/id378503081?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "EUR",
-        "formatted": "9,99 €"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivité"
-      },
-      "releaseDate": "17 17 2010"
-    },
-    {
-      "rank": 40,
-      "previousRank": 50,
-      "rankChange": 10,
-      "isNew": false,
-      "appleId": "1459831774",
-      "name": "Layton : boîte de Pandore HD",
-      "developer": "Level-5 Inc.",
-      "developerUrl": "https://apps.apple.com/fr/developer/level-5-inc/id555947952?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/8d/0f/928d0f08-46fd-76dc-d6ef-260a1f9e86de/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/layton-bo%C3%AEte-de-pandore-hd/id1459831774?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "EUR",
-        "formatted": "9,99 €"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Jeux"
-      },
-      "releaseDate": "20 20 2019"
-    },
-    {
-      "rank": 41,
-      "previousRank": 38,
-      "rankChange": -3,
-      "isNew": false,
-      "appleId": "6748056918",
-      "name": "Farming Simulator 26 Mobile",
-      "developer": "GIANTS Software GmbH",
-      "developerUrl": "https://apps.apple.com/fr/developer/giants-software-gmbh/id502494443?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/f7/8c/92f78cef-9cbd-b13f-ca8e-ba6250bb0f22/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/farming-simulator-26-mobile/id6748056918?uo=2",
-      "price": {
-        "amount": 7.99,
-        "currency": "EUR",
-        "formatted": "7,99 €"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Jeux"
-      },
-      "releaseDate": "19 19 2026"
-    },
-    {
-      "rank": 42,
-      "previousRank": 47,
-      "rankChange": 5,
+      "rank": 29,
+      "previousRank": 42,
+      "rankChange": 13,
       "isNew": false,
       "appleId": "1505636751",
       "name": "TeleGuard",
@@ -948,273 +662,53 @@
       "releaseDate": "19 19 2021"
     },
     {
-      "rank": 43,
-      "previousRank": 43,
-      "rankChange": 0,
+      "rank": 30,
+      "previousRank": 60,
+      "rankChange": 30,
       "isNew": false,
-      "appleId": "6805318319",
-      "name": "ROLLIE'S: Photo argentique",
-      "developer": "마야크루",
-      "developerUrl": "https://apps.apple.com/fr/developer/%EB%A7%88%EC%95%BC%ED%81%AC%EB%A3%A8/id1242322359?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/80/0b/3d800b63-4f5c-0083-d464-294ceda3e029/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/rollies-photo-argentique/id6805318319?uo=2",
+      "appleId": "1633243177",
+      "name": "Ableton Note",
+      "developer": "Ableton AG",
+      "developerUrl": "https://apps.apple.com/fr/developer/ableton-ag/id1228664884?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/2c/ac/382cac74-ec5a-46bc-aa40-560caa33fdb2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/ableton-note/id1633243177?uo=2",
       "price": {
         "amount": 7.99,
         "currency": "EUR",
         "formatted": "7,99 €"
       },
       "primaryCategory": {
-        "id": "6008",
-        "name": "Photo et vidéo"
-      },
-      "releaseDate": "28 28 2026"
-    },
-    {
-      "rank": 44,
-      "previousRank": 24,
-      "rankChange": -20,
-      "isNew": false,
-      "appleId": "6806560955",
-      "name": "RC Competition Engineer",
-      "developer": "DANIEL VEGA",
-      "developerUrl": "https://apps.apple.com/fr/developer/daniel-vega/id6804405345?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/b7/b9/b1b7b947-5692-75b7-e745-347d874b2f16/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/rc-competition-engineer/id6806560955?uo=2",
-      "price": {
-        "amount": 9.95,
-        "currency": "EUR",
-        "formatted": "9,95 €"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "Utilitaires"
-      },
-      "releaseDate": "3 03 2026"
-    },
-    {
-      "rank": 45,
-      "previousRank": 65,
-      "rankChange": 20,
-      "isNew": false,
-      "appleId": "432850619",
-      "name": "FL Studio Mobile",
-      "developer": "Image Line Software",
-      "developerUrl": "https://apps.apple.com/fr/developer/image-line-software/id432850147?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/31/35/4a31350a-850b-92a5-9e51-3aaffabe1e80/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/fl-studio-mobile/id432850619?uo=2",
-      "price": {
-        "amount": 17.99,
-        "currency": "EUR",
-        "formatted": "17,99 €"
-      },
-      "primaryCategory": {
         "id": "6011",
         "name": "Musique"
       },
-      "releaseDate": "21 21 2011"
+      "releaseDate": "18 18 2022"
     },
     {
-      "rank": 46,
-      "previousRank": 63,
-      "rankChange": 17,
+      "rank": 31,
+      "previousRank": 61,
+      "rankChange": 30,
       "isNew": false,
-      "appleId": "6447090616",
-      "name": "Whisper Notes: Parole en Texte",
-      "developer": "SmashMelon LLC",
-      "developerUrl": "https://apps.apple.com/fr/developer/smashmelon-llc/id1895995887?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/0e/6d/330e6dfa-e7b1-9415-260f-fc2d50dade38/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/whisper-notes-parole-en-texte/id6447090616?uo=2",
+      "appleId": "578665578",
+      "name": "Threema. Messagerie sécurisée",
+      "developer": "Threema GmbH",
+      "developerUrl": "https://apps.apple.com/fr/developer/threema-gmbh/id535112011?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/51/78/98/517898df-593f-5717-c4bf-0e54fcb9cad3/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/threema-messagerie-s%C3%A9curis%C3%A9e/id578665578?uo=2",
       "price": {
-        "amount": 8.99,
+        "amount": 7.99,
         "currency": "EUR",
-        "formatted": "8,99 €"
+        "formatted": "7,99 €"
       },
       "primaryCategory": {
-        "id": "6007",
-        "name": "Productivité"
-      },
-      "releaseDate": "4 04 2023"
-    },
-    {
-      "rank": 47,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "435871950",
-      "name": "HappyCow - Vegan Food Near You",
-      "developer": "HappyCow",
-      "developerUrl": "https://apps.apple.com/fr/developer/happycow/id879706735?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/20/74/8f/20748fd8-7ae5-e527-8dd5-0fef2d79dfc6/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/happycow-vegan-food-near-you/id435871950?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "EUR",
-        "formatted": "5,99 €"
-      },
-      "primaryCategory": {
-        "id": "6003",
-        "name": "Voyages"
-      },
-      "releaseDate": "11 11 2011"
-    },
-    {
-      "rank": 48,
-      "previousRank": 62,
-      "rankChange": 14,
-      "isNew": false,
-      "appleId": "6771652722",
-      "name": "ONE PIECE: Grand Gourmet",
-      "developer": "Bandai Namco Entertainment Inc.",
-      "developerUrl": "https://apps.apple.com/fr/developer/bandai-namco-entertainment-inc/id352305770?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/21/fe/ad21feac-4a5c-6aa2-6f95-7009a9d5c564/AppIcon-0-0-1x_U007emarketing-0-6-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/one-piece-grand-gourmet/id6771652722?uo=2",
-      "price": {
-        "amount": 15.99,
-        "currency": "EUR",
-        "formatted": "15,99 €"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Jeux"
-      },
-      "releaseDate": "22 22 2026"
-    },
-    {
-      "rank": 49,
-      "previousRank": 51,
-      "rankChange": 2,
-      "isNew": false,
-      "appleId": "6463616555",
-      "name": "Les Aventuriers du Rail®",
-      "developer": "Marmalade Game Studio",
-      "developerUrl": "https://apps.apple.com/fr/developer/marmalade-game-studio/id988365603?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/9f/31/f39f314d-e082-4792-0166-6b33037ebef6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/les-aventuriers-du-rail/id6463616555?uo=2",
-      "price": {
-        "amount": 4.99,
-        "currency": "EUR",
-        "formatted": "4,99 €"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Jeux"
-      },
-      "releaseDate": "12 12 2023"
-    },
-    {
-      "rank": 50,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1385258906",
-      "name": "Mindustry",
-      "developer": "Anton Kramskoi",
-      "developerUrl": "https://apps.apple.com/fr/developer/anton-kramskoi/id1385258905?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/43/77/f9437720-b522-bedb-ea2f-94cf9caca7f4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/mindustry/id1385258906?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "EUR",
-        "formatted": "1,99 €"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Jeux"
-      },
-      "releaseDate": "8 08 2018"
-    },
-    {
-      "rank": 51,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1018216485",
-      "name": "Dictionnaire Le Robert Mobile",
-      "developer": "Diagonal SAS",
-      "developerUrl": "https://apps.apple.com/fr/developer/diagonal-sas/id1756738778?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/81/76/a98176ef-8ab9-4e16-582e-b6e8b45dd64a/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/dictionnaire-le-robert-mobile/id1018216485?uo=2",
-      "price": {
-        "amount": 22.99,
-        "currency": "EUR",
-        "formatted": "22,99 €"
-      },
-      "primaryCategory": {
-        "id": "6006",
-        "name": "Références"
-      },
-      "releaseDate": "31 31 2015"
-    },
-    {
-      "rank": 52,
-      "previousRank": 36,
-      "rankChange": -16,
-      "isNew": false,
-      "appleId": "298206806",
-      "name": "iReal Pro",
-      "developer": "Technimo LLC",
-      "developerUrl": "https://apps.apple.com/fr/developer/technimo-llc/id298206809?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1d/9b/b2/1d9bb283-d2f8-030c-c3a9-639e6d51adae/App_Icon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/ireal-pro/id298206806?uo=2",
-      "price": {
-        "amount": 24.99,
-        "currency": "EUR",
-        "formatted": "24,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "2 02 2008"
-    },
-    {
-      "rank": 53,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "639343132",
-      "name": "iConnectHue pour Philips Hue",
-      "developer": "Stefan Gohler",
-      "developerUrl": "https://apps.apple.com/fr/developer/stefan-gohler/id410704634?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/30/91/3b3091f5-c081-a16a-a7da-9c358e136513/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/iconnecthue-pour-philips-hue/id639343132?uo=2",
-      "price": {
-        "amount": 4.99,
-        "currency": "EUR",
-        "formatted": "4,99 €"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "Utilitaires"
+        "id": "6005",
+        "name": "Réseaux sociaux"
       },
       "releaseDate": "29 29 2013"
     },
     {
-      "rank": 54,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6822194774",
-      "name": "TypeDraw: Your Notebook",
-      "developer": "Trautmann & Dorre GbR Shaped Agency",
-      "developerUrl": "https://apps.apple.com/fr/developer/trautmann-dorre-gbr-shaped-agency/id1784286059?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/3d/57/4a3d5707-ae63-a3bd-552d-0439a2ecbd38/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/typedraw-your-notebook/id6822194774?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "EUR",
-        "formatted": "5,99 €"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivité"
-      },
-      "releaseDate": "20 20 2026"
-    },
-    {
-      "rank": 55,
-      "previousRank": 28,
-      "rankChange": -27,
+      "rank": 32,
+      "previousRank": 55,
+      "rankChange": 23,
       "isNew": false,
       "appleId": "549105915",
       "name": "True Skate",
@@ -1234,295 +728,9 @@
       "releaseDate": "18 18 2012"
     },
     {
-      "rank": 56,
-      "previousRank": 20,
-      "rankChange": -36,
-      "isNew": false,
-      "appleId": "754105884",
-      "name": "Caméra NightCap : Pose longue",
-      "developer": "RTD",
-      "developerUrl": "https://apps.apple.com/fr/developer/rtd/id1804158489?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/b4/cc/e5b4cc0a-81df-bd1b-c97d-0616ae63bd50/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/cam%C3%A9ra-nightcap-pose-longue/id754105884?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "EUR",
-        "formatted": "2,99 €"
-      },
-      "primaryCategory": {
-        "id": "6008",
-        "name": "Photo et vidéo"
-      },
-      "releaseDate": "12 12 2013"
-    },
-    {
-      "rank": 57,
-      "previousRank": 49,
-      "rankChange": -8,
-      "isNew": false,
-      "appleId": "6758328352",
-      "name": "Scritchy Scratchy",
-      "developer": "Funday Games ApS",
-      "developerUrl": "https://apps.apple.com/fr/developer/funday-games-aps/id455929771?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d7/a9/8e/d7a98eb4-b177-13ec-707a-4561819d0574/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/scritchy-scratchy/id6758328352?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "EUR",
-        "formatted": "5,99 €"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Jeux"
-      },
-      "releaseDate": "18 18 2026"
-    },
-    {
-      "rank": 58,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "860809977",
-      "name": "Fongo World Edition",
-      "developer": "Fongo Inc.",
-      "developerUrl": "https://apps.apple.com/fr/developer/fongo-inc/id473770455?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/e1/24/c7e124c4-f648-a149-688b-91d99a1d5f7d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/fongo-world-edition/id860809977?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "EUR",
-        "formatted": "5,99 €"
-      },
-      "primaryCategory": {
-        "id": "6005",
-        "name": "Réseaux sociaux"
-      },
-      "releaseDate": "26 26 2014"
-    },
-    {
-      "rank": 59,
-      "previousRank": 35,
-      "rankChange": -24,
-      "isNew": false,
-      "appleId": "1202650514",
-      "name": "HealthFit",
-      "developer": "Stephane Lizeray",
-      "developerUrl": "https://apps.apple.com/fr/developer/stephane-lizeray/id617677771?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c8/da/76/c8da76b3-cc94-ec8d-b7aa-fecbfd056cb5/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/healthfit/id1202650514?uo=2",
-      "price": {
-        "amount": 7.99,
-        "currency": "EUR",
-        "formatted": "7,99 €"
-      },
-      "primaryCategory": {
-        "id": "6013",
-        "name": "Forme et santé"
-      },
-      "releaseDate": "25 25 2017"
-    },
-    {
-      "rank": 60,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1633243177",
-      "name": "Ableton Note",
-      "developer": "Ableton AG",
-      "developerUrl": "https://apps.apple.com/fr/developer/ableton-ag/id1228664884?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/2c/ac/382cac74-ec5a-46bc-aa40-560caa33fdb2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/ableton-note/id1633243177?uo=2",
-      "price": {
-        "amount": 7.99,
-        "currency": "EUR",
-        "formatted": "7,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "18 18 2022"
-    },
-    {
-      "rank": 61,
-      "previousRank": 83,
-      "rankChange": 22,
-      "isNew": false,
-      "appleId": "578665578",
-      "name": "Threema. Messagerie sécurisée",
-      "developer": "Threema GmbH",
-      "developerUrl": "https://apps.apple.com/fr/developer/threema-gmbh/id535112011?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/00/9f/e4/009fe4bf-acb3-81e8-597f-f5aa8e11364b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/threema-messagerie-s%C3%A9curis%C3%A9e/id578665578?uo=2",
-      "price": {
-        "amount": 7.99,
-        "currency": "EUR",
-        "formatted": "7,99 €"
-      },
-      "primaryCategory": {
-        "id": "6005",
-        "name": "Réseaux sociaux"
-      },
-      "releaseDate": "29 29 2013"
-    },
-    {
-      "rank": 62,
-      "previousRank": 39,
-      "rankChange": -23,
-      "isNew": false,
-      "appleId": "1451851037",
-      "name": "Loto Quine Helper",
-      "developer": "Cyril DUFAY",
-      "developerUrl": "https://apps.apple.com/fr/developer/cyril-dufay/id1451851036?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/25/58/4c255816-555d-d4b7-082b-4e64997e4e7c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/loto-quine-helper/id1451851037?uo=2",
-      "price": {
-        "amount": 6.99,
-        "currency": "EUR",
-        "formatted": "6,99 €"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "Utilitaires"
-      },
-      "releaseDate": "7 07 2019"
-    },
-    {
-      "rank": 63,
-      "previousRank": 23,
-      "rankChange": -40,
-      "isNew": false,
-      "appleId": "6793506703",
-      "name": "Heredis 2027",
-      "developer": "HEREDIS",
-      "developerUrl": "https://apps.apple.com/fr/developer/heredis/id527197513?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5f/a4/b8/5fa4b865-f827-0496-9887-af7a74e4e3fb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/heredis-2027/id6793506703?uo=2",
-      "price": {
-        "amount": 8.99,
-        "currency": "EUR",
-        "formatted": "8,99 €"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivité"
-      },
-      "releaseDate": "9 09 2026"
-    },
-    {
-      "rank": 64,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "578448682",
-      "name": "Grand Theft Auto: Vice City",
-      "developer": "Rockstar Games",
-      "developerUrl": "https://apps.apple.com/fr/developer/rockstar-games/id330049731?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/57/01/fd/5701fd72-a6a2-35db-0710-30a0fb014cc6/AppIcon-0-1x_U007emarketing-85-220-4.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/grand-theft-auto-vice-city/id578448682?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "EUR",
-        "formatted": "5,99 €"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Jeux"
-      },
-      "releaseDate": "6 06 2012"
-    },
-    {
-      "rank": 65,
-      "previousRank": 32,
-      "rankChange": -33,
-      "isNew": false,
-      "appleId": "6800616114",
-      "name": "play_music_theory",
-      "developer": "TALA RAE SCHLOSSBERG",
-      "developerUrl": "https://apps.apple.com/fr/developer/tala-rae-schlossberg/id6800616116?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ba/df/f1/badff19d-f2e2-507a-1e94-3c7245da29ea/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/play-music-theory/id6800616114?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "EUR",
-        "formatted": "1,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "21 21 2026"
-    },
-    {
-      "rank": 66,
-      "previousRank": 68,
-      "rankChange": 2,
-      "isNew": false,
-      "appleId": "1182456409",
-      "name": "Alto's Odyssey",
-      "developer": "Snowman",
-      "developerUrl": "https://apps.apple.com/fr/developer/snowman/id524873456?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/ab/8b/c7ab8bfc-54af-0115-f322-fcc09edeb2b0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/altos-odyssey/id1182456409?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "EUR",
-        "formatted": "5,99 €"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Jeux"
-      },
-      "releaseDate": "21 21 2018"
-    },
-    {
-      "rank": 67,
+      "rank": 33,
       "previousRank": 69,
-      "rankChange": 2,
-      "isNew": false,
-      "appleId": "6828347986",
-      "name": "Ripple Player",
-      "developer": "Recital Records Ltd",
-      "developerUrl": "https://apps.apple.com/fr/developer/recital-records-ltd/id6828347988?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4b/30/8a/4b308a1a-3558-6549-ae81-6c71554af0f0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/ripple-player/id6828347986?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "EUR",
-        "formatted": "5,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "16 16 2026"
-    },
-    {
-      "rank": 68,
-      "previousRank": 58,
-      "rankChange": -10,
-      "isNew": false,
-      "appleId": "294631159",
-      "name": "WeatherPro",
-      "developer": "DTN Germany GmbH.",
-      "developerUrl": "https://apps.apple.com/fr/developer/dtn-germany-gmbh/id294631162?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/51/d5/30/51d5302b-bbba-30cc-02ae-51b0ad3db160/AppIconPhone-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/weatherpro/id294631159?uo=2",
-      "price": {
-        "amount": 0.99,
-        "currency": "EUR",
-        "formatted": "0,99 €"
-      },
-      "primaryCategory": {
-        "id": "6001",
-        "name": "Météo"
-      },
-      "releaseDate": "10 10 2008"
-    },
-    {
-      "rank": 69,
-      "previousRank": 87,
-      "rankChange": 18,
+      "rankChange": 36,
       "isNew": false,
       "appleId": "841875549",
       "name": "القاعدة النورانية",
@@ -1542,31 +750,207 @@
       "releaseDate": "29 29 2014"
     },
     {
-      "rank": 70,
-      "previousRank": 42,
-      "rankChange": -28,
+      "rank": 34,
+      "previousRank": 27,
+      "rankChange": -7,
       "isNew": false,
-      "appleId": "6832595404",
-      "name": "Mimoria",
-      "developer": "LEIA Corsica",
-      "developerUrl": "https://apps.apple.com/fr/developer/leia-corsica/id6832595406?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/31/3f/39/313f398d-8c58-a633-7761-1bd8b3515047/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/mimoria/id6832595404?uo=2",
+      "appleId": "1241909999",
+      "name": "WorkOutDoors",
+      "developer": "CCS Ltd",
+      "developerUrl": "https://apps.apple.com/fr/developer/ccs-ltd/id569489568?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/6e/51/4d6e5100-2cc9-d2c9-fbed-9cbc67ddd821/AppIcon-0-0-1x_U007emarketing-0-6-0-0-GLES2_U002c0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/workoutdoors/id1241909999?uo=2",
       "price": {
-        "amount": 7.99,
+        "amount": 9.99,
         "currency": "EUR",
-        "formatted": "7,99 €"
+        "formatted": "9,99 €"
+      },
+      "primaryCategory": {
+        "id": "6013",
+        "name": "Forme et santé"
+      },
+      "releaseDate": "13 13 2017"
+    },
+    {
+      "rank": 35,
+      "previousRank": 29,
+      "rankChange": -6,
+      "isNew": false,
+      "appleId": "6822738484",
+      "name": "Face Witness",
+      "developer": "Denis Michkarev",
+      "developerUrl": "https://apps.apple.com/fr/developer/denis-michkarev/id6822738486?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/cd/bd/46cdbd14-2857-221d-27ed-3300416aea4a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/face-witness/id6822738484?uo=2",
+      "price": {
+        "amount": 0.99,
+        "currency": "EUR",
+        "formatted": "0,99 €"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Divertissement"
+      },
+      "releaseDate": "19 19 2026"
+    },
+    {
+      "rank": 36,
+      "previousRank": 31,
+      "rankChange": -5,
+      "isNew": false,
+      "appleId": "1164801111",
+      "name": "AutoSleep - Tracker de sommeil",
+      "developer": "Tantsissa",
+      "developerUrl": "https://apps.apple.com/fr/developer/tantsissa/id861650887?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/b8/2e/33b82e2d-8824-30f9-78a9-9dd70fa0384f/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/autosleep-tracker-de-sommeil/id1164801111?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "EUR",
+        "formatted": "9,99 €"
+      },
+      "primaryCategory": {
+        "id": "6013",
+        "name": "Forme et santé"
+      },
+      "releaseDate": "19 19 2016"
+    },
+    {
+      "rank": 37,
+      "previousRank": 38,
+      "rankChange": 1,
+      "isNew": false,
+      "appleId": "837860959",
+      "name": "Mini Métro",
+      "developer": "Dinosaur Polo Club",
+      "developerUrl": "https://apps.apple.com/fr/developer/dinosaur-polo-club/id1119391227?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/51/c8/f851c84d-1e54-e03e-5eb3-d9f187a5d284/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/mini-m%C3%A9tro/id837860959?uo=2",
+      "price": {
+        "amount": 3.99,
+        "currency": "EUR",
+        "formatted": "3,99 €"
       },
       "primaryCategory": {
         "id": "6014",
         "name": "Jeux"
       },
-      "releaseDate": "8 08 2026"
+      "releaseDate": "25 25 2015"
     },
     {
-      "rank": 71,
-      "previousRank": 82,
-      "rankChange": 11,
+      "rank": 38,
+      "previousRank": 34,
+      "rankChange": -4,
+      "isNew": false,
+      "appleId": "904237743",
+      "name": "Things 3",
+      "developer": "Cultured Code GmbH & Co. KG",
+      "developerUrl": "https://apps.apple.com/fr/developer/cultured-code-gmbh-co-kg/id284971784?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/3c/8d/783c8d18-e284-9a0c-3cc5-9907be288273/AppIcon-0-0-1x_U007ephone-0-0-0-1-0-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/things-3/id904237743?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "EUR",
+        "formatted": "9,99 €"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivité"
+      },
+      "releaseDate": "18 18 2017"
+    },
+    {
+      "rank": 39,
+      "previousRank": 30,
+      "rankChange": -9,
+      "isNew": false,
+      "appleId": "6752607219",
+      "name": "Warhammer Survivors",
+      "developer": "Auroch Digital Ltd",
+      "developerUrl": "https://apps.apple.com/fr/developer/auroch-digital-ltd/id580792964?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/1b/e8/6c1be83a-ac9c-dbc1-d649-ca62da11ed99/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/warhammer-survivors/id6752607219?uo=2",
+      "price": {
+        "amount": 7.49,
+        "currency": "EUR",
+        "formatted": "7,49 €"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Jeux"
+      },
+      "releaseDate": "10 10 2026"
+    },
+    {
+      "rank": 40,
+      "previousRank": 46,
+      "rankChange": 6,
+      "isNew": false,
+      "appleId": "6447090616",
+      "name": "Whisper Notes: Parole en Texte",
+      "developer": "SmashMelon LLC",
+      "developerUrl": "https://apps.apple.com/fr/developer/smashmelon-llc/id1895995887?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/0e/6d/330e6dfa-e7b1-9415-260f-fc2d50dade38/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/whisper-notes-parole-en-texte/id6447090616?uo=2",
+      "price": {
+        "amount": 8.99,
+        "currency": "EUR",
+        "formatted": "8,99 €"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivité"
+      },
+      "releaseDate": "4 04 2023"
+    },
+    {
+      "rank": 41,
+      "previousRank": 28,
+      "rankChange": -13,
+      "isNew": false,
+      "appleId": "1461751938",
+      "name": "Purple Place - Classic Games",
+      "developer": "Semyon Popov",
+      "developerUrl": "https://apps.apple.com/fr/developer/semyon-popov/id1036033298?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/5f/14/f6/5f14f6d0-d38a-2031-7b66-1f0e24528153/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/purple-place-classic-games/id1461751938?uo=2",
+      "price": {
+        "amount": 0.99,
+        "currency": "EUR",
+        "formatted": "0,99 €"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Jeux"
+      },
+      "releaseDate": "17 17 2019"
+    },
+    {
+      "rank": 42,
+      "previousRank": 18,
+      "rankChange": -24,
+      "isNew": false,
+      "appleId": "6547834967",
+      "name": "Animal Crossing: Pocket Camp C",
+      "developer": "Nintendo Co., Ltd.",
+      "developerUrl": "https://apps.apple.com/fr/developer/nintendo-co-ltd/id1062496488?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/2d/5c/8e2d5cb5-de9a-4f0b-618d-696159bb922c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/animal-crossing-pocket-camp-c/id6547834967?uo=2",
+      "price": {
+        "amount": 19.99,
+        "currency": "EUR",
+        "formatted": "19,99 €"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Jeux"
+      },
+      "releaseDate": "2 02 2024"
+    },
+    {
+      "rank": 43,
+      "previousRank": 71,
+      "rankChange": 28,
       "isNew": false,
       "appleId": "6474207287",
       "name": "Wagotabi : Cours de japonais",
@@ -1586,53 +970,9 @@
       "releaseDate": "2 02 2024"
     },
     {
-      "rank": 72,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1117998129",
-      "name": "Atlas d'anatomie humaine 2027",
-      "developer": "Visible Body Apps",
-      "developerUrl": "https://apps.apple.com/fr/developer/visible-body-apps/id1828268894?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/10/b2/8b/10b28bc7-8d86-7c5a-177d-1d17a6bbf710/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/atlas-danatomie-humaine-2027/id1117998129?uo=2",
-      "price": {
-        "amount": 22.99,
-        "currency": "EUR",
-        "formatted": "22,99 €"
-      },
-      "primaryCategory": {
-        "id": "6020",
-        "name": "Médecine"
-      },
-      "releaseDate": "27 27 2016"
-    },
-    {
-      "rank": 73,
-      "previousRank": 54,
-      "rankChange": -19,
-      "isNew": false,
-      "appleId": "6798749152",
-      "name": "Château Combo",
-      "developer": "MANTITA GAMES, SOCIEDAD LIMITADA",
-      "developerUrl": "https://apps.apple.com/fr/developer/mantita-games-sociedad-limitada/id1874306529?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/ae/eb/e4aeeb9a-95d6-3057-f9eb-0c457f79cf37/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/ch%C3%A2teau-combo/id6798749152?uo=2",
-      "price": {
-        "amount": 4.99,
-        "currency": "EUR",
-        "formatted": "4,99 €"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Jeux"
-      },
-      "releaseDate": "19 19 2026"
-    },
-    {
-      "rank": 74,
-      "previousRank": 41,
-      "rankChange": -33,
+      "rank": 44,
+      "previousRank": 74,
+      "rankChange": 30,
       "isNew": false,
       "appleId": "682530944",
       "name": "Qui Veut Gagner Des Millions",
@@ -1652,317 +992,75 @@
       "releaseDate": "19 19 2013"
     },
     {
-      "rank": 75,
-      "previousRank": 92,
-      "rankChange": 17,
+      "rank": 45,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "384759615",
+      "name": "Smur Bmpm",
+      "developer": "MERMED BMPM",
+      "developerUrl": "https://apps.apple.com/fr/developer/mermed-bmpm/id384759618?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/00/ca/a700ca7d-64be-738b-0a6e-3577f259e294/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/smur-bmpm/id384759615?uo=2",
+      "price": {
+        "amount": 19.99,
+        "currency": "EUR",
+        "formatted": "19,99 €"
+      },
+      "primaryCategory": {
+        "id": "6020",
+        "name": "Médecine"
+      },
+      "releaseDate": "3 03 2010"
+    },
+    {
+      "rank": 46,
+      "previousRank": 35,
+      "rankChange": -11,
       "isNew": false,
-      "appleId": "1512730607",
-      "name": "Layton : destin perdu HD",
-      "developer": "Level-5 Inc.",
-      "developerUrl": "https://apps.apple.com/fr/developer/level-5-inc/id555947952?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/79/f7/50/79f7506c-0c34-8672-e315-a47f27ffe1c7/AppIcon-1x_U007emarketing-0-7-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/layton-destin-perdu-hd/id1512730607?uo=2",
-      "price": {
-        "amount": 17.99,
-        "currency": "EUR",
-        "formatted": "17,99 €"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Jeux"
-      },
-      "releaseDate": "12 12 2020"
-    },
-    {
-      "rank": 76,
-      "previousRank": 94,
-      "rankChange": 18,
-      "isNew": false,
-      "appleId": "1439187947",
-      "name": "Rebel Inc.",
-      "developer": "Ndemic Creations",
-      "developerUrl": "https://apps.apple.com/fr/developer/ndemic-creations/id525818842?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/d6/9c/bed69cd0-23ed-b1ef-4988-4a637d29be7e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/rebel-inc/id1439187947?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "EUR",
-        "formatted": "1,99 €"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Jeux"
-      },
-      "releaseDate": "4 04 2018"
-    },
-    {
-      "rank": 77,
-      "previousRank": 64,
-      "rankChange": -13,
-      "isNew": false,
-      "appleId": "935216956",
-      "name": "Papers, Please",
-      "developer": "3909",
-      "developerUrl": "https://apps.apple.com/fr/developer/3909/id541419307?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/97/3f/c1/973fc1ac-d8d0-028d-055d-db313fe3bd86/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/papers-please/id935216956?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "EUR",
-        "formatted": "5,99 €"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Jeux"
-      },
-      "releaseDate": "12 12 2014"
-    },
-    {
-      "rank": 78,
-      "previousRank": 59,
-      "rankChange": -19,
-      "isNew": false,
-      "appleId": "1062745479",
-      "name": "HeartWatch: Moniteur Cardiaque",
-      "developer": "Tantsissa",
-      "developerUrl": "https://apps.apple.com/fr/developer/tantsissa/id861650887?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/06/9b/94069b9f-c96c-279a-6d34-8fecf4aa7f9d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/heartwatch-moniteur-cardiaque/id1062745479?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "EUR",
-        "formatted": "9,99 €"
-      },
-      "primaryCategory": {
-        "id": "6013",
-        "name": "Forme et santé"
-      },
-      "releaseDate": "7 07 2015"
-    },
-    {
-      "rank": 79,
-      "previousRank": 48,
-      "rankChange": -31,
-      "isNew": false,
-      "appleId": "1642601792",
-      "name": "The Past Within",
-      "developer": "Rusty Lake",
-      "developerUrl": "https://apps.apple.com/fr/developer/rusty-lake/id979777164?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bb/2c/df/bb2cdff2-5289-a7b8-da79-4b7323917d16/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/the-past-within/id1642601792?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "EUR",
-        "formatted": "2,99 €"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Jeux"
-      },
-      "releaseDate": "2 02 2022"
-    },
-    {
-      "rank": 80,
-      "previousRank": 90,
-      "rankChange": 10,
-      "isNew": false,
-      "appleId": "611436052",
-      "name": "Star Wars™: KOTOR",
-      "developer": "Aspyr Media, Inc.",
-      "developerUrl": "https://apps.apple.com/fr/developer/aspyr-media-inc/id296399696?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/5f/b6/f9/5fb6f9f5-90c3-d3d7-6a29-693e0e9917b2/AppIcon-0-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-10.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/star-wars-kotor/id611436052?uo=2",
-      "price": {
-        "amount": 3.99,
-        "currency": "EUR",
-        "formatted": "3,99 €"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Jeux"
-      },
-      "releaseDate": "30 30 2013"
-    },
-    {
-      "rank": 81,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6811640060",
-      "name": "Tachyfy",
-      "developer": "Remi Megret",
-      "developerUrl": "https://apps.apple.com/fr/developer/remi-megret/id6811640062?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/d0/35/fdd03548-ea32-4d94-c7e9-857933babda2/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/tachyfy/id6811640060?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "EUR",
-        "formatted": "5,99 €"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "Utilitaires"
-      },
-      "releaseDate": "3 03 2026"
-    },
-    {
-      "rank": 82,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6833548041",
-      "name": "Zombies Aren't Real",
-      "developer": "Jordan O'Leary",
-      "developerUrl": "https://apps.apple.com/fr/developer/jordan-oleary/id1875617636?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/ca/59/98ca5999-3113-37fa-72bf-eb4bea0fcb87/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/zombies-arent-real/id6833548041?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "EUR",
-        "formatted": "5,99 €"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Jeux"
-      },
-      "releaseDate": "23 23 2026"
-    },
-    {
-      "rank": 83,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6817019580",
-      "name": "Door Kickers 2",
-      "developer": "KILLHOUSE GAMES SRL",
-      "developerUrl": "https://apps.apple.com/fr/developer/killhouse-games-srl/id975683985?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/6c/f4/306cf4d1-6781-3e07-0a8e-8e5dabec1319/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/door-kickers-2/id6817019580?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "EUR",
-        "formatted": "9,99 €"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Jeux"
-      },
-      "releaseDate": "3 03 2026"
-    },
-    {
-      "rank": 84,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "912536422",
-      "name": "Five Nights at Freddy's",
-      "developer": "CLICKTEAM LLC USA",
-      "developerUrl": "https://apps.apple.com/fr/developer/clickteam-llc-usa/id1438432084?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/77/03/9b77034f-5ade-ddf5-9c2d-48fd8a546c62/AppIcon-1x_U007epad-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/five-nights-at-freddys/id912536422?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "EUR",
-        "formatted": "2,99 €"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Jeux"
-      },
-      "releaseDate": "11 11 2014"
-    },
-    {
-      "rank": 85,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6755103808",
-      "name": "VoidLink - Extreme",
-      "developer": "伟敏 张",
-      "developerUrl": "https://apps.apple.com/fr/developer/%E4%BC%9F%E6%95%8F-%E5%BC%A0/id1802519759?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bb/f1/de/bbf1de5c-2022-2e8a-10e3-6c66e8a7ba58/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/voidlink-extreme/id6755103808?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "EUR",
-        "formatted": "1,99 €"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Jeux"
-      },
-      "releaseDate": "20 20 2025"
-    },
-    {
-      "rank": 86,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "321369231",
-      "name": "WORMS",
-      "developer": "Team17 Digital Limited",
-      "developerUrl": "https://apps.apple.com/fr/developer/team17-digital-limited/id321369234?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple71/v4/f9/dd/fc/f9ddfc63-d2b4-9f2d-fc38-1c351f68ed9d/mzl.aghsarun.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/worms/id321369231?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "EUR",
-        "formatted": "1,99 €"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Jeux"
-      },
-      "releaseDate": "12 12 2009"
-    },
-    {
-      "rank": 87,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "562989701",
-      "name": "Vector Classic",
-      "developer": "Nekki Limited",
-      "developerUrl": "https://apps.apple.com/fr/developer/nekki-limited/id1101320102?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/36/a4/39/36a4392c-ea03-2032-a41b-d086f7ac00d1/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/vector-classic/id562989701?uo=2",
-      "price": {
-        "amount": 0.99,
-        "currency": "EUR",
-        "formatted": "0,99 €"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Jeux"
-      },
-      "releaseDate": "20 20 2012"
-    },
-    {
-      "rank": 88,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6839811631",
-      "name": "Miles: Running Pet",
-      "developer": "Cadran Projects Limited",
-      "developerUrl": "https://apps.apple.com/fr/developer/cadran-projects-limited/id6839811633?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/2c/42/ee2c424e-03ed-8c38-484e-a531bcf78ff9/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/miles-running-pet/id6839811631?uo=2",
+      "appleId": "1596736236",
+      "name": "Rovio Classics: Angry Birds",
+      "developer": "Rovio Entertainment Oyj",
+      "developerUrl": "https://apps.apple.com/fr/developer/rovio-entertainment-oyj/id298910979?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/86/b7/4c86b75c-b454-06fd-c854-1517ddfac1c7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/rovio-classics-angry-birds/id1596736236?uo=2",
       "price": {
         "amount": 4.99,
         "currency": "EUR",
         "formatted": "4,99 €"
       },
       "primaryCategory": {
-        "id": "6013",
-        "name": "Forme et santé"
+        "id": "6014",
+        "name": "Jeux"
       },
-      "releaseDate": "7 07 2026"
+      "releaseDate": "31 31 2022"
     },
     {
-      "rank": 89,
-      "previousRank": 53,
-      "rankChange": -36,
+      "rank": 47,
+      "previousRank": 58,
+      "rankChange": 11,
+      "isNew": false,
+      "appleId": "860809977",
+      "name": "Fongo World Edition",
+      "developer": "Fongo Inc.",
+      "developerUrl": "https://apps.apple.com/fr/developer/fongo-inc/id473770455?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/e1/24/c7e124c4-f648-a149-688b-91d99a1d5f7d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/fongo-world-edition/id860809977?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "EUR",
+        "formatted": "5,99 €"
+      },
+      "primaryCategory": {
+        "id": "6005",
+        "name": "Réseaux sociaux"
+      },
+      "releaseDate": "26 26 2014"
+    },
+    {
+      "rank": 48,
+      "previousRank": 89,
+      "rankChange": 41,
       "isNew": false,
       "appleId": "364876095",
       "name": "Jump Desktop (RDP, VNC, Fluid)",
@@ -1982,38 +1080,104 @@
       "releaseDate": "1 01 2010"
     },
     {
-      "rank": 90,
+      "rank": 49,
       "previousRank": null,
       "rankChange": null,
       "isNew": true,
-      "appleId": "6498623389",
-      "name": "Folium",
-      "developer": "Jarrod Norwell",
-      "developerUrl": "https://apps.apple.com/fr/developer/jarrod-norwell/id1449237747?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/9c/07/729c0785-cf12-b2ef-5920-dbec8bbf428a/App_Icon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/folium/id6498623389?uo=2",
+      "appleId": "400666114",
+      "name": "Guitar Pro",
+      "developer": "Arobas Music",
+      "developerUrl": "https://apps.apple.com/fr/developer/arobas-music/id400666117?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/6f/b1/4d6fb1de-cfbb-d508-055b-39a66f9a47e8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/guitar-pro/id400666114?uo=2",
       "price": {
-        "amount": 2.99,
+        "amount": 7.99,
         "currency": "EUR",
-        "formatted": "2,99 €"
+        "formatted": "7,99 €"
       },
       "primaryCategory": {
-        "id": "6016",
-        "name": "Divertissement"
+        "id": "6011",
+        "name": "Musique"
       },
-      "releaseDate": "31 31 2024"
+      "releaseDate": "15 15 2011"
     },
     {
-      "rank": 91,
-      "previousRank": 55,
-      "rankChange": -36,
+      "rank": 50,
+      "previousRank": 67,
+      "rankChange": 17,
       "isNew": false,
-      "appleId": "728293409",
-      "name": "Monument Valley",
-      "developer": "ustwo games",
-      "developerUrl": "https://apps.apple.com/fr/developer/ustwo-games/id297468910?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/8e/d8/218ed8a3-c616-9ec7-419e-368073b9deb7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/monument-valley/id728293409?uo=2",
+      "appleId": "6828347986",
+      "name": "Ripple Player",
+      "developer": "Recital Records Ltd",
+      "developerUrl": "https://apps.apple.com/fr/developer/recital-records-ltd/id6828347988?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4b/30/8a/4b308a1a-3558-6549-ae81-6c71554af0f0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/ripple-player/id6828347986?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "EUR",
+        "formatted": "5,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "16 16 2026"
+    },
+    {
+      "rank": 51,
+      "previousRank": 50,
+      "rankChange": -1,
+      "isNew": false,
+      "appleId": "1385258906",
+      "name": "Mindustry",
+      "developer": "Anton Kramskoi",
+      "developerUrl": "https://apps.apple.com/fr/developer/anton-kramskoi/id1385258905?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/43/77/f9437720-b522-bedb-ea2f-94cf9caca7f4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/mindustry/id1385258906?uo=2",
+      "price": {
+        "amount": 1.99,
+        "currency": "EUR",
+        "formatted": "1,99 €"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Jeux"
+      },
+      "releaseDate": "8 08 2018"
+    },
+    {
+      "rank": 52,
+      "previousRank": 49,
+      "rankChange": -3,
+      "isNew": false,
+      "appleId": "6463616555",
+      "name": "Les Aventuriers du Rail®",
+      "developer": "Marmalade Game Studio",
+      "developerUrl": "https://apps.apple.com/fr/developer/marmalade-game-studio/id988365603?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/9f/31/f39f314d-e082-4792-0166-6b33037ebef6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/les-aventuriers-du-rail/id6463616555?uo=2",
+      "price": {
+        "amount": 4.99,
+        "currency": "EUR",
+        "formatted": "4,99 €"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Jeux"
+      },
+      "releaseDate": "12 12 2023"
+    },
+    {
+      "rank": 53,
+      "previousRank": 80,
+      "rankChange": 27,
+      "isNew": false,
+      "appleId": "611436052",
+      "name": "Star Wars™: KOTOR",
+      "developer": "Aspyr Media, Inc.",
+      "developerUrl": "https://apps.apple.com/fr/developer/aspyr-media-inc/id296399696?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/5f/b6/f9/5fb6f9f5-90c3-d3d7-6a29-693e0e9917b2/AppIcon-0-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-10.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/star-wars-kotor/id611436052?uo=2",
       "price": {
         "amount": 3.99,
         "currency": "EUR",
@@ -2023,41 +1187,19 @@
         "id": "6014",
         "name": "Jeux"
       },
-      "releaseDate": "3 03 2014"
+      "releaseDate": "30 30 2013"
     },
     {
-      "rank": 92,
-      "previousRank": 56,
-      "rankChange": -36,
-      "isNew": false,
-      "appleId": "6788134172",
-      "name": "Poppy Playtime Chapter 5",
-      "developer": "Mob Entertainment, Inc",
-      "developerUrl": "https://apps.apple.com/fr/developer/mob-entertainment-inc/id1608636552?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/14/de/91/14de9127-8958-6f84-abf8-8ed083360584/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/poppy-playtime-chapter-5/id6788134172?uo=2",
-      "price": {
-        "amount": 7.99,
-        "currency": "EUR",
-        "formatted": "7,99 €"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "Jeux"
-      },
-      "releaseDate": "6 06 2026"
-    },
-    {
-      "rank": 93,
+      "rank": 54,
       "previousRank": null,
       "rankChange": null,
       "isNew": true,
-      "appleId": "1162580001",
-      "name": "Game Dev Tycoon",
-      "developer": "Greenheart Games Pty. Ltd.",
-      "developerUrl": "https://apps.apple.com/fr/developer/greenheart-games-pty-ltd/id877999140?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c1/83/c8/c183c83a-c72e-d73f-8ff5-a0f76e7c21f9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/game-dev-tycoon/id1162580001?uo=2",
+      "appleId": "6834430150",
+      "name": "Winterstead",
+      "developer": "David Steinbrede",
+      "developerUrl": "https://apps.apple.com/fr/developer/david-steinbrede/id1895736378?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5d/6a/53/5d6a53b3-3847-282a-0816-a46f414bd5e5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/winterstead/id6834430150?uo=2",
       "price": {
         "amount": 5.99,
         "currency": "EUR",
@@ -2067,35 +1209,189 @@
         "id": "6014",
         "name": "Jeux"
       },
-      "releaseDate": "28 28 2017"
+      "releaseDate": "15 15 2026"
     },
     {
-      "rank": 94,
-      "previousRank": 93,
-      "rankChange": -1,
+      "rank": 55,
+      "previousRank": 76,
+      "rankChange": 21,
       "isNew": false,
-      "appleId": "6749456796",
-      "name": "Vampire Crawlers",
-      "developer": "Poncle",
-      "developerUrl": "https://apps.apple.com/fr/developer/poncle/id1655125278?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/6e/45/066e45b9-9c49-561d-7cdf-cc818d030730/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/vampire-crawlers/id6749456796?uo=2",
+      "appleId": "1439187947",
+      "name": "Rebel Inc.",
+      "developer": "Ndemic Creations",
+      "developerUrl": "https://apps.apple.com/fr/developer/ndemic-creations/id525818842?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/d6/9c/bed69cd0-23ed-b1ef-4988-4a637d29be7e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/rebel-inc/id1439187947?uo=2",
       "price": {
-        "amount": 9.99,
+        "amount": 1.99,
         "currency": "EUR",
-        "formatted": "9,99 €"
+        "formatted": "1,99 €"
       },
       "primaryCategory": {
         "id": "6014",
         "name": "Jeux"
       },
-      "releaseDate": "12 12 2026"
+      "releaseDate": "4 04 2018"
     },
     {
-      "rank": 95,
+      "rank": 56,
+      "previousRank": 52,
+      "rankChange": -4,
+      "isNew": false,
+      "appleId": "298206806",
+      "name": "iReal Pro",
+      "developer": "Technimo LLC",
+      "developerUrl": "https://apps.apple.com/fr/developer/technimo-llc/id298206809?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1d/9b/b2/1d9bb283-d2f8-030c-c3a9-639e6d51adae/App_Icon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/ireal-pro/id298206806?uo=2",
+      "price": {
+        "amount": 24.99,
+        "currency": "EUR",
+        "formatted": "24,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "2 02 2008"
+    },
+    {
+      "rank": 57,
       "previousRank": null,
       "rankChange": null,
       "isNew": true,
+      "appleId": "1118115766",
+      "name": "Bloons TD 6",
+      "developer": "Ninja Kiwi",
+      "developerUrl": "https://apps.apple.com/fr/developer/ninja-kiwi/id386241773?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/ea/cd/7eeacded-6caf-0345-d90e-fc2dee50affe/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/bloons-td-6/id1118115766?uo=2",
+      "price": {
+        "amount": 7.99,
+        "currency": "EUR",
+        "formatted": "7,99 €"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Jeux"
+      },
+      "releaseDate": "14 14 2018"
+    },
+    {
+      "rank": 58,
+      "previousRank": 36,
+      "rankChange": -22,
+      "isNew": false,
+      "appleId": "6468845068",
+      "name": "GTA: San Andreas – Definitive",
+      "developer": "Rockstar Games",
+      "developerUrl": "https://apps.apple.com/fr/developer/rockstar-games/id330049731?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/40/e0/b1/40e0b18c-4b67-dccf-46e3-fd558202adad/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/gta-san-andreas-definitive/id6468845068?uo=2",
+      "price": {
+        "amount": 19.99,
+        "currency": "EUR",
+        "formatted": "19,99 €"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Jeux"
+      },
+      "releaseDate": "14 14 2023"
+    },
+    {
+      "rank": 59,
+      "previousRank": 79,
+      "rankChange": 20,
+      "isNew": false,
+      "appleId": "1642601792",
+      "name": "The Past Within",
+      "developer": "Rusty Lake",
+      "developerUrl": "https://apps.apple.com/fr/developer/rusty-lake/id979777164?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bb/2c/df/bb2cdff2-5289-a7b8-da79-4b7323917d16/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/the-past-within/id1642601792?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "EUR",
+        "formatted": "2,99 €"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Jeux"
+      },
+      "releaseDate": "2 02 2022"
+    },
+    {
+      "rank": 60,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6839571330",
+      "name": "Moon Sweepers!",
+      "developer": "Talez Brian",
+      "developerUrl": "https://apps.apple.com/fr/developer/talez-brian/id6839571332?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ed/77/18/ed77183e-dedc-31e4-6416-0c8a6c3fec69/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/moon-sweepers/id6839571330?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "EUR",
+        "formatted": "5,99 €"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Divertissement"
+      },
+      "releaseDate": "6 06 2026"
+    },
+    {
+      "rank": 61,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6826192828",
+      "name": "Pathogenic",
+      "developer": "Slug Disco",
+      "developerUrl": "https://apps.apple.com/fr/developer/slug-disco/id6826192830?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/e9/a4/52e9a4a0-ae2a-9e1b-9217-dfe78df80639/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/pathogenic/id6826192828?uo=2",
+      "price": {
+        "amount": 7.99,
+        "currency": "EUR",
+        "formatted": "7,99 €"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Jeux"
+      },
+      "releaseDate": "14 14 2026"
+    },
+    {
+      "rank": 62,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "623592465",
+      "name": "Heads Up!",
+      "developer": "Warner Bros.",
+      "developerUrl": "https://apps.apple.com/fr/developer/warner-bros/id298372283?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/91/61/8b91614a-6227-d268-8d57-2832fe97e173/AppIconWinter-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/heads-up/id623592465?uo=2",
+      "price": {
+        "amount": 1.99,
+        "currency": "EUR",
+        "formatted": "1,99 €"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Jeux"
+      },
+      "releaseDate": "6 06 2013"
+    },
+    {
+      "rank": 63,
+      "previousRank": 95,
+      "rankChange": 32,
+      "isNew": false,
       "appleId": "582527125",
       "name": "WikiCamps New Zealand",
       "developer": "WikiCamps pty ltd",
@@ -2114,9 +1410,119 @@
       "releaseDate": "17 17 2012"
     },
     {
-      "rank": 96,
-      "previousRank": 46,
-      "rankChange": -50,
+      "rank": 64,
+      "previousRank": 57,
+      "rankChange": -7,
+      "isNew": false,
+      "appleId": "6758328352",
+      "name": "Scritchy Scratchy",
+      "developer": "Funday Games ApS",
+      "developerUrl": "https://apps.apple.com/fr/developer/funday-games-aps/id455929771?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d7/a9/8e/d7a98eb4-b177-13ec-707a-4561819d0574/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/scritchy-scratchy/id6758328352?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "EUR",
+        "formatted": "5,99 €"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Jeux"
+      },
+      "releaseDate": "18 18 2026"
+    },
+    {
+      "rank": 65,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "598581396",
+      "name": "Kingdom Rush Frontiers TD",
+      "developer": "Ironhide S.A.",
+      "developerUrl": "https://apps.apple.com/fr/developer/ironhide-s-a/id558612918?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/91/38/e8/9138e824-612f-bc7f-0ab7-08721351c929/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/kingdom-rush-frontiers-td/id598581396?uo=2",
+      "price": {
+        "amount": 1.99,
+        "currency": "EUR",
+        "formatted": "1,99 €"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Jeux"
+      },
+      "releaseDate": "6 06 2013"
+    },
+    {
+      "rank": 66,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6793744610",
+      "name": "2AM CAM",
+      "developer": "Aiden Magarian",
+      "developerUrl": "https://apps.apple.com/fr/developer/aiden-magarian/id1885616736?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/6a/e2/0e6ae2e7-248c-848e-bea6-4da7bb84d445/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/2am-cam/id6793744610?uo=2",
+      "price": {
+        "amount": 0.99,
+        "currency": "EUR",
+        "formatted": "0,99 €"
+      },
+      "primaryCategory": {
+        "id": "6008",
+        "name": "Photo et vidéo"
+      },
+      "releaseDate": "29 29 2026"
+    },
+    {
+      "rank": 67,
+      "previousRank": 33,
+      "rankChange": -34,
+      "isNew": false,
+      "appleId": "586149216",
+      "name": "Monash FODMAP Diet",
+      "developer": "Monash University",
+      "developerUrl": "https://apps.apple.com/fr/developer/monash-university/id427380448?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/a0/de/f9a0de97-1590-8605-fb78-72989678d250/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-85-220.jpeg/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/monash-fodmap-diet/id586149216?uo=2",
+      "price": {
+        "amount": 8.99,
+        "currency": "EUR",
+        "formatted": "8,99 €"
+      },
+      "primaryCategory": {
+        "id": "6020",
+        "name": "Médecine"
+      },
+      "releaseDate": "17 17 2012"
+    },
+    {
+      "rank": 68,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1062022008",
+      "name": "LumaFusion",
+      "developer": "Luma Touch LLC",
+      "developerUrl": "https://apps.apple.com/fr/developer/luma-touch-llc/id920136490?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/52/45/8a5245e8-55d1-cd55-da16-238df7b0ddca/LumaFusionComposerIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/lumafusion/id1062022008?uo=2",
+      "price": {
+        "amount": 18.99,
+        "currency": "EUR",
+        "formatted": "18,99 €"
+      },
+      "primaryCategory": {
+        "id": "6008",
+        "name": "Photo et vidéo"
+      },
+      "releaseDate": "22 22 2016"
+    },
+    {
+      "rank": 69,
+      "previousRank": 96,
+      "rankChange": 27,
       "isNew": false,
       "appleId": "6448352407",
       "name": "Unboxing the Cryptic Killer",
@@ -2136,48 +1542,686 @@
       "releaseDate": "2 02 2023"
     },
     {
-      "rank": 97,
+      "rank": 70,
+      "previousRank": 82,
+      "rankChange": 12,
+      "isNew": false,
+      "appleId": "6833548041",
+      "name": "Zombies Aren't Real",
+      "developer": "Jordan O'Leary",
+      "developerUrl": "https://apps.apple.com/fr/developer/jordan-oleary/id1875617636?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/ca/59/98ca5999-3113-37fa-72bf-eb4bea0fcb87/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/zombies-arent-real/id6833548041?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "EUR",
+        "formatted": "5,99 €"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Jeux"
+      },
+      "releaseDate": "23 23 2026"
+    },
+    {
+      "rank": 71,
+      "previousRank": 83,
+      "rankChange": 12,
+      "isNew": false,
+      "appleId": "6817019580",
+      "name": "Door Kickers 2",
+      "developer": "KILLHOUSE GAMES SRL",
+      "developerUrl": "https://apps.apple.com/fr/developer/killhouse-games-srl/id975683985?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/6c/f4/306cf4d1-6781-3e07-0a8e-8e5dabec1319/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/door-kickers-2/id6817019580?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "EUR",
+        "formatted": "9,99 €"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Jeux"
+      },
+      "releaseDate": "3 03 2026"
+    },
+    {
+      "rank": 72,
+      "previousRank": 92,
+      "rankChange": 20,
+      "isNew": false,
+      "appleId": "6788134172",
+      "name": "Poppy Playtime Chapter 5",
+      "developer": "Mob Entertainment, Inc",
+      "developerUrl": "https://apps.apple.com/fr/developer/mob-entertainment-inc/id1608636552?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/14/de/91/14de9127-8958-6f84-abf8-8ed083360584/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/poppy-playtime-chapter-5/id6788134172?uo=2",
+      "price": {
+        "amount": 7.99,
+        "currency": "EUR",
+        "formatted": "7,99 €"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Jeux"
+      },
+      "releaseDate": "6 06 2026"
+    },
+    {
+      "rank": 73,
+      "previousRank": 93,
+      "rankChange": 20,
+      "isNew": false,
+      "appleId": "1162580001",
+      "name": "Game Dev Tycoon",
+      "developer": "Greenheart Games Pty. Ltd.",
+      "developerUrl": "https://apps.apple.com/fr/developer/greenheart-games-pty-ltd/id877999140?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c1/83/c8/c183c83a-c72e-d73f-8ff5-a0f76e7c21f9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/game-dev-tycoon/id1162580001?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "EUR",
+        "formatted": "5,99 €"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Jeux"
+      },
+      "releaseDate": "28 28 2017"
+    },
+    {
+      "rank": 74,
+      "previousRank": 54,
+      "rankChange": -20,
+      "isNew": false,
+      "appleId": "6822194774",
+      "name": "TypeDraw: Your Notebook",
+      "developer": "Trautmann & Dorre GbR Shaped Agency",
+      "developerUrl": "https://apps.apple.com/fr/developer/trautmann-dorre-gbr-shaped-agency/id1784286059?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/3d/57/4a3d5707-ae63-a3bd-552d-0439a2ecbd38/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/typedraw-your-notebook/id6822194774?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "EUR",
+        "formatted": "5,99 €"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivité"
+      },
+      "releaseDate": "20 20 2026"
+    },
+    {
+      "rank": 75,
       "previousRank": null,
       "rankChange": null,
       "isNew": true,
-      "appleId": "453571750",
-      "name": "Nœuds 3D (Knots 3D)",
-      "developer": "Nynix",
-      "developerUrl": "https://apps.apple.com/fr/developer/nynix/id425939481?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/e8/35/9be835a6-ac6a-17de-7102-e985b6230cd8/AppIcon-0-0-1x_U007emarketing-0-8-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/n%C5%93uds-3d-knots-3d/id453571750?uo=2",
+      "appleId": "499470113",
+      "name": "FE File Explorer - SMB & FTP",
+      "developer": "Skyjos Co., Ltd.",
+      "developerUrl": "https://apps.apple.com/fr/developer/skyjos-co-ltd/id499470116?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/cb/08/24cb08b7-b88a-1ad5-706e-3365019aaac6/FEAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/fe-file-explorer-smb-ftp/id499470113?uo=2",
       "price": {
-        "amount": 6.99,
+        "amount": 5.99,
         "currency": "EUR",
-        "formatted": "6,99 €"
+        "formatted": "5,99 €"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "Utilitaires"
+      },
+      "releaseDate": "28 28 2012"
+    },
+    {
+      "rank": 76,
+      "previousRank": 26,
+      "rankChange": -50,
+      "isNew": false,
+      "appleId": "6748751735",
+      "name": "Servant of the Lake",
+      "developer": "Rusty Lake",
+      "developerUrl": "https://apps.apple.com/fr/developer/rusty-lake/id979777164?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/d2/d4/80d2d4b4-80b2-3117-ca0b-0317d5593a40/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/servant-of-the-lake/id6748751735?uo=2",
+      "price": {
+        "amount": 4.99,
+        "currency": "EUR",
+        "formatted": "4,99 €"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Jeux"
+      },
+      "releaseDate": "13 13 2026"
+    },
+    {
+      "rank": 77,
+      "previousRank": 47,
+      "rankChange": -30,
+      "isNew": false,
+      "appleId": "435871950",
+      "name": "HappyCow - Vegan Food Near You",
+      "developer": "HappyCow",
+      "developerUrl": "https://apps.apple.com/fr/developer/happycow/id879706735?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/20/74/8f/20748fd8-7ae5-e527-8dd5-0fef2d79dfc6/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/happycow-vegan-food-near-you/id435871950?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "EUR",
+        "formatted": "5,99 €"
+      },
+      "primaryCategory": {
+        "id": "6003",
+        "name": "Voyages"
+      },
+      "releaseDate": "11 11 2011"
+    },
+    {
+      "rank": 78,
+      "previousRank": 78,
+      "rankChange": 0,
+      "isNew": false,
+      "appleId": "1062745479",
+      "name": "HeartWatch Fréquence Cardiaque",
+      "developer": "Tantsissa",
+      "developerUrl": "https://apps.apple.com/fr/developer/tantsissa/id861650887?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3c/74/18/3c7418cd-251e-6bd5-b6ab-0cab1885cc12/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/heartwatch-fr%C3%A9quence-cardiaque/id1062745479?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "EUR",
+        "formatted": "9,99 €"
+      },
+      "primaryCategory": {
+        "id": "6013",
+        "name": "Forme et santé"
+      },
+      "releaseDate": "7 07 2015"
+    },
+    {
+      "rank": 79,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "824305459",
+      "name": "Papa's Freezeria To Go!",
+      "developer": "Flipline Studios",
+      "developerUrl": "https://apps.apple.com/fr/developer/flipline-studios/id514634238?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/44/d1/bb/44d1bb03-8871-ff83-c212-5c55b0f335a6/AppIcon-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-6.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/papas-freezeria-to-go/id824305459?uo=2",
+      "price": {
+        "amount": 0.99,
+        "currency": "EUR",
+        "formatted": "0,99 €"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Jeux"
+      },
+      "releaseDate": "26 26 2014"
+    },
+    {
+      "rank": 80,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6790417429",
+      "name": "Cut the Rope Remastered",
+      "developer": "ZeptoLab UK Limited",
+      "developerUrl": "https://apps.apple.com/fr/developer/zeptolab-uk-limited/id450542236?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/a4/dd/8da4ddd1-81fa-40d5-1b02-d5a95b406e0d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/cut-the-rope-remastered/id6790417429?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "EUR",
+        "formatted": "2,99 €"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Jeux"
+      },
+      "releaseDate": "3 03 2026"
+    },
+    {
+      "rank": 81,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "490077681",
+      "name": "Baby Phone 3G",
+      "developer": "TappyTaps s.r.o.",
+      "developerUrl": "https://apps.apple.com/fr/developer/tappytaps-s-r-o/id326082490?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/11/62/09/11620911-d21b-5e28-2c51-1f88c3dd678a/BabyMonitor3GIcon-0-0-1x_U007epad-0-1-0-0-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/baby-phone-3g/id490077681?uo=2",
+      "price": {
+        "amount": 7.99,
+        "currency": "EUR",
+        "formatted": "7,99 €"
+      },
+      "primaryCategory": {
+        "id": "6012",
+        "name": "Style de vie"
+      },
+      "releaseDate": "17 17 2012"
+    },
+    {
+      "rank": 82,
+      "previousRank": 40,
+      "rankChange": -42,
+      "isNew": false,
+      "appleId": "1459831774",
+      "name": "Layton : boîte de Pandore HD",
+      "developer": "Level-5 Inc.",
+      "developerUrl": "https://apps.apple.com/fr/developer/level-5-inc/id555947952?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/8d/0f/928d0f08-46fd-76dc-d6ef-260a1f9e86de/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/layton-bo%C3%AEte-de-pandore-hd/id1459831774?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "EUR",
+        "formatted": "9,99 €"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Jeux"
+      },
+      "releaseDate": "20 20 2019"
+    },
+    {
+      "rank": 83,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "640364616",
+      "name": "Terraria",
+      "developer": "505 Games (US), Inc.",
+      "developerUrl": "https://apps.apple.com/fr/developer/505-games-us-inc/id392990484?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/a1/b5/d3a1b5b8-883f-bd91-7813-95e7b81a3adf/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/terraria/id640364616?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "EUR",
+        "formatted": "5,99 €"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Jeux"
+      },
+      "releaseDate": "28 28 2013"
+    },
+    {
+      "rank": 84,
+      "previousRank": 48,
+      "rankChange": -36,
+      "isNew": false,
+      "appleId": "6771652722",
+      "name": "ONE PIECE: Grand Gourmet",
+      "developer": "Bandai Namco Entertainment Inc.",
+      "developerUrl": "https://apps.apple.com/fr/developer/bandai-namco-entertainment-inc/id352305770?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/21/fe/ad21feac-4a5c-6aa2-6f95-7009a9d5c564/AppIcon-0-0-1x_U007emarketing-0-6-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/one-piece-grand-gourmet/id6771652722?uo=2",
+      "price": {
+        "amount": 15.99,
+        "currency": "EUR",
+        "formatted": "15,99 €"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Jeux"
+      },
+      "releaseDate": "22 22 2026"
+    },
+    {
+      "rank": 85,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6832087760",
+      "name": "Chord Lab",
+      "developer": "DANIEL TIMOTEO ALBANO PRODUCOES LTDA",
+      "developerUrl": "https://apps.apple.com/fr/developer/daniel-timoteo-albano-producoes-ltda/id1878280171?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/0c/75/9b0c75ad-c611-f119-8158-9da369082300/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/chord-lab/id6832087760?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "EUR",
+        "formatted": "5,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "8 08 2026"
+    },
+    {
+      "rank": 86,
+      "previousRank": 87,
+      "rankChange": 1,
+      "isNew": false,
+      "appleId": "562989701",
+      "name": "Vector Classic",
+      "developer": "Nekki Limited",
+      "developerUrl": "https://apps.apple.com/fr/developer/nekki-limited/id1101320102?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/36/a4/39/36a4392c-ea03-2032-a41b-d086f7ac00d1/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/vector-classic/id562989701?uo=2",
+      "price": {
+        "amount": 0.99,
+        "currency": "EUR",
+        "formatted": "0,99 €"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Jeux"
+      },
+      "releaseDate": "20 20 2012"
+    },
+    {
+      "rank": 87,
+      "previousRank": 77,
+      "rankChange": -10,
+      "isNew": false,
+      "appleId": "935216956",
+      "name": "Papers, Please",
+      "developer": "3909",
+      "developerUrl": "https://apps.apple.com/fr/developer/3909/id541419307?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/97/3f/c1/973fc1ac-d8d0-028d-055d-db313fe3bd86/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/papers-please/id935216956?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "EUR",
+        "formatted": "5,99 €"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Jeux"
+      },
+      "releaseDate": "12 12 2014"
+    },
+    {
+      "rank": 88,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6803329435",
+      "name": "Chromagraph Camera",
+      "developer": "Chromatic Applications LLC",
+      "developerUrl": "https://apps.apple.com/fr/developer/chromatic-applications-llc/id1599969700?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/f5/2a/75f52a45-f9e1-abdd-18d3-9c2483b4dc5f/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/chromagraph-camera/id6803329435?uo=2",
+      "price": {
+        "amount": 14.99,
+        "currency": "EUR",
+        "formatted": "14,99 €"
+      },
+      "primaryCategory": {
+        "id": "6008",
+        "name": "Photo et vidéo"
+      },
+      "releaseDate": "20 20 2026"
+    },
+    {
+      "rank": 89,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6818134831",
+      "name": "Esports Manager 2026",
+      "developer": "Freedom Games, LLC",
+      "developerUrl": "https://apps.apple.com/fr/developer/freedom-games-llc/id1677582572?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/4a/cd/f64acdd2-e912-ad6f-a7a6-bdedf5a60df3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/esports-manager-2026/id6818134831?uo=2",
+      "price": {
+        "amount": 8.99,
+        "currency": "EUR",
+        "formatted": "8,99 €"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Jeux"
+      },
+      "releaseDate": "14 14 2026"
+    },
+    {
+      "rank": 90,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "596026805",
+      "name": "PhotoPills",
+      "developer": "PhotoPills S.L.",
+      "developerUrl": "https://apps.apple.com/fr/developer/photopills-s-l/id596026808?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/00/b1/b9/00b1b9b7-758e-932f-2394-605dc119565d/Photopills-liquid-glass-logo-0-1x_U007epad-0-1-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/photopills/id596026805?uo=2",
+      "price": {
+        "amount": 12.99,
+        "currency": "EUR",
+        "formatted": "12,99 €"
+      },
+      "primaryCategory": {
+        "id": "6008",
+        "name": "Photo et vidéo"
+      },
+      "releaseDate": "21 21 2013"
+    },
+    {
+      "rank": 91,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "904278510",
+      "name": "Hitman Sniper",
+      "developer": "Deca Live Operations GmbH",
+      "developerUrl": "https://apps.apple.com/fr/developer/deca-live-operations-gmbh/id1464120176?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/10/48/96/104896cb-77fb-9dfe-1840-0efebc0e4c66/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/hitman-sniper/id904278510?uo=2",
+      "price": {
+        "amount": 1.99,
+        "currency": "EUR",
+        "formatted": "1,99 €"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Jeux"
+      },
+      "releaseDate": "3 03 2015"
+    },
+    {
+      "rank": 92,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6746705608",
+      "name": "AutoSnore: Appli ronflement",
+      "developer": "Tantsissa",
+      "developerUrl": "https://apps.apple.com/fr/developer/tantsissa/id861650887?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/f6/95/b3f69583-5d59-be31-99b4-92228ea153b3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/autosnore-appli-ronflement/id6746705608?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "EUR",
+        "formatted": "5,99 €"
+      },
+      "primaryCategory": {
+        "id": "6020",
+        "name": "Médecine"
+      },
+      "releaseDate": "2 02 2025"
+    },
+    {
+      "rank": 93,
+      "previousRank": 72,
+      "rankChange": -21,
+      "isNew": false,
+      "appleId": "1117998129",
+      "name": "Atlas d'anatomie humaine 2027",
+      "developer": "Visible Body Apps",
+      "developerUrl": "https://apps.apple.com/fr/developer/visible-body-apps/id1828268894?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/10/b2/8b/10b28bc7-8d86-7c5a-177d-1d17a6bbf710/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/atlas-danatomie-humaine-2027/id1117998129?uo=2",
+      "price": {
+        "amount": 22.99,
+        "currency": "EUR",
+        "formatted": "22,99 €"
+      },
+      "primaryCategory": {
+        "id": "6020",
+        "name": "Médecine"
+      },
+      "releaseDate": "27 27 2016"
+    },
+    {
+      "rank": 94,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1661419573",
+      "name": "atvTools",
+      "developer": "Oleksandr Hamlii",
+      "developerUrl": "https://apps.apple.com/fr/developer/oleksandr-hamlii/id1661419575?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2f/ca/42/2fca42c6-3b66-2943-cfb1-0aa0a5f9eb62/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/atvtools/id1661419573?uo=2",
+      "price": {
+        "amount": 0.99,
+        "currency": "EUR",
+        "formatted": "0,99 €"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "Utilitaires"
+      },
+      "releaseDate": "8 08 2023"
+    },
+    {
+      "rank": 95,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1497165353",
+      "name": "Dictionnaire Larousse français",
+      "developer": "Editions Larousse",
+      "developerUrl": "https://apps.apple.com/fr/developer/editions-larousse/id326290567?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/8c/17/9a8c17d0-a150-d414-5261-738c48f38c9c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/dictionnaire-larousse-fran%C3%A7ais/id1497165353?uo=2",
+      "price": {
+        "amount": 7.99,
+        "currency": "EUR",
+        "formatted": "7,99 €"
       },
       "primaryCategory": {
         "id": "6006",
         "name": "Références"
       },
-      "releaseDate": "9 09 2011"
+      "releaseDate": "2 02 2020"
+    },
+    {
+      "rank": 96,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1012298403",
+      "name": "Don't Starve: Pocket Edition",
+      "developer": "Klei",
+      "developerUrl": "https://apps.apple.com/fr/developer/klei/id534603952?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/03/29/5e/03295e4c-5637-9419-83e5-e9939e90370c/Normal_Icon-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/dont-starve-pocket-edition/id1012298403?uo=2",
+      "price": {
+        "amount": 0.99,
+        "currency": "EUR",
+        "formatted": "0,99 €"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "Jeux"
+      },
+      "releaseDate": "9 09 2015"
+    },
+    {
+      "rank": 97,
+      "previousRank": 45,
+      "rankChange": -52,
+      "isNew": false,
+      "appleId": "432850619",
+      "name": "FL Studio Mobile",
+      "developer": "Image Line Software",
+      "developerUrl": "https://apps.apple.com/fr/developer/image-line-software/id432850147?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6d/22/19/6d221987-26f4-6c94-3025-8fbf0dfb6f2a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/fl-studio-mobile/id432850619?uo=2",
+      "price": {
+        "amount": 17.99,
+        "currency": "EUR",
+        "formatted": "17,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "21 21 2011"
     },
     {
       "rank": 98,
       "previousRank": null,
       "rankChange": null,
       "isNew": true,
-      "appleId": "1581140954",
-      "name": "Noir - Dark Mode for Safari",
-      "developer": "Jeffrey Kuiken",
-      "developerUrl": "https://apps.apple.com/fr/developer/jeffrey-kuiken/id1163503860?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/99/c6/9d99c6e9-e8db-6827-7336-a8e64ab32fba/AppIcon-0-0-1x_U007epad-0-0-0-1-0-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/noir-dark-mode-for-safari/id1581140954?uo=2",
+      "appleId": "686077611",
+      "name": "Salatuk - صلاتك",
+      "developer": "Masarat App",
+      "developerUrl": "https://apps.apple.com/fr/developer/masarat-app/id526065575?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1c/72/c1/1c72c168-c823-af5f-9217-f2a638d53f82/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/salatuk-%D8%B5%D9%84%D8%A7%D8%AA%D9%83/id686077611?uo=2",
       "price": {
-        "amount": 3.99,
+        "amount": 2.99,
         "currency": "EUR",
-        "formatted": "3,99 €"
+        "formatted": "2,99 €"
       },
       "primaryCategory": {
-        "id": "6002",
-        "name": "Utilitaires"
+        "id": "6012",
+        "name": "Style de vie"
       },
-      "releaseDate": "20 20 2021"
+      "releaseDate": "2 02 2013"
+    },
+    {
+      "rank": 99,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "694647259",
+      "name": "ProCamera. Appareil Photo RAW",
+      "developer": "Cocologics",
+      "developerUrl": "https://apps.apple.com/fr/developer/cocologics/id490969165?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/81/f9/4d/81f94d42-5754-7b8e-6ae9-3490dd9cedd3/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/procamera-appareil-photo-raw/id694647259?uo=2",
+      "price": {
+        "amount": 19.99,
+        "currency": "EUR",
+        "formatted": "19,99 €"
+      },
+      "primaryCategory": {
+        "id": "6008",
+        "name": "Photo et vidéo"
+      },
+      "releaseDate": "18 18 2013"
+    },
+    {
+      "rank": 100,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "679454835",
+      "name": "Rarevision VHS: Retro Cam",
+      "developer": "Rarevision",
+      "developerUrl": "https://apps.apple.com/fr/developer/rarevision/id464591028?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/24/48/33/244833ea-83a1-0973-5e84-4d376875386e/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/rarevision-vhs-retro-cam/id679454835?uo=2",
+      "price": {
+        "amount": 6.99,
+        "currency": "EUR",
+        "formatted": "6,99 €"
+      },
+      "primaryCategory": {
+        "id": "6008",
+        "name": "Photo et vidéo"
+      },
+      "releaseDate": "17 17 2015"
     }
   ]
 }
