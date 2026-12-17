@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "snapshotDate": "2026-12-16",
-  "collectedAt": "2026-12-15T20:07:05.499Z",
-  "sourceUpdatedAt": "2026-12-15T12:07:05-07:00",
+  "snapshotDate": "2026-12-17",
+  "collectedAt": "2026-12-17T06:58:58.751Z",
+  "sourceUpdatedAt": "2026-12-16T22:58:58-07:00",
   "source": "Apple iTunes RSS",
   "sourceUrl": "https://itunes.apple.com/cn/rss/toppaidapplications/limit=100/genre=6021/json",
   "chartType": "paid",
@@ -17,13 +17,13 @@
     "name": "报刊杂志"
   },
   "requestedLimit": 100,
-  "expectedCount": 17,
-  "actualCount": 17,
+  "expectedCount": 18,
+  "actualCount": 18,
   "status": "partial",
   "issues": [
     "short_chart"
   ],
-  "previousSnapshotDate": "2026-12-14",
+  "previousSnapshotDate": "2026-12-16",
   "apps": [
     {
       "rank": 1,
@@ -49,8 +49,8 @@
     },
     {
       "rank": 2,
-      "previousRank": 3,
-      "rankChange": 1,
+      "previousRank": 2,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6808664233",
       "name": "AI出卷",
@@ -71,8 +71,8 @@
     },
     {
       "rank": 3,
-      "previousRank": 2,
-      "rankChange": -1,
+      "previousRank": 3,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6451397295",
       "name": "每日文物",
@@ -269,25 +269,25 @@
     },
     {
       "rank": 12,
-      "previousRank": 12,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "6775220909",
-      "name": "Paperback Mobile",
-      "developer": "Ty Gillespie",
-      "developerUrl": "https://apps.apple.com/cn/developer/ty-gillespie/id1558608115?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/13/e4/c8/13e4c8f1-a310-db00-e8f6-ae3000aef62c/AppIcon-0-0-1x_U007epad-0-3-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/cn/app/paperback-mobile/id6775220909?uo=2",
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "962086731",
+      "name": "iScrapbook Magazine",
+      "developer": "Luke Goedecke",
+      "developerUrl": "https://apps.apple.com/cn/developer/luke-goedecke/id953777870?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/7a/b2/047ab2f6-82d8-453d-3a88-94a4dbb5c47d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/cn/app/iscrapbook-magazine/id962086731?uo=2",
       "price": {
-        "amount": 148,
+        "amount": 15,
         "currency": "CNY",
-        "formatted": "¥148.00"
+        "formatted": "¥15.00"
       },
       "primaryCategory": {
         "id": "6018",
         "name": "图书"
       },
-      "releaseDate": "2026年10月28日"
+      "releaseDate": "2015年02月24日"
     },
     {
       "rank": 13,
@@ -379,8 +379,30 @@
     },
     {
       "rank": 17,
+      "previousRank": 12,
+      "rankChange": -5,
+      "isNew": false,
+      "appleId": "6775220909",
+      "name": "Paperback Mobile",
+      "developer": "Ty Gillespie",
+      "developerUrl": "https://apps.apple.com/cn/developer/ty-gillespie/id1558608115?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/13/e4/c8/13e4c8f1-a310-db00-e8f6-ae3000aef62c/AppIcon-0-0-1x_U007epad-0-3-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/cn/app/paperback-mobile/id6775220909?uo=2",
+      "price": {
+        "amount": 148,
+        "currency": "CNY",
+        "formatted": "¥148.00"
+      },
+      "primaryCategory": {
+        "id": "6018",
+        "name": "图书"
+      },
+      "releaseDate": "2026年10月28日"
+    },
+    {
+      "rank": 18,
       "previousRank": 17,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6444249757",
       "name": "PocketNews - 워치로 보는 뉴스, 기사",

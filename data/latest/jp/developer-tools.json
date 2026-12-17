@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "snapshotDate": "2026-12-16",
-  "collectedAt": "2026-12-15T20:07:11.309Z",
-  "sourceUpdatedAt": "2026-12-15T12:07:10-07:00",
+  "snapshotDate": "2026-12-17",
+  "collectedAt": "2026-12-17T06:59:03.285Z",
+  "sourceUpdatedAt": "2026-12-16T22:59:02-07:00",
   "source": "Apple iTunes RSS",
   "sourceUrl": "https://itunes.apple.com/jp/rss/toppaidapplications/limit=100/genre=6026/json",
   "chartType": "paid",
@@ -17,16 +17,38 @@
     "name": "开发工具"
   },
   "requestedLimit": 100,
-  "expectedCount": 98,
-  "actualCount": 98,
+  "expectedCount": 100,
+  "actualCount": 100,
   "status": "complete",
   "issues": [],
-  "previousSnapshotDate": "2026-12-14",
+  "previousSnapshotDate": "2026-12-16",
   "apps": [
     {
       "rank": 1,
-      "previousRank": 11,
-      "rankChange": 10,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6796812125",
+      "name": "HTML to App",
+      "developer": "Ihor July",
+      "developerUrl": "https://apps.apple.com/jp/developer/ihor-july/id1795751493?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/94/9d/22949dc5-eb35-a100-4ea3-e0f7a3ee03f7/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/html-to-app/id6796812125?uo=2",
+      "price": {
+        "amount": 800,
+        "currency": "JPY",
+        "formatted": "¥800"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開発ツール"
+      },
+      "releaseDate": "2026年10月26日"
+    },
+    {
+      "rank": 2,
+      "previousRank": 1,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6759213045",
       "name": "SSH Term X",
@@ -46,9 +68,9 @@
       "releaseDate": "2026年2月24日"
     },
     {
-      "rank": 2,
-      "previousRank": 3,
-      "rankChange": 1,
+      "rank": 3,
+      "previousRank": 2,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6834809690",
       "name": "DeepHarness",
@@ -68,9 +90,53 @@
       "releaseDate": "2026年11月15日"
     },
     {
-      "rank": 3,
-      "previousRank": 10,
+      "rank": 4,
+      "previousRank": 11,
       "rankChange": 7,
+      "isNew": false,
+      "appleId": "386737169",
+      "name": "LadderTouch",
+      "developer": "Motonari Hibi",
+      "developerUrl": "https://apps.apple.com/jp/developer/motonari-hibi/id386737172?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/1b/b6/c91bb63e-52b5-a5bc-a3ca-1a50d7619d41/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.jpeg/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/laddertouch/id386737169?uo=2",
+      "price": {
+        "amount": 600,
+        "currency": "JPY",
+        "formatted": "¥600"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開発ツール"
+      },
+      "releaseDate": "2010年8月25日"
+    },
+    {
+      "rank": 5,
+      "previousRank": 27,
+      "rankChange": 22,
+      "isNew": false,
+      "appleId": "1260223542",
+      "name": "SSH Tunnel: VPNとSOCKS5プロキシ",
+      "developer": "Mobibean, LLC",
+      "developerUrl": "https://apps.apple.com/jp/developer/mobibean-llc/id1142567045?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/df/8c/70/df8c7003-84ae-27ea-709f-1dbbc70a4a13/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/ssh-tunnel-vpn%E3%81%A8socks5%E3%83%97%E3%83%AD%E3%82%AD%E3%82%B7/id1260223542?uo=2",
+      "price": {
+        "amount": 1500,
+        "currency": "JPY",
+        "formatted": "¥1,500"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開発ツール"
+      },
+      "releaseDate": "2017年7月24日"
+    },
+    {
+      "rank": 6,
+      "previousRank": 3,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "6789433326",
       "name": "CSVエディタ - 表の編集・検索",
@@ -90,8 +156,8 @@
       "releaseDate": "2026年7月28日"
     },
     {
-      "rank": 4,
-      "previousRank": 1,
+      "rank": 7,
+      "previousRank": 4,
       "rankChange": -3,
       "isNew": false,
       "appleId": "1512938504",
@@ -112,10 +178,10 @@
       "releaseDate": "2020年5月28日"
     },
     {
-      "rank": 5,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
+      "rank": 8,
+      "previousRank": 5,
+      "rankChange": -3,
+      "isNew": false,
       "appleId": "6799927158",
       "name": "iperf3 - Network Tools",
       "developer": "RanduSoft SRL",
@@ -134,141 +200,9 @@
       "releaseDate": "2026年8月11日"
     },
     {
-      "rank": 6,
-      "previousRank": 4,
-      "rankChange": -2,
-      "isNew": false,
-      "appleId": "6794605802",
-      "name": "MCP Explorer Mobile",
-      "developer": "Gabriel Schreiber",
-      "developerUrl": "https://apps.apple.com/jp/developer/gabriel-schreiber/id6784729698?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/27/cf/77/27cf774b-0739-98ad-1caa-ac39403f14c8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/mcp-explorer-mobile/id6794605802?uo=2",
-      "price": {
-        "amount": 150,
-        "currency": "JPY",
-        "formatted": "¥150"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開発ツール"
-      },
-      "releaseDate": "2026年7月29日"
-    },
-    {
-      "rank": 7,
-      "previousRank": 5,
-      "rankChange": -2,
-      "isNew": false,
-      "appleId": "1558236648",
-      "name": "Packet Sender - UDP/TCP/HTTP",
-      "developer": "NagleCode, LLC",
-      "developerUrl": "https://apps.apple.com/jp/developer/naglecode-llc/id1338199853?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/a5/00/0ea50012-b8bd-92d0-b500-c069d2c7eb55/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/packet-sender-udp-tcp-http/id1558236648?uo=2",
-      "price": {
-        "amount": 300,
-        "currency": "JPY",
-        "formatted": "¥300"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開発ツール"
-      },
-      "releaseDate": "2021年3月20日"
-    },
-    {
-      "rank": 8,
-      "previousRank": 6,
-      "rankChange": -2,
-      "isNew": false,
-      "appleId": "1503486606",
-      "name": "C Code Develop",
-      "developer": "铖 邢",
-      "developerUrl": "https://apps.apple.com/jp/developer/%E9%93%96-%E9%82%A2/id1497880786?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/f4/73/84f473b2-0dea-9e02-b8ab-4cbd37aa5404/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/c-code-develop/id1503486606?uo=2",
-      "price": {
-        "amount": 150,
-        "currency": "JPY",
-        "formatted": "¥150"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開発ツール"
-      },
-      "releaseDate": "2021年1月6日"
-    },
-    {
       "rank": 9,
-      "previousRank": 7,
-      "rankChange": -2,
-      "isNew": false,
-      "appleId": "6787344539",
-      "name": "Encoder Tools",
-      "developer": "Mohammed Aadhil",
-      "developerUrl": "https://apps.apple.com/jp/developer/mohammed-aadhil/id1526081218?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c7/15/69/c715697b-1a17-c1fe-714f-84e2f535900a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/encoder-tools/id6787344539?uo=2",
-      "price": {
-        "amount": 150,
-        "currency": "JPY",
-        "formatted": "¥150"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開発ツール"
-      },
-      "releaseDate": "2026年9月8日"
-    },
-    {
-      "rank": 10,
-      "previousRank": 8,
-      "rankChange": -2,
-      "isNew": false,
-      "appleId": "6811290737",
-      "name": "Shell Keyboard",
-      "developer": "Nguyen Nguyen",
-      "developerUrl": "https://apps.apple.com/jp/developer/nguyen-nguyen/id1071455830?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/32/e2/cd32e272-0268-ab0c-f34d-f825bfc1e6dc/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/shell-keyboard/id6811290737?uo=2",
-      "price": {
-        "amount": 300,
-        "currency": "JPY",
-        "formatted": "¥300"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開発ツール"
-      },
-      "releaseDate": "2026年9月16日"
-    },
-    {
-      "rank": 11,
       "previousRank": 12,
-      "rankChange": 1,
-      "isNew": false,
-      "appleId": "386737169",
-      "name": "LadderTouch",
-      "developer": "Motonari Hibi",
-      "developerUrl": "https://apps.apple.com/jp/developer/motonari-hibi/id386737172?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/1b/b6/c91bb63e-52b5-a5bc-a3ca-1a50d7619d41/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.jpeg/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/laddertouch/id386737169?uo=2",
-      "price": {
-        "amount": 600,
-        "currency": "JPY",
-        "formatted": "¥600"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開発ツール"
-      },
-      "releaseDate": "2010年8月25日"
-    },
-    {
-      "rank": 12,
-      "previousRank": 13,
-      "rankChange": 1,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "921385542",
       "name": "Source 3",
@@ -288,9 +222,9 @@
       "releaseDate": "2014年10月8日"
     },
     {
-      "rank": 13,
-      "previousRank": 14,
-      "rankChange": 1,
+      "rank": 10,
+      "previousRank": 13,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "1095213378",
       "name": "Continuous .NET C# and F# IDE",
@@ -310,9 +244,9 @@
       "releaseDate": "2016年7月6日"
     },
     {
-      "rank": 14,
-      "previousRank": 15,
-      "rankChange": 1,
+      "rank": 11,
+      "previousRank": 14,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "6474695786",
       "name": "iPulse - Monitor Your Device",
@@ -332,9 +266,9 @@
       "releaseDate": "2024年3月12日"
     },
     {
-      "rank": 15,
-      "previousRank": 16,
-      "rankChange": 1,
+      "rank": 12,
+      "previousRank": 15,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "326123820",
       "name": "UDIDit",
@@ -354,9 +288,9 @@
       "releaseDate": "2009年8月14日"
     },
     {
-      "rank": 16,
-      "previousRank": 17,
-      "rankChange": 1,
+      "rank": 13,
+      "previousRank": 16,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "1203594958",
       "name": "Inspect Browser",
@@ -376,31 +310,9 @@
       "releaseDate": "2017年6月6日"
     },
     {
-      "rank": 17,
+      "rank": 14,
       "previousRank": 18,
-      "rankChange": 1,
-      "isNew": false,
-      "appleId": "1315744137",
-      "name": "Juno Connect: Jupyter Client",
-      "developer": "Rational Matter",
-      "developerUrl": "https://apps.apple.com/jp/developer/rational-matter/id1315744136?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/78/d4/78/78d478ee-9669-1a93-b4d7-36dab633d414/AppIcon-0-1x_U007emarketing-0-9-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/juno-connect-jupyter-client/id1315744137?uo=2",
-      "price": {
-        "amount": 800,
-        "currency": "JPY",
-        "formatted": "¥800"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開発ツール"
-      },
-      "releaseDate": "2018年1月23日"
-    },
-    {
-      "rank": 18,
-      "previousRank": 19,
-      "rankChange": 1,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "6758669847",
       "name": "Echo - SSH + Mosh Client",
@@ -420,9 +332,31 @@
       "releaseDate": "2026年2月7日"
     },
     {
-      "rank": 19,
-      "previousRank": 20,
-      "rankChange": 1,
+      "rank": 15,
+      "previousRank": 17,
+      "rankChange": 2,
+      "isNew": false,
+      "appleId": "1315744137",
+      "name": "Juno Connect: Jupyter Client",
+      "developer": "Rational Matter",
+      "developerUrl": "https://apps.apple.com/jp/developer/rational-matter/id1315744136?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/78/d4/78/78d478ee-9669-1a93-b4d7-36dab633d414/AppIcon-0-1x_U007emarketing-0-9-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/juno-connect-jupyter-client/id1315744137?uo=2",
+      "price": {
+        "amount": 800,
+        "currency": "JPY",
+        "formatted": "¥800"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開発ツール"
+      },
+      "releaseDate": "2018年1月23日"
+    },
+    {
+      "rank": 16,
+      "previousRank": 19,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "593757593",
       "name": "DraftCode for PHP IDE",
@@ -442,31 +376,9 @@
       "releaseDate": "2013年2月12日"
     },
     {
-      "rank": 20,
-      "previousRank": 9,
-      "rankChange": -11,
-      "isNew": false,
-      "appleId": "6446626905",
-      "name": "Cookie Editor Safari 拡張機能",
-      "developer": "Zamalabs Yazılım ve Bilgi Teknolojileri Limited Şirketi",
-      "developerUrl": "https://apps.apple.com/jp/developer/zamalabs-yaz%C4%B1l%C4%B1m-ve-bilgi-teknolojileri-limited-%C5%9Firketi/id1637867851?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/9b/b0/199bb0d0-d996-d82a-fce1-930a6d9c2913/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/cookie-editor-safari-%E6%8B%A1%E5%BC%B5%E6%A9%9F%E8%83%BD/id6446626905?uo=2",
-      "price": {
-        "amount": 300,
-        "currency": "JPY",
-        "formatted": "¥300"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開発ツール"
-      },
-      "releaseDate": "2023年4月5日"
-    },
-    {
-      "rank": 21,
+      "rank": 17,
       "previousRank": 21,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "1468880337",
       "name": "Hexer — Hex File Viewer",
@@ -486,9 +398,31 @@
       "releaseDate": "2019年10月1日"
     },
     {
-      "rank": 22,
+      "rank": 18,
+      "previousRank": 20,
+      "rankChange": 2,
+      "isNew": false,
+      "appleId": "6446626905",
+      "name": "Cookie Editor Safari 拡張機能",
+      "developer": "Zamalabs Yazılım ve Bilgi Teknolojileri Limited Şirketi",
+      "developerUrl": "https://apps.apple.com/jp/developer/zamalabs-yaz%C4%B1l%C4%B1m-ve-bilgi-teknolojileri-limited-%C5%9Firketi/id1637867851?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/9b/b0/199bb0d0-d996-d82a-fce1-930a6d9c2913/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/cookie-editor-safari-%E6%8B%A1%E5%BC%B5%E6%A9%9F%E8%83%BD/id6446626905?uo=2",
+      "price": {
+        "amount": 300,
+        "currency": "JPY",
+        "formatted": "¥300"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開発ツール"
+      },
+      "releaseDate": "2023年4月5日"
+    },
+    {
+      "rank": 19,
       "previousRank": 22,
-      "rankChange": 0,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "1532669250",
       "name": "Scarlet",
@@ -508,9 +442,9 @@
       "releaseDate": "2021年6月2日"
     },
     {
-      "rank": 23,
+      "rank": 20,
       "previousRank": 23,
-      "rankChange": 0,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "6747303824",
       "name": "QuickIssue - 1秒GitHub Issue記録",
@@ -530,15 +464,15 @@
       "releaseDate": "2025年7月2日"
     },
     {
-      "rank": 24,
+      "rank": 21,
       "previousRank": 24,
-      "rankChange": 0,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "704834976",
       "name": "FTP On The Go PRO",
       "developer": "Headlight Software, Inc.",
       "developerUrl": "https://apps.apple.com/jp/developer/headlight-software-inc/id286479939?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/05/75/580575eb-dbc1-e71a-f4e5-4658d8788fa2/FTPProAppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/eb/11/4aeb114b-7f26-a587-d21d-269a75e474dc/FTPProAppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
       "storeUrl": "https://apps.apple.com/jp/app/ftp-on-the-go-pro/id704834976?uo=2",
       "price": {
         "amount": 1500,
@@ -552,9 +486,9 @@
       "releaseDate": "2013年9月25日"
     },
     {
-      "rank": 25,
+      "rank": 22,
       "previousRank": 25,
-      "rankChange": 0,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "1534470128",
       "name": "Node-PAD",
@@ -574,9 +508,9 @@
       "releaseDate": "2020年10月14日"
     },
     {
-      "rank": 26,
+      "rank": 23,
       "previousRank": 26,
-      "rankChange": 0,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "475312085",
       "name": "SQLed - SQL Database Manager",
@@ -596,31 +530,9 @@
       "releaseDate": "2011年11月15日"
     },
     {
-      "rank": 27,
-      "previousRank": 27,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "1260223542",
-      "name": "SSH Tunnel: VPNとSOCKS5プロキシ",
-      "developer": "Mobibean, LLC",
-      "developerUrl": "https://apps.apple.com/jp/developer/mobibean-llc/id1142567045?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/df/8c/70/df8c7003-84ae-27ea-709f-1dbbc70a4a13/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/ssh-tunnel-vpn%E3%81%A8socks5%E3%83%97%E3%83%AD%E3%82%AD%E3%82%B7/id1260223542?uo=2",
-      "price": {
-        "amount": 1500,
-        "currency": "JPY",
-        "formatted": "¥1,500"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開発ツール"
-      },
-      "releaseDate": "2017年7月24日"
-    },
-    {
-      "rank": 28,
+      "rank": 24,
       "previousRank": 28,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "1567601472",
       "name": "ESP32 BLE Terminal",
@@ -640,9 +552,9 @@
       "releaseDate": "2021年6月1日"
     },
     {
-      "rank": 29,
+      "rank": 25,
       "previousRank": 29,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "1245341806",
       "name": "My Lisp",
@@ -662,9 +574,9 @@
       "releaseDate": "2017年11月7日"
     },
     {
-      "rank": 30,
+      "rank": 26,
       "previousRank": 30,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "6443893597",
       "name": "Simple Server: HTTP Server",
@@ -684,9 +596,9 @@
       "releaseDate": "2022年10月18日"
     },
     {
-      "rank": 31,
+      "rank": 27,
       "previousRank": 31,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "6447426581",
       "name": "Developer Colour Palette",
@@ -706,9 +618,9 @@
       "releaseDate": "2023年4月21日"
     },
     {
-      "rank": 32,
+      "rank": 28,
       "previousRank": 32,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "1314212521",
       "name": "PPHub For GitHub - Developer",
@@ -728,9 +640,9 @@
       "releaseDate": "2017年11月20日"
     },
     {
-      "rank": 33,
+      "rank": 29,
       "previousRank": 33,
-      "rankChange": 0,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "1252988123",
       "name": "RegEx Lab: Regular Expressions",
@@ -750,9 +662,9 @@
       "releaseDate": "2017年7月26日"
     },
     {
-      "rank": 34,
-      "previousRank": 35,
-      "rankChange": 1,
+      "rank": 30,
+      "previousRank": 34,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "1061486140",
       "name": "Code Recipes Pro",
@@ -772,15 +684,15 @@
       "releaseDate": "2015年12月19日"
     },
     {
-      "rank": 35,
-      "previousRank": 34,
-      "rankChange": -1,
+      "rank": 31,
+      "previousRank": 35,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "1569922579",
       "name": "KodeLife",
       "developer": "Hexler LLC",
       "developerUrl": "https://apps.apple.com/jp/developer/hexler-llc/id1569922581?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/2e/88/3a2e88ad-3181-c2a5-3aee-362c12dd74de/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/54/55/d5545571-3428-d2dd-1cfd-cdacf68822f1/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
       "storeUrl": "https://apps.apple.com/jp/app/kodelife/id1569922579?uo=2",
       "price": {
         "amount": 1500,
@@ -794,31 +706,9 @@
       "releaseDate": "2021年7月24日"
     },
     {
-      "rank": 36,
-      "previousRank": 36,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "6756200055",
-      "name": "電子書籍作成アプリ e-book Studio",
-      "developer": "株式会社キイロ乃カモ",
-      "developerUrl": "https://apps.apple.com/jp/developer/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%AD%E3%82%A4%E3%83%AD%E4%B9%83%E3%82%AB%E3%83%A2/id1796537168?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/19/7e/69197ea6-ab1e-a136-fd44-5b2726369f7e/AppIcon-0-0-1x_U007emarketing-0-11-0-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/%E9%9B%BB%E5%AD%90%E6%9B%B8%E7%B1%8D%E4%BD%9C%E6%88%90%E3%82%A2%E3%83%97%E3%83%AA-e-book-studio/id6756200055?uo=2",
-      "price": {
-        "amount": 100,
-        "currency": "JPY",
-        "formatted": "¥100"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開発ツール"
-      },
-      "releaseDate": "2026年1月11日"
-    },
-    {
-      "rank": 37,
+      "rank": 32,
       "previousRank": 37,
-      "rankChange": 0,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "1470146079",
       "name": "Smart NFC",
@@ -838,9 +728,53 @@
       "releaseDate": "2019年9月19日"
     },
     {
-      "rank": 38,
+      "rank": 33,
+      "previousRank": 36,
+      "rankChange": 3,
+      "isNew": false,
+      "appleId": "6756200055",
+      "name": "電子書籍作成アプリ e-book Studio",
+      "developer": "株式会社キイロ乃カモ",
+      "developerUrl": "https://apps.apple.com/jp/developer/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%AD%E3%82%A4%E3%83%AD%E4%B9%83%E3%82%AB%E3%83%A2/id1796537168?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/19/7e/69197ea6-ab1e-a136-fd44-5b2726369f7e/AppIcon-0-0-1x_U007emarketing-0-11-0-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/%E9%9B%BB%E5%AD%90%E6%9B%B8%E7%B1%8D%E4%BD%9C%E6%88%90%E3%82%A2%E3%83%97%E3%83%AA-e-book-studio/id6756200055?uo=2",
+      "price": {
+        "amount": 100,
+        "currency": "JPY",
+        "formatted": "¥100"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開発ツール"
+      },
+      "releaseDate": "2026年1月11日"
+    },
+    {
+      "rank": 34,
+      "previousRank": 10,
+      "rankChange": -24,
+      "isNew": false,
+      "appleId": "6811290737",
+      "name": "Shell Keyboard",
+      "developer": "Nguyen Nguyen",
+      "developerUrl": "https://apps.apple.com/jp/developer/nguyen-nguyen/id1071455830?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/32/e2/cd32e272-0268-ab0c-f34d-f825bfc1e6dc/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/shell-keyboard/id6811290737?uo=2",
+      "price": {
+        "amount": 300,
+        "currency": "JPY",
+        "formatted": "¥300"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開発ツール"
+      },
+      "releaseDate": "2026年9月16日"
+    },
+    {
+      "rank": 35,
       "previousRank": 38,
-      "rankChange": 0,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "1481149807",
       "name": "OpenTerm",
@@ -860,9 +794,9 @@
       "releaseDate": "2019年12月15日"
     },
     {
-      "rank": 39,
+      "rank": 36,
       "previousRank": 39,
-      "rankChange": 0,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "1425213172",
       "name": "View Source Premier",
@@ -882,9 +816,9 @@
       "releaseDate": "2018年8月18日"
     },
     {
-      "rank": 40,
+      "rank": 37,
       "previousRank": 40,
-      "rankChange": 0,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "727047729",
       "name": "Ruby 2.0-run code,pro",
@@ -904,9 +838,31 @@
       "releaseDate": "2014年10月16日"
     },
     {
-      "rank": 41,
+      "rank": 38,
+      "previousRank": 7,
+      "rankChange": -31,
+      "isNew": false,
+      "appleId": "1558236648",
+      "name": "Packet Sender - UDP/TCP/HTTP",
+      "developer": "NagleCode, LLC",
+      "developerUrl": "https://apps.apple.com/jp/developer/naglecode-llc/id1338199853?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/a5/00/0ea50012-b8bd-92d0-b500-c069d2c7eb55/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/packet-sender-udp-tcp-http/id1558236648?uo=2",
+      "price": {
+        "amount": 300,
+        "currency": "JPY",
+        "formatted": "¥300"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開発ツール"
+      },
+      "releaseDate": "2021年3月20日"
+    },
+    {
+      "rank": 39,
       "previousRank": 41,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "1054670022",
       "name": "Adaptivity (A)",
@@ -926,9 +882,9 @@
       "releaseDate": "2015年11月16日"
     },
     {
-      "rank": 42,
+      "rank": 40,
       "previousRank": 42,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "1581312955",
       "name": "MermaidEditor",
@@ -948,8 +904,30 @@
       "releaseDate": "2021年8月15日"
     },
     {
-      "rank": 43,
-      "previousRank": 44,
+      "rank": 41,
+      "previousRank": 8,
+      "rankChange": -33,
+      "isNew": false,
+      "appleId": "1503486606",
+      "name": "C Code Develop",
+      "developer": "铖 邢",
+      "developerUrl": "https://apps.apple.com/jp/developer/%E9%93%96-%E9%82%A2/id1497880786?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/f4/73/84f473b2-0dea-9e02-b8ab-4cbd37aa5404/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/c-code-develop/id1503486606?uo=2",
+      "price": {
+        "amount": 150,
+        "currency": "JPY",
+        "formatted": "¥150"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開発ツール"
+      },
+      "releaseDate": "2021年1月6日"
+    },
+    {
+      "rank": 42,
+      "previousRank": 43,
       "rankChange": 1,
       "isNew": false,
       "appleId": "1515506950",
@@ -970,8 +948,8 @@
       "releaseDate": "2020年6月9日"
     },
     {
-      "rank": 44,
-      "previousRank": 45,
+      "rank": 43,
+      "previousRank": 44,
       "rankChange": 1,
       "isNew": false,
       "appleId": "1517487743",
@@ -992,31 +970,31 @@
       "releaseDate": "2020年7月29日"
     },
     {
-      "rank": 45,
-      "previousRank": 43,
-      "rankChange": -2,
+      "rank": 44,
+      "previousRank": 6,
+      "rankChange": -38,
       "isNew": false,
-      "appleId": "1638254225",
-      "name": "Html Editor Plus",
-      "developer": "Heng Jia Liang",
-      "developerUrl": "https://apps.apple.com/jp/developer/heng-jia-liang/id1532000635?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/63/28/9d/63289d44-eca1-a6c9-718a-dea300638103/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/html-editor-plus/id1638254225?uo=2",
+      "appleId": "6794605802",
+      "name": "MCP Explorer Mobile",
+      "developer": "Gabriel Schreiber",
+      "developerUrl": "https://apps.apple.com/jp/developer/gabriel-schreiber/id6784729698?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/27/cf/77/27cf774b-0739-98ad-1caa-ac39403f14c8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/mcp-explorer-mobile/id6794605802?uo=2",
       "price": {
-        "amount": 800,
+        "amount": 150,
         "currency": "JPY",
-        "formatted": "¥800"
+        "formatted": "¥150"
       },
       "primaryCategory": {
         "id": "6026",
         "name": "開発ツール"
       },
-      "releaseDate": "2022年8月5日"
+      "releaseDate": "2026年7月29日"
     },
     {
-      "rank": 46,
+      "rank": 45,
       "previousRank": 46,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "932296259",
       "name": "websta$-learn html css and js",
@@ -1036,9 +1014,9 @@
       "releaseDate": "2014年11月12日"
     },
     {
-      "rank": 47,
-      "previousRank": 49,
-      "rankChange": 2,
+      "rank": 46,
+      "previousRank": 47,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "6759057599",
       "name": "Mdly – Markdownビューア",
@@ -1058,9 +1036,9 @@
       "releaseDate": "2026年2月26日"
     },
     {
-      "rank": 48,
-      "previousRank": 50,
-      "rankChange": 2,
+      "rank": 47,
+      "previousRank": 48,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "6743685377",
       "name": "Termix Pro: SSH & SFTP Client",
@@ -1080,9 +1058,9 @@
       "releaseDate": "2025年3月24日"
     },
     {
-      "rank": 49,
-      "previousRank": 51,
-      "rankChange": 2,
+      "rank": 48,
+      "previousRank": 49,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "6749019257",
       "name": "ViewChanger – スマホでPCサイト表示",
@@ -1102,9 +1080,53 @@
       "releaseDate": "2025年7月24日"
     },
     {
+      "rank": 49,
+      "previousRank": 9,
+      "rankChange": -40,
+      "isNew": false,
+      "appleId": "6787344539",
+      "name": "Encoder Tools",
+      "developer": "Mohammed Aadhil",
+      "developerUrl": "https://apps.apple.com/jp/developer/mohammed-aadhil/id1526081218?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c7/15/69/c715697b-1a17-c1fe-714f-84e2f535900a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/encoder-tools/id6787344539?uo=2",
+      "price": {
+        "amount": 150,
+        "currency": "JPY",
+        "formatted": "¥150"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開発ツール"
+      },
+      "releaseDate": "2026年9月8日"
+    },
+    {
       "rank": 50,
-      "previousRank": 54,
-      "rankChange": 4,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6782373788",
+      "name": "iDevTools",
+      "developer": "奕 徐",
+      "developerUrl": "https://apps.apple.com/jp/developer/%E5%A5%95-%E5%BE%90/id1896745683?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/77/ee/a3/77eea3e1-57c2-bf2d-ccf6-b6c83704922d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/idevtools/id6782373788?uo=2",
+      "price": {
+        "amount": 150,
+        "currency": "JPY",
+        "formatted": "¥150"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開発ツール"
+      },
+      "releaseDate": "2026年6月24日"
+    },
+    {
+      "rank": 51,
+      "previousRank": 50,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1661684144",
       "name": "Bee - Cookie Editor For Safari",
@@ -1124,31 +1146,9 @@
       "releaseDate": "2023年1月2日"
     },
     {
-      "rank": 51,
-      "previousRank": 52,
-      "rankChange": 1,
-      "isNew": false,
-      "appleId": "6737245127",
-      "name": "ソースビューア Pro",
-      "developer": "Dor Pascal",
-      "developerUrl": "https://apps.apple.com/jp/developer/dor-pascal/id1773249483?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/7a/98/627a9866-c003-322e-57d7-6fa606d9d80f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%93%E3%83%A5%E3%83%BC%E3%82%A2-pro/id6737245127?uo=2",
-      "price": {
-        "amount": 150,
-        "currency": "JPY",
-        "formatted": "¥150"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開発ツール"
-      },
-      "releaseDate": "2024年10月24日"
-    },
-    {
       "rank": 52,
-      "previousRank": 48,
-      "rankChange": -4,
+      "previousRank": 52,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1517211662",
       "name": "TinyServer",
@@ -1169,30 +1169,8 @@
     },
     {
       "rank": 53,
-      "previousRank": 47,
-      "rankChange": -6,
-      "isNew": false,
-      "appleId": "6758898098",
-      "name": "Vanta：ローカルAIと自前サーバーでチャット",
-      "developer": "EZEL BAYRAKTAR",
-      "developerUrl": "https://apps.apple.com/jp/developer/ezel-bayraktar/id1838464635?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/51/ee/f4/51eef4d1-ac2d-593a-241f-756406125a44/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/vanta-%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%ABai%E3%81%A8%E8%87%AA%E5%89%8D%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%A7%E3%83%81%E3%83%A3%E3%83%83%E3%83%88/id6758898098?uo=2",
-      "price": {
-        "amount": 1000,
-        "currency": "JPY",
-        "formatted": "¥1,000"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開発ツール"
-      },
-      "releaseDate": "2026年3月18日"
-    },
-    {
-      "rank": 54,
-      "previousRank": 56,
-      "rankChange": 2,
+      "previousRank": 54,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1611554653",
       "name": "Logger for Shortcuts",
@@ -1212,9 +1190,9 @@
       "releaseDate": "2022年3月10日"
     },
     {
-      "rank": 55,
-      "previousRank": 57,
-      "rankChange": 2,
+      "rank": 54,
+      "previousRank": 55,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1463315864",
       "name": "iHTTP Tracker -Network monitor",
@@ -1234,9 +1212,9 @@
       "releaseDate": "2019年5月21日"
     },
     {
-      "rank": 56,
-      "previousRank": 58,
-      "rankChange": 2,
+      "rank": 55,
+      "previousRank": 56,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1461666739",
       "name": "Kuber - Kubernetes Dashboard",
@@ -1256,9 +1234,53 @@
       "releaseDate": "2019年5月3日"
     },
     {
+      "rank": 56,
+      "previousRank": 45,
+      "rankChange": -11,
+      "isNew": false,
+      "appleId": "1638254225",
+      "name": "Html Editor Plus",
+      "developer": "Heng Jia Liang",
+      "developerUrl": "https://apps.apple.com/jp/developer/heng-jia-liang/id1532000635?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/63/28/9d/63289d44-eca1-a6c9-718a-dea300638103/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/html-editor-plus/id1638254225?uo=2",
+      "price": {
+        "amount": 800,
+        "currency": "JPY",
+        "formatted": "¥800"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開発ツール"
+      },
+      "releaseDate": "2022年8月5日"
+    },
+    {
       "rank": 57,
-      "previousRank": 59,
-      "rankChange": 2,
+      "previousRank": 51,
+      "rankChange": -6,
+      "isNew": false,
+      "appleId": "6737245127",
+      "name": "ソースビューア Pro",
+      "developer": "Dor Pascal",
+      "developerUrl": "https://apps.apple.com/jp/developer/dor-pascal/id1773249483?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/7a/98/627a9866-c003-322e-57d7-6fa606d9d80f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%93%E3%83%A5%E3%83%BC%E3%82%A2-pro/id6737245127?uo=2",
+      "price": {
+        "amount": 150,
+        "currency": "JPY",
+        "formatted": "¥150"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開発ツール"
+      },
+      "releaseDate": "2024年10月24日"
+    },
+    {
+      "rank": 58,
+      "previousRank": 57,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1191488320",
       "name": "PasteMe - Pastebin Client",
@@ -1278,31 +1300,9 @@
       "releaseDate": "2017年1月12日"
     },
     {
-      "rank": 58,
-      "previousRank": 53,
-      "rankChange": -5,
-      "isNew": false,
-      "appleId": "6766115872",
-      "name": "My Styles: Custom Website Look",
-      "developer": "Moustafa Elsayed",
-      "developerUrl": "https://apps.apple.com/jp/developer/moustafa-elsayed/id1840980592?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/96/23/b9/9623b909-54cb-4287-93f8-802898851e62/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/my-styles-custom-website-look/id6766115872?uo=2",
-      "price": {
-        "amount": 600,
-        "currency": "JPY",
-        "formatted": "¥600"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開発ツール"
-      },
-      "releaseDate": "2026年5月7日"
-    },
-    {
       "rank": 59,
-      "previousRank": 60,
-      "rankChange": 1,
+      "previousRank": 59,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1630463521",
       "name": "TWSNMP For Mobile",
@@ -1323,8 +1323,8 @@
     },
     {
       "rank": 60,
-      "previousRank": 61,
-      "rankChange": 1,
+      "previousRank": 60,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1553621603",
       "name": "Jockey OSC & MIDI",
@@ -1345,8 +1345,8 @@
     },
     {
       "rank": 61,
-      "previousRank": 62,
-      "rankChange": 1,
+      "previousRank": 61,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1661026537",
       "name": "HTMLSource",
@@ -1367,8 +1367,8 @@
     },
     {
       "rank": 62,
-      "previousRank": 63,
-      "rankChange": 1,
+      "previousRank": 62,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1540244170",
       "name": "BASIC: programming language",
@@ -1389,8 +1389,8 @@
     },
     {
       "rank": 63,
-      "previousRank": 64,
-      "rankChange": 1,
+      "previousRank": 63,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1511763524",
       "name": "RegEx+",
@@ -1411,8 +1411,8 @@
     },
     {
       "rank": 64,
-      "previousRank": 65,
-      "rankChange": 1,
+      "previousRank": 64,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1551344923",
       "name": "UCoW - Ultimate Code Wrapper",
@@ -1433,8 +1433,8 @@
     },
     {
       "rank": 65,
-      "previousRank": 66,
-      "rankChange": 1,
+      "previousRank": 65,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1481018071",
       "name": "SeeLess - C Compiler",
@@ -1455,8 +1455,52 @@
     },
     {
       "rank": 66,
-      "previousRank": 67,
-      "rankChange": 1,
+      "previousRank": 53,
+      "rankChange": -13,
+      "isNew": false,
+      "appleId": "6758898098",
+      "name": "Vanta：ローカルAIと自前サーバーでチャット",
+      "developer": "EZEL BAYRAKTAR",
+      "developerUrl": "https://apps.apple.com/jp/developer/ezel-bayraktar/id1838464635?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/76/87/38/768738cd-8a70-98d9-e190-6a51fb7812f3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/vanta-%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%ABai%E3%81%A8%E8%87%AA%E5%89%8D%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%A7%E3%83%81%E3%83%A3%E3%83%83%E3%83%88/id6758898098?uo=2",
+      "price": {
+        "amount": 1000,
+        "currency": "JPY",
+        "formatted": "¥1,000"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開発ツール"
+      },
+      "releaseDate": "2026年3月18日"
+    },
+    {
+      "rank": 67,
+      "previousRank": 58,
+      "rankChange": -9,
+      "isNew": false,
+      "appleId": "6766115872",
+      "name": "My Styles: Custom Website Look",
+      "developer": "Moustafa Elsayed",
+      "developerUrl": "https://apps.apple.com/jp/developer/moustafa-elsayed/id1840980592?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/96/23/b9/9623b909-54cb-4287-93f8-802898851e62/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/my-styles-custom-website-look/id6766115872?uo=2",
+      "price": {
+        "amount": 600,
+        "currency": "JPY",
+        "formatted": "¥600"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開発ツール"
+      },
+      "releaseDate": "2026年5月7日"
+    },
+    {
+      "rank": 68,
+      "previousRank": 66,
+      "rankChange": -2,
       "isNew": false,
       "appleId": "1665329294",
       "name": "Cupertino Catalog",
@@ -1476,9 +1520,9 @@
       "releaseDate": "2023年1月18日"
     },
     {
-      "rank": 67,
-      "previousRank": 68,
-      "rankChange": 1,
+      "rank": 69,
+      "previousRank": 67,
+      "rankChange": -2,
       "isNew": false,
       "appleId": "1237825358",
       "name": "MongoLime - manage databases",
@@ -1498,9 +1542,9 @@
       "releaseDate": "2017年8月17日"
     },
     {
-      "rank": 68,
-      "previousRank": 69,
-      "rankChange": 1,
+      "rank": 70,
+      "previousRank": 68,
+      "rankChange": -2,
       "isNew": false,
       "appleId": "908937788",
       "name": "C/C++$-LLVM Clang",
@@ -1520,9 +1564,9 @@
       "releaseDate": "2015年6月12日"
     },
     {
-      "rank": 69,
-      "previousRank": 70,
-      "rankChange": 1,
+      "rank": 71,
+      "previousRank": 69,
+      "rankChange": -2,
       "isNew": false,
       "appleId": "1608053878",
       "name": "UDevice - 開発アシスタント",
@@ -1542,9 +1586,9 @@
       "releaseDate": "2022年2月2日"
     },
     {
-      "rank": 70,
-      "previousRank": 71,
-      "rankChange": 1,
+      "rank": 72,
+      "previousRank": 70,
+      "rankChange": -2,
       "isNew": false,
       "appleId": "1534485108",
       "name": "Nan - Packet Capture",
@@ -1564,9 +1608,9 @@
       "releaseDate": "2020年11月6日"
     },
     {
-      "rank": 71,
-      "previousRank": 72,
-      "rankChange": 1,
+      "rank": 73,
+      "previousRank": 71,
+      "rankChange": -2,
       "isNew": false,
       "appleId": "1347743213",
       "name": "SSL Checker",
@@ -1586,9 +1630,9 @@
       "releaseDate": "2018年2月20日"
     },
     {
-      "rank": 72,
-      "previousRank": 73,
-      "rankChange": 1,
+      "rank": 74,
+      "previousRank": 72,
+      "rankChange": -2,
       "isNew": false,
       "appleId": "511639148",
       "name": "Source Code Reader",
@@ -1608,9 +1652,9 @@
       "releaseDate": "2012年3月25日"
     },
     {
-      "rank": 73,
-      "previousRank": 75,
-      "rankChange": 2,
+      "rank": 75,
+      "previousRank": 73,
+      "rankChange": -2,
       "isNew": false,
       "appleId": "6747282405",
       "name": "Try! SS スクリーンショットの見栄えを確認 個人開発",
@@ -1630,9 +1674,9 @@
       "releaseDate": "2025年10月1日"
     },
     {
-      "rank": 74,
-      "previousRank": 76,
-      "rankChange": 2,
+      "rank": 76,
+      "previousRank": 74,
+      "rankChange": -2,
       "isNew": false,
       "appleId": "1372549464",
       "name": "Cicero: A Unicode® Tool",
@@ -1652,9 +1696,9 @@
       "releaseDate": "2018年7月11日"
     },
     {
-      "rank": 75,
-      "previousRank": 77,
-      "rankChange": 2,
+      "rank": 77,
+      "previousRank": 75,
+      "rankChange": -2,
       "isNew": false,
       "appleId": "585637688",
       "name": "python3$",
@@ -1674,31 +1718,9 @@
       "releaseDate": "2013年1月16日"
     },
     {
-      "rank": 76,
-      "previousRank": 74,
-      "rankChange": -2,
-      "isNew": false,
-      "appleId": "6745479520",
-      "name": "TunnelSight",
-      "developer": "Unified-Projects",
-      "developerUrl": "https://apps.apple.com/jp/developer/unified-projects/id1812440508?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/4b/64/8b4b6424-5a4f-8a8d-b5db-b43861b5ea53/Untitled-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/tunnelsight/id6745479520?uo=2",
-      "price": {
-        "amount": 800,
-        "currency": "JPY",
-        "formatted": "¥800"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開発ツール"
-      },
-      "releaseDate": "2026年3月5日"
-    },
-    {
-      "rank": 77,
-      "previousRank": 79,
-      "rankChange": 2,
+      "rank": 78,
+      "previousRank": 77,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6758571420",
       "name": "YAML Tools: エディタ＆バリデータ",
@@ -1718,9 +1740,9 @@
       "releaseDate": "2026年2月17日"
     },
     {
-      "rank": 78,
-      "previousRank": 80,
-      "rankChange": 2,
+      "rank": 79,
+      "previousRank": 78,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6744863722",
       "name": "neightn remote",
@@ -1740,9 +1762,9 @@
       "releaseDate": "2025年4月22日"
     },
     {
-      "rank": 79,
-      "previousRank": 81,
-      "rankChange": 2,
+      "rank": 80,
+      "previousRank": 79,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6448196217",
       "name": "iKeleton OSC",
@@ -1762,9 +1784,9 @@
       "releaseDate": "2023年4月27日"
     },
     {
-      "rank": 80,
-      "previousRank": 82,
-      "rankChange": 2,
+      "rank": 81,
+      "previousRank": 80,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1574609188",
       "name": "Golang Recipes Pro",
@@ -1784,9 +1806,9 @@
       "releaseDate": "2021年7月1日"
     },
     {
-      "rank": 81,
-      "previousRank": 83,
-      "rankChange": 2,
+      "rank": 82,
+      "previousRank": 81,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1535337134",
       "name": "Haptique - Haptic Explorer",
@@ -1806,31 +1828,9 @@
       "releaseDate": "2020年10月20日"
     },
     {
-      "rank": 82,
-      "previousRank": 78,
-      "rankChange": -4,
-      "isNew": false,
-      "appleId": "6761494791",
-      "name": "JavaScript Blocker for Safari",
-      "developer": "Alfredo Grassau",
-      "developerUrl": "https://apps.apple.com/jp/developer/alfredo-grassau/id1564157928?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/b8/06/7bb80607-e0e8-cd98-089b-71f6c0ea0a21/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/javascript-blocker-for-safari/id6761494791?uo=2",
-      "price": {
-        "amount": 500,
-        "currency": "JPY",
-        "formatted": "¥500"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開発ツール"
-      },
-      "releaseDate": "2026年4月2日"
-    },
-    {
       "rank": 83,
-      "previousRank": 85,
-      "rankChange": 2,
+      "previousRank": 83,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6806762989",
       "name": "LoHo Local Server",
@@ -1851,8 +1851,8 @@
     },
     {
       "rank": 84,
-      "previousRank": 86,
-      "rankChange": 2,
+      "previousRank": 84,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6759411482",
       "name": "Website to Markdown for Safari",
@@ -1873,8 +1873,8 @@
     },
     {
       "rank": 85,
-      "previousRank": 87,
-      "rankChange": 2,
+      "previousRank": 85,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6757315226",
       "name": "MDC - Markdown Copier",
@@ -1895,8 +1895,8 @@
     },
     {
       "rank": 86,
-      "previousRank": 88,
-      "rankChange": 2,
+      "previousRank": 86,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1582439659",
       "name": "Harbour - Docker Manager",
@@ -1917,8 +1917,8 @@
     },
     {
       "rank": 87,
-      "previousRank": 89,
-      "rankChange": 2,
+      "previousRank": 87,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1572726721",
       "name": "Python Recipes Pro",
@@ -1939,30 +1939,8 @@
     },
     {
       "rank": 88,
-      "previousRank": 84,
-      "rankChange": -4,
-      "isNew": false,
-      "appleId": "6789478063",
-      "name": "TextDiff - テキスト差分比較",
-      "developer": "SMART BIT K.K",
-      "developerUrl": "https://apps.apple.com/jp/developer/smart-bit-k-k/id1896559487?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5a/e7/32/5ae732ed-d178-f63d-2b5d-d0012bd69dea/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/textdiff-%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E5%B7%AE%E5%88%86%E6%AF%94%E8%BC%83/id6789478063?uo=2",
-      "price": {
-        "amount": 200,
-        "currency": "JPY",
-        "formatted": "¥200"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "開発ツール"
-      },
-      "releaseDate": "2026年7月31日"
-    },
-    {
-      "rank": 89,
-      "previousRank": 92,
-      "rankChange": 3,
+      "previousRank": 89,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "6776793703",
       "name": "Custom JS & CSS for Safari",
@@ -1982,9 +1960,9 @@
       "releaseDate": "2026年6月8日"
     },
     {
-      "rank": 90,
-      "previousRank": 93,
-      "rankChange": 3,
+      "rank": 89,
+      "previousRank": 90,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "6474973643",
       "name": "Rust IDE - Minimal Code",
@@ -2004,9 +1982,9 @@
       "releaseDate": "2023年12月30日"
     },
     {
-      "rank": 91,
-      "previousRank": 94,
-      "rankChange": 3,
+      "rank": 90,
+      "previousRank": 91,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "6443946748",
       "name": "Rust Recipes Pro",
@@ -2026,9 +2004,9 @@
       "releaseDate": "2022年10月24日"
     },
     {
-      "rank": 92,
-      "previousRank": 95,
-      "rankChange": 3,
+      "rank": 91,
+      "previousRank": 92,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1596457459",
       "name": "Cown Zoo",
@@ -2048,9 +2026,9 @@
       "releaseDate": "2022年1月7日"
     },
     {
-      "rank": 93,
-      "previousRank": 96,
-      "rankChange": 3,
+      "rank": 92,
+      "previousRank": 93,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1526052028",
       "name": "Zeitgeist",
@@ -2070,9 +2048,9 @@
       "releaseDate": "2020年12月2日"
     },
     {
-      "rank": 94,
-      "previousRank": 97,
-      "rankChange": 3,
+      "rank": 93,
+      "previousRank": 94,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1296588408",
       "name": "AirTerminal - BLE Terminal",
@@ -2092,9 +2070,9 @@
       "releaseDate": "2017年11月29日"
     },
     {
-      "rank": 95,
-      "previousRank": 98,
-      "rankChange": 3,
+      "rank": 94,
+      "previousRank": 95,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "6757485881",
       "name": "Assembly Lab: 8086 NASM IDE",
@@ -2114,9 +2092,9 @@
       "releaseDate": "2026年1月9日"
     },
     {
-      "rank": 96,
-      "previousRank": 99,
-      "rankChange": 3,
+      "rank": 95,
+      "previousRank": 96,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1612099568",
       "name": "Discover icons | SF Symbols",
@@ -2136,9 +2114,9 @@
       "releaseDate": "2022年3月1日"
     },
     {
-      "rank": 97,
-      "previousRank": 100,
-      "rankChange": 3,
+      "rank": 96,
+      "previousRank": 97,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1576134529",
       "name": "Java Recipes Pro",
@@ -2158,10 +2136,10 @@
       "releaseDate": "2021年7月12日"
     },
     {
-      "rank": 98,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
+      "rank": 97,
+      "previousRank": 98,
+      "rankChange": 1,
+      "isNew": false,
       "appleId": "1573516638",
       "name": "JavaScript Recipes Pro",
       "developer": "Fedor Obraztsov",
@@ -2178,6 +2156,72 @@
         "name": "開発ツール"
       },
       "releaseDate": "2021年6月24日"
+    },
+    {
+      "rank": 98,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1123855886",
+      "name": "Colordrop: Color Picker",
+      "developer": "George Jones",
+      "developerUrl": "https://apps.apple.com/jp/developer/george-jones/id498780233?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/d8/c9/f6/d8c9f6bd-fbee-ecb9-442b-bb5f629aa467/AppIcon-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/colordrop-color-picker/id1123855886?uo=2",
+      "price": {
+        "amount": 600,
+        "currency": "JPY",
+        "formatted": "¥600"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開発ツール"
+      },
+      "releaseDate": "2018年7月27日"
+    },
+    {
+      "rank": 99,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "845986938",
+      "name": "php$ - programming language",
+      "developer": "小文 黄",
+      "developerUrl": "https://apps.apple.com/jp/developer/%E5%B0%8F%E6%96%87-%E9%BB%84/id490328393?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/28/ae/54/28ae540a-591e-e6fe-faaf-5cf1d6dd6a07/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/php%24-programming-language/id845986938?uo=2",
+      "price": {
+        "amount": 500,
+        "currency": "JPY",
+        "formatted": "¥500"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開発ツール"
+      },
+      "releaseDate": "2015年2月12日"
+    },
+    {
+      "rank": 100,
+      "previousRank": 76,
+      "rankChange": -24,
+      "isNew": false,
+      "appleId": "6745479520",
+      "name": "TunnelSight",
+      "developer": "Unified-Projects",
+      "developerUrl": "https://apps.apple.com/jp/developer/unified-projects/id1812440508?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/4b/64/8b4b6424-5a4f-8a8d-b5db-b43861b5ea53/Untitled-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/tunnelsight/id6745479520?uo=2",
+      "price": {
+        "amount": 800,
+        "currency": "JPY",
+        "formatted": "¥800"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "開発ツール"
+      },
+      "releaseDate": "2026年3月5日"
     }
   ]
 }
