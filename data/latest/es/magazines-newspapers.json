@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "snapshotDate": "2026-12-16",
-  "collectedAt": "2026-12-15T20:08:52.644Z",
-  "sourceUpdatedAt": "2026-12-15T12:08:52-07:00",
+  "snapshotDate": "2026-12-18",
+  "collectedAt": "2026-12-18T06:23:07.329Z",
+  "sourceUpdatedAt": "2026-12-17T22:23:07-07:00",
   "source": "Apple iTunes RSS",
   "sourceUrl": "https://itunes.apple.com/es/rss/toppaidapplications/limit=100/genre=6021/json",
   "chartType": "paid",
@@ -17,13 +17,13 @@
     "name": "报刊杂志"
   },
   "requestedLimit": 100,
-  "expectedCount": 20,
-  "actualCount": 20,
+  "expectedCount": 21,
+  "actualCount": 21,
   "status": "partial",
   "issues": [
     "short_chart"
   ],
-  "previousSnapshotDate": "2026-12-14",
+  "previousSnapshotDate": "2026-12-16",
   "apps": [
     {
       "rank": 1,
@@ -49,30 +49,8 @@
     },
     {
       "rank": 2,
-      "previousRank": 2,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "6775220909",
-      "name": "Paperback Mobile",
-      "developer": "Ty Gillespie",
-      "developerUrl": "https://apps.apple.com/es/developer/ty-gillespie/id1558608115?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/13/e4/c8/13e4c8f1-a310-db00-e8f6-ae3000aef62c/AppIcon-0-0-1x_U007epad-0-3-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/es/app/paperback-mobile/id6775220909?uo=2",
-      "price": {
-        "amount": 22.99,
-        "currency": "EUR",
-        "formatted": "22,99 €"
-      },
-      "primaryCategory": {
-        "id": "6018",
-        "name": "Libros"
-      },
-      "releaseDate": "28/10/2026"
-    },
-    {
-      "rank": 3,
       "previousRank": 3,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "428912452",
       "name": "Outdoor Photography Magazine",
@@ -90,6 +68,28 @@
         "name": "Viajes"
       },
       "releaseDate": "29/03/2011"
+    },
+    {
+      "rank": 3,
+      "previousRank": 2,
+      "rankChange": -1,
+      "isNew": false,
+      "appleId": "6775220909",
+      "name": "Paperback Mobile",
+      "developer": "Ty Gillespie",
+      "developerUrl": "https://apps.apple.com/es/developer/ty-gillespie/id1558608115?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/13/e4/c8/13e4c8f1-a310-db00-e8f6-ae3000aef62c/AppIcon-0-0-1x_U007epad-0-3-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/es/app/paperback-mobile/id6775220909?uo=2",
+      "price": {
+        "amount": 22.99,
+        "currency": "EUR",
+        "formatted": "22,99 €"
+      },
+      "primaryCategory": {
+        "id": "6018",
+        "name": "Libros"
+      },
+      "releaseDate": "28/10/2026"
     },
     {
       "rank": 4,
@@ -269,8 +269,30 @@
     },
     {
       "rank": 12,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "962086731",
+      "name": "iScrapbook Magazine",
+      "developer": "Luke Goedecke",
+      "developerUrl": "https://apps.apple.com/es/developer/luke-goedecke/id953777870?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/7a/b2/047ab2f6-82d8-453d-3a88-94a4dbb5c47d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/es/app/iscrapbook-magazine/id962086731?uo=2",
+      "price": {
+        "amount": 1.99,
+        "currency": "EUR",
+        "formatted": "1,99 €"
+      },
+      "primaryCategory": {
+        "id": "6018",
+        "name": "Libros"
+      },
+      "releaseDate": "24/02/2015"
+    },
+    {
+      "rank": 13,
       "previousRank": 12,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6758548229",
       "name": "Modo oscuro | Web",
@@ -279,9 +301,9 @@
       "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/41/57/c24157de-0d2a-6e38-e4b2-fa648ca38548/DarkMode-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
       "storeUrl": "https://apps.apple.com/es/app/modo-oscuro-web/id6758548229?uo=2",
       "price": {
-        "amount": 1.99,
+        "amount": 2.99,
         "currency": "EUR",
-        "formatted": "1,99 €"
+        "formatted": "2,99 €"
       },
       "primaryCategory": {
         "id": "6002",
@@ -290,9 +312,9 @@
       "releaseDate": "03/02/2026"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "previousRank": 13,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6737238435",
       "name": "Presidential & US Election Pro",
@@ -312,9 +334,9 @@
       "releaseDate": "25/10/2024"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "previousRank": 14,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6752505148",
       "name": "Flux Feed for Miniflux",
@@ -334,9 +356,9 @@
       "releaseDate": "08/10/2025"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "previousRank": 15,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6747604851",
       "name": "ReadLater: GoodLinks Pro",
@@ -356,9 +378,9 @@
       "releaseDate": "27/06/2025"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "previousRank": 16,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6742094162",
       "name": "World Economic Central Asia",
@@ -378,9 +400,9 @@
       "releaseDate": "19/02/2025"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "previousRank": 17,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6741899026",
       "name": "World Economic Journal Russian",
@@ -400,9 +422,9 @@
       "releaseDate": "18/02/2025"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "previousRank": 18,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6447945251",
       "name": "Pane Quotidiano",
@@ -422,9 +444,9 @@
       "releaseDate": "24/05/2023"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "previousRank": 19,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1065779915",
       "name": "Maple Magazine",
@@ -444,9 +466,9 @@
       "releaseDate": "13/12/2015"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "previousRank": 20,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "971959854",
       "name": "One Small World",
