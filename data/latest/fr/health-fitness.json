@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "snapshotDate": "2026-12-19",
-  "collectedAt": "2026-12-19T06:00:29.398Z",
-  "sourceUpdatedAt": "2026-12-18T22:00:28-07:00",
+  "snapshotDate": "2026-12-20",
+  "collectedAt": "2026-12-20T05:58:45.521Z",
+  "sourceUpdatedAt": "2026-12-19T21:58:44-07:00",
   "source": "Apple iTunes RSS",
   "sourceUrl": "https://itunes.apple.com/fr/rss/toppaidapplications/limit=100/genre=6013/json",
   "chartType": "paid",
@@ -17,16 +17,16 @@
     "name": "健康健美"
   },
   "requestedLimit": 100,
-  "expectedCount": 95,
-  "actualCount": 95,
+  "expectedCount": 94,
+  "actualCount": 94,
   "status": "complete",
   "issues": [],
-  "previousSnapshotDate": "2026-12-18",
+  "previousSnapshotDate": "2026-12-19",
   "apps": [
     {
       "rank": 1,
-      "previousRank": 2,
-      "rankChange": 1,
+      "previousRank": 1,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1164801111",
       "name": "AutoSleep - Tracker de sommeil",
@@ -47,7 +47,29 @@
     },
     {
       "rank": 2,
-      "previousRank": 1,
+      "previousRank": 3,
+      "rankChange": 1,
+      "isNew": false,
+      "appleId": "1241909999",
+      "name": "WorkOutDoors",
+      "developer": "CCS Ltd",
+      "developerUrl": "https://apps.apple.com/fr/developer/ccs-ltd/id569489568?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/6e/51/4d6e5100-2cc9-d2c9-fbed-9cbc67ddd821/AppIcon-0-0-1x_U007emarketing-0-6-0-0-GLES2_U002c0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/workoutdoors/id1241909999?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "EUR",
+        "formatted": "9,99 €"
+      },
+      "primaryCategory": {
+        "id": "6013",
+        "name": "Forme et santé"
+      },
+      "releaseDate": "13 13 2017"
+    },
+    {
+      "rank": 3,
+      "previousRank": 2,
       "rankChange": -1,
       "isNew": false,
       "appleId": "1202650514",
@@ -68,97 +90,31 @@
       "releaseDate": "25 25 2017"
     },
     {
-      "rank": 3,
-      "previousRank": 3,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "1241909999",
-      "name": "WorkOutDoors",
-      "developer": "CCS Ltd",
-      "developerUrl": "https://apps.apple.com/fr/developer/ccs-ltd/id569489568?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/6e/51/4d6e5100-2cc9-d2c9-fbed-9cbc67ddd821/AppIcon-0-0-1x_U007emarketing-0-6-0-0-GLES2_U002c0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/workoutdoors/id1241909999?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "EUR",
-        "formatted": "9,99 €"
-      },
-      "primaryCategory": {
-        "id": "6013",
-        "name": "Forme et santé"
-      },
-      "releaseDate": "13 13 2017"
-    },
-    {
       "rank": 4,
-      "previousRank": 6,
-      "rankChange": 2,
-      "isNew": false,
-      "appleId": "6830113058",
-      "name": "MYMATERN : Suivi de grossesse",
-      "developer": "shaima chaudhry mahmood",
-      "developerUrl": "https://apps.apple.com/fr/developer/shaima-chaudhry-mahmood/id6830113060?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/58/cf/2158cfc3-fdf8-789b-10cb-ef7ce483d1b6/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/mymatern-suivi-de-grossesse/id6830113058?uo=2",
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6808677259",
+      "name": "CycleTemp: Cycle & Température",
+      "developer": "福荣 贺",
+      "developerUrl": "https://apps.apple.com/fr/developer/%E7%A6%8F%E8%8D%A3-%E8%B4%BA/id6789378644?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/d2/1d/46d21d91-4a5a-2e0f-c25f-46eb144468ce/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/cycletemp-cycle-temp%C3%A9rature/id6808677259?uo=2",
       "price": {
-        "amount": 3.99,
+        "amount": 1.99,
         "currency": "EUR",
-        "formatted": "3,99 €"
+        "formatted": "1,99 €"
       },
       "primaryCategory": {
         "id": "6013",
         "name": "Forme et santé"
       },
-      "releaseDate": "13 13 2026"
+      "releaseDate": "14 14 2026"
     },
     {
       "rank": 5,
-      "previousRank": 4,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "6839811631",
-      "name": "Miles: Running Pet",
-      "developer": "Cadran Projects Limited",
-      "developerUrl": "https://apps.apple.com/fr/developer/cadran-projects-limited/id6839811633?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/c0/af/8ec0afd4-6909-9b6b-7b17-55ce09e5289e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/miles-running-pet/id6839811631?uo=2",
-      "price": {
-        "amount": 4.99,
-        "currency": "EUR",
-        "formatted": "4,99 €"
-      },
-      "primaryCategory": {
-        "id": "6013",
-        "name": "Forme et santé"
-      },
-      "releaseDate": "7 07 2026"
-    },
-    {
-      "rank": 6,
-      "previousRank": 5,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "963034692",
-      "name": "Streaks",
-      "developer": "Crunchy Bagel",
-      "developerUrl": "https://apps.apple.com/fr/developer/crunchy-bagel/id1084571682?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/e7/68/55e768da-7213-b686-6bb3-9eda062a920d/orange_normal-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/streaks/id963034692?uo=2",
-      "price": {
-        "amount": 6.99,
-        "currency": "EUR",
-        "formatted": "6,99 €"
-      },
-      "primaryCategory": {
-        "id": "6013",
-        "name": "Forme et santé"
-      },
-      "releaseDate": "31 31 2015"
-    },
-    {
-      "rank": 7,
-      "previousRank": 13,
-      "rankChange": 6,
+      "previousRank": 7,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "1062745479",
       "name": "HeartWatch Fréquence Cardiaque",
@@ -178,8 +134,74 @@
       "releaseDate": "7 07 2015"
     },
     {
+      "rank": 6,
+      "previousRank": 4,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "6830113058",
+      "name": "MYMATERN : Suivi de grossesse",
+      "developer": "shaima chaudhry mahmood",
+      "developerUrl": "https://apps.apple.com/fr/developer/shaima-chaudhry-mahmood/id6830113060?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/58/cf/2158cfc3-fdf8-789b-10cb-ef7ce483d1b6/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/mymatern-suivi-de-grossesse/id6830113058?uo=2",
+      "price": {
+        "amount": 3.99,
+        "currency": "EUR",
+        "formatted": "3,99 €"
+      },
+      "primaryCategory": {
+        "id": "6013",
+        "name": "Forme et santé"
+      },
+      "releaseDate": "13 13 2026"
+    },
+    {
+      "rank": 7,
+      "previousRank": 5,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "6839811631",
+      "name": "Miles: Running Pet",
+      "developer": "Cadran Projects Limited",
+      "developerUrl": "https://apps.apple.com/fr/developer/cadran-projects-limited/id6839811633?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/c0/af/8ec0afd4-6909-9b6b-7b17-55ce09e5289e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/miles-running-pet/id6839811631?uo=2",
+      "price": {
+        "amount": 4.99,
+        "currency": "EUR",
+        "formatted": "4,99 €"
+      },
+      "primaryCategory": {
+        "id": "6013",
+        "name": "Forme et santé"
+      },
+      "releaseDate": "7 07 2026"
+    },
+    {
       "rank": 8,
-      "previousRank": 7,
+      "previousRank": 6,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "963034692",
+      "name": "Streaks",
+      "developer": "Crunchy Bagel",
+      "developerUrl": "https://apps.apple.com/fr/developer/crunchy-bagel/id1084571682?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/e7/68/55e768da-7213-b686-6bb3-9eda062a920d/orange_normal-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/streaks/id963034692?uo=2",
+      "price": {
+        "amount": 6.99,
+        "currency": "EUR",
+        "formatted": "6,99 €"
+      },
+      "primaryCategory": {
+        "id": "6013",
+        "name": "Forme et santé"
+      },
+      "releaseDate": "31 31 2015"
+    },
+    {
+      "rank": 9,
+      "previousRank": 8,
       "rankChange": -1,
       "isNew": false,
       "appleId": "686923970",
@@ -200,9 +222,9 @@
       "releaseDate": "14 14 2013"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "previousRank": 9,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1391084560",
       "name": "Modern Essentials Plus",
@@ -222,9 +244,141 @@
       "releaseDate": "31 31 2018"
     },
     {
-      "rank": 10,
-      "previousRank": 18,
-      "rankChange": 8,
+      "rank": 11,
+      "previousRank": 76,
+      "rankChange": 65,
+      "isNew": false,
+      "appleId": "474762013",
+      "name": "Stark Kettlebell",
+      "developer": "Postra AB",
+      "developerUrl": "https://apps.apple.com/fr/developer/postra-ab/id1807937957?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bf/20/8e/bf208eca-ccff-4108-1426-685f2fadb828/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/stark-kettlebell/id474762013?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "EUR",
+        "formatted": "5,99 €"
+      },
+      "primaryCategory": {
+        "id": "6013",
+        "name": "Forme et santé"
+      },
+      "releaseDate": "25 25 2011"
+    },
+    {
+      "rank": 12,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1185234081",
+      "name": "Fréquence Cardiaque+: Pouls",
+      "developer": "Sensonet",
+      "developerUrl": "https://apps.apple.com/fr/developer/sensonet/id793745582?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/cf/b4/1fcfb42f-28ab-866f-98c0-6906166c6e88/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/fr%C3%A9quence-cardiaque-pouls/id1185234081?uo=2",
+      "price": {
+        "amount": 0.99,
+        "currency": "EUR",
+        "formatted": "0,99 €"
+      },
+      "primaryCategory": {
+        "id": "6013",
+        "name": "Forme et santé"
+      },
+      "releaseDate": "13 13 2016"
+    },
+    {
+      "rank": 13,
+      "previousRank": 75,
+      "rankChange": 62,
+      "isNew": false,
+      "appleId": "455578451",
+      "name": "Einstein Entraînement Cérébral",
+      "developer": "BBG Entertainment GmbH",
+      "developerUrl": "https://apps.apple.com/fr/developer/bbg-entertainment-gmbh/id416798604?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/89/4c/a2/894ca20b-e540-f637-7701-50173237aed1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/einstein-entra%C3%AEnement-c%C3%A9r%C3%A9bral/id455578451?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "EUR",
+        "formatted": "2,99 €"
+      },
+      "primaryCategory": {
+        "id": "6013",
+        "name": "Forme et santé"
+      },
+      "releaseDate": "31 31 2011"
+    },
+    {
+      "rank": 14,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6476686575",
+      "name": "JamCore Trainer",
+      "developer": "JCore Inc",
+      "developerUrl": "https://apps.apple.com/fr/developer/jcore-inc/id1330510580?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9f/b6/de/9fb6de8a-c85e-cfec-9536-676b4a9cd15c/virtuagym-0-1x_U007emarketing-0-5-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/jamcore-trainer/id6476686575?uo=2",
+      "price": {
+        "amount": 17.99,
+        "currency": "EUR",
+        "formatted": "17,99 €"
+      },
+      "primaryCategory": {
+        "id": "6013",
+        "name": "Forme et santé"
+      },
+      "releaseDate": "31 31 2024"
+    },
+    {
+      "rank": 15,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1636164308",
+      "name": "Jeûne intermittent • NüFast",
+      "developer": "Framedata",
+      "developerUrl": "https://apps.apple.com/fr/developer/framedata/id1588606840?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/53/5a/b7/535ab7fe-e96c-8230-ba58-560a39718984/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/je%C3%BBne-intermittent-n%C3%BCfast/id1636164308?uo=2",
+      "price": {
+        "amount": 0.99,
+        "currency": "EUR",
+        "formatted": "0,99 €"
+      },
+      "primaryCategory": {
+        "id": "6013",
+        "name": "Forme et santé"
+      },
+      "releaseDate": "4 04 2023"
+    },
+    {
+      "rank": 16,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6815253749",
+      "name": "Thrumline: Moniteur cardiaque",
+      "developer": "Khang Nguyen",
+      "developerUrl": "https://apps.apple.com/fr/developer/khang-nguyen/id900332586?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d7/25/f9/d725f92f-5009-2c69-dca7-1492dd09b829/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/thrumline-moniteur-cardiaque/id6815253749?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "EUR",
+        "formatted": "2,99 €"
+      },
+      "primaryCategory": {
+        "id": "6013",
+        "name": "Forme et santé"
+      },
+      "releaseDate": "13 13 2026"
+    },
+    {
+      "rank": 17,
+      "previousRank": 10,
+      "rankChange": -7,
       "isNew": false,
       "appleId": "735558890",
       "name": "Mon Coach IG Bas",
@@ -244,9 +398,9 @@
       "releaseDate": "14 14 2013"
     },
     {
-      "rank": 11,
-      "previousRank": 33,
-      "rankChange": 22,
+      "rank": 18,
+      "previousRank": 11,
+      "rankChange": -7,
       "isNew": false,
       "appleId": "1044950341",
       "name": "Streaks Workout",
@@ -266,10 +420,10 @@
       "releaseDate": "26 26 2015"
     },
     {
-      "rank": 12,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
+      "rank": 19,
+      "previousRank": 12,
+      "rankChange": -7,
+      "isNew": false,
       "appleId": "6759006922",
       "name": "Health Exporter & Shortcuts",
       "developer": "Michele Cantelli",
@@ -288,9 +442,9 @@
       "releaseDate": "19 19 2026"
     },
     {
-      "rank": 13,
-      "previousRank": 48,
-      "rankChange": 35,
+      "rank": 20,
+      "previousRank": 13,
+      "rankChange": -7,
       "isNew": false,
       "appleId": "307219387",
       "name": "BrainWave : Série Binaurale 40",
@@ -310,9 +464,9 @@
       "releaseDate": "26 26 2009"
     },
     {
-      "rank": 14,
-      "previousRank": 72,
-      "rankChange": 58,
+      "rank": 21,
+      "previousRank": 14,
+      "rankChange": -7,
       "isNew": false,
       "appleId": "571824492",
       "name": "GymGoal Pro",
@@ -332,10 +486,10 @@
       "releaseDate": "7 07 2012"
     },
     {
-      "rank": 15,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
+      "rank": 22,
+      "previousRank": 15,
+      "rankChange": -7,
+      "isNew": false,
       "appleId": "6795256018",
       "name": "Agility Creator",
       "developer": "Tometz Performance Solutions",
@@ -354,10 +508,10 @@
       "releaseDate": "27 27 2026"
     },
     {
-      "rank": 16,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
+      "rank": 23,
+      "previousRank": 16,
+      "rankChange": -7,
+      "isNew": false,
       "appleId": "6757126934",
       "name": "SwingSpeak: Golf Trainer",
       "developer": "ticketyboo.ai llc",
@@ -376,10 +530,10 @@
       "releaseDate": "16 16 2026"
     },
     {
-      "rank": 17,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
+      "rank": 24,
+      "previousRank": 17,
+      "rankChange": -7,
+      "isNew": false,
       "appleId": "6793815773",
       "name": "RepEcho : tempo muscu",
       "developer": "Netflowers Inc.",
@@ -398,10 +552,10 @@
       "releaseDate": "28 28 2026"
     },
     {
-      "rank": 18,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
+      "rank": 25,
+      "previousRank": 18,
+      "rankChange": -7,
+      "isNew": false,
       "appleId": "6766522448",
       "name": "RideERG",
       "developer": "CRAIG PEARSON",
@@ -420,9 +574,9 @@
       "releaseDate": "24 24 2026"
     },
     {
-      "rank": 19,
-      "previousRank": 8,
-      "rankChange": -11,
+      "rank": 26,
+      "previousRank": 19,
+      "rankChange": -7,
       "isNew": false,
       "appleId": "6781699989",
       "name": "SportVitals: Daily Readiness",
@@ -442,9 +596,9 @@
       "releaseDate": "26 26 2026"
     },
     {
-      "rank": 20,
-      "previousRank": 10,
-      "rankChange": -10,
+      "rank": 27,
+      "previousRank": 20,
+      "rankChange": -7,
       "isNew": false,
       "appleId": "649820710",
       "name": "Stark Bande de Résistance",
@@ -453,9 +607,9 @@
       "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/41/dc/2341dcb0-f005-51bf-5e95-fdd3a780f8b5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
       "storeUrl": "https://apps.apple.com/fr/app/stark-bande-de-r%C3%A9sistance/id649820710?uo=2",
       "price": {
-        "amount": 2.99,
+        "amount": 3.99,
         "currency": "EUR",
-        "formatted": "2,99 €"
+        "formatted": "3,99 €"
       },
       "primaryCategory": {
         "id": "6013",
@@ -464,9 +618,9 @@
       "releaseDate": "31 31 2013"
     },
     {
-      "rank": 21,
-      "previousRank": 11,
-      "rankChange": -10,
+      "rank": 28,
+      "previousRank": 21,
+      "rankChange": -7,
       "isNew": false,
       "appleId": "1088672024",
       "name": "Fitmeter Bike - cyclisme",
@@ -486,9 +640,9 @@
       "releaseDate": "3 03 2016"
     },
     {
-      "rank": 22,
-      "previousRank": 12,
-      "rankChange": -10,
+      "rank": 29,
+      "previousRank": 22,
+      "rankChange": -7,
       "isNew": false,
       "appleId": "6782669159",
       "name": "Ronflement · Baro",
@@ -508,96 +662,8 @@
       "releaseDate": "16 16 2026"
     },
     {
-      "rank": 23,
-      "previousRank": 14,
-      "rankChange": -9,
-      "isNew": false,
-      "appleId": "6807033780",
-      "name": "TensiSuivi",
-      "developer": "COSOGES",
-      "developerUrl": "https://apps.apple.com/fr/developer/cosoges/id897456012?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/e9/08/4ae90875-93a8-3f6f-5592-e0ec4c120b8e/appicon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/tensisuivi/id6807033780?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "EUR",
-        "formatted": "2,99 €"
-      },
-      "primaryCategory": {
-        "id": "6013",
-        "name": "Forme et santé"
-      },
-      "releaseDate": "4 04 2026"
-    },
-    {
-      "rank": 24,
-      "previousRank": 15,
-      "rankChange": -9,
-      "isNew": false,
-      "appleId": "6503191053",
-      "name": "GSafe Watch",
-      "developer": "Basile Bruneau",
-      "developerUrl": "https://apps.apple.com/fr/developer/basile-bruneau/id1072040588?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e2/fe/04/e2fe041c-2a1a-2673-957b-5af6b67c8f7b/app-0-0-1x_U007ewatch-0-1-P3-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/gsafe-watch/id6503191053?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "EUR",
-        "formatted": "2,99 €"
-      },
-      "primaryCategory": {
-        "id": "6013",
-        "name": "Forme et santé"
-      },
-      "releaseDate": "5 05 2024"
-    },
-    {
-      "rank": 25,
-      "previousRank": 17,
-      "rankChange": -8,
-      "isNew": false,
-      "appleId": "6742799747",
-      "name": "Swimming Lap Tracker",
-      "developer": "Christopher Riches",
-      "developerUrl": "https://apps.apple.com/fr/developer/christopher-riches/id1464887687?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/96/3d/ee/963deebc-c89b-a232-4e69-badd349c2bf9/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/swimming-lap-tracker/id6742799747?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "EUR",
-        "formatted": "1,99 €"
-      },
-      "primaryCategory": {
-        "id": "6013",
-        "name": "Forme et santé"
-      },
-      "releaseDate": "4 04 2026"
-    },
-    {
-      "rank": 26,
-      "previousRank": 16,
-      "rankChange": -10,
-      "isNew": false,
-      "appleId": "6757768955",
-      "name": "Intake : Compteur de calories",
-      "developer": "Tobias Bechtold",
-      "developerUrl": "https://apps.apple.com/fr/developer/tobias-bechtold/id1830364539?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0c/65/57/0c6557e1-efb8-a0d1-9cbf-78cbb1a7780c/intake-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/intake-compteur-de-calories/id6757768955?uo=2",
-      "price": {
-        "amount": 6.99,
-        "currency": "EUR",
-        "formatted": "6,99 €"
-      },
-      "primaryCategory": {
-        "id": "6013",
-        "name": "Forme et santé"
-      },
-      "releaseDate": "20 20 2026"
-    },
-    {
-      "rank": 27,
-      "previousRank": 24,
+      "rank": 30,
+      "previousRank": 27,
       "rankChange": -3,
       "isNew": false,
       "appleId": "290231956",
@@ -618,8 +684,8 @@
       "releaseDate": "12 12 2019"
     },
     {
-      "rank": 28,
-      "previousRank": 25,
+      "rank": 31,
+      "previousRank": 28,
       "rankChange": -3,
       "isNew": false,
       "appleId": "441079429",
@@ -640,8 +706,8 @@
       "releaseDate": "3 03 2011"
     },
     {
-      "rank": 29,
-      "previousRank": 26,
+      "rank": 32,
+      "previousRank": 29,
       "rankChange": -3,
       "isNew": false,
       "appleId": "511734493",
@@ -662,8 +728,8 @@
       "releaseDate": "16 16 2012"
     },
     {
-      "rank": 30,
-      "previousRank": 27,
+      "rank": 33,
+      "previousRank": 30,
       "rankChange": -3,
       "isNew": false,
       "appleId": "573916046",
@@ -684,8 +750,8 @@
       "releaseDate": "4 04 2012"
     },
     {
-      "rank": 31,
-      "previousRank": 28,
+      "rank": 34,
+      "previousRank": 31,
       "rankChange": -3,
       "isNew": false,
       "appleId": "326082487",
@@ -706,8 +772,8 @@
       "releaseDate": "13 13 2009"
     },
     {
-      "rank": 32,
-      "previousRank": 29,
+      "rank": 35,
+      "previousRank": 32,
       "rankChange": -3,
       "isNew": false,
       "appleId": "443646748",
@@ -728,8 +794,8 @@
       "releaseDate": "15 15 2011"
     },
     {
-      "rank": 33,
-      "previousRank": 30,
+      "rank": 36,
+      "previousRank": 33,
       "rankChange": -3,
       "isNew": false,
       "appleId": "1210251567",
@@ -750,8 +816,8 @@
       "releaseDate": "2 02 2017"
     },
     {
-      "rank": 34,
-      "previousRank": 31,
+      "rank": 37,
+      "previousRank": 34,
       "rankChange": -3,
       "isNew": false,
       "appleId": "448200679",
@@ -772,8 +838,8 @@
       "releaseDate": "15 15 2011"
     },
     {
-      "rank": 35,
-      "previousRank": 32,
+      "rank": 38,
+      "previousRank": 35,
       "rankChange": -3,
       "isNew": false,
       "appleId": "289894882",
@@ -794,9 +860,9 @@
       "releaseDate": "31 31 2019"
     },
     {
-      "rank": 36,
-      "previousRank": 34,
-      "rankChange": -2,
+      "rank": 39,
+      "previousRank": 36,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "349630670",
       "name": "Maybe Baby™ Fertility Tracker",
@@ -816,9 +882,9 @@
       "releaseDate": "18 18 2010"
     },
     {
-      "rank": 37,
-      "previousRank": 35,
-      "rankChange": -2,
+      "rank": 40,
+      "previousRank": 37,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "459097411",
       "name": "Stark Suspension",
@@ -838,9 +904,9 @@
       "releaseDate": "19 19 2011"
     },
     {
-      "rank": 38,
-      "previousRank": 36,
-      "rankChange": -2,
+      "rank": 41,
+      "previousRank": 38,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "429135422",
       "name": "WomanLog Pro Calendrier",
@@ -860,9 +926,9 @@
       "releaseDate": "7 07 2011"
     },
     {
-      "rank": 39,
-      "previousRank": 37,
-      "rankChange": -2,
+      "rank": 42,
+      "previousRank": 39,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "395697237",
       "name": "Vital-EQ Respiroguide Pro",
@@ -882,9 +948,9 @@
       "releaseDate": "6 06 2010"
     },
     {
-      "rank": 40,
-      "previousRank": 38,
-      "rankChange": -2,
+      "rank": 43,
+      "previousRank": 40,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "347400507",
       "name": "Pocket Yoga",
@@ -904,9 +970,9 @@
       "releaseDate": "20 20 2010"
     },
     {
-      "rank": 41,
-      "previousRank": 39,
-      "rankChange": -2,
+      "rank": 44,
+      "previousRank": 41,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "476660677",
       "name": "iMusculation F.V.E",
@@ -926,9 +992,9 @@
       "releaseDate": "4 04 2011"
     },
     {
-      "rank": 42,
-      "previousRank": 40,
-      "rankChange": -2,
+      "rank": 45,
+      "previousRank": 42,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "978601825",
       "name": "Centrifugo, Recettes pour Jus de Fruits et Légumes",
@@ -948,30 +1014,8 @@
       "releaseDate": "1 01 2015"
     },
     {
-      "rank": 43,
-      "previousRank": 41,
-      "rankChange": -2,
-      "isNew": false,
-      "appleId": "363978811",
-      "name": "Seconds Pro Interval Timer",
-      "developer": "Runloop Ltd",
-      "developerUrl": "https://apps.apple.com/fr/developer/runloop-ltd/id325563420?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c2/f4/29/c2f42995-d9d1-ee52-a3d9-ede28b84a0e1/pro-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/seconds-pro-interval-timer/id363978811?uo=2",
-      "price": {
-        "amount": 8.99,
-        "currency": "EUR",
-        "formatted": "8,99 €"
-      },
-      "primaryCategory": {
-        "id": "6013",
-        "name": "Forme et santé"
-      },
-      "releaseDate": "13 13 2010"
-    },
-    {
-      "rank": 44,
-      "previousRank": 42,
+      "rank": 46,
+      "previousRank": 44,
       "rankChange": -2,
       "isNew": false,
       "appleId": "347858530",
@@ -992,9 +1036,31 @@
       "releaseDate": "26 26 2010"
     },
     {
-      "rank": 45,
+      "rank": 47,
       "previousRank": 43,
-      "rankChange": -2,
+      "rankChange": -4,
+      "isNew": false,
+      "appleId": "363978811",
+      "name": "Seconds Pro Interval Timer",
+      "developer": "Runloop Ltd",
+      "developerUrl": "https://apps.apple.com/fr/developer/runloop-ltd/id325563420?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c2/f4/29/c2f42995-d9d1-ee52-a3d9-ede28b84a0e1/pro-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/seconds-pro-interval-timer/id363978811?uo=2",
+      "price": {
+        "amount": 8.99,
+        "currency": "EUR",
+        "formatted": "8,99 €"
+      },
+      "primaryCategory": {
+        "id": "6013",
+        "name": "Forme et santé"
+      },
+      "releaseDate": "13 13 2010"
+    },
+    {
+      "rank": 48,
+      "previousRank": 45,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "352247139",
       "name": "Calorie Counter PRO MyNetDiary",
@@ -1014,9 +1080,9 @@
       "releaseDate": "2 02 2010"
     },
     {
-      "rank": 46,
-      "previousRank": 44,
-      "rankChange": -2,
+      "rank": 49,
+      "previousRank": 46,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "846205070",
       "name": "Sons Sommeil HQ",
@@ -1036,9 +1102,9 @@
       "releaseDate": "10 10 2014"
     },
     {
-      "rank": 47,
-      "previousRank": 45,
-      "rankChange": -2,
+      "rank": 50,
+      "previousRank": 47,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "418288707",
       "name": "LADYTIMER ovulation et règles",
@@ -1058,9 +1124,9 @@
       "releaseDate": "10 10 2011"
     },
     {
-      "rank": 48,
-      "previousRank": 46,
-      "rankChange": -2,
+      "rank": 51,
+      "previousRank": 48,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "410965399",
       "name": "iSmoothRun",
@@ -1080,9 +1146,9 @@
       "releaseDate": "18 18 2011"
     },
     {
-      "rank": 49,
-      "previousRank": 47,
-      "rankChange": -2,
+      "rank": 52,
+      "previousRank": 49,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "1411465636",
       "name": "Workout Export",
@@ -1102,9 +1168,9 @@
       "releaseDate": "9 09 2018"
     },
     {
-      "rank": 50,
-      "previousRank": 49,
-      "rankChange": -1,
+      "rank": 53,
+      "previousRank": 50,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "1467268582",
       "name": "Velites WOD Interval Timer",
@@ -1124,9 +1190,9 @@
       "releaseDate": "20 20 2019"
     },
     {
-      "rank": 51,
-      "previousRank": 50,
-      "rankChange": -1,
+      "rank": 54,
+      "previousRank": 51,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "670012039",
       "name": "Entraînement Fractionné",
@@ -1146,9 +1212,9 @@
       "releaseDate": "18 18 2013"
     },
     {
-      "rank": 52,
-      "previousRank": 51,
-      "rankChange": -1,
+      "rank": 55,
+      "previousRank": 52,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "687421118",
       "name": "Buddhify: Guided Meditation",
@@ -1168,9 +1234,9 @@
       "releaseDate": "1 01 2014"
     },
     {
-      "rank": 53,
-      "previousRank": 52,
-      "rankChange": -1,
+      "rank": 56,
+      "previousRank": 53,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "483994942",
       "name": "QuitNow PRO",
@@ -1190,9 +1256,9 @@
       "releaseDate": "10 10 2011"
     },
     {
-      "rank": 54,
-      "previousRank": 53,
-      "rankChange": -1,
+      "rank": 57,
+      "previousRank": 54,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "287941226",
       "name": "True Weight",
@@ -1212,9 +1278,9 @@
       "releaseDate": "12 12 2019"
     },
     {
-      "rank": 55,
-      "previousRank": 54,
-      "rankChange": -1,
+      "rank": 58,
+      "previousRank": 55,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "582719476",
       "name": "Instant Fitness: Workout Trainer",
@@ -1234,9 +1300,9 @@
       "releaseDate": "13 13 2012"
     },
     {
-      "rank": 56,
-      "previousRank": 55,
-      "rankChange": -1,
+      "rank": 59,
+      "previousRank": 56,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "1073907652",
       "name": "Cardiographe",
@@ -1256,9 +1322,9 @@
       "releaseDate": "23 23 2016"
     },
     {
-      "rank": 57,
-      "previousRank": 56,
-      "rankChange": -1,
+      "rank": 60,
+      "previousRank": 57,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "448474423",
       "name": "Couch to 5K® - Run training",
@@ -1278,9 +1344,9 @@
       "releaseDate": "10 10 2011"
     },
     {
-      "rank": 58,
-      "previousRank": 57,
-      "rankChange": -1,
+      "rank": 61,
+      "previousRank": 58,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "434217327",
       "name": "GPS Сompteur VTT & Vélo PRO",
@@ -1300,9 +1366,9 @@
       "releaseDate": "13 13 2011"
     },
     {
-      "rank": 59,
-      "previousRank": 58,
-      "rankChange": -1,
+      "rank": 62,
+      "previousRank": 59,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "502778111",
       "name": "CaloryGuard Pro",
@@ -1322,9 +1388,9 @@
       "releaseDate": "24 24 2012"
     },
     {
-      "rank": 60,
-      "previousRank": 59,
-      "rankChange": -1,
+      "rank": 63,
+      "previousRank": 60,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "1179236591",
       "name": "Sommeil Tracker",
@@ -1344,9 +1410,9 @@
       "releaseDate": "30 30 2016"
     },
     {
-      "rank": 61,
-      "previousRank": 60,
-      "rankChange": -1,
+      "rank": 64,
+      "previousRank": 61,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "448292306",
       "name": "Mon coach minceur",
@@ -1366,9 +1432,9 @@
       "releaseDate": "14 14 2011"
     },
     {
-      "rank": 62,
-      "previousRank": 61,
-      "rankChange": -1,
+      "rank": 65,
+      "previousRank": 62,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "769155678",
       "name": "CARROT Fit",
@@ -1388,9 +1454,9 @@
       "releaseDate": "30 30 2014"
     },
     {
-      "rank": 63,
-      "previousRank": 62,
-      "rankChange": -1,
+      "rank": 66,
+      "previousRank": 63,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "1536343162",
       "name": "Arrêter l'alcool -EasyQuit Pro",
@@ -1410,9 +1476,9 @@
       "releaseDate": "23 23 2020"
     },
     {
-      "rank": 64,
-      "previousRank": 63,
-      "rankChange": -1,
+      "rank": 67,
+      "previousRank": 64,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "566752651",
       "name": "Rainy Mood",
@@ -1432,9 +1498,9 @@
       "releaseDate": "8 08 2012"
     },
     {
-      "rank": 65,
-      "previousRank": 64,
-      "rankChange": -1,
+      "rank": 68,
+      "previousRank": 65,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "493912733",
       "name": "Adrian James: 6 Pack Abs",
@@ -1454,9 +1520,9 @@
       "releaseDate": "16 16 2012"
     },
     {
-      "rank": 66,
-      "previousRank": 65,
-      "rankChange": -1,
+      "rank": 69,
+      "previousRank": 66,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "1048636063",
       "name": "Gym Guide Pro workouts",
@@ -1476,9 +1542,9 @@
       "releaseDate": "4 04 2015"
     },
     {
-      "rank": 67,
-      "previousRank": 66,
-      "rankChange": -1,
+      "rank": 70,
+      "previousRank": 67,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "356844545",
       "name": "Horoscope HD Pro",
@@ -1498,9 +1564,9 @@
       "releaseDate": "20 20 2010"
     },
     {
-      "rank": 68,
-      "previousRank": 67,
-      "rankChange": -1,
+      "rank": 71,
+      "previousRank": 68,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "395652793",
       "name": "Interval Timer Pro",
@@ -1520,9 +1586,9 @@
       "releaseDate": "7 07 2010"
     },
     {
-      "rank": 69,
-      "previousRank": 68,
-      "rankChange": -1,
+      "rank": 72,
+      "previousRank": 69,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "1176374647",
       "name": "HealthFace",
@@ -1542,9 +1608,9 @@
       "releaseDate": "19 19 2016"
     },
     {
-      "rank": 70,
-      "previousRank": 69,
-      "rankChange": -1,
+      "rank": 73,
+      "previousRank": 70,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "914413310",
       "name": "FitPort",
@@ -1564,9 +1630,9 @@
       "releaseDate": "25 25 2014"
     },
     {
-      "rank": 71,
-      "previousRank": 70,
-      "rankChange": -1,
+      "rank": 74,
+      "previousRank": 71,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "306954437",
       "name": "BloodPressure+Pulse Grapher",
@@ -1586,9 +1652,9 @@
       "releaseDate": "5 05 2009"
     },
     {
-      "rank": 72,
-      "previousRank": 71,
-      "rankChange": -1,
+      "rank": 75,
+      "previousRank": 72,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "882840649",
       "name": "Sérénité: Minuteur Méditation",
@@ -1608,9 +1674,9 @@
       "releaseDate": "19 19 2014"
     },
     {
-      "rank": 73,
+      "rank": 76,
       "previousRank": 73,
-      "rankChange": 0,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "1347597121",
       "name": "Box Breathe",
@@ -1630,9 +1696,9 @@
       "releaseDate": "16 16 2018"
     },
     {
-      "rank": 74,
+      "rank": 77,
       "previousRank": 74,
-      "rankChange": 0,
+      "rankChange": -3,
       "isNew": false,
       "appleId": "1170914996",
       "name": "Suivi du Poids et du Corps",
@@ -1652,52 +1718,8 @@
       "releaseDate": "1 01 2016"
     },
     {
-      "rank": 75,
-      "previousRank": 75,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "455578451",
-      "name": "Einstein Entraînement Cérébral",
-      "developer": "BBG Entertainment GmbH",
-      "developerUrl": "https://apps.apple.com/fr/developer/bbg-entertainment-gmbh/id416798604?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/89/4c/a2/894ca20b-e540-f637-7701-50173237aed1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/einstein-entra%C3%AEnement-c%C3%A9r%C3%A9bral/id455578451?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "EUR",
-        "formatted": "2,99 €"
-      },
-      "primaryCategory": {
-        "id": "6013",
-        "name": "Forme et santé"
-      },
-      "releaseDate": "31 31 2011"
-    },
-    {
-      "rank": 76,
-      "previousRank": 23,
-      "rankChange": -53,
-      "isNew": false,
-      "appleId": "474762013",
-      "name": "Stark Kettlebell",
-      "developer": "Postra AB",
-      "developerUrl": "https://apps.apple.com/fr/developer/postra-ab/id1807937957?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bf/20/8e/bf208eca-ccff-4108-1426-685f2fadb828/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/stark-kettlebell/id474762013?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "EUR",
-        "formatted": "5,99 €"
-      },
-      "primaryCategory": {
-        "id": "6013",
-        "name": "Forme et santé"
-      },
-      "releaseDate": "25 25 2011"
-    },
-    {
-      "rank": 77,
-      "previousRank": 76,
+      "rank": 78,
+      "previousRank": 77,
       "rankChange": -1,
       "isNew": false,
       "appleId": "766098740",
@@ -1718,8 +1740,8 @@
       "releaseDate": "20 20 2014"
     },
     {
-      "rank": 78,
-      "previousRank": 77,
+      "rank": 79,
+      "previousRank": 78,
       "rankChange": -1,
       "isNew": false,
       "appleId": "478610069",
@@ -1740,9 +1762,31 @@
       "releaseDate": "11 11 2011"
     },
     {
-      "rank": 79,
-      "previousRank": 78,
-      "rankChange": -1,
+      "rank": 80,
+      "previousRank": 80,
+      "rankChange": 0,
+      "isNew": false,
+      "appleId": "916540089",
+      "name": "Sunny Sea Ocean Sleep Sounds",
+      "developer": "Franz Bruckhoff",
+      "developerUrl": "https://apps.apple.com/fr/developer/franz-bruckhoff/id399345216?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c8/f6/01/c8f60169-6971-1733-4b3a-4d118d8bfe49/SunnyAppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/sunny-sea-ocean-sleep-sounds/id916540089?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "EUR",
+        "formatted": "5,99 €"
+      },
+      "primaryCategory": {
+        "id": "6013",
+        "name": "Forme et santé"
+      },
+      "releaseDate": "14 14 2015"
+    },
+    {
+      "rank": 81,
+      "previousRank": 79,
+      "rankChange": -2,
       "isNew": false,
       "appleId": "1663057269",
       "name": "Touch For Health - Animated",
@@ -1762,30 +1806,8 @@
       "releaseDate": "5 05 2023"
     },
     {
-      "rank": 80,
-      "previousRank": 79,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "916540089",
-      "name": "Sunny Sea Ocean Sleep Sounds",
-      "developer": "Franz Bruckhoff",
-      "developerUrl": "https://apps.apple.com/fr/developer/franz-bruckhoff/id399345216?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5a/2c/cd/5a2ccdf0-b500-203b-5e2a-91ccdc017d9d/SunnyAppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/sunny-sea-ocean-sleep-sounds/id916540089?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "EUR",
-        "formatted": "5,99 €"
-      },
-      "primaryCategory": {
-        "id": "6013",
-        "name": "Forme et santé"
-      },
-      "releaseDate": "14 14 2015"
-    },
-    {
-      "rank": 81,
-      "previousRank": 80,
+      "rank": 82,
+      "previousRank": 81,
       "rankChange": -1,
       "isNew": false,
       "appleId": "288240647",
@@ -1806,8 +1828,8 @@
       "releaseDate": "1 01 2019"
     },
     {
-      "rank": 82,
-      "previousRank": 81,
+      "rank": 83,
+      "previousRank": 82,
       "rankChange": -1,
       "isNew": false,
       "appleId": "1109404544",
@@ -1828,9 +1850,9 @@
       "releaseDate": "17 17 2016"
     },
     {
-      "rank": 83,
+      "rank": 84,
       "previousRank": 83,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "379485721",
       "name": "Blood Type Diet®",
@@ -1850,9 +1872,9 @@
       "releaseDate": "6 06 2010"
     },
     {
-      "rank": 84,
-      "previousRank": 82,
-      "rankChange": -2,
+      "rank": 85,
+      "previousRank": 84,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1442742654",
       "name": "Sezzy Timer",
@@ -1872,8 +1894,8 @@
       "releaseDate": "18 18 2019"
     },
     {
-      "rank": 85,
-      "previousRank": 84,
+      "rank": 86,
+      "previousRank": 85,
       "rankChange": -1,
       "isNew": false,
       "appleId": "649807964",
@@ -1883,9 +1905,9 @@
       "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/cc/2d/90cc2dcf-4c52-3fed-dfcf-b507a14a7d4a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
       "storeUrl": "https://apps.apple.com/fr/app/stark-ballon-dexercice/id649807964?uo=2",
       "price": {
-        "amount": 5.99,
+        "amount": 4.99,
         "currency": "EUR",
-        "formatted": "5,99 €"
+        "formatted": "4,99 €"
       },
       "primaryCategory": {
         "id": "6013",
@@ -1894,8 +1916,8 @@
       "releaseDate": "31 31 2013"
     },
     {
-      "rank": 86,
-      "previousRank": 85,
+      "rank": 87,
+      "previousRank": 86,
       "rankChange": -1,
       "isNew": false,
       "appleId": "1428570992",
@@ -1916,15 +1938,15 @@
       "releaseDate": "17 17 2018"
     },
     {
-      "rank": 87,
-      "previousRank": 86,
+      "rank": 88,
+      "previousRank": 87,
       "rankChange": -1,
       "isNew": false,
       "appleId": "1073473120",
       "name": "Away ~ Nature Sounds to Sleep",
       "developer": "Franz Bruckhoff",
       "developerUrl": "https://apps.apple.com/fr/developer/franz-bruckhoff/id399345216?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/81/52/61/81526140-7114-9bfe-65cc-573d2e7198db/ForestAppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/64/39/f0/6439f02f-ef18-19ca-6b83-4a1b8f09bff7/ForestAppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
       "storeUrl": "https://apps.apple.com/fr/app/away-nature-sounds-to-sleep/id1073473120?uo=2",
       "price": {
         "amount": 5.99,
@@ -1938,8 +1960,8 @@
       "releaseDate": "2 02 2016"
     },
     {
-      "rank": 88,
-      "previousRank": 87,
+      "rank": 89,
+      "previousRank": 88,
       "rankChange": -1,
       "isNew": false,
       "appleId": "424832949",
@@ -1960,8 +1982,8 @@
       "releaseDate": "14 14 2011"
     },
     {
-      "rank": 89,
-      "previousRank": 88,
+      "rank": 90,
+      "previousRank": 89,
       "rankChange": -1,
       "isNew": false,
       "appleId": "586936228",
@@ -1982,31 +2004,9 @@
       "releaseDate": "30 30 2012"
     },
     {
-      "rank": 90,
-      "previousRank": 89,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "646414918",
-      "name": "RunTempo - Runners Metronome",
-      "developer": "DockMarket LLC",
-      "developerUrl": "https://apps.apple.com/fr/developer/dockmarket-llc/id316076698?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/8c/47/ec8c47b7-313d-05ab-6246-cab59725ce67/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/runtempo-runners-metronome/id646414918?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "EUR",
-        "formatted": "5,99 €"
-      },
-      "primaryCategory": {
-        "id": "6013",
-        "name": "Forme et santé"
-      },
-      "releaseDate": "24 24 2013"
-    },
-    {
       "rank": 91,
-      "previousRank": 90,
-      "rankChange": -1,
+      "previousRank": 91,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "954858369",
       "name": "Sync Solver - Health to Fitbit",
@@ -2027,8 +2027,8 @@
     },
     {
       "rank": 92,
-      "previousRank": 91,
-      "rankChange": -1,
+      "previousRank": 92,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "424537550",
       "name": "Croissance+",
@@ -2049,7 +2049,29 @@
     },
     {
       "rank": 93,
-      "previousRank": 92,
+      "previousRank": 90,
+      "rankChange": -3,
+      "isNew": false,
+      "appleId": "646414918",
+      "name": "RunTempo - Runners Metronome",
+      "developer": "DockMarket LLC",
+      "developerUrl": "https://apps.apple.com/fr/developer/dockmarket-llc/id316076698?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/8c/47/ec8c47b7-313d-05ab-6246-cab59725ce67/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/runtempo-runners-metronome/id646414918?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "EUR",
+        "formatted": "5,99 €"
+      },
+      "primaryCategory": {
+        "id": "6013",
+        "name": "Forme et santé"
+      },
+      "releaseDate": "24 24 2013"
+    },
+    {
+      "rank": 94,
+      "previousRank": 93,
       "rankChange": -1,
       "isNew": false,
       "appleId": "586891853",
@@ -2068,50 +2090,6 @@
         "name": "Forme et santé"
       },
       "releaseDate": "21 21 2012"
-    },
-    {
-      "rank": 94,
-      "previousRank": 93,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "1221770369",
-      "name": "Heart Rate Pro-Health  Monitor",
-      "developer": "Zane",
-      "developerUrl": "https://apps.apple.com/fr/developer/zane/id1692969066?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/a1/2c/21a12cf9-b4f1-3b8a-6426-731142e103de/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/heart-rate-pro-health-monitor/id1221770369?uo=2",
-      "price": {
-        "amount": 22.99,
-        "currency": "EUR",
-        "formatted": "22,99 €"
-      },
-      "primaryCategory": {
-        "id": "6013",
-        "name": "Forme et santé"
-      },
-      "releaseDate": "15 15 2017"
-    },
-    {
-      "rank": 95,
-      "previousRank": 94,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "1035566040",
-      "name": "Cohérence Cardiaque Assistant",
-      "developer": "emmanuel orvain",
-      "developerUrl": "https://apps.apple.com/fr/developer/emmanuel-orvain/id1025308595?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/a3/56/58a356d9-2014-77cf-8757-b599816c9753/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/coh%C3%A9rence-cardiaque-assistant/id1035566040?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "EUR",
-        "formatted": "1,99 €"
-      },
-      "primaryCategory": {
-        "id": "6013",
-        "name": "Forme et santé"
-      },
-      "releaseDate": "13 13 2015"
     }
   ]
 }
