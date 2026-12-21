@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "snapshotDate": "2026-12-20",
-  "collectedAt": "2026-12-20T05:59:13.266Z",
-  "sourceUpdatedAt": "2026-12-19T21:57:19-07:00",
+  "snapshotDate": "2026-12-21",
+  "collectedAt": "2026-12-21T07:01:21.205Z",
+  "sourceUpdatedAt": "2026-12-20T23:01:20-07:00",
   "source": "Apple iTunes RSS",
   "sourceUrl": "https://itunes.apple.com/hk/rss/toppaidapplications/limit=100/json",
   "chartType": "paid",
@@ -17,11 +17,11 @@
     "name": "付费总榜"
   },
   "requestedLimit": 100,
-  "expectedCount": 98,
-  "actualCount": 98,
+  "expectedCount": 100,
+  "actualCount": 100,
   "status": "complete",
   "issues": [],
-  "previousSnapshotDate": "2026-12-19",
+  "previousSnapshotDate": "2026-12-20",
   "apps": [
     {
       "rank": 1,
@@ -47,30 +47,8 @@
     },
     {
       "rank": 2,
-      "previousRank": 2,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "6502453075",
-      "name": "Balatro",
-      "developer": "Playstack Ltd",
-      "developerUrl": "https://apps.apple.com/hk/developer/playstack-ltd/id1133080356?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/e9/5b/15e95bce-1dee-47dc-30b7-29920a1b5e16/iOS_AppIcon_Premium-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/balatro/id6502453075?uo=2",
-      "price": {
-        "amount": 45,
-        "currency": "HKD",
-        "formatted": "HK$ 45.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2024年09月26日"
-    },
-    {
-      "rank": 3,
       "previousRank": 3,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "479516143",
       "name": "Minecraft",
@@ -90,31 +68,53 @@
       "releaseDate": "2011年11月17日"
     },
     {
-      "rank": 4,
-      "previousRank": 11,
-      "rankChange": 7,
+      "rank": 3,
+      "previousRank": 2,
+      "rankChange": -1,
       "isNew": false,
-      "appleId": "6841177668",
-      "name": "Minecraft Dungeons",
-      "developer": "Mojang",
-      "developerUrl": "https://apps.apple.com/hk/developer/mojang/id479516146?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/6d/00/ed6d0032-db96-1f28-654b-dc03b2702919/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/minecraft-dungeons/id6841177668?uo=2",
+      "appleId": "6502453075",
+      "name": "Balatro",
+      "developer": "Playstack Ltd",
+      "developerUrl": "https://apps.apple.com/hk/developer/playstack-ltd/id1133080356?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/e9/5b/15e95bce-1dee-47dc-30b7-29920a1b5e16/iOS_AppIcon_Premium-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/balatro/id6502453075?uo=2",
       "price": {
-        "amount": 56,
+        "amount": 45,
         "currency": "HKD",
-        "formatted": "HK$ 56.00"
+        "formatted": "HK$ 45.00"
       },
       "primaryCategory": {
         "id": "6014",
         "name": "遊戲"
       },
-      "releaseDate": "2026年12月16日"
+      "releaseDate": "2024年09月26日"
+    },
+    {
+      "rank": 4,
+      "previousRank": 6,
+      "rankChange": 2,
+      "isNew": false,
+      "appleId": "1406710800",
+      "name": "Stardew Valley",
+      "developer": "ConcernedApe",
+      "developerUrl": "https://apps.apple.com/hk/developer/concernedape/id1620477446?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/df/12/0edf1230-3f6e-fbb3-7f72-f2aa844d100a/AppIcons-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/stardew-valley/id1406710800?uo=2",
+      "price": {
+        "amount": 38,
+        "currency": "HKD",
+        "formatted": "HK$ 38.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2018年10月23日"
     },
     {
       "rank": 5,
-      "previousRank": 4,
-      "rankChange": -1,
+      "previousRank": 5,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "525818839",
       "name": "Plague Inc. (瘟疫公司)",
@@ -135,74 +135,30 @@
     },
     {
       "rank": 6,
-      "previousRank": 5,
-      "rankChange": -1,
+      "previousRank": 4,
+      "rankChange": -2,
       "isNew": false,
-      "appleId": "1406710800",
-      "name": "Stardew Valley",
-      "developer": "ConcernedApe",
-      "developerUrl": "https://apps.apple.com/hk/developer/concernedape/id1620477446?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/df/12/0edf1230-3f6e-fbb3-7f72-f2aa844d100a/AppIcons-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/stardew-valley/id1406710800?uo=2",
+      "appleId": "6841177668",
+      "name": "Minecraft Dungeons",
+      "developer": "Mojang",
+      "developerUrl": "https://apps.apple.com/hk/developer/mojang/id479516146?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9a/9c/3e/9a9c3eda-6b2d-4745-40ba-e6f9ed2247bf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/minecraft-dungeons/id6841177668?uo=2",
       "price": {
-        "amount": 38,
+        "amount": 56,
         "currency": "HKD",
-        "formatted": "HK$ 38.00"
+        "formatted": "HK$ 56.00"
       },
       "primaryCategory": {
         "id": "6014",
         "name": "遊戲"
       },
-      "releaseDate": "2018年10月23日"
+      "releaseDate": "2026年12月16日"
     },
     {
       "rank": 7,
-      "previousRank": 10,
-      "rankChange": 3,
-      "isNew": false,
-      "appleId": "6846028603",
-      "name": "這座小鎮有點強",
-      "developer": "TING-YU ZHANG",
-      "developerUrl": "https://apps.apple.com/hk/developer/ting-yu-zhang/id6840534449?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f4/1b/17/f41b17ac-1c2b-e00d-a768-bb42a07da3bb/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/%E9%80%99%E5%BA%A7%E5%B0%8F%E9%8E%AE%E6%9C%89%E9%BB%9E%E5%BC%B7/id6846028603?uo=2",
-      "price": {
-        "amount": 48,
-        "currency": "HKD",
-        "formatted": "HK$ 48.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2026年12月17日"
-    },
-    {
-      "rank": 8,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6828383349",
-      "name": "DuoFridge",
-      "developer": "Bigear Company Co., Ltd.",
-      "developerUrl": "https://apps.apple.com/hk/developer/bigear-company-co-ltd/id6823430717?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/28/f6/ed/28f6ed93-f419-70e1-c967-1cc46296be46/AppIcon-0-0-1x_U007ephone-0-1-P3-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/duofridge/id6828383349?uo=2",
-      "price": {
-        "amount": 22,
-        "currency": "HKD",
-        "formatted": "HK$ 22.00"
-      },
-      "primaryCategory": {
-        "id": "6012",
-        "name": "生活風格"
-      },
-      "releaseDate": "2026年11月08日"
-    },
-    {
-      "rank": 9,
-      "previousRank": 6,
-      "rankChange": -3,
+      "previousRank": 9,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "6471479898",
       "name": "Cat Calendar：日曆 & 行事曆 & 時間管理",
@@ -222,9 +178,9 @@
       "releaseDate": "2023年11月24日"
     },
     {
-      "rank": 10,
-      "previousRank": 9,
-      "rankChange": -1,
+      "rank": 8,
+      "previousRank": 10,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "6670749900",
       "name": "再戰江湖 - 金庸群俠傳MOD復刻",
@@ -244,9 +200,9 @@
       "releaseDate": "2024年09月18日"
     },
     {
-      "rank": 11,
-      "previousRank": 7,
-      "rankChange": -4,
+      "rank": 9,
+      "previousRank": 11,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "1484622401",
       "name": "Religion inc. God Simulator",
@@ -266,31 +222,31 @@
       "releaseDate": "2019年11月05日"
     },
     {
-      "rank": 12,
-      "previousRank": 16,
-      "rankChange": 4,
+      "rank": 10,
+      "previousRank": 7,
+      "rankChange": -3,
       "isNew": false,
-      "appleId": "6478843819",
-      "name": "家園、異星與獵人",
-      "developer": "Black Pearl Games Limited",
-      "developerUrl": "https://apps.apple.com/hk/developer/black-pearl-games-limited/id450754748?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/9a/36/ec9a36f9-50e3-13b5-0528-33090375cf99/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/%E5%AE%B6%E5%9C%92-%E7%95%B0%E6%98%9F%E8%88%87%E7%8D%B5%E4%BA%BA/id6478843819?uo=2",
+      "appleId": "6846028603",
+      "name": "這座小鎮有點強",
+      "developer": "TING-YU ZHANG",
+      "developerUrl": "https://apps.apple.com/hk/developer/ting-yu-zhang/id6840534449?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f4/1b/17/f41b17ac-1c2b-e00d-a768-bb42a07da3bb/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/%E9%80%99%E5%BA%A7%E5%B0%8F%E9%8E%AE%E6%9C%89%E9%BB%9E%E5%BC%B7/id6846028603?uo=2",
       "price": {
-        "amount": 2,
+        "amount": 48,
         "currency": "HKD",
-        "formatted": "HK$ 2.00"
+        "formatted": "HK$ 48.00"
       },
       "primaryCategory": {
         "id": "6014",
         "name": "遊戲"
       },
-      "releaseDate": "2024年04月11日"
+      "releaseDate": "2026年12月17日"
     },
     {
-      "rank": 13,
-      "previousRank": 19,
-      "rankChange": 6,
+      "rank": 11,
+      "previousRank": 13,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "6741474933",
       "name": "Berry底片相機 - 韓系奶霜感攝影",
@@ -310,31 +266,31 @@
       "releaseDate": "2025年02月27日"
     },
     {
-      "rank": 14,
-      "previousRank": 30,
-      "rankChange": 16,
+      "rank": 12,
+      "previousRank": 20,
+      "rankChange": 8,
       "isNew": false,
-      "appleId": "1596063349",
-      "name": "Stash",
-      "developer": "STASH NETWORKS LIMITED",
-      "developerUrl": "https://apps.apple.com/hk/developer/stash-networks-limited/id1596063351?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/15/69/3a/15693ab0-2119-ae48-8aff-48b81a7a2d0d/StashIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/stash/id1596063349?uo=2",
+      "appleId": "6845569679",
+      "name": "放置修仙：九境飛升",
+      "developer": "CHAOWEN LIN",
+      "developerUrl": "https://apps.apple.com/hk/developer/chaowen-lin/id6828498353?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f7/84/4e/f7844ea6-e503-414b-f31d-fb47fcfffba1/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/%E6%94%BE%E7%BD%AE%E4%BF%AE%E4%BB%99-%E4%B9%9D%E5%A2%83%E9%A3%9B%E5%8D%87/id6845569679?uo=2",
       "price": {
-        "amount": 48,
+        "amount": 2,
         "currency": "HKD",
-        "formatted": "HK$ 48.00"
+        "formatted": "HK$ 2.00"
       },
       "primaryCategory": {
-        "id": "6002",
-        "name": "工具程式"
+        "id": "6014",
+        "name": "遊戲"
       },
-      "releaseDate": "2021年12月10日"
+      "releaseDate": "2026年12月11日"
     },
     {
-      "rank": 15,
-      "previousRank": 13,
-      "rankChange": -2,
+      "rank": 13,
+      "previousRank": 15,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "952625011",
       "name": "每日精選-國家地理每日精選",
@@ -354,9 +310,53 @@
       "releaseDate": "2015年01月05日"
     },
     {
+      "rank": 14,
+      "previousRank": 14,
+      "rankChange": 0,
+      "isNew": false,
+      "appleId": "1596063349",
+      "name": "Stash",
+      "developer": "STASH NETWORKS LIMITED",
+      "developerUrl": "https://apps.apple.com/hk/developer/stash-networks-limited/id1596063351?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/88/9b/6b889b86-090f-109f-06f3-92fe0e284101/StashIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/stash/id1596063349?uo=2",
+      "price": {
+        "amount": 48,
+        "currency": "HKD",
+        "formatted": "HK$ 48.00"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "工具程式"
+      },
+      "releaseDate": "2021年12月10日"
+    },
+    {
+      "rank": 15,
+      "previousRank": 19,
+      "rankChange": 4,
+      "isNew": false,
+      "appleId": "388624839",
+      "name": "CamScanner+",
+      "developer": "Linguan Data",
+      "developerUrl": "https://apps.apple.com/hk/developer/linguan-data/id1315906999?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e2/d1/0a/e2d10af3-400d-9de1-fdee-f8672c89014c/AppIconPlus-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/camscanner/id388624839?uo=2",
+      "price": {
+        "amount": 8,
+        "currency": "HKD",
+        "formatted": "HK$ 8.00"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "生產力"
+      },
+      "releaseDate": "2010年08月27日"
+    },
+    {
       "rank": 16,
-      "previousRank": 23,
-      "rankChange": 7,
+      "previousRank": 16,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6844039835",
       "name": "Outbreak Colony: 殭屍生存RTS",
@@ -377,316 +377,30 @@
     },
     {
       "rank": 17,
-      "previousRank": 14,
-      "rankChange": -3,
+      "previousRank": 12,
+      "rankChange": -5,
       "isNew": false,
-      "appleId": "1642139491",
-      "name": "東京電車",
-      "developer": "masahiro goto",
-      "developerUrl": "https://apps.apple.com/hk/developer/masahiro-goto/id1639656393?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/c2/b9/05c2b9d4-189c-dfaf-1efd-09838d14142f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/%E6%9D%B1%E4%BA%AC%E9%9B%BB%E8%BB%8A/id1642139491?uo=2",
+      "appleId": "6478843819",
+      "name": "家園、異星與獵人",
+      "developer": "Black Pearl Games Limited",
+      "developerUrl": "https://apps.apple.com/hk/developer/black-pearl-games-limited/id450754748?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/fd/58/9bfd582e-768f-d711-7f85-93b39e6bc832/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/%E5%AE%B6%E5%9C%92-%E7%95%B0%E6%98%9F%E8%88%87%E7%8D%B5%E4%BA%BA/id6478843819?uo=2",
       "price": {
-        "amount": 3,
+        "amount": 2,
         "currency": "HKD",
-        "formatted": "HK$ 3.00"
+        "formatted": "HK$ 2.00"
       },
       "primaryCategory": {
         "id": "6014",
         "name": "遊戲"
       },
-      "releaseDate": "2022年08月30日"
+      "releaseDate": "2024年04月11日"
     },
     {
       "rank": 18,
-      "previousRank": 18,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "1450144092",
-      "name": "三國志天下布武 - 單機戰棋策略遊戲",
-      "developer": "Yanyue Games",
-      "developerUrl": "https://apps.apple.com/hk/developer/yanyue-games/id1450144091?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8b/fd/ea/8bfdea67-c122-fa01-1cc4-721e6efcde6d/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/%E4%B8%89%E5%9C%8B%E5%BF%97%E5%A4%A9%E4%B8%8B%E5%B8%83%E6%AD%A6-%E5%96%AE%E6%A9%9F%E6%88%B0%E6%A3%8B%E7%AD%96%E7%95%A5%E9%81%8A%E6%88%B2/id1450144092?uo=2",
-      "price": {
-        "amount": 2,
-        "currency": "HKD",
-        "formatted": "HK$ 2.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2020年01月07日"
-    },
-    {
-      "rank": 19,
-      "previousRank": 34,
-      "rankChange": 15,
-      "isNew": false,
-      "appleId": "388624839",
-      "name": "CamScanner+",
-      "developer": "Linguan Data",
-      "developerUrl": "https://apps.apple.com/hk/developer/linguan-data/id1315906999?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e2/d1/0a/e2d10af3-400d-9de1-fdee-f8672c89014c/AppIconPlus-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/camscanner/id388624839?uo=2",
-      "price": {
-        "amount": 8,
-        "currency": "HKD",
-        "formatted": "HK$ 8.00"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "生產力"
-      },
-      "releaseDate": "2010年08月27日"
-    },
-    {
-      "rank": 20,
-      "previousRank": 47,
-      "rankChange": 27,
-      "isNew": false,
-      "appleId": "6845569679",
-      "name": "放置修仙：九境飛升",
-      "developer": "CHAOWEN LIN",
-      "developerUrl": "https://apps.apple.com/hk/developer/chaowen-lin/id6828498353?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f7/84/4e/f7844ea6-e503-414b-f31d-fb47fcfffba1/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/%E6%94%BE%E7%BD%AE%E4%BF%AE%E4%BB%99-%E4%B9%9D%E5%A2%83%E9%A3%9B%E5%8D%87/id6845569679?uo=2",
-      "price": {
-        "amount": 2,
-        "currency": "HKD",
-        "formatted": "HK$ 2.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2026年12月11日"
-    },
-    {
-      "rank": 21,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6468845068",
-      "name": "GTA: San Andreas – 最終版",
-      "developer": "Rockstar Games",
-      "developerUrl": "https://apps.apple.com/hk/developer/rockstar-games/id330049731?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/40/e0/b1/40e0b18c-4b67-dccf-46e3-fd558202adad/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/gta-san-andreas-%E6%9C%80%E7%B5%82%E7%89%88/id6468845068?uo=2",
-      "price": {
-        "amount": 158,
-        "currency": "HKD",
-        "formatted": "HK$ 158.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2023年12月14日"
-    },
-    {
-      "rank": 22,
-      "previousRank": 8,
-      "rankChange": -14,
-      "isNew": false,
-      "appleId": "6456751953",
-      "name": "MyTan - AI Bot",
-      "developer": "清远炭炭科技有限公司",
-      "developerUrl": "https://apps.apple.com/hk/developer/%E6%B8%85%E8%BF%9C%E7%82%AD%E7%82%AD%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/id1700594127?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/43/a9/1a/43a91a99-b64b-e53b-7b56-fa678c06f0b9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/mytan-ai-bot/id6456751953?uo=2",
-      "price": {
-        "amount": 2,
-        "currency": "HKD",
-        "formatted": "HK$ 2.00"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "生產力"
-      },
-      "releaseDate": "2023年10月18日"
-    },
-    {
-      "rank": 23,
-      "previousRank": 17,
-      "rankChange": -6,
-      "isNew": false,
-      "appleId": "6835441691",
-      "name": "迷你三國志：統一天下",
-      "developer": "Soyoun Kwon",
-      "developerUrl": "https://apps.apple.com/hk/developer/soyoun-kwon/id6813597408?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/74/a4/3e/74a43e5b-84d8-93b7-18b3-4fe47c3e228c/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/%E8%BF%B7%E4%BD%A0%E4%B8%89%E5%9C%8B%E5%BF%97-%E7%B5%B1%E4%B8%80%E5%A4%A9%E4%B8%8B/id6835441691?uo=2",
-      "price": {
-        "amount": 49,
-        "currency": "HKD",
-        "formatted": "HK$ 49.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2026年11月23日"
-    },
-    {
-      "rank": 24,
-      "previousRank": 26,
-      "rankChange": 2,
-      "isNew": false,
-      "appleId": "1659271912",
-      "name": "東京電車２",
-      "developer": "masahiro goto",
-      "developerUrl": "https://apps.apple.com/hk/developer/masahiro-goto/id1639656393?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ce/cb/95/cecb95b0-0adc-17d7-d7fe-5f3f6fdbf6a9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/%E6%9D%B1%E4%BA%AC%E9%9B%BB%E8%BB%8A%EF%BC%92/id1659271912?uo=2",
-      "price": {
-        "amount": 4,
-        "currency": "HKD",
-        "formatted": "HK$ 4.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2022年12月14日"
-    },
-    {
-      "rank": 25,
-      "previousRank": 33,
-      "rankChange": 8,
-      "isNew": false,
-      "appleId": "625334537",
-      "name": "Geometry Dash",
-      "developer": "RobTop Games AB",
-      "developerUrl": "https://apps.apple.com/hk/developer/robtop-games-ab/id414027834?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c2/54/50/c25450dd-65ad-c273-fec0-1ef0469968cb/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/geometry-dash/id625334537?uo=2",
-      "price": {
-        "amount": 32,
-        "currency": "HKD",
-        "formatted": "HK$ 32.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2013年08月13日"
-    },
-    {
-      "rank": 26,
-      "previousRank": 25,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "6762279908",
-      "name": "DayGrid：每日計畫表・時間表・時間管理・行程管理",
-      "developer": "ho young moon",
-      "developerUrl": "https://apps.apple.com/hk/developer/ho-young-moon/id1551639459?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/2d/3d/942d3d76-81e1-4c50-b309-840337635963/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/daygrid-%E6%AF%8F%E6%97%A5%E8%A8%88%E7%95%AB%E8%A1%A8-%E6%99%82%E9%96%93%E8%A1%A8-%E6%99%82%E9%96%93%E7%AE%A1%E7%90%86-%E8%A1%8C%E7%A8%8B%E7%AE%A1%E7%90%86/id6762279908?uo=2",
-      "price": {
-        "amount": 2,
-        "currency": "HKD",
-        "formatted": "HK$ 2.00"
-      },
-      "primaryCategory": {
-        "id": "6012",
-        "name": "生活風格"
-      },
-      "releaseDate": "2026年04月26日"
-    },
-    {
-      "rank": 27,
-      "previousRank": 12,
-      "rankChange": -15,
-      "isNew": false,
-      "appleId": "1444761746",
-      "name": "RFS - Real Flight Simulator",
-      "developer": "RORTOS SRL",
-      "developerUrl": "https://apps.apple.com/hk/developer/rortos-srl/id454802333?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/81/9d/0e819d3d-f7dd-4acb-d774-2c7bbac92f54/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/rfs-real-flight-simulator/id1444761746?uo=2",
-      "price": {
-        "amount": 8,
-        "currency": "HKD",
-        "formatted": "HK$ 8.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2019年07月23日"
-    },
-    {
-      "rank": 28,
-      "previousRank": 28,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "1477966166",
-      "name": "MONOPOLY",
-      "developer": "Marmalade Game Studio",
-      "developerUrl": "https://apps.apple.com/hk/developer/marmalade-game-studio/id988365603?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/57/55/75/57557555-8415-ea12-b5af-e08ec05b1bd8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/monopoly/id1477966166?uo=2",
-      "price": {
-        "amount": 38,
-        "currency": "HKD",
-        "formatted": "HK$ 38.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2025年09月22日"
-    },
-    {
-      "rank": 29,
-      "previousRank": 43,
-      "rankChange": 14,
-      "isNew": false,
-      "appleId": "6480501528",
-      "name": "Cat Todo - 備忘錄 & 待辦事項 & 記事本",
-      "developer": "Nicole Cat",
-      "developerUrl": "https://apps.apple.com/hk/developer/nicole-cat/id1715438272?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/36/e5/88/36e588d4-c7e8-3800-03f6-147e8fd1f351/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/cat-todo-%E5%82%99%E5%BF%98%E9%8C%84-%E5%BE%85%E8%BE%A6%E4%BA%8B%E9%A0%85-%E8%A8%98%E4%BA%8B%E6%9C%AC/id6480501528?uo=2",
-      "price": {
-        "amount": 2,
-        "currency": "HKD",
-        "formatted": "HK$ 2.00"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "生產力"
-      },
-      "releaseDate": "2024年09月16日"
-    },
-    {
-      "rank": 30,
-      "previousRank": 51,
-      "rankChange": 21,
-      "isNew": false,
-      "appleId": "6786246807",
-      "name": "時尚購物中心物語",
-      "developer": "Kairosoft Co.,Ltd",
-      "developerUrl": "https://apps.apple.com/hk/developer/kairosoft-co-ltd/id381477233?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3a/52/67/3a526786-f052-1aad-a163-57ab69c99cf8/AppIcon-0-0-1x_U007emarketing-0-6-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/%E6%99%82%E5%B0%9A%E8%B3%BC%E7%89%A9%E4%B8%AD%E5%BF%83%E7%89%A9%E8%AA%9E/id6786246807?uo=2",
-      "price": {
-        "amount": 58,
-        "currency": "HKD",
-        "formatted": "HK$ 58.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2026年09月30日"
-    },
-    {
-      "rank": 31,
-      "previousRank": 20,
-      "rankChange": -11,
+      "previousRank": 31,
+      "rankChange": 13,
       "isNew": false,
       "appleId": "6448477521",
       "name": "PewPewPew - Fingergun",
@@ -706,97 +420,97 @@
       "releaseDate": "2023年05月13日"
     },
     {
-      "rank": 32,
-      "previousRank": 75,
-      "rankChange": 43,
+      "rank": 19,
+      "previousRank": 8,
+      "rankChange": -11,
       "isNew": false,
-      "appleId": "6788989728",
-      "name": "EasyTier",
-      "developer": "Chengdu Yisitai Technology Co., Ltd.",
-      "developerUrl": "https://apps.apple.com/hk/developer/chengdu-yisitai-technology-co-ltd/id6788989730?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/d2/1f/fbd21f87-f6e1-8f8a-039f-2e63781fdaf3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/easytier/id6788989728?uo=2",
+      "appleId": "6828383349",
+      "name": "DuoFridge",
+      "developer": "Bigear Company Co., Ltd.",
+      "developerUrl": "https://apps.apple.com/hk/developer/bigear-company-co-ltd/id6823430717?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/28/f6/ed/28f6ed93-f419-70e1-c967-1cc46296be46/AppIcon-0-0-1x_U007ephone-0-1-P3-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/duofridge/id6828383349?uo=2",
       "price": {
-        "amount": 8,
+        "amount": 22,
         "currency": "HKD",
-        "formatted": "HK$ 8.00"
+        "formatted": "HK$ 22.00"
       },
       "primaryCategory": {
-        "id": "6002",
-        "name": "工具程式"
+        "id": "6012",
+        "name": "生活風格"
       },
-      "releaseDate": "2026年08月18日"
+      "releaseDate": "2026年11月08日"
     },
     {
-      "rank": 33,
-      "previousRank": 15,
-      "rankChange": -18,
+      "rank": 20,
+      "previousRank": 25,
+      "rankChange": 5,
       "isNew": false,
-      "appleId": "6759664029",
-      "name": "Kingdom Rush 6: Genesis TD",
-      "developer": "Ironhide S.A.",
-      "developerUrl": "https://apps.apple.com/hk/developer/ironhide-s-a/id558612918?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bb/f2/30/bbf2303e-e977-4be5-830b-9d36f8dc853f/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/kingdom-rush-6-genesis-td/id6759664029?uo=2",
+      "appleId": "625334537",
+      "name": "Geometry Dash",
+      "developer": "RobTop Games AB",
+      "developerUrl": "https://apps.apple.com/hk/developer/robtop-games-ab/id414027834?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c2/54/50/c25450dd-65ad-c273-fec0-1ef0469968cb/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/geometry-dash/id625334537?uo=2",
       "price": {
-        "amount": 38,
+        "amount": 32,
         "currency": "HKD",
-        "formatted": "HK$ 38.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2026年09月24日"
-    },
-    {
-      "rank": 34,
-      "previousRank": 46,
-      "rankChange": 12,
-      "isNew": false,
-      "appleId": "6749560544",
-      "name": "魔王城物語",
-      "developer": "Kairosoft Co.,Ltd",
-      "developerUrl": "https://apps.apple.com/hk/developer/kairosoft-co-ltd/id381477233?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/21/f8/5621f802-8a67-981f-1bbb-350c36535dd3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/%E9%AD%94%E7%8E%8B%E5%9F%8E%E7%89%A9%E8%AA%9E/id6749560544?uo=2",
-      "price": {
-        "amount": 58,
-        "currency": "HKD",
-        "formatted": "HK$ 58.00"
+        "formatted": "HK$ 32.00"
       },
       "primaryCategory": {
         "id": "6014",
         "name": "遊戲"
       },
-      "releaseDate": "2025年11月25日"
+      "releaseDate": "2013年08月13日"
     },
     {
-      "rank": 35,
-      "previousRank": 66,
-      "rankChange": 31,
+      "rank": 21,
+      "previousRank": 18,
+      "rankChange": -3,
       "isNew": false,
-      "appleId": "6832821171",
-      "name": "PlaybackLab",
-      "developer": "Yogger Corporation",
-      "developerUrl": "https://apps.apple.com/hk/developer/yogger-corporation/id1576592818?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/97/3a/e6/973ae652-6979-8577-4adf-8f0decc62a89/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/playbacklab/id6832821171?uo=2",
+      "appleId": "1450144092",
+      "name": "三國志天下布武 - 單機戰棋策略遊戲",
+      "developer": "Yanyue Games",
+      "developerUrl": "https://apps.apple.com/hk/developer/yanyue-games/id1450144091?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8b/fd/ea/8bfdea67-c122-fa01-1cc4-721e6efcde6d/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/%E4%B8%89%E5%9C%8B%E5%BF%97%E5%A4%A9%E4%B8%8B%E5%B8%83%E6%AD%A6-%E5%96%AE%E6%A9%9F%E6%88%B0%E6%A3%8B%E7%AD%96%E7%95%A5%E9%81%8A%E6%88%B2/id1450144092?uo=2",
       "price": {
-        "amount": 98,
+        "amount": 2,
         "currency": "HKD",
-        "formatted": "HK$ 98.00"
+        "formatted": "HK$ 2.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2020年01月07日"
+    },
+    {
+      "rank": 22,
+      "previousRank": 43,
+      "rankChange": 21,
+      "isNew": false,
+      "appleId": "6763737180",
+      "name": "YoungPhoto - 質感構圖相機",
+      "developer": "Seungyun Kim",
+      "developerUrl": "https://apps.apple.com/hk/developer/seungyun-kim/id1637477427?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e9/78/c0/e978c084-7eee-210c-e364-3d1c69ccba65/Ophoto-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/youngphoto-%E8%B3%AA%E6%84%9F%E6%A7%8B%E5%9C%96%E7%9B%B8%E6%A9%9F/id6763737180?uo=2",
+      "price": {
+        "amount": 18,
+        "currency": "HKD",
+        "formatted": "HK$ 18.00"
       },
       "primaryCategory": {
         "id": "6008",
         "name": "相片與影片"
       },
-      "releaseDate": "2026年12月04日"
+      "releaseDate": "2026年06月26日"
     },
     {
-      "rank": 36,
-      "previousRank": 31,
-      "rankChange": -5,
+      "rank": 23,
+      "previousRank": 36,
+      "rankChange": 13,
       "isNew": false,
       "appleId": "6771652722",
       "name": "ONE PIECE 海洋盛宴",
@@ -816,82 +530,16 @@
       "releaseDate": "2026年10月22日"
     },
     {
-      "rank": 37,
-      "previousRank": 92,
-      "rankChange": 55,
+      "rank": 24,
+      "previousRank": 30,
+      "rankChange": 6,
       "isNew": false,
-      "appleId": "6504841512",
-      "name": "Halls of Torment: Premium",
-      "developer": "Erabit Studios",
-      "developerUrl": "https://apps.apple.com/hk/developer/erabit-studios/id1611119800?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6f/e0/5a/6fe05a09-dd4a-c04d-f1d7-6fa278111f59/AppIcon-1x_U007emarketing-0-8-0-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/halls-of-torment-premium/id6504841512?uo=2",
-      "price": {
-        "amount": 18,
-        "currency": "HKD",
-        "formatted": "HK$ 18.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2024年10月10日"
-    },
-    {
-      "rank": 38,
-      "previousRank": 40,
-      "rankChange": 2,
-      "isNew": false,
-      "appleId": "1609910024",
-      "name": "泰拉瑞亞",
-      "developer": "X.D. Network Inc.",
-      "developerUrl": "https://apps.apple.com/hk/developer/x-d-network-inc/id929034871?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/bc/5c/54bc5c32-c077-2e05-dbd1-2a61da7ea2b6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/%E6%B3%B0%E6%8B%89%E7%91%9E%E4%BA%9E/id1609910024?uo=2",
-      "price": {
-        "amount": 22,
-        "currency": "HKD",
-        "formatted": "HK$ 22.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2022年05月20日"
-    },
-    {
-      "rank": 39,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6833548041",
-      "name": "Zombies Aren't Real",
-      "developer": "Jordan O'Leary",
-      "developerUrl": "https://apps.apple.com/hk/developer/jordan-oleary/id1875617636?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/9f/15/a29f1542-ad01-b438-2ba0-238c0a526f23/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/zombies-arent-real/id6833548041?uo=2",
-      "price": {
-        "amount": 38,
-        "currency": "HKD",
-        "formatted": "HK$ 38.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2026年11月23日"
-    },
-    {
-      "rank": 40,
-      "previousRank": 44,
-      "rankChange": 4,
-      "isNew": false,
-      "appleId": "763692274",
-      "name": "Grand Theft Auto: San Andreas",
-      "developer": "Rockstar Games",
-      "developerUrl": "https://apps.apple.com/hk/developer/rockstar-games/id330049731?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/02/f2/c002f295-cf73-0278-8e73-d8d1f9e7a9af/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/grand-theft-auto-san-andreas/id763692274?uo=2",
+      "appleId": "6786246807",
+      "name": "時尚購物中心物語",
+      "developer": "Kairosoft Co.,Ltd",
+      "developerUrl": "https://apps.apple.com/hk/developer/kairosoft-co-ltd/id381477233?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3a/52/67/3a526786-f052-1aad-a163-57ab69c99cf8/AppIcon-0-0-1x_U007emarketing-0-6-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/%E6%99%82%E5%B0%9A%E8%B3%BC%E7%89%A9%E4%B8%AD%E5%BF%83%E7%89%A9%E8%AA%9E/id6786246807?uo=2",
       "price": {
         "amount": 58,
         "currency": "HKD",
@@ -901,144 +549,56 @@
         "id": "6014",
         "name": "遊戲"
       },
-      "releaseDate": "2013年12月12日"
+      "releaseDate": "2026年09月30日"
     },
     {
-      "rank": 41,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6781000861",
-      "name": "Nagram",
-      "developer": "Kitta Co.",
-      "developerUrl": "https://apps.apple.com/hk/developer/kitta-co/id1896674871?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c0/af/a4/c0afa412-3304-b70b-bafa-af303ea8fe8f/Nagram-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/nagram/id6781000861?uo=2",
-      "price": {
-        "amount": 22,
-        "currency": "HKD",
-        "formatted": "HK$ 22.00"
-      },
-      "primaryCategory": {
-        "id": "6005",
-        "name": "社交網絡"
-      },
-      "releaseDate": "2026年08月19日"
-    },
-    {
-      "rank": 42,
-      "previousRank": 50,
-      "rankChange": 8,
+      "rank": 25,
+      "previousRank": 28,
+      "rankChange": 3,
       "isNew": false,
-      "appleId": "6760401505",
-      "name": "奇幻生活ｉ",
-      "developer": "Level-5 Inc.",
-      "developerUrl": "https://apps.apple.com/hk/developer/level-5-inc/id555947952?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/84/13/5284132b-a8bd-9597-7e06-0f215b501534/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/%E5%A5%87%E5%B9%BB%E7%94%9F%E6%B4%BB%EF%BD%89/id6760401505?uo=2",
+      "appleId": "1477966166",
+      "name": "MONOPOLY",
+      "developer": "Marmalade Game Studio",
+      "developerUrl": "https://apps.apple.com/hk/developer/marmalade-game-studio/id988365603?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/57/55/75/57557555-8415-ea12-b5af-e08ec05b1bd8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/monopoly/id1477966166?uo=2",
       "price": {
-        "amount": 110,
+        "amount": 38,
         "currency": "HKD",
-        "formatted": "HK$ 110.00"
+        "formatted": "HK$ 38.00"
       },
       "primaryCategory": {
         "id": "6014",
         "name": "遊戲"
       },
-      "releaseDate": "2026年08月19日"
+      "releaseDate": "2025年09月22日"
     },
     {
-      "rank": 43,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6763737180",
-      "name": "YoungPhoto - 質感構圖相機",
-      "developer": "Seungyun Kim",
-      "developerUrl": "https://apps.apple.com/hk/developer/seungyun-kim/id1637477427?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e9/78/c0/e978c084-7eee-210c-e364-3d1c69ccba65/Ophoto-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/youngphoto-%E8%B3%AA%E6%84%9F%E6%A7%8B%E5%9C%96%E7%9B%B8%E6%A9%9F/id6763737180?uo=2",
-      "price": {
-        "amount": 18,
-        "currency": "HKD",
-        "formatted": "HK$ 18.00"
-      },
-      "primaryCategory": {
-        "id": "6008",
-        "name": "相片與影片"
-      },
-      "releaseDate": "2026年06月26日"
-    },
-    {
-      "rank": 44,
-      "previousRank": 37,
-      "rankChange": -7,
+      "rank": 26,
+      "previousRank": 22,
+      "rankChange": -4,
       "isNew": false,
-      "appleId": "1531654315",
-      "name": "画師牆紙",
-      "developer": "道杰 林",
-      "developerUrl": "https://apps.apple.com/hk/developer/%E9%81%93%E6%9D%B0-%E6%9E%97/id1487357367?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0c/5c/ed/0c5cedd4-8a0d-22c0-d255-b2a3322e0aa9/AppIcon-1x_U007emarketing-0-8-0-sRGB-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/%E7%94%BB%E5%B8%AB%E7%89%86%E7%B4%99/id1531654315?uo=2",
+      "appleId": "6456751953",
+      "name": "MyTan - AI Bot",
+      "developer": "清远炭炭科技有限公司",
+      "developerUrl": "https://apps.apple.com/hk/developer/%E6%B8%85%E8%BF%9C%E7%82%AD%E7%82%AD%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/id1700594127?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/43/a9/1a/43a91a99-b64b-e53b-7b56-fa678c06f0b9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/mytan-ai-bot/id6456751953?uo=2",
       "price": {
         "amount": 2,
         "currency": "HKD",
         "formatted": "HK$ 2.00"
       },
       "primaryCategory": {
-        "id": "6002",
-        "name": "工具程式"
+        "id": "6007",
+        "name": "生產力"
       },
-      "releaseDate": "2020年11月04日"
+      "releaseDate": "2023年10月18日"
     },
     {
-      "rank": 45,
-      "previousRank": 58,
-      "rankChange": 13,
-      "isNew": false,
-      "appleId": "6801113954",
-      "name": "Booster Pack Heroes",
-      "developer": "Funday Games ApS",
-      "developerUrl": "https://apps.apple.com/hk/developer/funday-games-aps/id455929771?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2d/a4/a6/2da4a61c-79fc-1e2b-9bb8-10984ea484c7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/booster-pack-heroes/id6801113954?uo=2",
-      "price": {
-        "amount": 55,
-        "currency": "HKD",
-        "formatted": "HK$ 55.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2026年11月10日"
-    },
-    {
-      "rank": 46,
-      "previousRank": 53,
-      "rankChange": 7,
-      "isNew": false,
-      "appleId": "6766557247",
-      "name": "Sky Routes: 航空公司經營",
-      "developer": "Yves Flueckiger",
-      "developerUrl": "https://apps.apple.com/hk/developer/yves-flueckiger/id1895820672?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/78/06/3f/78063f68-eb16-80e0-d396-259d9e0a5596/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/sky-routes-%E8%88%AA%E7%A9%BA%E5%85%AC%E5%8F%B8%E7%B6%93%E7%87%9F/id6766557247?uo=2",
-      "price": {
-        "amount": 8,
-        "currency": "HKD",
-        "formatted": "HK$ 8.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2026年10月19日"
-    },
-    {
-      "rank": 47,
-      "previousRank": 35,
-      "rankChange": -12,
+      "rank": 27,
+      "previousRank": 47,
+      "rankChange": 20,
       "isNew": false,
       "appleId": "373493387",
       "name": "AnkiMobile Flashcards",
@@ -1058,54 +618,10 @@
       "releaseDate": "2010年05月26日"
     },
     {
-      "rank": 48,
-      "previousRank": 96,
-      "rankChange": 48,
+      "rank": 28,
+      "previousRank": 50,
+      "rankChange": 22,
       "isNew": false,
-      "appleId": "1631859420",
-      "name": "劫後公司",
-      "developer": "Ndemic Creations",
-      "developerUrl": "https://apps.apple.com/hk/developer/ndemic-creations/id525818842?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3e/3b/4a/3e3b4ac5-4135-78c5-87da-bc72bc2d20e9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/%E5%8A%AB%E5%BE%8C%E5%85%AC%E5%8F%B8/id1631859420?uo=2",
-      "price": {
-        "amount": 18,
-        "currency": "HKD",
-        "formatted": "HK$ 18.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2024年11月26日"
-    },
-    {
-      "rank": 49,
-      "previousRank": 22,
-      "rankChange": -27,
-      "isNew": false,
-      "appleId": "916366645",
-      "name": "Procreate Pocket",
-      "developer": "Savage Interactive Pty Ltd",
-      "developerUrl": "https://apps.apple.com/hk/developer/savage-interactive-pty-ltd/id363433636?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/ec/1a/c7ec1a3f-fc0c-f1fd-5173-69b5da1cfd1d/AppIcon-pocket-0-0-1x_U007ephone-0-1-0-sRGB-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/procreate-pocket/id916366645?uo=2",
-      "price": {
-        "amount": 48,
-        "currency": "HKD",
-        "formatted": "HK$ 48.00"
-      },
-      "primaryCategory": {
-        "id": "6027",
-        "name": "圖像與設計"
-      },
-      "releaseDate": "2014年12月17日"
-    },
-    {
-      "rank": 50,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
       "appleId": "469343554",
       "name": "洛克人X",
       "developer": "CAPCOM",
@@ -1124,108 +640,64 @@
       "releaseDate": "2011年12月21日"
     },
     {
-      "rank": 51,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1670829465",
-      "name": "Handy Guitar Lab for B2 FOUR",
-      "developer": "ZOOM Corporation",
-      "developerUrl": "https://apps.apple.com/hk/developer/zoom-corporation/id566291782?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/11/7d/a0/117da0d5-f18e-c001-c9de-028035459343/AppIcon-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/handy-guitar-lab-for-b2-four/id1670829465?uo=2",
+      "rank": 29,
+      "previousRank": 85,
+      "rankChange": 56,
+      "isNew": false,
+      "appleId": "1459520638",
+      "name": "Wingspan: The Board Game",
+      "developer": "Monster Couch",
+      "developerUrl": "https://apps.apple.com/hk/developer/monster-couch/id1444305232?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/62/1f/84621f25-bf2c-4854-78e0-764f360f9b89/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/wingspan-the-board-game/id1459520638?uo=2",
       "price": {
-        "amount": 8,
+        "amount": 33,
         "currency": "HKD",
-        "formatted": "HK$ 8.00"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "音樂"
-      },
-      "releaseDate": "2023年03月21日"
-    },
-    {
-      "rank": 52,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "598581396",
-      "name": "Kingdom Rush Frontiers 塔防生存戰爭",
-      "developer": "Ironhide S.A.",
-      "developerUrl": "https://apps.apple.com/hk/developer/ironhide-s-a/id558612918?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/91/38/e8/9138e824-612f-bc7f-0ab7-08721351c929/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/kingdom-rush-frontiers-%E5%A1%94%E9%98%B2%E7%94%9F%E5%AD%98%E6%88%B0%E7%88%AD/id598581396?uo=2",
-      "price": {
-        "amount": 8,
-        "currency": "HKD",
-        "formatted": "HK$ 8.00"
+        "formatted": "HK$ 33.00"
       },
       "primaryCategory": {
         "id": "6014",
         "name": "遊戲"
       },
-      "releaseDate": "2013年06月05日"
+      "releaseDate": "2021年07月20日"
     },
     {
-      "rank": 53,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1164801111",
-      "name": "AutoSleep – 在手錶上追蹤睡眠",
-      "developer": "Tantsissa",
-      "developerUrl": "https://apps.apple.com/hk/developer/tantsissa/id861650887?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b3/c5/1d/b3c51d7a-3f92-7bc4-6ca0-062da88d0af1/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/autosleep-%E5%9C%A8%E6%89%8B%E9%8C%B6%E4%B8%8A%E8%BF%BD%E8%B9%A4%E7%9D%A1%E7%9C%A0/id1164801111?uo=2",
-      "price": {
-        "amount": 58,
-        "currency": "HKD",
-        "formatted": "HK$ 58.00"
-      },
-      "primaryCategory": {
-        "id": "6013",
-        "name": "健康與健身"
-      },
-      "releaseDate": "2016年12月19日"
-    },
-    {
-      "rank": 54,
-      "previousRank": 27,
-      "rankChange": -27,
+      "rank": 30,
+      "previousRank": 33,
+      "rankChange": 3,
       "isNew": false,
-      "appleId": "6822194774",
-      "name": "TypeDraw: Your Notebook",
-      "developer": "Trautmann & Dorre GbR Shaped Agency",
-      "developerUrl": "https://apps.apple.com/hk/developer/trautmann-dorre-gbr-shaped-agency/id1784286059?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/3d/57/4a3d5707-ae63-a3bd-552d-0439a2ecbd38/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/typedraw-your-notebook/id6822194774?uo=2",
+      "appleId": "6759664029",
+      "name": "Kingdom Rush 6: Genesis TD",
+      "developer": "Ironhide S.A.",
+      "developerUrl": "https://apps.apple.com/hk/developer/ironhide-s-a/id558612918?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bb/f2/30/bbf2303e-e977-4be5-830b-9d36f8dc853f/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/kingdom-rush-6-genesis-td/id6759664029?uo=2",
       "price": {
         "amount": 38,
         "currency": "HKD",
         "formatted": "HK$ 38.00"
       },
       "primaryCategory": {
-        "id": "6007",
-        "name": "生產力"
+        "id": "6014",
+        "name": "遊戲"
       },
-      "releaseDate": "2026年10月20日"
+      "releaseDate": "2026年09月24日"
     },
     {
-      "rank": 55,
+      "rank": 31,
       "previousRank": null,
       "rankChange": null,
       "isNew": true,
-      "appleId": "904737816",
-      "name": "王國保衛戰：起源 Kingdom Rush Origins",
-      "developer": "Ironhide S.A.",
-      "developerUrl": "https://apps.apple.com/hk/developer/ironhide-s-a/id558612918?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/32/ca/a0/32caa08b-9a28-5001-adc9-c6378fcb40a7/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/%E7%8E%8B%E5%9C%8B%E4%BF%9D%E8%A1%9B%E6%88%B0-%E8%B5%B7%E6%BA%90-kingdom-rush-origins/id904737816?uo=2",
+      "appleId": "891194610",
+      "name": "戰車撞殭屍2 (Earn to Die 2)",
+      "developer": "Not Doppler",
+      "developerUrl": "https://apps.apple.com/hk/developer/not-doppler/id554937502?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/cc/ab/feccab35-76b9-2ffa-7a6a-40ea9af24707/AppIcon-1x_U007emarketing-0-7-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/%E6%88%B0%E8%BB%8A%E6%92%9E%E6%AE%AD%E5%B1%8D2-earn-to-die-2/id891194610?uo=2",
       "price": {
-        "amount": 8,
+        "amount": 2,
         "currency": "HKD",
-        "formatted": "HK$ 8.00"
+        "formatted": "HK$ 2.00"
       },
       "primaryCategory": {
         "id": "6014",
@@ -1234,38 +706,258 @@
       "releaseDate": "2014年11月20日"
     },
     {
-      "rank": 56,
-      "previousRank": 29,
-      "rankChange": -27,
+      "rank": 32,
+      "previousRank": 44,
+      "rankChange": 12,
       "isNew": false,
-      "appleId": "6741892043",
-      "name": "女王的遊戲：盛世天下",
-      "developer": "Sixjoy Hong Kong Limited",
-      "developerUrl": "https://apps.apple.com/hk/developer/sixjoy-hong-kong-limited/id445577384?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/93/87/c9/9387c921-7562-0707-a908-04a939fcedc8/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/%E5%A5%B3%E7%8E%8B%E7%9A%84%E9%81%8A%E6%88%B2-%E7%9B%9B%E4%B8%96%E5%A4%A9%E4%B8%8B/id6741892043?uo=2",
+      "appleId": "1531654315",
+      "name": "画師牆紙",
+      "developer": "道杰 林",
+      "developerUrl": "https://apps.apple.com/hk/developer/%E9%81%93%E6%9D%B0-%E6%9E%97/id1487357367?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0c/5c/ed/0c5cedd4-8a0d-22c0-d255-b2a3322e0aa9/AppIcon-1x_U007emarketing-0-8-0-sRGB-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/%E7%94%BB%E5%B8%AB%E7%89%86%E7%B4%99/id1531654315?uo=2",
       "price": {
-        "amount": 8,
+        "amount": 2,
         "currency": "HKD",
-        "formatted": "HK$ 8.00"
+        "formatted": "HK$ 2.00"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "工具程式"
+      },
+      "releaseDate": "2020年11月04日"
+    },
+    {
+      "rank": 33,
+      "previousRank": 23,
+      "rankChange": -10,
+      "isNew": false,
+      "appleId": "6835441691",
+      "name": "迷你三國志：統一天下",
+      "developer": "Soyoun Kwon",
+      "developerUrl": "https://apps.apple.com/hk/developer/soyoun-kwon/id6813597408?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2d/72/f1/2d72f1ac-67c1-9b56-010c-86685e67f724/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/%E8%BF%B7%E4%BD%A0%E4%B8%89%E5%9C%8B%E5%BF%97-%E7%B5%B1%E4%B8%80%E5%A4%A9%E4%B8%8B/id6835441691?uo=2",
+      "price": {
+        "amount": 49,
+        "currency": "HKD",
+        "formatted": "HK$ 49.00"
       },
       "primaryCategory": {
         "id": "6014",
         "name": "遊戲"
       },
-      "releaseDate": "2025年09月09日"
+      "releaseDate": "2026年11月23日"
     },
     {
-      "rank": 57,
-      "previousRank": 24,
-      "rankChange": -33,
+      "rank": 34,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6848137130",
+      "name": "YourPod",
+      "developer": "Aaron Strickland",
+      "developerUrl": "https://apps.apple.com/hk/developer/aaron-strickland/id592954953?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/d3/ca/f0d3cae1-2b77-e01b-717c-0e5b29008636/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/yourpod/id6848137130?uo=2",
+      "price": {
+        "amount": 18,
+        "currency": "HKD",
+        "formatted": "HK$ 18.00"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "音樂"
+      },
+      "releaseDate": "2026年12月17日"
+    },
+    {
+      "rank": 35,
+      "previousRank": 26,
+      "rankChange": -9,
       "isNew": false,
-      "appleId": "6748751735",
-      "name": "Servant of the Lake",
-      "developer": "Rusty Lake",
-      "developerUrl": "https://apps.apple.com/hk/developer/rusty-lake/id979777164?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/d2/d4/80d2d4b4-80b2-3117-ca0b-0317d5593a40/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/servant-of-the-lake/id6748751735?uo=2",
+      "appleId": "6762279908",
+      "name": "DayGrid：每日計畫表・時間表・時間管理・行程管理",
+      "developer": "ho young moon",
+      "developerUrl": "https://apps.apple.com/hk/developer/ho-young-moon/id1551639459?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/2d/3d/942d3d76-81e1-4c50-b309-840337635963/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/daygrid-%E6%AF%8F%E6%97%A5%E8%A8%88%E7%95%AB%E8%A1%A8-%E6%99%82%E9%96%93%E8%A1%A8-%E6%99%82%E9%96%93%E7%AE%A1%E7%90%86-%E8%A1%8C%E7%A8%8B%E7%AE%A1%E7%90%86/id6762279908?uo=2",
+      "price": {
+        "amount": 2,
+        "currency": "HKD",
+        "formatted": "HK$ 2.00"
+      },
+      "primaryCategory": {
+        "id": "6012",
+        "name": "生活風格"
+      },
+      "releaseDate": "2026年04月26日"
+    },
+    {
+      "rank": 36,
+      "previousRank": 17,
+      "rankChange": -19,
+      "isNew": false,
+      "appleId": "1642139491",
+      "name": "東京電車",
+      "developer": "masahiro goto",
+      "developerUrl": "https://apps.apple.com/hk/developer/masahiro-goto/id1639656393?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/c2/b9/05c2b9d4-189c-dfaf-1efd-09838d14142f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/%E6%9D%B1%E4%BA%AC%E9%9B%BB%E8%BB%8A/id1642139491?uo=2",
+      "price": {
+        "amount": 3,
+        "currency": "HKD",
+        "formatted": "HK$ 3.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2022年08月30日"
+    },
+    {
+      "rank": 37,
+      "previousRank": 66,
+      "rankChange": 29,
+      "isNew": false,
+      "appleId": "6752607219",
+      "name": "Warhammer Survivors",
+      "developer": "Auroch Digital Ltd",
+      "developerUrl": "https://apps.apple.com/hk/developer/auroch-digital-ltd/id580792964?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/1b/e8/6c1be83a-ac9c-dbc1-d649-ca62da11ed99/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/warhammer-survivors/id6752607219?uo=2",
+      "price": {
+        "amount": 58,
+        "currency": "HKD",
+        "formatted": "HK$ 58.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2026年11月10日"
+    },
+    {
+      "rank": 38,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6778774809",
+      "name": "Cashtra: 記帳與財務管理",
+      "developer": "Jomari Batoctoy",
+      "developerUrl": "https://apps.apple.com/hk/developer/jomari-batoctoy/id6778774811?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/d3/2a/f1d32aeb-2f22-ff2f-0e51-f2cba87999c9/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/cashtra-%E8%A8%98%E5%B8%B3%E8%88%87%E8%B2%A1%E5%8B%99%E7%AE%A1%E7%90%86/id6778774809?uo=2",
+      "price": {
+        "amount": 32,
+        "currency": "HKD",
+        "formatted": "HK$ 32.00"
+      },
+      "primaryCategory": {
+        "id": "6015",
+        "name": "理財"
+      },
+      "releaseDate": "2026年06月18日"
+    },
+    {
+      "rank": 39,
+      "previousRank": 80,
+      "rankChange": 41,
+      "isNew": false,
+      "appleId": "6746705608",
+      "name": "AutoSnore: 鼾聲記錄工具",
+      "developer": "Tantsissa",
+      "developerUrl": "https://apps.apple.com/hk/developer/tantsissa/id861650887?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/f6/95/b3f69583-5d59-be31-99b4-92228ea153b3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/autosnore-%E9%BC%BE%E8%81%B2%E8%A8%98%E9%8C%84%E5%B7%A5%E5%85%B7/id6746705608?uo=2",
+      "price": {
+        "amount": 38,
+        "currency": "HKD",
+        "formatted": "HK$ 38.00"
+      },
+      "primaryCategory": {
+        "id": "6020",
+        "name": "醫藥"
+      },
+      "releaseDate": "2025年11月02日"
+    },
+    {
+      "rank": 40,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6821326318",
+      "name": "JockeyBox：騎師賽馬遊戲",
+      "developer": "BOX LLC (Japan)",
+      "developerUrl": "https://apps.apple.com/hk/developer/box-llc-japan/id6787610467?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/80/a9/d0/80a9d0fc-e04b-da9e-8046-f36c2c7b1e52/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/jockeybox-%E9%A8%8E%E5%B8%AB%E8%B3%BD%E9%A6%AC%E9%81%8A%E6%88%B2/id6821326318?uo=2",
+      "price": {
+        "amount": 48,
+        "currency": "HKD",
+        "formatted": "HK$ 48.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2026年11月07日"
+    },
+    {
+      "rank": 41,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6827752976",
+      "name": "偶像養成：成為經紀公司代表",
+      "developer": "Hyunseok Yang",
+      "developerUrl": "https://apps.apple.com/hk/developer/hyunseok-yang/id6827752978?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/8b/80/568b80a6-d517-7943-387b-2232d4353e4a/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/%E5%81%B6%E5%83%8F%E9%A4%8A%E6%88%90-%E6%88%90%E7%82%BA%E7%B6%93%E7%B4%80%E5%85%AC%E5%8F%B8%E4%BB%A3%E8%A1%A8/id6827752976?uo=2",
+      "price": {
+        "amount": 4,
+        "currency": "HKD",
+        "formatted": "HK$ 4.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2026年11月08日"
+    },
+    {
+      "rank": 42,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6815189922",
+      "name": "瘟疫公司：桌上遊戲",
+      "developer": "Ndemic Creations",
+      "developerUrl": "https://apps.apple.com/hk/developer/ndemic-creations/id525818842?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d6/68/d8/d668d848-c42f-29dd-b4da-c32703711619/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/%E7%98%9F%E7%96%AB%E5%85%AC%E5%8F%B8-%E6%A1%8C%E4%B8%8A%E9%81%8A%E6%88%B2/id6815189922?uo=2",
+      "price": {
+        "amount": 38,
+        "currency": "HKD",
+        "formatted": "HK$ 38.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2026年12月01日"
+    },
+    {
+      "rank": 43,
+      "previousRank": 38,
+      "rankChange": -5,
+      "isNew": false,
+      "appleId": "1609910024",
+      "name": "泰拉瑞亞",
+      "developer": "X.D. Network Inc.",
+      "developerUrl": "https://apps.apple.com/hk/developer/x-d-network-inc/id929034871?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/bc/5c/54bc5c32-c077-2e05-dbd1-2a61da7ea2b6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/%E6%B3%B0%E6%8B%89%E7%91%9E%E4%BA%9E/id1609910024?uo=2",
       "price": {
         "amount": 22,
         "currency": "HKD",
@@ -1275,78 +967,56 @@
         "id": "6014",
         "name": "遊戲"
       },
-      "releaseDate": "2026年08月13日"
+      "releaseDate": "2022年05月20日"
     },
     {
-      "rank": 58,
-      "previousRank": 69,
-      "rankChange": 11,
+      "rank": 44,
+      "previousRank": 24,
+      "rankChange": -20,
       "isNew": false,
-      "appleId": "768160271",
-      "name": "航旅纵横PRO-民航官方直销平台",
-      "developer": "China Travelsky Technology Limited",
-      "developerUrl": "https://apps.apple.com/hk/developer/china-travelsky-technology-limited/id443898877?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/64/73/34647361-cecb-b2cd-e77e-5adef9ddd066/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/%E8%88%AA%E6%97%85%E7%BA%B5%E6%A8%AApro-%E6%B0%91%E8%88%AA%E5%AE%98%E6%96%B9%E7%9B%B4%E9%94%80%E5%B9%B3%E5%8F%B0/id768160271?uo=2",
+      "appleId": "1659271912",
+      "name": "東京電車２",
+      "developer": "masahiro goto",
+      "developerUrl": "https://apps.apple.com/hk/developer/masahiro-goto/id1639656393?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ce/cb/95/cecb95b0-0adc-17d7-d7fe-5f3f6fdbf6a9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/%E6%9D%B1%E4%BA%AC%E9%9B%BB%E8%BB%8A%EF%BC%92/id1659271912?uo=2",
       "price": {
-        "amount": 8,
+        "amount": 4,
         "currency": "HKD",
-        "formatted": "HK$ 8.00"
-      },
-      "primaryCategory": {
-        "id": "6003",
-        "name": "旅遊"
-      },
-      "releaseDate": "2013年12月18日"
-    },
-    {
-      "rank": 59,
-      "previousRank": 70,
-      "rankChange": 11,
-      "isNew": false,
-      "appleId": "504176984",
-      "name": "論八字(實用)",
-      "developer": "健 杨",
-      "developerUrl": "https://apps.apple.com/hk/developer/%E5%81%A5-%E6%9D%A8/id463198144?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/29/55/2129557e-a79f-ec46-b48b-b3693c68fa50/AppIcon-1x_U007emarketing-0-8-0-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/%E8%AB%96%E5%85%AB%E5%AD%97-%E5%AF%A6%E7%94%A8/id504176984?uo=2",
-      "price": {
-        "amount": 98,
-        "currency": "HKD",
-        "formatted": "HK$ 98.00"
-      },
-      "primaryCategory": {
-        "id": "6012",
-        "name": "生活風格"
-      },
-      "releaseDate": "2012年03月02日"
-    },
-    {
-      "rank": 60,
-      "previousRank": 81,
-      "rankChange": 21,
-      "isNew": false,
-      "appleId": "1118115766",
-      "name": "Bloons TD 6",
-      "developer": "Ninja Kiwi",
-      "developerUrl": "https://apps.apple.com/hk/developer/ninja-kiwi/id386241773?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/ea/cd/7eeacded-6caf-0345-d90e-fc2dee50affe/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/bloons-td-6/id1118115766?uo=2",
-      "price": {
-        "amount": 58,
-        "currency": "HKD",
-        "formatted": "HK$ 58.00"
+        "formatted": "HK$ 4.00"
       },
       "primaryCategory": {
         "id": "6014",
         "name": "遊戲"
       },
-      "releaseDate": "2018年06月14日"
+      "releaseDate": "2022年12月14日"
     },
     {
-      "rank": 61,
-      "previousRank": 80,
-      "rankChange": 19,
+      "rank": 45,
+      "previousRank": 29,
+      "rankChange": -16,
+      "isNew": false,
+      "appleId": "6480501528",
+      "name": "Cat Todo - 備忘錄 & 待辦事項 & 記事本",
+      "developer": "Nicole Cat",
+      "developerUrl": "https://apps.apple.com/hk/developer/nicole-cat/id1715438272?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/36/e5/88/36e588d4-c7e8-3800-03f6-147e8fd1f351/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/cat-todo-%E5%82%99%E5%BF%98%E9%8C%84-%E5%BE%85%E8%BE%A6%E4%BA%8B%E9%A0%85-%E8%A8%98%E4%BA%8B%E6%9C%AC/id6480501528?uo=2",
+      "price": {
+        "amount": 2,
+        "currency": "HKD",
+        "formatted": "HK$ 2.00"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "生產力"
+      },
+      "releaseDate": "2024年09月16日"
+    },
+    {
+      "rank": 46,
+      "previousRank": 61,
+      "rankChange": 15,
       "isNew": false,
       "appleId": "1621065119",
       "name": "逆轉裁判123成步堂精選集",
@@ -1366,31 +1036,361 @@
       "releaseDate": "2022年06月09日"
     },
     {
-      "rank": 62,
-      "previousRank": 21,
-      "rankChange": -41,
+      "rank": 47,
+      "previousRank": 64,
+      "rankChange": 17,
       "isNew": false,
-      "appleId": "1373567447",
-      "name": "Loon",
-      "developer": "Loon Lab Limited",
-      "developerUrl": "https://apps.apple.com/hk/developer/loon-lab-limited/id1631584654?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/b2/2a/30b22a01-92ac-f4f9-c9d0-7d21b56277d2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/loon/id1373567447?uo=2",
+      "appleId": "1642601792",
+      "name": "The Past Within",
+      "developer": "Rusty Lake",
+      "developerUrl": "https://apps.apple.com/hk/developer/rusty-lake/id979777164?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bb/2c/df/bb2cdff2-5289-a7b8-da79-4b7323917d16/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/the-past-within/id1642601792?uo=2",
+      "price": {
+        "amount": 8,
+        "currency": "HKD",
+        "formatted": "HK$ 8.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2022年11月02日"
+    },
+    {
+      "rank": 48,
+      "previousRank": 71,
+      "rankChange": 23,
+      "isNew": false,
+      "appleId": "1361473095",
+      "name": "MuseDash",
+      "developer": "peropero",
+      "developerUrl": "https://apps.apple.com/hk/developer/peropero/id1570029021?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/81/e9/3b81e957-e549-4918-07d0-31ebe8c5457c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/musedash/id1361473095?uo=2",
+      "price": {
+        "amount": 23,
+        "currency": "HKD",
+        "formatted": "HK$ 23.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2018年06月14日"
+    },
+    {
+      "rank": 49,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6473001577",
+      "name": "Aerofly FS Global",
+      "developer": "IPACS",
+      "developerUrl": "https://apps.apple.com/hk/developer/ipacs/id496301722?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c6/14/08/c614085b-f564-bec3-d496-525835e33cc4/AppIconiOS-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/aerofly-fs-global/id6473001577?uo=2",
+      "price": {
+        "amount": 32,
+        "currency": "HKD",
+        "formatted": "HK$ 32.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2023年12月11日"
+    },
+    {
+      "rank": 50,
+      "previousRank": 27,
+      "rankChange": -23,
+      "isNew": false,
+      "appleId": "1444761746",
+      "name": "RFS - Real Flight Simulator",
+      "developer": "RORTOS SRL",
+      "developerUrl": "https://apps.apple.com/hk/developer/rortos-srl/id454802333?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/81/9d/0e819d3d-f7dd-4acb-d774-2c7bbac92f54/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/rfs-real-flight-simulator/id1444761746?uo=2",
+      "price": {
+        "amount": 8,
+        "currency": "HKD",
+        "formatted": "HK$ 8.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2019年07月23日"
+    },
+    {
+      "rank": 51,
+      "previousRank": 97,
+      "rankChange": 46,
+      "isNew": false,
+      "appleId": "6742472194",
+      "name": "鬼谷八荒 Tale of Immortal",
+      "developer": "WENXIN Games",
+      "developerUrl": "https://apps.apple.com/hk/developer/wenxin-games/id1798608213?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/10/cc/5c10cc42-6c03-a3e1-4edb-09c0a72627ec/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/%E9%AC%BC%E8%B0%B7%E5%85%AB%E8%8D%92-tale-of-immortal/id6742472194?uo=2",
       "price": {
         "amount": 58,
         "currency": "HKD",
         "formatted": "HK$ 58.00"
       },
       "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2025年07月15日"
+    },
+    {
+      "rank": 52,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6842945190",
+      "name": "修仙入魔記",
+      "developer": "CHAOWEN LIN",
+      "developerUrl": "https://apps.apple.com/hk/developer/chaowen-lin/id6828498353?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/a8/9b/05a89b7e-b97d-9751-8bc5-4e7f3de26800/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/%E4%BF%AE%E4%BB%99%E5%85%A5%E9%AD%94%E8%A8%98/id6842945190?uo=2",
+      "price": {
+        "amount": 2,
+        "currency": "HKD",
+        "formatted": "HK$ 2.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2026年12月06日"
+    },
+    {
+      "rank": 53,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6761328517",
+      "name": "地牢深處",
+      "developer": "GameCoaster",
+      "developerUrl": "https://apps.apple.com/hk/developer/gamecoaster/id1195035356?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bb/3b/f7/bb3bf71b-77cf-8504-a750-a4b85eb2aaa2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/%E5%9C%B0%E7%89%A2%E6%B7%B1%E8%99%95/id6761328517?uo=2",
+      "price": {
+        "amount": 48,
+        "currency": "HKD",
+        "formatted": "HK$ 48.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2026年04月24日"
+    },
+    {
+      "rank": 54,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "963034692",
+      "name": "Streaks",
+      "developer": "Crunchy Bagel",
+      "developerUrl": "https://apps.apple.com/hk/developer/crunchy-bagel/id1084571682?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/e7/68/55e768da-7213-b686-6bb3-9eda062a920d/orange_normal-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/streaks/id963034692?uo=2",
+      "price": {
+        "amount": 48,
+        "currency": "HKD",
+        "formatted": "HK$ 48.00"
+      },
+      "primaryCategory": {
+        "id": "6013",
+        "name": "健康與健身"
+      },
+      "releaseDate": "2015年05月31日"
+    },
+    {
+      "rank": 55,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "871680832",
+      "name": "STEINS;GATE TW (命運石之門　繁體中文)",
+      "developer": "MAGES. Inc.",
+      "developerUrl": "https://apps.apple.com/hk/developer/mages-inc/id356300976?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/c8/f9/e8/c8f9e8c0-1a9c-34cf-e9d2-c8e658f97902/AppIcon-iPhone-tw-0-0-1x_U007emarketing-0-4-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/steins-gate-tw-%E5%91%BD%E9%81%8B%E7%9F%B3%E4%B9%8B%E9%96%80-%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87/id871680832?uo=2",
+      "price": {
+        "amount": 148,
+        "currency": "HKD",
+        "formatted": "HK$ 148.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2014年08月11日"
+    },
+    {
+      "rank": 56,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6840866819",
+      "name": "Beer Tap: Fill Up",
+      "developer": "竞元 黎",
+      "developerUrl": "https://apps.apple.com/hk/developer/%E7%AB%9E%E5%85%83-%E9%BB%8E/id6832392159?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/88/b0/4a88b07d-cad2-7e35-1761-abe868d56811/AppIcon-0-0-1x_U007ewatch-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/beer-tap-fill-up/id6840866819?uo=2",
+      "price": {
+        "amount": 8,
+        "currency": "HKD",
+        "formatted": "HK$ 8.00"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "娛樂"
+      },
+      "releaseDate": "2026年12月05日"
+    },
+    {
+      "rank": 57,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1261944766",
+      "name": "Alook瀏覽器 - 8倍速",
+      "developer": "Baoding Lehuo Network Technology Co., Ltd.",
+      "developerUrl": "https://apps.apple.com/hk/developer/baoding-lehuo-network-technology-co-ltd/id1016500362?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d8/8f/b5/d88fb529-5064-2f01-5ca3-32ed6a9e115b/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/alook%E7%80%8F%E8%A6%BD%E5%99%A8-8%E5%80%8D%E9%80%9F/id1261944766?uo=2",
+      "price": {
+        "amount": 8,
+        "currency": "HKD",
+        "formatted": "HK$ 8.00"
+      },
+      "primaryCategory": {
         "id": "6002",
         "name": "工具程式"
       },
-      "releaseDate": "2018年05月09日"
+      "releaseDate": "2017年07月28日"
+    },
+    {
+      "rank": 58,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6817070335",
+      "name": "Deck-Man: Cassette Player",
+      "developer": "Squircle Apps LLP",
+      "developerUrl": "https://apps.apple.com/hk/developer/squircle-apps-llp/id458980813?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/d7/a3/31d7a3af-998a-5ad4-4fd0-2544c9c8cd53/deck-man-icon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/deck-man-cassette-player/id6817070335?uo=2",
+      "price": {
+        "amount": 38,
+        "currency": "HKD",
+        "formatted": "HK$ 38.00"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "音樂"
+      },
+      "releaseDate": "2026年10月14日"
+    },
+    {
+      "rank": 59,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6831212598",
+      "name": "ReStory: Chill Repair Shop™",
+      "developer": "tinyBuild LLC",
+      "developerUrl": "https://apps.apple.com/hk/developer/tinybuild-llc/id945888376?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/ed/89/46ed894b-8702-904c-d644-368bfb6288d6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/restory-chill-repair-shop/id6831212598?uo=2",
+      "price": {
+        "amount": 44,
+        "currency": "HKD",
+        "formatted": "HK$ 44.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2026年12月21日"
+    },
+    {
+      "rank": 60,
+      "previousRank": 48,
+      "rankChange": -12,
+      "isNew": false,
+      "appleId": "1631859420",
+      "name": "劫後公司",
+      "developer": "Ndemic Creations",
+      "developerUrl": "https://apps.apple.com/hk/developer/ndemic-creations/id525818842?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3e/3b/4a/3e3b4ac5-4135-78c5-87da-bc72bc2d20e9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/%E5%8A%AB%E5%BE%8C%E5%85%AC%E5%8F%B8/id1631859420?uo=2",
+      "price": {
+        "amount": 18,
+        "currency": "HKD",
+        "formatted": "HK$ 18.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2024年11月26日"
+    },
+    {
+      "rank": 61,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6816896250",
+      "name": "Tiny Computers",
+      "developer": "Fountain Interactive Ltd",
+      "developerUrl": "https://apps.apple.com/hk/developer/fountain-interactive-ltd/id1449755670?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/f1/84/51f18470-fd8f-1ddf-5058-a2ecc7a06f7a/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/tiny-computers/id6816896250?uo=2",
+      "price": {
+        "amount": 32,
+        "currency": "HKD",
+        "formatted": "HK$ 32.00"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "娛樂"
+      },
+      "releaseDate": "2026年10月23日"
+    },
+    {
+      "rank": 62,
+      "previousRank": 49,
+      "rankChange": -13,
+      "isNew": false,
+      "appleId": "916366645",
+      "name": "Procreate Pocket",
+      "developer": "Savage Interactive Pty Ltd",
+      "developerUrl": "https://apps.apple.com/hk/developer/savage-interactive-pty-ltd/id363433636?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/ec/1a/c7ec1a3f-fc0c-f1fd-5173-69b5da1cfd1d/AppIcon-pocket-0-0-1x_U007ephone-0-1-0-sRGB-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/procreate-pocket/id916366645?uo=2",
+      "price": {
+        "amount": 48,
+        "currency": "HKD",
+        "formatted": "HK$ 48.00"
+      },
+      "primaryCategory": {
+        "id": "6027",
+        "name": "圖像與設計"
+      },
+      "releaseDate": "2014年12月17日"
     },
     {
       "rank": 63,
-      "previousRank": 84,
-      "rankChange": 21,
+      "previousRank": 63,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6711347049",
       "name": "大俠立志傳",
@@ -1411,185 +1411,53 @@
     },
     {
       "rank": 64,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1642601792",
-      "name": "The Past Within",
-      "developer": "Rusty Lake",
-      "developerUrl": "https://apps.apple.com/hk/developer/rusty-lake/id979777164?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bb/2c/df/bb2cdff2-5289-a7b8-da79-4b7323917d16/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/the-past-within/id1642601792?uo=2",
-      "price": {
-        "amount": 8,
-        "currency": "HKD",
-        "formatted": "HK$ 8.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2022年11月02日"
-    },
-    {
-      "rank": 65,
-      "previousRank": 90,
-      "rankChange": 25,
+      "previousRank": 62,
+      "rankChange": -2,
       "isNew": false,
-      "appleId": "1622869542",
-      "name": "Kingdom Rush 5: Alliance TD",
-      "developer": "Ironhide S.A.",
-      "developerUrl": "https://apps.apple.com/hk/developer/ironhide-s-a/id558612918?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/ef/da/9cefda68-303c-cafe-63ab-cfc81f0fcea5/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/kingdom-rush-5-alliance-td/id1622869542?uo=2",
-      "price": {
-        "amount": 8,
-        "currency": "HKD",
-        "formatted": "HK$ 8.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2024年07月25日"
-    },
-    {
-      "rank": 66,
-      "previousRank": 36,
-      "rankChange": -30,
-      "isNew": false,
-      "appleId": "6752607219",
-      "name": "Warhammer Survivors",
-      "developer": "Auroch Digital Ltd",
-      "developerUrl": "https://apps.apple.com/hk/developer/auroch-digital-ltd/id580792964?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/1b/e8/6c1be83a-ac9c-dbc1-d649-ca62da11ed99/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/warhammer-survivors/id6752607219?uo=2",
+      "appleId": "1373567447",
+      "name": "Loon",
+      "developer": "Loon Lab Limited",
+      "developerUrl": "https://apps.apple.com/hk/developer/loon-lab-limited/id1631584654?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/b2/2a/30b22a01-92ac-f4f9-c9d0-7d21b56277d2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/loon/id1373567447?uo=2",
       "price": {
         "amount": 58,
         "currency": "HKD",
         "formatted": "HK$ 58.00"
       },
       "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
+        "id": "6002",
+        "name": "工具程式"
       },
-      "releaseDate": "2026年11月10日"
+      "releaseDate": "2018年05月09日"
     },
     {
-      "rank": 67,
-      "previousRank": 95,
-      "rankChange": 28,
+      "rank": 65,
+      "previousRank": 32,
+      "rankChange": -33,
       "isNew": false,
-      "appleId": "449735650",
-      "name": "鱷魚小頑皮愛洗澡",
-      "developer": "Disney",
-      "developerUrl": "https://apps.apple.com/hk/developer/disney/id284888248?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/ef/ad/d1efad5a-c5b2-36c6-a5b9-24b970af9ad1/AppIcon-1x_U007emarketing-0-10-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/%E9%B1%B7%E9%AD%9A%E5%B0%8F%E9%A0%91%E7%9A%AE%E6%84%9B%E6%B4%97%E6%BE%A1/id449735650?uo=2",
+      "appleId": "6788989728",
+      "name": "EasyTier",
+      "developer": "Chengdu Yisitai Technology Co., Ltd.",
+      "developerUrl": "https://apps.apple.com/hk/developer/chengdu-yisitai-technology-co-ltd/id6788989730?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/d2/1f/fbd21f87-f6e1-8f8a-039f-2e63781fdaf3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/easytier/id6788989728?uo=2",
       "price": {
-        "amount": 18,
+        "amount": 8,
         "currency": "HKD",
-        "formatted": "HK$ 18.00"
+        "formatted": "HK$ 8.00"
       },
       "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
+        "id": "6002",
+        "name": "工具程式"
       },
-      "releaseDate": "2011年09月21日"
+      "releaseDate": "2026年08月18日"
     },
     {
-      "rank": 68,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6844616500",
-      "name": "回到民國做老蔣",
-      "developer": "TING-YU ZHANG",
-      "developerUrl": "https://apps.apple.com/hk/developer/ting-yu-zhang/id6840534449?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9e/2a/8c/9e2a8ccb-6b6f-5d9b-6534-145847fc98c5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/%E5%9B%9E%E5%88%B0%E6%B0%91%E5%9C%8B%E5%81%9A%E8%80%81%E8%94%A3/id6844616500?uo=2",
-      "price": {
-        "amount": 18,
-        "currency": "HKD",
-        "formatted": "HK$ 18.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2026年12月11日"
-    },
-    {
-      "rank": 69,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6547834967",
-      "name": "動物森友會 口袋露營廣場 集合版",
-      "developer": "Nintendo Co., Ltd.",
-      "developerUrl": "https://apps.apple.com/hk/developer/nintendo-co-ltd/id1062496488?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/2d/5c/8e2d5cb5-de9a-4f0b-618d-696159bb922c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/%E5%8B%95%E7%89%A9%E6%A3%AE%E5%8F%8B%E6%9C%83-%E5%8F%A3%E8%A2%8B%E9%9C%B2%E7%87%9F%E5%BB%A3%E5%A0%B4-%E9%9B%86%E5%90%88%E7%89%88/id6547834967?uo=2",
-      "price": {
-        "amount": 118,
-        "currency": "HKD",
-        "formatted": "HK$ 118.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2024年12月02日"
-    },
-    {
-      "rank": 70,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1439187947",
-      "name": "Rebel Inc. (反叛公司)",
-      "developer": "Ndemic Creations",
-      "developerUrl": "https://apps.apple.com/hk/developer/ndemic-creations/id525818842?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/d6/9c/bed69cd0-23ed-b1ef-4988-4a637d29be7e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/rebel-inc-%E5%8F%8D%E5%8F%9B%E5%85%AC%E5%8F%B8/id1439187947?uo=2",
-      "price": {
-        "amount": 18,
-        "currency": "HKD",
-        "formatted": "HK$ 18.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2018年12月04日"
-    },
-    {
-      "rank": 71,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1361473095",
-      "name": "MuseDash",
-      "developer": "peropero",
-      "developerUrl": "https://apps.apple.com/hk/developer/peropero/id1570029021?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/81/e9/3b81e957-e549-4918-07d0-31ebe8c5457c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/musedash/id1361473095?uo=2",
-      "price": {
-        "amount": 23,
-        "currency": "HKD",
-        "formatted": "HK$ 23.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2018年06月14日"
-    },
-    {
-      "rank": 72,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
+      "rank": 66,
+      "previousRank": 72,
+      "rankChange": 6,
+      "isNew": false,
       "appleId": "497716362",
       "name": "TonalEnergy 調音器—節拍器",
       "developer": "TonalEnergy, Inc",
@@ -1608,493 +1476,9 @@
       "releaseDate": "2012年02月17日"
     },
     {
-      "rank": 73,
-      "previousRank": 79,
-      "rankChange": 6,
-      "isNew": false,
-      "appleId": "6474194438",
-      "name": "饑荒聯機版",
-      "developer": "Playdigious",
-      "developerUrl": "https://apps.apple.com/hk/developer/playdigious/id1041387229?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/39/a0/63/39a0632d-da7f-0bc4-1ef8-03fe8298013d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/%E9%A5%91%E8%8D%92%E8%81%AF%E6%A9%9F%E7%89%88/id6474194438?uo=2",
-      "price": {
-        "amount": 88,
-        "currency": "HKD",
-        "formatted": "HK$ 88.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2026年07月21日"
-    },
-    {
-      "rank": 74,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "459189186",
-      "name": "機械迷城 (Machinarium)",
-      "developer": "Amanita Design s.r.o.",
-      "developerUrl": "https://apps.apple.com/hk/developer/amanita-design-s-r-o/id423984213?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/36/24/08/3624088e-d974-7fa9-4c12-a1da2cb6ab21/AppIcon-0-0-1x_U007emarketing-0-0-0-10-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/%E6%A9%9F%E6%A2%B0%E8%BF%B7%E5%9F%8E-machinarium/id459189186?uo=2",
-      "price": {
-        "amount": 18,
-        "currency": "HKD",
-        "formatted": "HK$ 18.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2011年09月08日"
-    },
-    {
-      "rank": 75,
-      "previousRank": 45,
-      "rankChange": -30,
-      "isNew": false,
-      "appleId": "6829757012",
-      "name": "Dual Actions",
-      "developer": "JYITECH CO.,LTD",
-      "developerUrl": "https://apps.apple.com/hk/developer/jyitech-co-ltd/id921221683?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/f9/ab/15f9ab7a-f5c0-6b27-c053-9e7df0b52fc6/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/dual-actions/id6829757012?uo=2",
-      "price": {
-        "amount": 18,
-        "currency": "HKD",
-        "formatted": "HK$ 18.00"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "工具程式"
-      },
-      "releaseDate": "2026年12月15日"
-    },
-    {
-      "rank": 76,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6740246950",
-      "name": "花皮 - 同城约会，无面具社交，解压释放正念素颜",
-      "developer": "燕芳 罗",
-      "developerUrl": "https://apps.apple.com/hk/developer/%E7%87%95%E8%8A%B3-%E7%BD%97/id1782631463?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/97/b0/81/97b0810b-a2b3-8a8a-72bb-2dfb890a4e6f/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/%E8%8A%B1%E7%9A%AE-%E5%90%8C%E5%9F%8E%E7%BA%A6%E4%BC%9A-%E6%97%A0%E9%9D%A2%E5%85%B7%E7%A4%BE%E4%BA%A4-%E8%A7%A3%E5%8E%8B%E9%87%8A%E6%94%BE%E6%AD%A3%E5%BF%B5%E7%B4%A0%E9%A2%9C/id6740246950?uo=2",
-      "price": {
-        "amount": 8,
-        "currency": "HKD",
-        "formatted": "HK$ 8.00"
-      },
-      "primaryCategory": {
-        "id": "6005",
-        "name": "社交網絡"
-      },
-      "releaseDate": "2025年01月09日"
-    },
-    {
-      "rank": 77,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "623592465",
-      "name": "Heads Up!",
-      "developer": "Warner Bros.",
-      "developerUrl": "https://apps.apple.com/hk/developer/warner-bros/id298372283?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/91/61/8b91614a-6227-d268-8d57-2832fe97e173/AppIconWinter-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/heads-up/id623592465?uo=2",
-      "price": {
-        "amount": 18,
-        "currency": "HKD",
-        "formatted": "HK$ 18.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2013年05月06日"
-    },
-    {
-      "rank": 78,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1248033433",
-      "name": "王國保衛戰：復仇",
-      "developer": "Ironhide S.A.",
-      "developerUrl": "https://apps.apple.com/hk/developer/ironhide-s-a/id558612918?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/66/62/01/666201aa-e45a-8557-dab6-75aa886dc323/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/%E7%8E%8B%E5%9C%8B%E4%BF%9D%E8%A1%9B%E6%88%B0-%E5%BE%A9%E4%BB%87/id1248033433?uo=2",
-      "price": {
-        "amount": 8,
-        "currency": "HKD",
-        "formatted": "HK$ 8.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2018年11月22日"
-    },
-    {
-      "rank": 79,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "479431697",
-      "name": "CHRONO TRIGGER (Upgrade Ver.)",
-      "developer": "SQUARE ENIX",
-      "developerUrl": "https://apps.apple.com/hk/developer/square-enix/id300186801?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/cb/a9/07/cba90727-83dc-9913-527f-ee4207f7b112/AppIcon-0-0-1x_U007emarketing-0-0-0-5-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/chrono-trigger-upgrade-ver/id479431697?uo=2",
-      "price": {
-        "amount": 38,
-        "currency": "HKD",
-        "formatted": "HK$ 38.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2011年12月08日"
-    },
-    {
-      "rank": 80,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6746705608",
-      "name": "AutoSnore: 鼾聲記錄工具",
-      "developer": "Tantsissa",
-      "developerUrl": "https://apps.apple.com/hk/developer/tantsissa/id861650887?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/f6/95/b3f69583-5d59-be31-99b4-92228ea153b3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/autosnore-%E9%BC%BE%E8%81%B2%E8%A8%98%E9%8C%84%E5%B7%A5%E5%85%B7/id6746705608?uo=2",
-      "price": {
-        "amount": 38,
-        "currency": "HKD",
-        "formatted": "HK$ 38.00"
-      },
-      "primaryCategory": {
-        "id": "6020",
-        "name": "醫藥"
-      },
-      "releaseDate": "2025年11月02日"
-    },
-    {
-      "rank": 81,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6752695239",
-      "name": "飛空艇探險物語",
-      "developer": "Kairosoft Co.,Ltd",
-      "developerUrl": "https://apps.apple.com/hk/developer/kairosoft-co-ltd/id381477233?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/04/dd/4704dde2-17bc-199d-0ca2-073de308465b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/%E9%A3%9B%E7%A9%BA%E8%89%87%E6%8E%A2%E9%9A%AA%E7%89%A9%E8%AA%9E/id6752695239?uo=2",
-      "price": {
-        "amount": 58,
-        "currency": "HKD",
-        "formatted": "HK$ 58.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2026年02月11日"
-    },
-    {
-      "rank": 82,
-      "previousRank": 78,
-      "rankChange": -4,
-      "isNew": false,
-      "appleId": "1456547302",
-      "name": "A Dance of Fire and Ice",
-      "developer": "7th Beat Games S.A.C.",
-      "developerUrl": "https://apps.apple.com/hk/developer/7th-beat-games-s-a-c/id470825548?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/fa/92/a8fa92f5-1ee6-b652-c69c-e08822122c7d/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/a-dance-of-fire-and-ice/id1456547302?uo=2",
-      "price": {
-        "amount": 18,
-        "currency": "HKD",
-        "formatted": "HK$ 18.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2019年04月22日"
-    },
-    {
-      "rank": 83,
-      "previousRank": 55,
-      "rankChange": -28,
-      "isNew": false,
-      "appleId": "6447090616",
-      "name": "Whisper Notes: 逐字稿語音筆記、AI錄音轉文字",
-      "developer": "SmashMelon LLC",
-      "developerUrl": "https://apps.apple.com/hk/developer/smashmelon-llc/id1895995887?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/9f/88/339f8852-3828-7769-306f-fe886445b033/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/whisper-notes-%E9%80%90%E5%AD%97%E7%A8%BF%E8%AA%9E%E9%9F%B3%E7%AD%86%E8%A8%98-ai%E9%8C%84%E9%9F%B3%E8%BD%89%E6%96%87%E5%AD%97/id6447090616?uo=2",
-      "price": {
-        "amount": 38,
-        "currency": "HKD",
-        "formatted": "HK$ 38.00"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "生產力"
-      },
-      "releaseDate": "2023年04月04日"
-    },
-    {
-      "rank": 84,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6449748961",
-      "name": "DEATH STRANDING DIRECTOR'S CUT",
-      "developer": "505 Games (US), Inc.",
-      "developerUrl": "https://apps.apple.com/hk/developer/505-games-us-inc/id392990484?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/21/46/5221468f-2c43-80c3-a117-84de564442d9/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/death-stranding-directors-cut/id6449748961?uo=2",
-      "price": {
-        "amount": 288,
-        "currency": "HKD",
-        "formatted": "HK$ 288.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2024年01月29日"
-    },
-    {
-      "rank": 85,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1459520638",
-      "name": "Wingspan: The Board Game",
-      "developer": "Monster Couch",
-      "developerUrl": "https://apps.apple.com/hk/developer/monster-couch/id1444305232?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/62/1f/84621f25-bf2c-4854-78e0-764f360f9b89/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/wingspan-the-board-game/id1459520638?uo=2",
-      "price": {
-        "amount": 33,
-        "currency": "HKD",
-        "formatted": "HK$ 33.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2021年07月20日"
-    },
-    {
-      "rank": 86,
-      "previousRank": 57,
-      "rankChange": -29,
-      "isNew": false,
-      "appleId": "1234266367",
-      "name": "iDrumTune Precision Drum Tuner",
-      "developer": "RT Sixty Ltd",
-      "developerUrl": "https://apps.apple.com/hk/developer/rt-sixty-ltd/id509606275?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4f/47/80/4f4780c8-41a3-d1b2-7ba6-cbfef5b7bb8e/AppIcon-0-0-1x_U007epad-0-1-85-220.jpeg/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/idrumtune-precision-drum-tuner/id1234266367?uo=2",
-      "price": {
-        "amount": 98,
-        "currency": "HKD",
-        "formatted": "HK$ 98.00"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "音樂"
-      },
-      "releaseDate": "2017年05月31日"
-    },
-    {
-      "rank": 87,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6448352407",
-      "name": "Unboxing the Cryptic Killer",
-      "developer": "Eleven Products Sp. z o.o.",
-      "developerUrl": "https://apps.apple.com/hk/developer/eleven-products-sp-z-o-o/id1040907730?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/09/9a/33099a64-2396-9c64-d690-078a48574958/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/unboxing-the-cryptic-killer/id6448352407?uo=2",
-      "price": {
-        "amount": 18,
-        "currency": "HKD",
-        "formatted": "HK$ 18.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2023年05月02日"
-    },
-    {
-      "rank": 88,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1176797391",
-      "name": "Carrier Landing HD",
-      "developer": "畅 刘",
-      "developerUrl": "https://apps.apple.com/hk/developer/%E7%95%85-%E5%88%98/id383381901?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9a/ef/a9/9aefa9a7-767e-34e2-db79-1c3dcd411107/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/carrier-landing-hd/id1176797391?uo=2",
-      "price": {
-        "amount": 18,
-        "currency": "HKD",
-        "formatted": "HK$ 18.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2016年11月16日"
-    },
-    {
-      "rank": 89,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "736683061",
-      "name": "A Dark Room",
-      "developer": "Amirali Rajan",
-      "developerUrl": "https://apps.apple.com/hk/developer/amirali-rajan/id736683064?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/50/51/86505156-60f6-0893-2950-dbd7c78003fc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/a-dark-room/id736683061?uo=2",
-      "price": {
-        "amount": 18,
-        "currency": "HKD",
-        "formatted": "HK$ 18.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2013年11月07日"
-    },
-    {
-      "rank": 90,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1108475553",
-      "name": "Jade Empire™: Special Edition",
-      "developer": "Aspyr Media, Inc.",
-      "developerUrl": "https://apps.apple.com/hk/developer/aspyr-media-inc/id296399696?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple71/v4/11/e3/70/11e3704c-0b9a-1229-6ccf-18e54d3c9cac/mzl.egfyuklq.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/jade-empire-special-edition/id1108475553?uo=2",
-      "price": {
-        "amount": 18,
-        "currency": "HKD",
-        "formatted": "HK$ 18.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2016年10月05日"
-    },
-    {
-      "rank": 91,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6458877203",
-      "name": "Harvest Moon: Home Sweet Home",
-      "developer": "Natsume Inc.",
-      "developerUrl": "https://apps.apple.com/hk/developer/natsume-inc/id325350385?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/89/e5/7c89e5d7-c38a-a6d7-317d-2365cc3faa13/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/harvest-moon-home-sweet-home/id6458877203?uo=2",
-      "price": {
-        "amount": 148,
-        "currency": "HKD",
-        "formatted": "HK$ 148.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2024年08月22日"
-    },
-    {
-      "rank": 92,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "582565862",
-      "name": "Power Of Numbers",
-      "developer": "Power of Numbers Academy (S) Pte Ltd",
-      "developerUrl": "https://apps.apple.com/hk/developer/power-of-numbers-academy-s-pte-ltd/id582565865?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/b6/fb/ce/b6fbce8f-1cc6-d687-925d-3db493206148/AppIcon-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-4.jpeg/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/power-of-numbers/id582565862?uo=2",
-      "price": {
-        "amount": 18,
-        "currency": "HKD",
-        "formatted": "HK$ 18.00"
-      },
-      "primaryCategory": {
-        "id": "6013",
-        "name": "健康與健身"
-      },
-      "releaseDate": "2012年12月08日"
-    },
-    {
-      "rank": 93,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6758880731",
-      "name": "肛需 - 提肛训练助手",
-      "developer": "Orris",
-      "developerUrl": "https://apps.apple.com/hk/developer/orris/id1803051758?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/83/cb/fa/83cbfa11-9fbf-d123-f4d9-99bcc316f76a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/%E8%82%9B%E9%9C%80-%E6%8F%90%E8%82%9B%E8%AE%AD%E7%BB%83%E5%8A%A9%E6%89%8B/id6758880731?uo=2",
-      "price": {
-        "amount": 8,
-        "currency": "HKD",
-        "formatted": "HK$ 8.00"
-      },
-      "primaryCategory": {
-        "id": "6013",
-        "name": "健康與健身"
-      },
-      "releaseDate": "2026年02月15日"
-    },
-    {
-      "rank": 94,
-      "previousRank": 67,
-      "rankChange": -27,
-      "isNew": false,
-      "appleId": "6502623166",
-      "name": "金武江湖 - 單機金庸群俠傳復刻",
-      "developer": "Suzhou Sweet potato network technology Co.,Ltd",
-      "developerUrl": "https://apps.apple.com/hk/developer/suzhou-sweet-potato-network-technology-co-ltd/id1662189880?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/72/6a/a0726aff-fe41-d4f2-9350-960243ac9d49/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/%E9%87%91%E6%AD%A6%E6%B1%9F%E6%B9%96-%E5%96%AE%E6%A9%9F%E9%87%91%E5%BA%B8%E7%BE%A4%E4%BF%A0%E5%82%B3%E5%BE%A9%E5%88%BB/id6502623166?uo=2",
-      "price": {
-        "amount": 2,
-        "currency": "HKD",
-        "formatted": "HK$ 2.00"
-      },
-      "primaryCategory": {
-        "id": "6014",
-        "name": "遊戲"
-      },
-      "releaseDate": "2024年05月31日"
-    },
-    {
-      "rank": 95,
-      "previousRank": 68,
-      "rankChange": -27,
+      "rank": 67,
+      "previousRank": 95,
+      "rankChange": 28,
       "isNew": false,
       "appleId": "6785550835",
       "name": "LomoHi 菲林相機",
@@ -2114,9 +1498,9 @@
       "releaseDate": "2026年07月07日"
     },
     {
-      "rank": 96,
-      "previousRank": 72,
-      "rankChange": -24,
+      "rank": 68,
+      "previousRank": 96,
+      "rankChange": 28,
       "isNew": false,
       "appleId": "578665578",
       "name": "《Threema》- 安全即時通訊工具",
@@ -2136,16 +1520,500 @@
       "releaseDate": "2012年12月28日"
     },
     {
-      "rank": 97,
-      "previousRank": 73,
-      "rankChange": -24,
+      "rank": 69,
+      "previousRank": 21,
+      "rankChange": -48,
       "isNew": false,
-      "appleId": "6742472194",
-      "name": "鬼谷八荒 Tale of Immortal",
-      "developer": "WENXIN Games",
-      "developerUrl": "https://apps.apple.com/hk/developer/wenxin-games/id1798608213?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/10/cc/5c10cc42-6c03-a3e1-4edb-09c0a72627ec/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/%E9%AC%BC%E8%B0%B7%E5%85%AB%E8%8D%92-tale-of-immortal/id6742472194?uo=2",
+      "appleId": "6468845068",
+      "name": "GTA: San Andreas – 最終版",
+      "developer": "Rockstar Games",
+      "developerUrl": "https://apps.apple.com/hk/developer/rockstar-games/id330049731?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/40/e0/b1/40e0b18c-4b67-dccf-46e3-fd558202adad/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/gta-san-andreas-%E6%9C%80%E7%B5%82%E7%89%88/id6468845068?uo=2",
+      "price": {
+        "amount": 158,
+        "currency": "HKD",
+        "formatted": "HK$ 158.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2023年12月14日"
+    },
+    {
+      "rank": 70,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "564730202",
+      "name": "Money Manager (Remove Ads)",
+      "developer": "Realbyte Inc.",
+      "developerUrl": "https://apps.apple.com/hk/developer/realbyte-inc/id560481813?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/6d/a6/336da6ef-c7ea-48a4-8061-671d3bae2f8d/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/money-manager-remove-ads/id564730202?uo=2",
+      "price": {
+        "amount": 48,
+        "currency": "HKD",
+        "formatted": "HK$ 48.00"
+      },
+      "primaryCategory": {
+        "id": "6015",
+        "name": "理財"
+      },
+      "releaseDate": "2012年10月03日"
+    },
+    {
+      "rank": 71,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6840534798",
+      "name": "我要渡劫 一劍登仙",
+      "developer": "TING-YU ZHANG",
+      "developerUrl": "https://apps.apple.com/hk/developer/ting-yu-zhang/id6840534449?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/55/f1/2555f1bb-d955-b2a3-b55c-89cbf991c863/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/%E6%88%91%E8%A6%81%E6%B8%A1%E5%8A%AB-%E4%B8%80%E5%8A%8D%E7%99%BB%E4%BB%99/id6840534798?uo=2",
+      "price": {
+        "amount": 18,
+        "currency": "HKD",
+        "formatted": "HK$ 18.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2026年12月03日"
+    },
+    {
+      "rank": 72,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1424977227",
+      "name": "Titan Quest HD",
+      "developer": "THQ Nordic Mobile GmbH",
+      "developerUrl": "https://apps.apple.com/hk/developer/thq-nordic-mobile-gmbh/id316574911?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bb/78/71/bb787134-f846-22e1-5112-f3df38453b1d/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/titan-quest-hd/id1424977227?uo=2",
+      "price": {
+        "amount": 8,
+        "currency": "HKD",
+        "formatted": "HK$ 8.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2018年11月07日"
+    },
+    {
+      "rank": 73,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6755103808",
+      "name": "VoidLink - Extreme",
+      "developer": "伟敏 张",
+      "developerUrl": "https://apps.apple.com/hk/developer/%E4%BC%9F%E6%95%8F-%E5%BC%A0/id1802519759?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2b/be/ea/2bbeea85-7b14-8c25-ff7d-9ca949959854/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/voidlink-extreme/id6755103808?uo=2",
+      "price": {
+        "amount": 15,
+        "currency": "HKD",
+        "formatted": "HK$ 15.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2025年11月20日"
+    },
+    {
+      "rank": 74,
+      "previousRank": 39,
+      "rankChange": -35,
+      "isNew": false,
+      "appleId": "6833548041",
+      "name": "Zombies Aren't Real",
+      "developer": "Jordan O'Leary",
+      "developerUrl": "https://apps.apple.com/hk/developer/jordan-oleary/id1875617636?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/9f/15/a29f1542-ad01-b438-2ba0-238c0a526f23/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/zombies-arent-real/id6833548041?uo=2",
+      "price": {
+        "amount": 38,
+        "currency": "HKD",
+        "formatted": "HK$ 38.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2026年11月23日"
+    },
+    {
+      "rank": 75,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6738342400",
+      "name": "Tampermonkey",
+      "developer": "Jan Biniok",
+      "developerUrl": "https://apps.apple.com/hk/developer/jan-biniok/id1482490088?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/9e/84/739e845c-3970-0174-ffef-75ec375a6706/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/tampermonkey/id6738342400?uo=2",
+      "price": {
+        "amount": 22,
+        "currency": "HKD",
+        "formatted": "HK$ 22.00"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "生產力"
+      },
+      "releaseDate": "2024年11月18日"
+    },
+    {
+      "rank": 76,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "824305459",
+      "name": "Papa's Freezeria To Go!",
+      "developer": "Flipline Studios",
+      "developerUrl": "https://apps.apple.com/hk/developer/flipline-studios/id514634238?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/44/d1/bb/44d1bb03-8871-ff83-c212-5c55b0f335a6/AppIcon-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-6.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/papas-freezeria-to-go/id824305459?uo=2",
+      "price": {
+        "amount": 8,
+        "currency": "HKD",
+        "formatted": "HK$ 8.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2014年02月26日"
+    },
+    {
+      "rank": 77,
+      "previousRank": 41,
+      "rankChange": -36,
+      "isNew": false,
+      "appleId": "6781000861",
+      "name": "Nagram",
+      "developer": "Kitta Co.",
+      "developerUrl": "https://apps.apple.com/hk/developer/kitta-co/id1896674871?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c0/af/a4/c0afa412-3304-b70b-bafa-af303ea8fe8f/Nagram-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/nagram/id6781000861?uo=2",
+      "price": {
+        "amount": 22,
+        "currency": "HKD",
+        "formatted": "HK$ 22.00"
+      },
+      "primaryCategory": {
+        "id": "6005",
+        "name": "社交網絡"
+      },
+      "releaseDate": "2026年08月19日"
+    },
+    {
+      "rank": 78,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6802967717",
+      "name": "Marfusha",
+      "developer": "ACTIVE GAMING MEDIA Inc.",
+      "developerUrl": "https://apps.apple.com/hk/developer/active-gaming-media-inc/id332165816?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/11/54/f9/1154f9b7-329c-a465-c283-7b6bceb6457e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/marfusha/id6802967717?uo=2",
+      "price": {
+        "amount": 45,
+        "currency": "HKD",
+        "formatted": "HK$ 45.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2026年12月16日"
+    },
+    {
+      "rank": 79,
+      "previousRank": 42,
+      "rankChange": -37,
+      "isNew": false,
+      "appleId": "6760401505",
+      "name": "奇幻生活ｉ",
+      "developer": "Level-5 Inc.",
+      "developerUrl": "https://apps.apple.com/hk/developer/level-5-inc/id555947952?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/84/13/5284132b-a8bd-9597-7e06-0f215b501534/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/%E5%A5%87%E5%B9%BB%E7%94%9F%E6%B4%BB%EF%BD%89/id6760401505?uo=2",
+      "price": {
+        "amount": 110,
+        "currency": "HKD",
+        "formatted": "HK$ 110.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2026年08月19日"
+    },
+    {
+      "rank": 80,
+      "previousRank": 45,
+      "rankChange": -35,
+      "isNew": false,
+      "appleId": "6801113954",
+      "name": "Booster Pack Heroes",
+      "developer": "Funday Games ApS",
+      "developerUrl": "https://apps.apple.com/hk/developer/funday-games-aps/id455929771?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2d/a4/a6/2da4a61c-79fc-1e2b-9bb8-10984ea484c7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/booster-pack-heroes/id6801113954?uo=2",
+      "price": {
+        "amount": 38,
+        "currency": "HKD",
+        "formatted": "HK$ 38.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2026年11月10日"
+    },
+    {
+      "rank": 81,
+      "previousRank": 46,
+      "rankChange": -35,
+      "isNew": false,
+      "appleId": "6766557247",
+      "name": "Sky Routes: 航空公司經營",
+      "developer": "Yves Flueckiger",
+      "developerUrl": "https://apps.apple.com/hk/developer/yves-flueckiger/id1895820672?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/78/06/3f/78063f68-eb16-80e0-d396-259d9e0a5596/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/sky-routes-%E8%88%AA%E7%A9%BA%E5%85%AC%E5%8F%B8%E7%B6%93%E7%87%9F/id6766557247?uo=2",
+      "price": {
+        "amount": 8,
+        "currency": "HKD",
+        "formatted": "HK$ 8.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2026年10月19日"
+    },
+    {
+      "rank": 82,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6479307181",
+      "name": "靈體偵測器: 能量、超自然感測雷達",
+      "developer": "Kai Chi Tsao",
+      "developerUrl": "https://apps.apple.com/hk/developer/kai-chi-tsao/id1299477756?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/88/f2/a788f29b-e26b-9000-37ad-ffb743aa3472/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/%E9%9D%88%E9%AB%94%E5%81%B5%E6%B8%AC%E5%99%A8-%E8%83%BD%E9%87%8F-%E8%B6%85%E8%87%AA%E7%84%B6%E6%84%9F%E6%B8%AC%E9%9B%B7%E9%81%94/id6479307181?uo=2",
+      "price": {
+        "amount": 8,
+        "currency": "HKD",
+        "formatted": "HK$ 8.00"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "娛樂"
+      },
+      "releaseDate": "2024年04月09日"
+    },
+    {
+      "rank": 83,
+      "previousRank": 65,
+      "rankChange": -18,
+      "isNew": false,
+      "appleId": "1622869542",
+      "name": "Kingdom Rush 5: Alliance TD",
+      "developer": "Ironhide S.A.",
+      "developerUrl": "https://apps.apple.com/hk/developer/ironhide-s-a/id558612918?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/ef/da/9cefda68-303c-cafe-63ab-cfc81f0fcea5/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/kingdom-rush-5-alliance-td/id1622869542?uo=2",
+      "price": {
+        "amount": 8,
+        "currency": "HKD",
+        "formatted": "HK$ 8.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2024年07月25日"
+    },
+    {
+      "rank": 84,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "491231653",
+      "name": "大富翁 4 Fun",
+      "developer": "SOFTSTAR ENTERTAINMENT INC.",
+      "developerUrl": "https://apps.apple.com/hk/developer/softstar-entertainment-inc/id443885994?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d2/17/05/d21705fa-fa4a-6041-bf59-3f79165d9ab0/AppIcon-1x_U007emarketing-0-6-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/%E5%A4%A7%E5%AF%8C%E7%BF%81-4-fun/id491231653?uo=2",
+      "price": {
+        "amount": 18,
+        "currency": "HKD",
+        "formatted": "HK$ 18.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2012年01月16日"
+    },
+    {
+      "rank": 85,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "972927324",
+      "name": "SweetRing Pro",
+      "developer": "Sweet Tech Ltd.",
+      "developerUrl": "https://apps.apple.com/hk/developer/sweet-tech-ltd/id1080281973?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/55/fa/b0/55fab080-a54e-7c84-542f-928f8d4f2174/AppIconPay-0-0-1x_U007emarketing-0-0-0-5-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/sweetring-pro/id972927324?uo=2",
+      "price": {
+        "amount": 8,
+        "currency": "HKD",
+        "formatted": "HK$ 8.00"
+      },
+      "primaryCategory": {
+        "id": "6005",
+        "name": "社交網絡"
+      },
+      "releaseDate": "2015年07月29日"
+    },
+    {
+      "rank": 86,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1514329124",
+      "name": "Rusted Warfare - RTS",
+      "developer": "Corroding Games",
+      "developerUrl": "https://apps.apple.com/hk/developer/corroding-games/id1514329123?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/58/9a/12/589a129d-5b5c-a960-8dcb-914741607722/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/rusted-warfare-rts/id1514329124?uo=2",
+      "price": {
+        "amount": 22,
+        "currency": "HKD",
+        "formatted": "HK$ 22.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2020年12月10日"
+    },
+    {
+      "rank": 87,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6809192550",
+      "name": "榮冠高中足球物語",
+      "developer": "Walking Technology Inc",
+      "developerUrl": "https://apps.apple.com/hk/developer/walking-technology-inc/id1733024502?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/97/a5/e1/97a5e1c3-a776-b8f8-2bb2-76f2e3ab6f97/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/%E6%A6%AE%E5%86%A0%E9%AB%98%E4%B8%AD%E8%B6%B3%E7%90%83%E7%89%A9%E8%AA%9E/id6809192550?uo=2",
+      "price": {
+        "amount": 38,
+        "currency": "HKD",
+        "formatted": "HK$ 38.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2026年09月09日"
+    },
+    {
+      "rank": 88,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6443723657",
+      "name": "filmhwa (필름화) - 화민 필터",
+      "developer": "ARTTIC CO., LTD.",
+      "developerUrl": "https://apps.apple.com/hk/developer/arttic-co-ltd/id1648723381?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e7/62/71/e7627198-c51b-8396-ff60-1fae1491f70e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/filmhwa-%ED%95%84%EB%A6%84%ED%99%94-%ED%99%94%EB%AF%BC-%ED%95%84%ED%84%B0/id6443723657?uo=2",
+      "price": {
+        "amount": 22,
+        "currency": "HKD",
+        "formatted": "HK$ 22.00"
+      },
+      "primaryCategory": {
+        "id": "6008",
+        "name": "相片與影片"
+      },
+      "releaseDate": "2023年03月15日"
+    },
+    {
+      "rank": 89,
+      "previousRank": 37,
+      "rankChange": -52,
+      "isNew": false,
+      "appleId": "6504841512",
+      "name": "Halls of Torment: Premium",
+      "developer": "Erabit Studios",
+      "developerUrl": "https://apps.apple.com/hk/developer/erabit-studios/id1611119800?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6f/e0/5a/6fe05a09-dd4a-c04d-f1d7-6fa278111f59/AppIcon-1x_U007emarketing-0-8-0-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/halls-of-torment-premium/id6504841512?uo=2",
+      "price": {
+        "amount": 18,
+        "currency": "HKD",
+        "formatted": "HK$ 18.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2024年10月10日"
+    },
+    {
+      "rank": 90,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "485246824",
+      "name": "Cytus",
+      "developer": "Rayark International Limited",
+      "developerUrl": "https://apps.apple.com/hk/developer/rayark-international-limited/id483529071?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/20/41/2d/20412d6e-cccc-58dd-0885-741006817c7b/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/cytus/id485246824?uo=2",
+      "price": {
+        "amount": 18,
+        "currency": "HKD",
+        "formatted": "HK$ 18.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2012年01月12日"
+    },
+    {
+      "rank": 91,
+      "previousRank": 40,
+      "rankChange": -51,
+      "isNew": false,
+      "appleId": "763692274",
+      "name": "Grand Theft Auto: San Andreas",
+      "developer": "Rockstar Games",
+      "developerUrl": "https://apps.apple.com/hk/developer/rockstar-games/id330049731?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/02/f2/c002f295-cf73-0278-8e73-d8d1f9e7a9af/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/grand-theft-auto-san-andreas/id763692274?uo=2",
       "price": {
         "amount": 58,
         "currency": "HKD",
@@ -2155,29 +2023,205 @@
         "id": "6014",
         "name": "遊戲"
       },
-      "releaseDate": "2025年07月15日"
+      "releaseDate": "2013年12月12日"
     },
     {
-      "rank": 98,
-      "previousRank": 32,
-      "rankChange": -66,
-      "isNew": false,
-      "appleId": "6752803014",
-      "name": "Joguman 日曆",
-      "developer": "Joguman, Inc.",
-      "developerUrl": "https://apps.apple.com/hk/developer/joguman-inc/id1761805019?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/aa/2d/d5aa2d93-141c-52ca-5687-b3437438f20f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/hk/app/joguman-%E6%97%A5%E6%9B%86/id6752803014?uo=2",
+      "rank": 92,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "507937883",
+      "name": "THE KING OF FIGHTERS-i 2012",
+      "developer": "SNK CORPORATION",
+      "developerUrl": "https://apps.apple.com/hk/developer/snk-corporation/id343539874?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/56/ea/8d/56ea8dca-43ef-d71f-876c-366c586fb095/AppIcon-1x_U007emarketing-0-7-0-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/the-king-of-fighters-i-2012/id507937883?uo=2",
+      "price": {
+        "amount": 22,
+        "currency": "HKD",
+        "formatted": "HK$ 22.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2014年09月11日"
+    },
+    {
+      "rank": 93,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "415592340",
+      "name": "聖經工具(和合本修訂版)",
+      "developer": "TouchUtility.com",
+      "developerUrl": "https://apps.apple.com/hk/developer/touchutility-com/id299021912?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/c1/f7/0e/c1f70ebc-6cda-a569-1c42-87ba366e7d0f/AppIcon-0-0-1x_U007emarketing-0-0-0-4-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/%E8%81%96%E7%B6%93%E5%B7%A5%E5%85%B7-%E5%92%8C%E5%90%88%E6%9C%AC%E4%BF%AE%E8%A8%82%E7%89%88/id415592340?uo=2",
+      "price": {
+        "amount": 48,
+        "currency": "HKD",
+        "formatted": "HK$ 48.00"
+      },
+      "primaryCategory": {
+        "id": "6006",
+        "name": "參考"
+      },
+      "releaseDate": "2011年01月31日"
+    },
+    {
+      "rank": 94,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "727544019",
+      "name": "SK26: Street Kart Racing Game",
+      "developer": "FCP Ltd",
+      "developerUrl": "https://apps.apple.com/hk/developer/fcp-ltd/id555490896?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/f4/d7/f0f4d7e4-a5bc-3fdc-0e1b-e388ff0e9ee4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/sk26-street-kart-racing-game/id727544019?uo=2",
+      "price": {
+        "amount": 22,
+        "currency": "HKD",
+        "formatted": "HK$ 22.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2019年08月03日"
+    },
+    {
+      "rank": 95,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1533979882",
+      "name": "Northgard",
+      "developer": "Playdigious",
+      "developerUrl": "https://apps.apple.com/hk/developer/playdigious/id1041387229?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ae/4a/31/ae4a3114-091d-169e-ddbc-9275a47684fe/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/northgard/id1533979882?uo=2",
+      "price": {
+        "amount": 68,
+        "currency": "HKD",
+        "formatted": "HK$ 68.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2021年04月13日"
+    },
+    {
+      "rank": 96,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1098669497",
+      "name": "Frequency Sound Generator 頻率聲波發生器",
+      "developer": "Aleksandar Mlazev",
+      "developerUrl": "https://apps.apple.com/hk/developer/aleksandar-mlazev/id1093798140?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/02/58/d8/0258d84d-1bd9-018c-90b6-7bbe3cef475a/mzl.rakgdwxb.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/frequency-sound-generator-%E9%A0%BB%E7%8E%87%E8%81%B2%E6%B3%A2%E7%99%BC%E7%94%9F%E5%99%A8/id1098669497?uo=2",
+      "price": {
+        "amount": 8,
+        "currency": "HKD",
+        "formatted": "HK$ 8.00"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "工具程式"
+      },
+      "releaseDate": "2016年04月05日"
+    },
+    {
+      "rank": 97,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6840534447",
+      "name": "棒球人生：傳奇之路",
+      "developer": "TING-YU ZHANG",
+      "developerUrl": "https://apps.apple.com/hk/developer/ting-yu-zhang/id6840534449?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f7/c9/66/f7c96675-850e-d258-859f-f1fb81848c8a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/%E6%A3%92%E7%90%83%E4%BA%BA%E7%94%9F-%E5%82%B3%E5%A5%87%E4%B9%8B%E8%B7%AF/id6840534447?uo=2",
       "price": {
         "amount": 18,
         "currency": "HKD",
         "formatted": "HK$ 18.00"
       },
       "primaryCategory": {
-        "id": "6012",
-        "name": "生活風格"
+        "id": "6014",
+        "name": "遊戲"
       },
-      "releaseDate": "2025年12月09日"
+      "releaseDate": "2026年12月05日"
+    },
+    {
+      "rank": 98,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6823622726",
+      "name": "Tunexa",
+      "developer": "Omily Labs Ltd",
+      "developerUrl": "https://apps.apple.com/hk/developer/omily-labs-ltd/id6785676609?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/49/f7/3849f73d-7c0e-54b6-a05a-17bab58cf089/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/tunexa/id6823622726?uo=2",
+      "price": {
+        "amount": 2,
+        "currency": "HKD",
+        "formatted": "HK$ 2.00"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "音樂"
+      },
+      "releaseDate": "2026年11月20日"
+    },
+    {
+      "rank": 99,
+      "previousRank": 78,
+      "rankChange": -21,
+      "isNew": false,
+      "appleId": "1248033433",
+      "name": "王國保衛戰：復仇",
+      "developer": "Ironhide S.A.",
+      "developerUrl": "https://apps.apple.com/hk/developer/ironhide-s-a/id558612918?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/66/62/01/666201aa-e45a-8557-dab6-75aa886dc323/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/%E7%8E%8B%E5%9C%8B%E4%BF%9D%E8%A1%9B%E6%88%B0-%E5%BE%A9%E4%BB%87/id1248033433?uo=2",
+      "price": {
+        "amount": 8,
+        "currency": "HKD",
+        "formatted": "HK$ 8.00"
+      },
+      "primaryCategory": {
+        "id": "6014",
+        "name": "遊戲"
+      },
+      "releaseDate": "2018年11月22日"
+    },
+    {
+      "rank": 100,
+      "previousRank": 54,
+      "rankChange": -46,
+      "isNew": false,
+      "appleId": "6822194774",
+      "name": "TypeDraw: Your Notebook",
+      "developer": "Trautmann & Dorre GbR Shaped Agency",
+      "developerUrl": "https://apps.apple.com/hk/developer/trautmann-dorre-gbr-shaped-agency/id1784286059?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/3d/57/4a3d5707-ae63-a3bd-552d-0439a2ecbd38/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/hk/app/typedraw-your-notebook/id6822194774?uo=2",
+      "price": {
+        "amount": 38,
+        "currency": "HKD",
+        "formatted": "HK$ 38.00"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "生產力"
+      },
+      "releaseDate": "2026年10月20日"
     }
   ]
 }

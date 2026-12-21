@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "snapshotDate": "2026-12-20",
-  "collectedAt": "2026-12-20T05:58:45.026Z",
-  "sourceUpdatedAt": "2026-12-19T21:58:44-07:00",
+  "snapshotDate": "2026-12-21",
+  "collectedAt": "2026-12-21T07:00:48.099Z",
+  "sourceUpdatedAt": "2026-12-20T23:00:47-07:00",
   "source": "Apple iTunes RSS",
   "sourceUrl": "https://itunes.apple.com/fr/rss/toppaidapplications/limit=100/genre=6011/json",
   "chartType": "paid",
@@ -17,16 +17,38 @@
     "name": "音乐"
   },
   "requestedLimit": 100,
-  "expectedCount": 97,
-  "actualCount": 97,
+  "expectedCount": 99,
+  "actualCount": 99,
   "status": "complete",
   "issues": [],
-  "previousSnapshotDate": "2026-12-19",
+  "previousSnapshotDate": "2026-12-20",
   "apps": [
     {
       "rank": 1,
-      "previousRank": 4,
-      "rankChange": 3,
+      "previousRank": 10,
+      "rankChange": 9,
+      "isNew": false,
+      "appleId": "6848137130",
+      "name": "YourPod",
+      "developer": "Aaron Strickland",
+      "developerUrl": "https://apps.apple.com/fr/developer/aaron-strickland/id592954953?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/d3/ca/f0d3cae1-2b77-e01b-717c-0e5b29008636/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/yourpod/id6848137130?uo=2",
+      "price": {
+        "amount": 1.99,
+        "currency": "EUR",
+        "formatted": "1,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "17 17 2026"
+    },
+    {
+      "rank": 2,
+      "previousRank": 1,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "298206806",
       "name": "iReal Pro",
@@ -46,31 +68,9 @@
       "releaseDate": "2 02 2008"
     },
     {
-      "rank": 2,
-      "previousRank": 2,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "6759580674",
-      "name": "Sheeran Looper",
-      "developer": "InTime Audio Ltd",
-      "developerUrl": "https://apps.apple.com/fr/developer/intime-audio-ltd/id1879631133?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b8/d9/9a/b8d99a21-45cf-7467-8d56-7d8ac91abefe/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/sheeran-looper/id6759580674?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "EUR",
-        "formatted": "5,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "14 14 2026"
-    },
-    {
       "rank": 3,
-      "previousRank": 13,
-      "rankChange": 10,
+      "previousRank": 3,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1449584007",
       "name": "Koala Sampler • Beat Maker",
@@ -94,50 +94,6 @@
       "previousRank": 6,
       "rankChange": 2,
       "isNew": false,
-      "appleId": "6828347986",
-      "name": "Ripple Player",
-      "developer": "Recital Records Ltd",
-      "developerUrl": "https://apps.apple.com/fr/developer/recital-records-ltd/id6828347988?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/68/a0/1d68a0c5-2502-9b25-44f9-41d9d9602c6d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/ripple-player/id6828347986?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "EUR",
-        "formatted": "5,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "16 16 2026"
-    },
-    {
-      "rank": 5,
-      "previousRank": 10,
-      "rankChange": 5,
-      "isNew": false,
-      "appleId": "400666114",
-      "name": "Guitar Pro",
-      "developer": "Arobas Music",
-      "developerUrl": "https://apps.apple.com/fr/developer/arobas-music/id400666117?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/6f/b1/4d6fb1de-cfbb-d508-055b-39a66f9a47e8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/guitar-pro/id400666114?uo=2",
-      "price": {
-        "amount": 7.99,
-        "currency": "EUR",
-        "formatted": "7,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "15 15 2011"
-    },
-    {
-      "rank": 6,
-      "previousRank": 1,
-      "rankChange": -5,
-      "isNew": false,
       "appleId": "1633243177",
       "name": "Ableton Note",
       "developer": "Ableton AG",
@@ -156,9 +112,31 @@
       "releaseDate": "18 18 2022"
     },
     {
-      "rank": 7,
-      "previousRank": 3,
-      "rankChange": -4,
+      "rank": 5,
+      "previousRank": 4,
+      "rankChange": -1,
+      "isNew": false,
+      "appleId": "6828347986",
+      "name": "Ripple Player",
+      "developer": "Recital Records Ltd",
+      "developerUrl": "https://apps.apple.com/fr/developer/recital-records-ltd/id6828347988?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/68/a0/1d68a0c5-2502-9b25-44f9-41d9d9602c6d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/ripple-player/id6828347986?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "EUR",
+        "formatted": "5,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "16 16 2026"
+    },
+    {
+      "rank": 6,
+      "previousRank": 7,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "432850619",
       "name": "FL Studio Mobile",
@@ -178,9 +156,31 @@
       "releaseDate": "21 21 2011"
     },
     {
+      "rank": 7,
+      "previousRank": 29,
+      "rankChange": 22,
+      "isNew": false,
+      "appleId": "1447768809",
+      "name": "Marvis Pro",
+      "developer": "Aditya Rajveer",
+      "developerUrl": "https://apps.apple.com/fr/developer/aditya-rajveer/id882719699?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/2e/e9/0e2ee9e9-238d-341c-cbbc-e2c17f8df3fa/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/marvis-pro/id1447768809?uo=2",
+      "price": {
+        "amount": 12.99,
+        "currency": "EUR",
+        "formatted": "12,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "14 14 2019"
+    },
+    {
       "rank": 8,
-      "previousRank": 5,
-      "rankChange": -3,
+      "previousRank": 8,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6841396712",
       "name": "ipodME: Retro Music Player",
@@ -201,15 +201,15 @@
     },
     {
       "rank": 9,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6817070335",
-      "name": "Deck-Man: Cassette Player",
-      "developer": "Squircle Apps LLP",
-      "developerUrl": "https://apps.apple.com/fr/developer/squircle-apps-llp/id458980813?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c7/86/cf/c786cfdb-1e4e-9da2-457c-9a974c1c704e/deck-man-icon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/deck-man-cassette-player/id6817070335?uo=2",
+      "previousRank": 2,
+      "rankChange": -7,
+      "isNew": false,
+      "appleId": "6759580674",
+      "name": "Sheeran Looper",
+      "developer": "InTime Audio Ltd",
+      "developerUrl": "https://apps.apple.com/fr/developer/intime-audio-ltd/id1879631133?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2f/02/20/2f0220b4-4cd7-24d6-1fbc-22cf946055a7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/sheeran-looper/id6759580674?uo=2",
       "price": {
         "amount": 5.99,
         "currency": "EUR",
@@ -223,162 +223,8 @@
     },
     {
       "rank": 10,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6848137130",
-      "name": "YourPod",
-      "developer": "Aaron Strickland",
-      "developerUrl": "https://apps.apple.com/fr/developer/aaron-strickland/id592954953?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/d3/ca/f0d3cae1-2b77-e01b-717c-0e5b29008636/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/yourpod/id6848137130?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "EUR",
-        "formatted": "1,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "17 17 2026"
-    },
-    {
-      "rank": 11,
-      "previousRank": 54,
-      "rankChange": 43,
-      "isNew": false,
-      "appleId": "6806641850",
-      "name": "Mast pour enceintes SoundTouch",
-      "developer": "Kevalo BE",
-      "developerUrl": "https://apps.apple.com/fr/developer/kevalo-be/id6799481591?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/c2/fa/b8c2fa84-0ddc-3d5f-4634-5db76b4b6e40/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/mast-pour-enceintes-soundtouch/id6806641850?uo=2",
-      "price": {
-        "amount": 3.99,
-        "currency": "EUR",
-        "formatted": "3,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "23 23 2026"
-    },
-    {
-      "rank": 12,
-      "previousRank": 86,
-      "rankChange": 74,
-      "isNew": false,
-      "appleId": "325307477",
-      "name": "AudioTools, dB, Son & Audio",
-      "developer": "Andrew Smith",
-      "developerUrl": "https://apps.apple.com/fr/developer/andrew-smith/id291822462?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/1a/f9/261af96a-8509-1af5-3dd8-bc9cf6f4c9d7/AudioTools_Icons-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/audiotools-db-son-audio/id325307477?uo=2",
-      "price": {
-        "amount": 22.99,
-        "currency": "EUR",
-        "formatted": "22,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "8 08 2009"
-    },
-    {
-      "rank": 13,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "955329386",
-      "name": "play:Sub Music Streamer",
-      "developer": "Michael Hansen",
-      "developerUrl": "https://apps.apple.com/fr/developer/michael-hansen/id955329385?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9e/68/77/9e68773b-69c7-6a4b-69ca-3741c12dfaae/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/play-sub-music-streamer/id955329386?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "EUR",
-        "formatted": "5,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "26 26 2015"
-    },
-    {
-      "rank": 14,
-      "previousRank": 11,
-      "rankChange": -3,
-      "isNew": false,
-      "appleId": "6800616114",
-      "name": "play_music_theory",
-      "developer": "TALA RAE SCHLOSSBERG",
-      "developerUrl": "https://apps.apple.com/fr/developer/tala-rae-schlossberg/id6800616116?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d9/26/ec/d926ec21-7910-4672-b6de-33387b3a9346/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/play-music-theory/id6800616114?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "EUR",
-        "formatted": "1,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "21 21 2026"
-    },
-    {
-      "rank": 15,
-      "previousRank": 14,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "6806721202",
-      "name": "M8 Music Tracker",
-      "developer": "Dirtywave",
-      "developerUrl": "https://apps.apple.com/fr/developer/dirtywave/id1816585443?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/15/91/da/1591da65-8bde-7d80-5f67-89729858222e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/m8-music-tracker/id6806721202?uo=2",
-      "price": {
-        "amount": 34.99,
-        "currency": "EUR",
-        "formatted": "34,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "9 09 2026"
-    },
-    {
-      "rank": 16,
       "previousRank": 17,
-      "rankChange": 1,
-      "isNew": false,
-      "appleId": "1006939067",
-      "name": "KORG iELECTRIBE for iPhone",
-      "developer": "KORG INC.",
-      "developerUrl": "https://apps.apple.com/fr/developer/korg-inc/id363714046?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/0d/93/7c/0d937c08-c381-a502-13bb-1c7919c69955/AppIcon_iPhone-0-0-1x_U007emarketing-0-0-0-6-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/korg-ielectribe-for-iphone/id1006939067?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "EUR",
-        "formatted": "9,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "2 02 2015"
-    },
-    {
-      "rank": 17,
-      "previousRank": 20,
-      "rankChange": 3,
+      "rankChange": 7,
       "isNew": false,
       "appleId": "6832087760",
       "name": "Chord Lab",
@@ -398,20 +244,20 @@
       "releaseDate": "8 08 2026"
     },
     {
-      "rank": 18,
-      "previousRank": 21,
-      "rankChange": 3,
-      "isNew": false,
-      "appleId": "6762268475",
-      "name": "HALion Sonic Play: Workstation",
-      "developer": "Steinberg Media Technologies GmbH",
-      "developerUrl": "https://apps.apple.com/fr/developer/steinberg-media-technologies-gmbh/id316698251?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/be/7c/6fbe7c2a-a25e-2742-718b-c152cf6f8ce1/HSP-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/halion-sonic-play-workstation/id6762268475?uo=2",
+      "rank": 11,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6800738329",
+      "name": "Gealach Echo",
+      "developer": "Tom Power",
+      "developerUrl": "https://apps.apple.com/fr/developer/tom-power/id1629402664?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/43/a6/2f/43a62f13-ab2a-21ed-2680-57cfb8be2d9d/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/gealach-echo/id6800738329?uo=2",
       "price": {
-        "amount": 14.99,
+        "amount": 1.99,
         "currency": "EUR",
-        "formatted": "14,99 €"
+        "formatted": "1,99 €"
       },
       "primaryCategory": {
         "id": "6011",
@@ -420,889 +266,9 @@
       "releaseDate": "3 03 2026"
     },
     {
-      "rank": 19,
-      "previousRank": 22,
-      "rankChange": 3,
-      "isNew": false,
-      "appleId": "459313476",
-      "name": "Tenuto",
-      "developer": "musictheory.net",
-      "developerUrl": "https://apps.apple.com/fr/developer/musictheory-net/id459313479?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/32/65/7f326508-2494-1e8f-7c26-f0a448a8ae2d/AppIcon-0-0-1x_U007epad-0-7-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/tenuto/id459313476?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "EUR",
-        "formatted": "5,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "30 30 2011"
-    },
-    {
-      "rank": 20,
-      "previousRank": 23,
-      "rankChange": 3,
-      "isNew": false,
-      "appleId": "286799607",
-      "name": "Cleartune",
-      "developer": "Bitcount ltd.",
-      "developerUrl": "https://apps.apple.com/fr/developer/bitcount-ltd/id286799610?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/99/ce/b3/99ceb32a-d82c-5d61-fabf-cf9797efec18/AppIcon-1x_U007emarketing-0-7-0-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/cleartune/id286799607?uo=2",
-      "price": {
-        "amount": 3.99,
-        "currency": "EUR",
-        "formatted": "3,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "13 13 2019"
-    },
-    {
-      "rank": 21,
-      "previousRank": 26,
-      "rankChange": 5,
-      "isNew": false,
-      "appleId": "6757758923",
-      "name": "Better ST for Bose SoundTouch",
-      "developer": "骞 张",
-      "developerUrl": "https://apps.apple.com/fr/developer/%E9%AA%9E-%E5%BC%A0/id1868711329?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/cc/f4/4cccf444-f7e6-9e8b-261d-4cceba7720b8/AppIcon_iOS27-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/better-st-for-bose-soundtouch/id6757758923?uo=2",
-      "price": {
-        "amount": 7.99,
-        "currency": "EUR",
-        "formatted": "7,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "6 06 2026"
-    },
-    {
-      "rank": 22,
-      "previousRank": 27,
-      "rankChange": 5,
-      "isNew": false,
-      "appleId": "6759358968",
-      "name": "PadLab - Live Pads",
-      "developer": "DANIEL TIMOTEO ALBANO PRODUCOES LTDA",
-      "developerUrl": "https://apps.apple.com/fr/developer/daniel-timoteo-albano-producoes-ltda/id1878280171?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/9d/c5/f29dc5f8-8a96-cedf-29c9-790ed73fe8fe/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/padlab-live-pads/id6759358968?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "EUR",
-        "formatted": "2,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "20 20 2026"
-    },
-    {
-      "rank": 23,
-      "previousRank": 30,
-      "rankChange": 7,
-      "isNew": false,
-      "appleId": "677356259",
-      "name": "iMPC for iPhone",
-      "developer": "Akai Professional",
-      "developerUrl": "https://apps.apple.com/fr/developer/akai-professional/id373969727?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/d6/5a/51/d65a5152-9f06-6e42-d5b7-c6de48cf4318/AppIcon-0-1x_U007emarketing-85-220-3.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/impc-for-iphone/id677356259?uo=2",
-      "price": {
-        "amount": 7.99,
-        "currency": "EUR",
-        "formatted": "7,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "1 01 2013"
-    },
-    {
-      "rank": 24,
-      "previousRank": 37,
-      "rankChange": 13,
-      "isNew": false,
-      "appleId": "401438496",
-      "name": "TwistedWave Éditeur Audio",
-      "developer": "TwistedWave Software Ltd.",
-      "developerUrl": "https://apps.apple.com/fr/developer/twistedwave-software-ltd/id401438499?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/20/54/132054c7-771a-04c7-df70-8dcda5b93870/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/twistedwave-%C3%A9diteur-audio/id401438496?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "EUR",
-        "formatted": "9,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "8 08 2010"
-    },
-    {
-      "rank": 25,
-      "previousRank": 38,
-      "rankChange": 13,
-      "isNew": false,
-      "appleId": "1039388044",
-      "name": "MusicBuddy Pro: Vinyles & CD",
-      "developer": "Kimico, Ltd.",
-      "developerUrl": "https://apps.apple.com/fr/developer/kimico-ltd/id395149953?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/1d/51/b41d5126-065b-013c-587f-399a9de6c99e/AppIcon-Pro-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/musicbuddy-pro-vinyles-cd/id1039388044?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "EUR",
-        "formatted": "9,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "22 22 2015"
-    },
-    {
-      "rank": 26,
-      "previousRank": 46,
-      "rankChange": 20,
-      "isNew": false,
-      "appleId": "6838704179",
-      "name": "TA Record",
-      "developer": "Twelve Assistant",
-      "developerUrl": "https://apps.apple.com/fr/developer/twelve-assistant/id6838704181?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/9b/30/959b30ad-4439-30f1-ad4f-7522f3176fad/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/ta-record/id6838704179?uo=2",
-      "price": {
-        "amount": 19,
-        "currency": "EUR",
-        "formatted": "19,00 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "29 29 2026"
-    },
-    {
-      "rank": 27,
-      "previousRank": 48,
-      "rankChange": 21,
-      "isNew": false,
-      "appleId": "1207839273",
-      "name": "Cubasis 3 - DAW & Music Studio",
-      "developer": "Steinberg Media Technologies GmbH",
-      "developerUrl": "https://apps.apple.com/fr/developer/steinberg-media-technologies-gmbh/id316698251?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/cf/0a/7ecf0a9f-a621-8eb2-2c81-85ee4d43a864/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/cubasis-3-daw-music-studio/id1207839273?uo=2",
-      "price": {
-        "amount": 29.99,
-        "currency": "EUR",
-        "formatted": "29,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "18 18 2019"
-    },
-    {
-      "rank": 28,
-      "previousRank": 52,
-      "rankChange": 24,
-      "isNew": false,
-      "appleId": "842218231",
-      "name": "Vocal Pitch Monitor",
-      "developer": "Tadao Yamaoka",
-      "developerUrl": "https://apps.apple.com/fr/developer/tadao-yamaoka/id832421013?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/37/0c/7e370c54-90ea-3dee-709d-add79b371332/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/vocal-pitch-monitor/id842218231?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "EUR",
-        "formatted": "1,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "28 28 2014"
-    },
-    {
-      "rank": 29,
-      "previousRank": 53,
-      "rankChange": 24,
-      "isNew": false,
-      "appleId": "1447768809",
-      "name": "Marvis Pro",
-      "developer": "Aditya Rajveer",
-      "developerUrl": "https://apps.apple.com/fr/developer/aditya-rajveer/id882719699?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/2e/e9/0e2ee9e9-238d-341c-cbbc-e2c17f8df3fa/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/marvis-pro/id1447768809?uo=2",
-      "price": {
-        "amount": 12.99,
-        "currency": "EUR",
-        "formatted": "12,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "14 14 2019"
-    },
-    {
-      "rank": 30,
-      "previousRank": 62,
-      "rankChange": 32,
-      "isNew": false,
-      "appleId": "478293637",
-      "name": "Anytune Pro+",
-      "developer": "Anytune Inc.",
-      "developerUrl": "https://apps.apple.com/fr/developer/anytune-inc/id382344236?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/bf/9c/a5bf9c7b-f83d-c727-1bf2-02b37c5221b6/AnytuneAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/anytune-pro/id478293637?uo=2",
-      "price": {
-        "amount": 17.99,
-        "currency": "EUR",
-        "formatted": "17,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "9 09 2011"
-    },
-    {
-      "rank": 31,
-      "previousRank": 65,
-      "rankChange": 34,
-      "isNew": false,
-      "appleId": "308296029",
-      "name": "iStroboSoft",
-      "developer": "Peterson Tuners",
-      "developerUrl": "https://apps.apple.com/fr/developer/peterson-tuners/id308296032?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/95/a1/ce/95a1ce0c-5ffc-e6b2-2acd-af171e24c3fe/AppIcon-1x_U007epad-0-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/istrobosoft/id308296029?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "EUR",
-        "formatted": "9,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "31 31 2009"
-    },
-    {
-      "rank": 32,
-      "previousRank": 88,
-      "rankChange": 56,
-      "isNew": false,
-      "appleId": "573140262",
-      "name": "Cubase iC Pro",
-      "developer": "Steinberg Media Technologies GmbH",
-      "developerUrl": "https://apps.apple.com/fr/developer/steinberg-media-technologies-gmbh/id316698251?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/f0/00/09f00016-b27e-8052-0f5c-f827903d9a3c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/cubase-ic-pro/id573140262?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "EUR",
-        "formatted": "9,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "20 20 2013"
-    },
-    {
-      "rank": 33,
-      "previousRank": 92,
-      "rankChange": 59,
-      "isNew": false,
-      "appleId": "932191687",
-      "name": "KORG Module Pro",
-      "developer": "KORG INC.",
-      "developerUrl": "https://apps.apple.com/fr/developer/korg-inc/id363714046?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/20/30/04203084-4f1c-4b2b-9570-18ca448cefb6/AppIcon-Pro-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/korg-module-pro/id932191687?uo=2",
-      "price": {
-        "amount": 22.99,
-        "currency": "EUR",
-        "formatted": "22,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "27 27 2014"
-    },
-    {
-      "rank": 34,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6761787638",
-      "name": "Fields - Audio Recorder",
-      "developer": "AudioThing Ltd.",
-      "developerUrl": "https://apps.apple.com/fr/developer/audiothing-ltd/id1659941236?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/69/51/04/6951042e-be34-5876-db83-ec194af05da0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/fields-audio-recorder/id6761787638?uo=2",
-      "price": {
-        "amount": 8.99,
-        "currency": "EUR",
-        "formatted": "8,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "12 12 2026"
-    },
-    {
-      "rank": 35,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6777792345",
-      "name": "Blueprint 4-Track",
-      "developer": "MAX B HELGEMO",
-      "developerUrl": "https://apps.apple.com/fr/developer/max-b-helgemo/id6777792347?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/4e/f4/294ef4e6-39a9-a203-0ba9-db779a4fab6e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/blueprint-4-track/id6777792345?uo=2",
-      "price": {
-        "amount": 7.99,
-        "currency": "EUR",
-        "formatted": "7,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "17 17 2026"
-    },
-    {
-      "rank": 36,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1456153507",
-      "name": "Miximum: Smart Playlist Maker",
-      "developer": "Mike Clay",
-      "developerUrl": "https://apps.apple.com/fr/developer/mike-clay/id924491990?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/03/c2/5f/03c25f23-f294-d05d-bf81-65adae6a8e0a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/miximum-smart-playlist-maker/id1456153507?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "EUR",
-        "formatted": "2,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "27 27 2019"
-    },
-    {
-      "rank": 37,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6782250723",
-      "name": "Best Friend for K.O. II",
-      "developer": "Brian Holt",
-      "developerUrl": "https://apps.apple.com/fr/developer/brian-holt/id6782250725?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/6a/db/336adbea-f116-c451-a0b6-92fa9e73b05d/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/best-friend-for-k-o-ii/id6782250723?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "EUR",
-        "formatted": "9,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "3 03 2026"
-    },
-    {
-      "rank": 38,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "655607914",
-      "name": "Drumtune PRO | Drum Tuner",
-      "developer": "EXALTD CO., Limited",
-      "developerUrl": "https://apps.apple.com/fr/developer/exaltd-co-limited/id1554472750?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e9/a6/e4/e9a6e47c-833d-e3aa-d30a-a4f8104e34ca/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/drumtune-pro-drum-tuner/id655607914?uo=2",
-      "price": {
-        "amount": 12.99,
-        "currency": "EUR",
-        "formatted": "12,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "5 05 2013"
-    },
-    {
-      "rank": 39,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1093798141",
-      "name": "Accordeur Chromatique",
-      "developer": "Aleksandar Mlazev",
-      "developerUrl": "https://apps.apple.com/fr/developer/aleksandar-mlazev/id1093798140?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/57/4a/40/574a4004-434d-d248-7524-da14f29e2746/AppIcon-0-1x_U007emarketing-0-85-220-0-7.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/accordeur-chromatique/id1093798141?uo=2",
-      "price": {
-        "amount": 0.99,
-        "currency": "EUR",
-        "formatted": "0,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "25 25 2016"
-    },
-    {
-      "rank": 40,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "300309944",
-      "name": "Bebot - Robot Synth",
-      "developer": "Normalware",
-      "developerUrl": "https://apps.apple.com/fr/developer/normalware/id300309947?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/4c/e4/b4/4ce4b45b-584b-eb23-82a9-2517a4d679c1/mzl.wmvstaye.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/bebot-robot-synth/id300309944?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "EUR",
-        "formatted": "1,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "18 18 2008"
-    },
-    {
-      "rank": 41,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1670829465",
-      "name": "Handy Guitar Lab for B2 FOUR",
-      "developer": "ZOOM Corporation",
-      "developerUrl": "https://apps.apple.com/fr/developer/zoom-corporation/id566291782?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/11/7d/a0/117da0d5-f18e-c001-c9de-028035459343/AppIcon-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/handy-guitar-lab-for-b2-four/id1670829465?uo=2",
-      "price": {
-        "amount": 0.99,
-        "currency": "EUR",
-        "formatted": "0,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "21 21 2023"
-    },
-    {
-      "rank": 42,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "396302174",
-      "name": "Rhythm Sight Reading Trainer",
-      "developer": "Rolfs Apps",
-      "developerUrl": "https://apps.apple.com/fr/developer/rolfs-apps/id376191908?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1a/ad/f7/1aadf799-8f3f-eeec-9fea-065e5c95f2f9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/rhythm-sight-reading-trainer/id396302174?uo=2",
-      "price": {
-        "amount": 3.99,
-        "currency": "EUR",
-        "formatted": "3,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "11 11 2010"
-    },
-    {
-      "rank": 43,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1413887036",
-      "name": "iMPC Pro 2 for iPhone",
-      "developer": "Akai Professional",
-      "developerUrl": "https://apps.apple.com/fr/developer/akai-professional/id373969727?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/83/77/c98377c3-cb41-4add-7c5f-12daa4d640a4/iMPC_Pro_2_iPhone_AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/impc-pro-2-for-iphone/id1413887036?uo=2",
-      "price": {
-        "amount": 14.99,
-        "currency": "EUR",
-        "formatted": "14,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "10 10 2018"
-    },
-    {
-      "rank": 44,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6781631808",
-      "name": "NostalgicPod",
-      "developer": "Jesus manuel Curreri",
-      "developerUrl": "https://apps.apple.com/fr/developer/jesus-manuel-curreri/id6781631810?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/31/3c/b5313c8e-ac55-8d08-faf2-596a4d3d7a5a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/nostalgicpod/id6781631808?uo=2",
-      "price": {
-        "amount": 2.59,
-        "currency": "EUR",
-        "formatted": "2,59 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "5 05 2026"
-    },
-    {
-      "rank": 45,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "308998718",
-      "name": "Amazing Slow Downer",
-      "developer": "Roni Music",
-      "developerUrl": "https://apps.apple.com/fr/developer/roni-music/id308998721?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cb/bf/b0/cbbfb088-904e-b584-86bb-c251a43e220c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/amazing-slow-downer/id308998718?uo=2",
-      "price": {
-        "amount": 17.99,
-        "currency": "EUR",
-        "formatted": "17,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "26 26 2009"
-    },
-    {
-      "rank": 46,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "394754767",
-      "name": "Chordbot",
-      "developer": "Contrasonic AB",
-      "developerUrl": "https://apps.apple.com/fr/developer/contrasonic-ab/id394754771?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/91/80/1f/91801f94-da37-a43d-671d-2595f9074fdf/AppIcon-1x_U007emarketing-85-220-6.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/chordbot/id394754767?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "EUR",
-        "formatted": "5,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "4 04 2010"
-    },
-    {
-      "rank": 47,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1271279395",
-      "name": "XAir Monitor Mixer",
-      "developer": "Eric Tetz",
-      "developerUrl": "https://apps.apple.com/fr/developer/eric-tetz/id1271279394?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/be/ec/22beece3-88d1-9803-a6fe-8b8262e7672d/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/xair-monitor-mixer/id1271279395?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "EUR",
-        "formatted": "5,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "6 06 2017"
-    },
-    {
-      "rank": 48,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1055636344",
-      "name": "AUM - Audio Mixer",
-      "developer": "Kymatica AB",
-      "developerUrl": "https://apps.apple.com/fr/developer/kymatica-ab/id522046659?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/12/dd/5e12dda5-bcd7-eb84-c4f7-2c92b30470be/AppIcon-0-0-1x_U007emarketing-0-5-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/aum-audio-mixer/id1055636344?uo=2",
-      "price": {
-        "amount": 29.99,
-        "currency": "EUR",
-        "formatted": "29,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "24 24 2016"
-    },
-    {
-      "rank": 49,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1491040724",
-      "name": "Drummer ITP - Rudiment Trainer",
-      "developer": "RT Sixty Ltd",
-      "developerUrl": "https://apps.apple.com/fr/developer/rt-sixty-ltd/id509606275?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/e4/df/b0e4df9e-ac63-94d3-3bb4-f07bda405cf2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/drummer-itp-rudiment-trainer/id1491040724?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "EUR",
-        "formatted": "9,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "18 18 2019"
-    },
-    {
-      "rank": 50,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "388149926",
-      "name": "bismark bs-16i",
-      "developer": "bismark LLC",
-      "developerUrl": "https://apps.apple.com/fr/developer/bismark-llc/id1213793300?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/d5/d2/1fd5d2ab-7b5a-e460-b367-dd75cd80ba65/bs-16i-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/bismark-bs-16i/id388149926?uo=2",
-      "price": {
-        "amount": 8.99,
-        "currency": "EUR",
-        "formatted": "8,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "31 31 2010"
-    },
-    {
-      "rank": 51,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1481283602",
-      "name": "Pure Acid",
-      "developer": "Dmitrij Pavlov",
-      "developerUrl": "https://apps.apple.com/fr/developer/dmitrij-pavlov/id478154322?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3d/42/43/3d42433e-966e-cad1-51a7-aef8d4f65ff0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/pure-acid/id1481283602?uo=2",
-      "price": {
-        "amount": 17.99,
-        "currency": "EUR",
-        "formatted": "17,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "17 17 2019"
-    },
-    {
-      "rank": 52,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6464041408",
-      "name": "BLEASS Arpeggiator",
-      "developer": "BLEASS",
-      "developerUrl": "https://apps.apple.com/fr/developer/bleass/id1220444177?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/71/fd/2171fd1f-7633-f7fc-6556-c205ad8224b2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/bleass-arpeggiator/id6464041408?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "EUR",
-        "formatted": "9,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "30 30 2023"
-    },
-    {
-      "rank": 53,
-      "previousRank": 7,
-      "rankChange": -46,
-      "isNew": false,
-      "appleId": "6443844221",
-      "name": "Guzheng Master",
-      "developer": "SENSOR NOTES JOINT STOCK COMPANY",
-      "developerUrl": "https://apps.apple.com/fr/developer/sensor-notes-joint-stock-company/id1578811305?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/65/45/86/654586da-cb3e-8fbb-3ec7-5125637b2a6e/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/guzheng-master/id6443844221?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "EUR",
-        "formatted": "1,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "23 23 2022"
-    },
-    {
-      "rank": 54,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1458095196",
-      "name": "SWAM Tenor Sax",
-      "developer": "Audio Modeling",
-      "developerUrl": "https://apps.apple.com/fr/developer/audio-modeling/id1326331126?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/c3/d4/78c3d4ab-a6ff-5a84-a07a-ddf9dd4be379/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/swam-tenor-sax/id1458095196?uo=2",
-      "price": {
-        "amount": 34.99,
-        "currency": "EUR",
-        "formatted": "34,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "26 26 2021"
-    },
-    {
-      "rank": 55,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1406136418",
-      "name": "RX950 Classic AD/DA Converter",
-      "developer": "Inphonik",
-      "developerUrl": "https://apps.apple.com/fr/developer/inphonik/id1406136417?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/2a/bc/01/2abc010d-aea2-39bb-8db9-459f699454b8/AppIcon-0-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-10.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/rx950-classic-ad-da-converter/id1406136418?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "EUR",
-        "formatted": "1,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "27 27 2018"
-    },
-    {
-      "rank": 56,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1209475596",
-      "name": "Harmonizer audio effect",
-      "developer": "Aleksandar Mlazev",
-      "developerUrl": "https://apps.apple.com/fr/developer/aleksandar-mlazev/id1093798140?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/c1/60/59/c16059d2-1635-c9c2-c30f-88b94516fea9/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/harmonizer-audio-effect/id1209475596?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "EUR",
-        "formatted": "1,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "1 01 2017"
-    },
-    {
-      "rank": 57,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6751760761",
-      "name": "Metronome Pro pour Apple Watch",
-      "developer": "Simone Saleri",
-      "developerUrl": "https://apps.apple.com/fr/developer/simone-saleri/id1738027672?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/92/27/ab922765-aa99-c8f6-7a98-d4b9264d4631/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/metronome-pro-pour-apple-watch/id6751760761?uo=2",
-      "price": {
-        "amount": 3.99,
-        "currency": "EUR",
-        "formatted": "3,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "1 01 2025"
-    },
-    {
-      "rank": 58,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6823988356",
-      "name": "AUCam",
-      "developer": "BRADLEY WAYNE MYERS",
-      "developerUrl": "https://apps.apple.com/fr/developer/bradley-wayne-myers/id6795993319?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/15/68/ea1568f7-77a6-c45f-060e-37f86b841f9d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/aucam/id6823988356?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "EUR",
-        "formatted": "2,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "14 14 2026"
-    },
-    {
-      "rank": 59,
-      "previousRank": 8,
-      "rankChange": -51,
+      "rank": 12,
+      "previousRank": 59,
+      "rankChange": 47,
       "isNew": false,
       "appleId": "1620569987",
       "name": "MobileSheets®",
@@ -1322,185 +288,9 @@
       "releaseDate": "16 16 2022"
     },
     {
-      "rank": 60,
-      "previousRank": 9,
-      "rankChange": -51,
-      "isNew": false,
-      "appleId": "1569996730",
-      "name": "TouchOSC",
-      "developer": "Hexler LLC",
-      "developerUrl": "https://apps.apple.com/fr/developer/hexler-llc/id1569922581?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ee/07/07/ee07078e-4d79-0ad4-9804-897885686a39/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/touchosc/id1569996730?uo=2",
-      "price": {
-        "amount": 22.99,
-        "currency": "EUR",
-        "formatted": "22,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "6 06 2021"
-    },
-    {
-      "rank": 61,
-      "previousRank": 12,
-      "rankChange": -49,
-      "isNew": false,
-      "appleId": "6787052047",
-      "name": "Tales - Cinematic Guitar",
-      "developer": "Steinberg Media Technologies GmbH",
-      "developerUrl": "https://apps.apple.com/fr/developer/steinberg-media-technologies-gmbh/id316698251?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/1a/70/dc1a707c-c3b7-e149-bbec-fbd30a981afb/Tales-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/tales-cinematic-guitar/id6787052047?uo=2",
-      "price": {
-        "amount": 14.99,
-        "currency": "EUR",
-        "formatted": "14,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "14 14 2026"
-    },
-    {
-      "rank": 62,
-      "previousRank": 15,
-      "rankChange": -47,
-      "isNew": false,
-      "appleId": "580791793",
-      "name": "InTune – Intonation",
-      "developer": "Half Note Labs",
-      "developerUrl": "https://apps.apple.com/fr/developer/half-note-labs/id1118068113?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/2a/c1/7b/2ac17b1e-d13a-51e4-0080-c9fc75761e0a/AppIcon-1x_U007emarketing-0-7-0-P3-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/intune-intonation/id580791793?uo=2",
-      "price": {
-        "amount": 0.99,
-        "currency": "EUR",
-        "formatted": "0,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "14 14 2012"
-    },
-    {
-      "rank": 63,
-      "previousRank": 16,
-      "rankChange": -47,
-      "isNew": false,
-      "appleId": "497716362",
-      "name": "TonalEnergy Accordeur et Métro",
-      "developer": "TonalEnergy, Inc",
-      "developerUrl": "https://apps.apple.com/fr/developer/tonalenergy-inc/id1448604955?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/63/6b/76/636b7670-6ed6-1e98-1d93-821fad802a56/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/tonalenergy-accordeur-et-m%C3%A9tro/id497716362?uo=2",
-      "price": {
-        "amount": 7.99,
-        "currency": "EUR",
-        "formatted": "7,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "17 17 2012"
-    },
-    {
-      "rank": 64,
-      "previousRank": 18,
-      "rankChange": -46,
-      "isNew": false,
-      "appleId": "6787051708",
-      "name": "Terra Pulse: World Instruments",
-      "developer": "Steinberg Media Technologies GmbH",
-      "developerUrl": "https://apps.apple.com/fr/developer/steinberg-media-technologies-gmbh/id316698251?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/f4/02/fef402af-7afe-a73c-5b46-37a108f0a25e/TerraPulse-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/terra-pulse-world-instruments/id6787051708?uo=2",
-      "price": {
-        "amount": 14.99,
-        "currency": "EUR",
-        "formatted": "14,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "14 14 2026"
-    },
-    {
-      "rank": 65,
-      "previousRank": 19,
-      "rankChange": -46,
-      "isNew": false,
-      "appleId": "1210584625",
-      "name": "Audyssey MultEQ Editor app",
-      "developer": "D&M Holdings",
-      "developerUrl": "https://apps.apple.com/fr/developer/d-m-holdings/id388608883?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/49/61/7e/49617e40-594c-4dc4-0c83-caa53b1d4abd/AppIcon-0-0-1x_U007emarketing-0-10-0-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/audyssey-multeq-editor-app/id1210584625?uo=2",
-      "price": {
-        "amount": 22.99,
-        "currency": "EUR",
-        "formatted": "22,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "3 03 2017"
-    },
-    {
-      "rank": 66,
-      "previousRank": 24,
-      "rankChange": -42,
-      "isNew": false,
-      "appleId": "6476902290",
-      "name": "Handy Guitar Lab for MS-70CDR+",
-      "developer": "ZOOM Corporation",
-      "developerUrl": "https://apps.apple.com/fr/developer/zoom-corporation/id566291782?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2d/01/f3/2d01f3d8-eafd-a35b-06b5-5827f39fd213/AppIcon-0-0-1x_U007ephone-0-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/handy-guitar-lab-for-ms-70cdr/id6476902290?uo=2",
-      "price": {
-        "amount": 0.99,
-        "currency": "EUR",
-        "formatted": "0,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "22 22 2024"
-    },
-    {
-      "rank": 67,
-      "previousRank": 25,
-      "rankChange": -42,
-      "isNew": false,
-      "appleId": "304731501",
-      "name": "Tempo Métronome avec Setlists",
-      "developer": "Frozen Ape Pte. Ltd.",
-      "developerUrl": "https://apps.apple.com/fr/developer/frozen-ape-pte-ltd/id304731504?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/0f/7a/950f7a24-a0b9-0d59-5ec5-b16246b17fc0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/tempo-m%C3%A9tronome-avec-setlists/id304731501?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "EUR",
-        "formatted": "2,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "12 12 2009"
-    },
-    {
-      "rank": 68,
-      "previousRank": 28,
-      "rankChange": -40,
+      "rank": 13,
+      "previousRank": 68,
+      "rankChange": 55,
       "isNew": false,
       "appleId": "1234266367",
       "name": "iDrumTune Precision Drum Tuner",
@@ -1520,60 +310,16 @@
       "releaseDate": "31 31 2017"
     },
     {
-      "rank": 69,
-      "previousRank": 29,
-      "rankChange": -40,
+      "rank": 14,
+      "previousRank": 5,
+      "rankChange": -9,
       "isNew": false,
-      "appleId": "407160120",
-      "name": "VirtualDJ Remote",
-      "developer": "Atomix Development FZE",
-      "developerUrl": "https://apps.apple.com/fr/developer/atomix-development-fze/id938290526?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1e/fe/b4/1efeb478-c2df-f40e-0d5a-c6f2ba1191d8/AppIcon-0-0-1x_U007emarketing-0-8-0-GLES2_U002c0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/virtualdj-remote/id407160120?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "EUR",
-        "formatted": "9,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "15 15 2010"
-    },
-    {
-      "rank": 70,
-      "previousRank": 31,
-      "rankChange": -39,
-      "isNew": false,
-      "appleId": "368169363",
-      "name": "Tempo Advance - Métronome",
-      "developer": "Frozen Ape Pte. Ltd.",
-      "developerUrl": "https://apps.apple.com/fr/developer/frozen-ape-pte-ltd/id304731504?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d2/32/30/d232307d-c278-da7f-42d6-fb091b2ee6a9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/tempo-advance-m%C3%A9tronome/id368169363?uo=2",
-      "price": {
-        "amount": 3.99,
-        "currency": "EUR",
-        "formatted": "3,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "23 23 2010"
-    },
-    {
-      "rank": 71,
-      "previousRank": 32,
-      "rankChange": -39,
-      "isNew": false,
-      "appleId": "1573886932",
-      "name": "DigiStix 2 AUv3 Plugin",
-      "developer": "4Pockets.com",
-      "developerUrl": "https://apps.apple.com/fr/developer/4pockets-com/id370131860?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/c0/0a/9dc00ac0-0cb2-e6e0-2f2c-9c2e6a5dd964/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/digistix-2-auv3-plugin/id1573886932?uo=2",
+      "appleId": "400666114",
+      "name": "Guitar Pro",
+      "developer": "Arobas Music",
+      "developerUrl": "https://apps.apple.com/fr/developer/arobas-music/id400666117?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/6f/b1/4d6fb1de-cfbb-d508-055b-39a66f9a47e8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/guitar-pro/id400666114?uo=2",
       "price": {
         "amount": 7.99,
         "currency": "EUR",
@@ -1583,151 +329,85 @@
         "id": "6011",
         "name": "Musique"
       },
-      "releaseDate": "1 01 2021"
+      "releaseDate": "15 15 2011"
     },
     {
-      "rank": 72,
-      "previousRank": 33,
-      "rankChange": -39,
+      "rank": 15,
+      "previousRank": 11,
+      "rankChange": -4,
       "isNew": false,
-      "appleId": "608540795",
-      "name": "Tunable – Tuner & Metronome",
-      "developer": "AffinityBlue",
-      "developerUrl": "https://apps.apple.com/fr/developer/affinityblue/id428440807?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/93/bd/99/93bd992d-825e-df5d-eedb-550eb17895c5/AppIcon-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/tunable-tuner-metronome/id608540795?uo=2",
+      "appleId": "6806641850",
+      "name": "Mast pour enceintes SoundTouch",
+      "developer": "Kevalo BE",
+      "developerUrl": "https://apps.apple.com/fr/developer/kevalo-be/id6799481591?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/c2/fa/b8c2fa84-0ddc-3d5f-4634-5db76b4b6e40/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/mast-pour-enceintes-soundtouch/id6806641850?uo=2",
       "price": {
-        "amount": 8.99,
+        "amount": 3.99,
         "currency": "EUR",
-        "formatted": "8,99 €"
+        "formatted": "3,99 €"
       },
       "primaryCategory": {
         "id": "6011",
         "name": "Musique"
       },
-      "releaseDate": "27 27 2013"
+      "releaseDate": "23 23 2026"
     },
     {
-      "rank": 73,
-      "previousRank": 34,
-      "rankChange": -39,
+      "rank": 16,
+      "previousRank": 14,
+      "rankChange": -2,
       "isNew": false,
-      "appleId": "294168446",
-      "name": "Accords de guitare - Guitar Chords",
-      "developer": "Brent Chionh",
-      "developerUrl": "https://apps.apple.com/fr/developer/brent-chionh/id287630679?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple111/v4/19/55/5e/19555e82-3c7c-3dad-5be9-2fc90da662ee/mzl.aqnjppfh.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/accords-de-guitare-guitar-chords/id294168446?uo=2",
+      "appleId": "6800616114",
+      "name": "play_music_theory",
+      "developer": "TALA RAE SCHLOSSBERG",
+      "developerUrl": "https://apps.apple.com/fr/developer/tala-rae-schlossberg/id6800616116?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d9/26/ec/d926ec21-7910-4672-b6de-33387b3a9346/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/play-music-theory/id6800616114?uo=2",
       "price": {
-        "amount": 0.99,
+        "amount": 1.99,
         "currency": "EUR",
-        "formatted": "0,99 €"
+        "formatted": "1,99 €"
       },
       "primaryCategory": {
         "id": "6011",
         "name": "Musique"
       },
-      "releaseDate": "20 20 2008"
+      "releaseDate": "21 21 2026"
     },
     {
-      "rank": 74,
-      "previousRank": 35,
-      "rankChange": -39,
+      "rank": 17,
+      "previousRank": 15,
+      "rankChange": -2,
       "isNew": false,
-      "appleId": "421929034",
-      "name": "Time Guru Metronome",
-      "developer": "Avi Bortnick",
-      "developerUrl": "https://apps.apple.com/fr/developer/avi-bortnick/id421929037?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e9/2d/f8/e92df893-1cf1-0d6a-f7c0-eba99cced2dd/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/time-guru-metronome/id421929034?uo=2",
+      "appleId": "6806721202",
+      "name": "M8 Music Tracker",
+      "developer": "Dirtywave",
+      "developerUrl": "https://apps.apple.com/fr/developer/dirtywave/id1816585443?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/15/91/da/1591da65-8bde-7d80-5f67-89729858222e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/m8-music-tracker/id6806721202?uo=2",
       "price": {
-        "amount": 2.99,
+        "amount": 34.99,
         "currency": "EUR",
-        "formatted": "2,99 €"
+        "formatted": "34,99 €"
       },
       "primaryCategory": {
         "id": "6011",
         "name": "Musique"
       },
-      "releaseDate": "17 17 2011"
+      "releaseDate": "9 09 2026"
     },
     {
-      "rank": 75,
-      "previousRank": 36,
-      "rankChange": -39,
+      "rank": 18,
+      "previousRank": 19,
+      "rankChange": 1,
       "isNew": false,
-      "appleId": "938782378",
-      "name": "Music Crab : Le solfège facile",
-      "developer": "Eric Zorgniotti",
-      "developerUrl": "https://apps.apple.com/fr/developer/eric-zorgniotti/id938782377?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/57/e6/c0/57e6c025-3d1a-0864-2589-ab1a1812b274/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/music-crab-le-solf%C3%A8ge-facile/id938782378?uo=2",
-      "price": {
-        "amount": 6.99,
-        "currency": "EUR",
-        "formatted": "6,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "5 05 2015"
-    },
-    {
-      "rank": 76,
-      "previousRank": 39,
-      "rankChange": -37,
-      "isNew": false,
-      "appleId": "1133291883",
-      "name": "Blues Licks",
-      "developer": "Justin Guitar",
-      "developerUrl": "https://apps.apple.com/fr/developer/justin-guitar/id502491353?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/8b/84/da/8b84da7b-1b11-e7d8-c61f-292bb2ce915b/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/blues-licks/id1133291883?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "EUR",
-        "formatted": "2,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "1 01 2016"
-    },
-    {
-      "rank": 77,
-      "previousRank": 40,
-      "rankChange": -37,
-      "isNew": false,
-      "appleId": "366107163",
-      "name": "iShala",
-      "developer": "Swar Systems",
-      "developerUrl": "https://apps.apple.com/fr/developer/swar-systems/id366107166?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/6e/4f/f66e4f80-b137-8b54-9312-ec841a037677/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/ishala/id366107163?uo=2",
-      "price": {
-        "amount": 14.99,
-        "currency": "EUR",
-        "formatted": "14,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "16 16 2010"
-    },
-    {
-      "rank": 78,
-      "previousRank": 41,
-      "rankChange": -37,
-      "isNew": false,
-      "appleId": "1093859891",
-      "name": "djembeföla!",
-      "developer": "Tom Taylor",
-      "developerUrl": "https://apps.apple.com/fr/developer/tom-taylor/id1093857730?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c8/b8/29/c8b829cf-dead-4d32-b770-df03173458ba/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/djembef%C3%B6la/id1093859891?uo=2",
+      "appleId": "459313476",
+      "name": "Tenuto",
+      "developer": "musictheory.net",
+      "developerUrl": "https://apps.apple.com/fr/developer/musictheory-net/id459313479?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/32/65/7f326508-2494-1e8f-7c26-f0a448a8ae2d/AppIcon-0-0-1x_U007epad-0-7-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/tenuto/id459313476?uo=2",
       "price": {
         "amount": 5.99,
         "currency": "EUR",
@@ -1737,129 +417,19 @@
         "id": "6011",
         "name": "Musique"
       },
-      "releaseDate": "21 21 2016"
+      "releaseDate": "30 30 2011"
     },
     {
-      "rank": 79,
-      "previousRank": 42,
-      "rankChange": -37,
+      "rank": 19,
+      "previousRank": 65,
+      "rankChange": 46,
       "isNew": false,
-      "appleId": "6483863840",
-      "name": "Handy Guitar Lab for MS-80IR+",
-      "developer": "ZOOM Corporation",
-      "developerUrl": "https://apps.apple.com/fr/developer/zoom-corporation/id566291782?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/5a/47/595a4730-6bca-1bf5-25ff-86dec64b6529/AppIcon-0-0-1x_U007ephone-0-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/handy-guitar-lab-for-ms-80ir/id6483863840?uo=2",
-      "price": {
-        "amount": 0.99,
-        "currency": "EUR",
-        "formatted": "0,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "5 05 2024"
-    },
-    {
-      "rank": 80,
-      "previousRank": 43,
-      "rankChange": -37,
-      "isNew": false,
-      "appleId": "1425566795",
-      "name": "BackTrax",
-      "developer": "Aisle4 Software",
-      "developerUrl": "https://apps.apple.com/fr/developer/aisle4-software/id293199585?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/35/25/35/35253504-6e16-c177-ea49-6aa1590f2245/AppIcon-0-0-1x_U007emarketing-0-7-0-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/backtrax/id1425566795?uo=2",
-      "price": {
-        "amount": 17.99,
-        "currency": "EUR",
-        "formatted": "17,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "11 11 2020"
-    },
-    {
-      "rank": 81,
-      "previousRank": 44,
-      "rankChange": -37,
-      "isNew": false,
-      "appleId": "6839645827",
-      "name": "Tapko Talk",
-      "developer": "David Lars Guva",
-      "developerUrl": "https://apps.apple.com/fr/developer/david-lars-guva/id1887879459?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/87/ff/80/87ff80b1-f00c-2787-b87c-a13325530527/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/tapko-talk/id6839645827?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "EUR",
-        "formatted": "2,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "16 16 2026"
-    },
-    {
-      "rank": 82,
-      "previousRank": 45,
-      "rankChange": -37,
-      "isNew": false,
-      "appleId": "6785658490",
-      "name": "EpicenterDSP Player",
-      "developer": "ABRAHAM ISAIAS GARCIA BARRAGAN",
-      "developerUrl": "https://apps.apple.com/fr/developer/abraham-isaias-garcia-barragan/id6785658492?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f8/c3/af/f8c3afd8-f63d-5d55-045c-1c552970101b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/epicenterdsp-player/id6785658490?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "EUR",
-        "formatted": "9,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "7 07 2026"
-    },
-    {
-      "rank": 83,
-      "previousRank": 47,
-      "rankChange": -36,
-      "isNew": false,
-      "appleId": "363738376",
-      "name": "forScore",
-      "developer": "forScore LLC",
-      "developerUrl": "https://apps.apple.com/fr/developer/forscore-llc/id797590287?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bf/4c/d8/bf4cd871-723a-e939-b60c-fe9f384ada5e/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/forscore/id363738376?uo=2",
-      "price": {
-        "amount": 29.99,
-        "currency": "EUR",
-        "formatted": "29,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "9 09 2010"
-    },
-    {
-      "rank": 84,
-      "previousRank": 49,
-      "rankChange": -35,
-      "isNew": false,
-      "appleId": "6832297064",
-      "name": "Swan Glide",
-      "developer": "Gavin OReilly",
-      "developerUrl": "https://apps.apple.com/fr/developer/gavin-oreilly/id6832297066?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/a7/57/aca757cd-3661-356c-bdc1-6132093a775e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/swan-glide/id6832297064?uo=2",
+      "appleId": "1210584625",
+      "name": "Audyssey MultEQ Editor app",
+      "developer": "D&M Holdings",
+      "developerUrl": "https://apps.apple.com/fr/developer/d-m-holdings/id388608883?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/49/61/7e/49617e40-594c-4dc4-0c83-caa53b1d4abd/AppIcon-0-0-1x_U007emarketing-0-10-0-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/audyssey-multeq-editor-app/id1210584625?uo=2",
       "price": {
         "amount": 22.99,
         "currency": "EUR",
@@ -1869,34 +439,12 @@
         "id": "6011",
         "name": "Musique"
       },
-      "releaseDate": "10 10 2026"
+      "releaseDate": "3 03 2017"
     },
     {
-      "rank": 85,
-      "previousRank": 50,
-      "rankChange": -35,
-      "isNew": false,
-      "appleId": "6838432932",
-      "name": "TuneMetro : Accordeur",
-      "developer": "Petru Iuga",
-      "developerUrl": "https://apps.apple.com/fr/developer/petru-iuga/id6838432934?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/3f/a9/f33fa910-93dd-31bd-247e-b40d482af75f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/tunemetro-accordeur/id6838432932?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "EUR",
-        "formatted": "9,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "3 03 2026"
-    },
-    {
-      "rank": 86,
-      "previousRank": 51,
-      "rankChange": -35,
+      "rank": 20,
+      "previousRank": 86,
+      "rankChange": 66,
       "isNew": false,
       "appleId": "1537057699",
       "name": "Solo - Fretboard Visualization",
@@ -1916,170 +464,16 @@
       "releaseDate": "1 01 2021"
     },
     {
-      "rank": 87,
-      "previousRank": 60,
-      "rankChange": -27,
+      "rank": 21,
+      "previousRank": 13,
+      "rankChange": -8,
       "isNew": false,
-      "appleId": "319295332",
-      "name": "TuneIn Radio: Music & Sports",
-      "developer": "TuneIn",
-      "developerUrl": "https://apps.apple.com/fr/developer/tunein/id319295335?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/47/2a/f1472a2a-2091-6280-b9f8-15396d679cb3/AppIconPro-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/tunein-radio-music-sports/id319295332?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "EUR",
-        "formatted": "9,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "3 03 2009"
-    },
-    {
-      "rank": 88,
-      "previousRank": 55,
-      "rankChange": -33,
-      "isNew": false,
-      "appleId": "6753187188",
-      "name": "Quartet 5 - Jazz de Noël",
-      "developer": "UK Music Apps Ltd",
-      "developerUrl": "https://apps.apple.com/fr/developer/uk-music-apps-ltd/id579320222?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6d/9b/8e/6d9b8e5a-e4ac-df15-b9cc-8d33bb94efd4/AppIcon-Quartet5-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/quartet-5-jazz-de-no%C3%ABl/id6753187188?uo=2",
-      "price": {
-        "amount": 7.19,
-        "currency": "EUR",
-        "formatted": "7,19 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "14 14 2025"
-    },
-    {
-      "rank": 89,
-      "previousRank": 56,
-      "rankChange": -33,
-      "isNew": false,
-      "appleId": "348094874",
-      "name": "Pano Tuner – Chromatic Tuner",
-      "developer": "Kaleloft Limited Liability Company",
-      "developerUrl": "https://apps.apple.com/fr/developer/kaleloft-limited-liability-company/id1735935093?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/02/79/4a0279a0-218c-4050-549c-ceafd70b32b7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/pano-tuner-chromatic-tuner/id348094874?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "EUR",
-        "formatted": "2,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "5 05 2010"
-    },
-    {
-      "rank": 90,
-      "previousRank": 57,
-      "rankChange": -33,
-      "isNew": false,
-      "appleId": "503760460",
-      "name": "mconnect Player",
-      "developer": "ConversDigital Co., Ltd.",
-      "developerUrl": "https://apps.apple.com/fr/developer/conversdigital-co-ltd/id503760463?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/30/72/8a3072c9-b85d-7653-ce83-545e4868a9d3/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/mconnect-player/id503760460?uo=2",
-      "price": {
-        "amount": 6.99,
-        "currency": "EUR",
-        "formatted": "6,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "22 22 2012"
-    },
-    {
-      "rank": 91,
-      "previousRank": 59,
-      "rankChange": -32,
-      "isNew": false,
-      "appleId": "791077159",
-      "name": "KORG Gadget 3",
-      "developer": "KORG INC.",
-      "developerUrl": "https://apps.apple.com/fr/developer/korg-inc/id363714046?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/70/b5/7e70b5fc-740f-adc5-b0b2-8dc24bd4ab9d/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/korg-gadget-3/id791077159?uo=2",
-      "price": {
-        "amount": 22.99,
-        "currency": "EUR",
-        "formatted": "22,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "23 23 2014"
-    },
-    {
-      "rank": 92,
-      "previousRank": 58,
-      "rankChange": -34,
-      "isNew": false,
-      "appleId": "6823045499",
-      "name": "IvyPod",
-      "developer": "Jeremy Siegel",
-      "developerUrl": "https://apps.apple.com/fr/developer/jeremy-siegel/id1679205677?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/c7/13/5dc7133b-8c60-6a52-9a3b-75f0447dc39f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/ivypod/id6823045499?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "EUR",
-        "formatted": "2,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "6 06 2026"
-    },
-    {
-      "rank": 93,
-      "previousRank": 61,
-      "rankChange": -32,
-      "isNew": false,
-      "appleId": "379868541",
-      "name": "Salsa Rhythm",
-      "developer": "District One Mobile, LLC",
-      "developerUrl": "https://apps.apple.com/fr/developer/district-one-mobile-llc/id812513884?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2b/ea/fa/2beafacd-7cce-3dba-853e-f6ce39b62e01/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/salsa-rhythm/id379868541?uo=2",
-      "price": {
-        "amount": 3.49,
-        "currency": "EUR",
-        "formatted": "3,49 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "6 06 2010"
-    },
-    {
-      "rank": 94,
-      "previousRank": 63,
-      "rankChange": -31,
-      "isNew": false,
-      "appleId": "288120394",
-      "name": "TouchOSC Mk1",
-      "developer": "Hexler LLC",
-      "developerUrl": "https://apps.apple.com/fr/developer/hexler-llc/id1569922581?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/f0/a2/e5/f0a2e55f-27ef-9735-7632-f99253110479/AppIcon-1x_U007emarketing-0-6-0-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/touchosc-mk1/id288120394?uo=2",
+      "appleId": "955329386",
+      "name": "play:Sub Music Streamer",
+      "developer": "Michael Hansen",
+      "developerUrl": "https://apps.apple.com/fr/developer/michael-hansen/id955329385?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9e/68/77/9e68773b-69c7-6a4b-69ca-3741c12dfaae/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/play-sub-music-streamer/id955329386?uo=2",
       "price": {
         "amount": 5.99,
         "currency": "EUR",
@@ -2089,12 +483,320 @@
         "id": "6011",
         "name": "Musique"
       },
-      "releaseDate": "12 12 2019"
+      "releaseDate": "26 26 2015"
     },
     {
-      "rank": 95,
-      "previousRank": 64,
-      "rankChange": -31,
+      "rank": 22,
+      "previousRank": 16,
+      "rankChange": -6,
+      "isNew": false,
+      "appleId": "1006939067",
+      "name": "KORG iELECTRIBE for iPhone",
+      "developer": "KORG INC.",
+      "developerUrl": "https://apps.apple.com/fr/developer/korg-inc/id363714046?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/0d/93/7c/0d937c08-c381-a502-13bb-1c7919c69955/AppIcon_iPhone-0-0-1x_U007emarketing-0-0-0-6-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/korg-ielectribe-for-iphone/id1006939067?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "EUR",
+        "formatted": "9,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "2 02 2015"
+    },
+    {
+      "rank": 23,
+      "previousRank": 21,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "6757758923",
+      "name": "Better ST for Bose SoundTouch",
+      "developer": "骞 张",
+      "developerUrl": "https://apps.apple.com/fr/developer/%E9%AA%9E-%E5%BC%A0/id1868711329?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/cc/f4/4cccf444-f7e6-9e8b-261d-4cceba7720b8/AppIcon_iOS27-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/better-st-for-bose-soundtouch/id6757758923?uo=2",
+      "price": {
+        "amount": 7.99,
+        "currency": "EUR",
+        "formatted": "7,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "6 06 2026"
+    },
+    {
+      "rank": 24,
+      "previousRank": 22,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "6759358968",
+      "name": "PadLab - Live Pads",
+      "developer": "DANIEL TIMOTEO ALBANO PRODUCOES LTDA",
+      "developerUrl": "https://apps.apple.com/fr/developer/daniel-timoteo-albano-producoes-ltda/id1878280171?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/47/d7/5747d72e-16c8-c6d6-2653-437e654a4626/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/padlab-live-pads/id6759358968?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "EUR",
+        "formatted": "2,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "20 20 2026"
+    },
+    {
+      "rank": 25,
+      "previousRank": 27,
+      "rankChange": 2,
+      "isNew": false,
+      "appleId": "1207839273",
+      "name": "Cubasis 3 - DAW & Music Studio",
+      "developer": "Steinberg Media Technologies GmbH",
+      "developerUrl": "https://apps.apple.com/fr/developer/steinberg-media-technologies-gmbh/id316698251?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/cf/0a/7ecf0a9f-a621-8eb2-2c81-85ee4d43a864/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/cubasis-3-daw-music-studio/id1207839273?uo=2",
+      "price": {
+        "amount": 29.99,
+        "currency": "EUR",
+        "formatted": "29,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "18 18 2019"
+    },
+    {
+      "rank": 26,
+      "previousRank": 34,
+      "rankChange": 8,
+      "isNew": false,
+      "appleId": "6761787638",
+      "name": "Fields - Audio Recorder",
+      "developer": "AudioThing Ltd.",
+      "developerUrl": "https://apps.apple.com/fr/developer/audiothing-ltd/id1659941236?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/69/51/04/6951042e-be34-5876-db83-ec194af05da0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/fields-audio-recorder/id6761787638?uo=2",
+      "price": {
+        "amount": 8.99,
+        "currency": "EUR",
+        "formatted": "8,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "12 12 2026"
+    },
+    {
+      "rank": 27,
+      "previousRank": 45,
+      "rankChange": 18,
+      "isNew": false,
+      "appleId": "308998718",
+      "name": "Amazing Slow Downer",
+      "developer": "Roni Music",
+      "developerUrl": "https://apps.apple.com/fr/developer/roni-music/id308998721?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cb/bf/b0/cbbfb088-904e-b584-86bb-c251a43e220c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/amazing-slow-downer/id308998718?uo=2",
+      "price": {
+        "amount": 17.99,
+        "currency": "EUR",
+        "formatted": "17,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "26 26 2009"
+    },
+    {
+      "rank": 28,
+      "previousRank": 43,
+      "rankChange": 15,
+      "isNew": false,
+      "appleId": "1413887036",
+      "name": "iMPC Pro 2 for iPhone",
+      "developer": "Akai Professional",
+      "developerUrl": "https://apps.apple.com/fr/developer/akai-professional/id373969727?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/83/77/c98377c3-cb41-4add-7c5f-12daa4d640a4/iMPC_Pro_2_iPhone_AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/impc-pro-2-for-iphone/id1413887036?uo=2",
+      "price": {
+        "amount": 14.99,
+        "currency": "EUR",
+        "formatted": "14,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "10 10 2018"
+    },
+    {
+      "rank": 29,
+      "previousRank": 44,
+      "rankChange": 15,
+      "isNew": false,
+      "appleId": "6781631808",
+      "name": "NostalgicPod",
+      "developer": "Jesus manuel Curreri",
+      "developerUrl": "https://apps.apple.com/fr/developer/jesus-manuel-curreri/id6781631810?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/31/3c/b5313c8e-ac55-8d08-faf2-596a4d3d7a5a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/nostalgicpod/id6781631808?uo=2",
+      "price": {
+        "amount": 2.59,
+        "currency": "EUR",
+        "formatted": "2,59 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "5 05 2026"
+    },
+    {
+      "rank": 30,
+      "previousRank": 9,
+      "rankChange": -21,
+      "isNew": false,
+      "appleId": "6817070335",
+      "name": "Deck-Man: Cassette Player",
+      "developer": "Squircle Apps LLP",
+      "developerUrl": "https://apps.apple.com/fr/developer/squircle-apps-llp/id458980813?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/d7/a3/31d7a3af-998a-5ad4-4fd0-2544c9c8cd53/deck-man-icon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/deck-man-cassette-player/id6817070335?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "EUR",
+        "formatted": "5,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "14 14 2026"
+    },
+    {
+      "rank": 31,
+      "previousRank": 63,
+      "rankChange": 32,
+      "isNew": false,
+      "appleId": "497716362",
+      "name": "TonalEnergy Accordeur et Métro",
+      "developer": "TonalEnergy, Inc",
+      "developerUrl": "https://apps.apple.com/fr/developer/tonalenergy-inc/id1448604955?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/63/6b/76/636b7670-6ed6-1e98-1d93-821fad802a56/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/tonalenergy-accordeur-et-m%C3%A9tro/id497716362?uo=2",
+      "price": {
+        "amount": 7.99,
+        "currency": "EUR",
+        "formatted": "7,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "17 17 2012"
+    },
+    {
+      "rank": 32,
+      "previousRank": 66,
+      "rankChange": 34,
+      "isNew": false,
+      "appleId": "6476902290",
+      "name": "Handy Guitar Lab for MS-70CDR+",
+      "developer": "ZOOM Corporation",
+      "developerUrl": "https://apps.apple.com/fr/developer/zoom-corporation/id566291782?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2d/01/f3/2d01f3d8-eafd-a35b-06b5-5827f39fd213/AppIcon-0-0-1x_U007ephone-0-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/handy-guitar-lab-for-ms-70cdr/id6476902290?uo=2",
+      "price": {
+        "amount": 0.99,
+        "currency": "EUR",
+        "formatted": "0,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "22 22 2024"
+    },
+    {
+      "rank": 33,
+      "previousRank": 69,
+      "rankChange": 36,
+      "isNew": false,
+      "appleId": "407160120",
+      "name": "VirtualDJ Remote",
+      "developer": "Atomix Development FZE",
+      "developerUrl": "https://apps.apple.com/fr/developer/atomix-development-fze/id938290526?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1e/fe/b4/1efeb478-c2df-f40e-0d5a-c6f2ba1191d8/AppIcon-0-0-1x_U007emarketing-0-8-0-GLES2_U002c0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/virtualdj-remote/id407160120?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "EUR",
+        "formatted": "9,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "15 15 2010"
+    },
+    {
+      "rank": 34,
+      "previousRank": 74,
+      "rankChange": 40,
+      "isNew": false,
+      "appleId": "421929034",
+      "name": "Time Guru Metronome",
+      "developer": "Avi Bortnick",
+      "developerUrl": "https://apps.apple.com/fr/developer/avi-bortnick/id421929037?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e9/2d/f8/e92df893-1cf1-0d6a-f7c0-eba99cced2dd/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/time-guru-metronome/id421929034?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "EUR",
+        "formatted": "2,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "17 17 2011"
+    },
+    {
+      "rank": 35,
+      "previousRank": 77,
+      "rankChange": 42,
+      "isNew": false,
+      "appleId": "366107163",
+      "name": "iShala",
+      "developer": "Swar Systems",
+      "developerUrl": "https://apps.apple.com/fr/developer/swar-systems/id366107166?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/6e/4f/f66e4f80-b137-8b54-9312-ec841a037677/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/ishala/id366107163?uo=2",
+      "price": {
+        "amount": 14.99,
+        "currency": "EUR",
+        "formatted": "14,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "16 16 2010"
+    },
+    {
+      "rank": 36,
+      "previousRank": 95,
+      "rankChange": 59,
       "isNew": false,
       "appleId": "376193244",
       "name": "Dub Siren DX",
@@ -2114,31 +816,9 @@
       "releaseDate": "9 09 2010"
     },
     {
-      "rank": 96,
-      "previousRank": 67,
-      "rankChange": -29,
-      "isNew": false,
-      "appleId": "324824802",
-      "name": "Flare Scratch",
-      "developer": "Async",
-      "developerUrl": "https://apps.apple.com/fr/developer/async/id324824805?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/6c/f2/506cf2a7-5142-15e7-de5d-f6369e3728ed/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/fr/app/flare-scratch/id324824802?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "EUR",
-        "formatted": "5,99 €"
-      },
-      "primaryCategory": {
-        "id": "6011",
-        "name": "Musique"
-      },
-      "releaseDate": "29 29 2009"
-    },
-    {
-      "rank": 97,
-      "previousRank": 66,
-      "rankChange": -31,
+      "rank": 37,
+      "previousRank": 97,
+      "rankChange": 60,
       "isNew": false,
       "appleId": "518086179",
       "name": "PercussionTutor",
@@ -2156,6 +836,1370 @@
         "name": "Musique"
       },
       "releaseDate": "20 20 2012"
+    },
+    {
+      "rank": 38,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6794137719",
+      "name": "Super 606 Drums - Drum Machine",
+      "developer": "AudioKit Pro",
+      "developerUrl": "https://apps.apple.com/fr/developer/audiokit-pro/id1307785645?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/81/f5/2f/81f52fc5-8cde-64a8-ac87-94c43b9243c3/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/super-606-drums-drum-machine/id6794137719?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "EUR",
+        "formatted": "5,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "25 25 2026"
+    },
+    {
+      "rank": 39,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6504404183",
+      "name": "Iconica Sketch - Orchestra app",
+      "developer": "Steinberg Media Technologies GmbH",
+      "developerUrl": "https://apps.apple.com/fr/developer/steinberg-media-technologies-gmbh/id316698251?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/d4/83/86d483b5-da5d-a594-0f6b-b386b66b7093/IconicaSketch-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/iconica-sketch-orchestra-app/id6504404183?uo=2",
+      "price": {
+        "amount": 19.99,
+        "currency": "EUR",
+        "formatted": "19,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "16 16 2024"
+    },
+    {
+      "rank": 40,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1083801827",
+      "name": "Note Rush: Music Reading Game",
+      "developer": "Thomas Grayston",
+      "developerUrl": "https://apps.apple.com/fr/developer/thomas-grayston/id1083801826?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/36/53/ac/3653acbb-0a6c-b9d0-917d-c9c1fd96518a/AppIcon-1x_U007emarketing-0-7-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/note-rush-music-reading-game/id1083801827?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "EUR",
+        "formatted": "9,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "17 17 2016"
+    },
+    {
+      "rank": 41,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "493157418",
+      "name": "Theory Lessons",
+      "developer": "musictheory.net",
+      "developerUrl": "https://apps.apple.com/fr/developer/musictheory-net/id459313479?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/c2/43/16c24345-4372-c1fa-fe74-0d1a5f8c809f/AppIcon-0-0-1x_U007epad-0-6-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/theory-lessons/id493157418?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "EUR",
+        "formatted": "2,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "17 17 2012"
+    },
+    {
+      "rank": 42,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6746251791",
+      "name": "Etude - Grand Piano App & AUv3",
+      "developer": "Steinberg Media Technologies GmbH",
+      "developerUrl": "https://apps.apple.com/fr/developer/steinberg-media-technologies-gmbh/id316698251?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ac/f2/fb/acf2fb7e-b839-745b-7b8b-cce591bf0fcc/Etude-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/etude-grand-piano-app-auv3/id6746251791?uo=2",
+      "price": {
+        "amount": 14.99,
+        "currency": "EUR",
+        "formatted": "14,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "16 16 2025"
+    },
+    {
+      "rank": 43,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "467923185",
+      "name": "Loopy HD: Looper",
+      "developer": "A Tasty Pixel",
+      "developerUrl": "https://apps.apple.com/fr/developer/a-tasty-pixel/id300257827?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/c4/a5/c2/c4a5c2c2-57f5-1c0f-a59c-a225e596ea0b/AppIcon-0-0-1x_U007emarketing-0-0-0-6-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/loopy-hd-looper/id467923185?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "EUR",
+        "formatted": "5,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "6 06 2011"
+    },
+    {
+      "rank": 44,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6753140309",
+      "name": "Sentient Synthesizer",
+      "developer": "Valery Mironov",
+      "developerUrl": "https://apps.apple.com/fr/developer/valery-mironov/id1699945726?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/ab/9a/7aab9af5-3a20-16c3-d530-1337c3b58c8d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/sentient-synthesizer/id6753140309?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "EUR",
+        "formatted": "5,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "8 08 2026"
+    },
+    {
+      "rank": 45,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6763518834",
+      "name": "NaviBeat: Navidrome Player",
+      "developer": "Nenad Jokic",
+      "developerUrl": "https://apps.apple.com/fr/developer/nenad-jokic/id1895353961?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/e3/a0/dce3a0fb-bfc2-7d03-1bae-d678f7e642e1/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/navibeat-navidrome-player/id6763518834?uo=2",
+      "price": {
+        "amount": 6.99,
+        "currency": "EUR",
+        "formatted": "6,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "25 25 2026"
+    },
+    {
+      "rank": 46,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6746699177",
+      "name": "Lysoniq",
+      "developer": "Tim Fagan",
+      "developerUrl": "https://apps.apple.com/fr/developer/tim-fagan/id1750065373?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/12/02/6c/12026c87-a0b4-eb40-6a0a-aaefbb7dca6d/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/lysoniq/id6746699177?uo=2",
+      "price": {
+        "amount": 17.99,
+        "currency": "EUR",
+        "formatted": "17,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "22 22 2025"
+    },
+    {
+      "rank": 47,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1623038041",
+      "name": "Quartet 1 - Standards de Jazz",
+      "developer": "UK Music Apps Ltd",
+      "developerUrl": "https://apps.apple.com/fr/developer/uk-music-apps-ltd/id579320222?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9c/be/ea/9cbeeaf7-6a7c-3544-99a4-7f3b035812e7/AppIcon-Quartet1-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/quartet-1-standards-de-jazz/id1623038041?uo=2",
+      "price": {
+        "amount": 16.99,
+        "currency": "EUR",
+        "formatted": "16,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "23 23 2022"
+    },
+    {
+      "rank": 48,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6761128182",
+      "name": "Retro Keys: Piano, Wurl, Rhds",
+      "developer": "AudioKit Pro",
+      "developerUrl": "https://apps.apple.com/fr/developer/audiokit-pro/id1307785645?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/2e/62/f62e6274-d32b-1bb3-d283-0309c893d65f/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/retro-keys-piano-wurl-rhds/id6761128182?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "EUR",
+        "formatted": "5,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "23 23 2026"
+    },
+    {
+      "rank": 49,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "309206756",
+      "name": "SPL Meter",
+      "developer": "Andrew Smith",
+      "developerUrl": "https://apps.apple.com/fr/developer/andrew-smith/id291822462?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/c7/d0/29c7d01b-01f3-208e-136c-e59dc63e3fb7/Spl-Meter-AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/spl-meter/id309206756?uo=2",
+      "price": {
+        "amount": 0.99,
+        "currency": "EUR",
+        "formatted": "0,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "26 26 2009"
+    },
+    {
+      "rank": 50,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "321267949",
+      "name": "Equalizer",
+      "developer": "Audioforge Labs Inc.",
+      "developerUrl": "https://apps.apple.com/fr/developer/audioforge-labs-inc/id305996692?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/fe/29/39fe29d5-3e4a-103d-c116-451ca9d259bc/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/equalizer/id321267949?uo=2",
+      "price": {
+        "amount": 3.99,
+        "currency": "EUR",
+        "formatted": "3,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "8 08 2009"
+    },
+    {
+      "rank": 51,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1147432809",
+      "name": "ARP ODYSSEi",
+      "developer": "KORG INC.",
+      "developerUrl": "https://apps.apple.com/fr/developer/korg-inc/id363714046?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/17/05/1e/17051ee0-77da-9149-d0a0-d572d80381cd/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/arp-odyssei/id1147432809?uo=2",
+      "price": {
+        "amount": 17.99,
+        "currency": "EUR",
+        "formatted": "17,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "31 31 2016"
+    },
+    {
+      "rank": 52,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "381467884",
+      "name": "StreamS HiFi Radio",
+      "developer": "Modulation Index, LLC",
+      "developerUrl": "https://apps.apple.com/fr/developer/modulation-index-llc/id311731157?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/9a/6e/fe/9a6efe14-9235-dbac-cb02-385d06fee23f/AppIcon-1x_U007emarketing-0-6-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/streams-hifi-radio/id381467884?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "EUR",
+        "formatted": "2,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "15 15 2010"
+    },
+    {
+      "rank": 53,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1118072618",
+      "name": "KORG iWAVESTATION",
+      "developer": "KORG INC.",
+      "developerUrl": "https://apps.apple.com/fr/developer/korg-inc/id363714046?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/f7/e6/bff7e6e8-18ad-2780-416c-f88908e38420/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/korg-iwavestation/id1118072618?uo=2",
+      "price": {
+        "amount": 17.99,
+        "currency": "EUR",
+        "formatted": "17,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "30 30 2016"
+    },
+    {
+      "rank": 54,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1399464596",
+      "name": "KORG ELECTRIBE Wave",
+      "developer": "KORG INC.",
+      "developerUrl": "https://apps.apple.com/fr/developer/korg-inc/id363714046?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/84/43/fa/8443fa07-f67f-aecc-0150-cad18e1f708d/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/korg-electribe-wave/id1399464596?uo=2",
+      "price": {
+        "amount": 17.99,
+        "currency": "EUR",
+        "formatted": "17,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "26 26 2018"
+    },
+    {
+      "rank": 55,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1612952507",
+      "name": "AeroPads - Pads & Soundscapes",
+      "developer": "Aerospace Audio LLC",
+      "developerUrl": "https://apps.apple.com/fr/developer/aerospace-audio-llc/id1612952509?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/11/28/c51128c6-a3cc-90e7-675a-db33ff9d3071/AeroPads-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/aeropads-pads-soundscapes/id1612952507?uo=2",
+      "price": {
+        "amount": 7.99,
+        "currency": "EUR",
+        "formatted": "7,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "17 17 2022"
+    },
+    {
+      "rank": 56,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1256218493",
+      "name": "KORG iMono/Poly",
+      "developer": "KORG INC.",
+      "developerUrl": "https://apps.apple.com/fr/developer/korg-inc/id363714046?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/16/57/e3/1657e327-14ee-c906-44e0-1b8a7a560a6b/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/korg-imono-poly/id1256218493?uo=2",
+      "price": {
+        "amount": 17.99,
+        "currency": "EUR",
+        "formatted": "17,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "22 22 2017"
+    },
+    {
+      "rank": 57,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "390880051",
+      "name": "Album Flow Pro",
+      "developer": "Imre Katai",
+      "developerUrl": "https://apps.apple.com/fr/developer/imre-katai/id317329765?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/9d/3c/0c/9d3c0c9a-7f9b-04b4-8e0c-0dac4ed2fd09/AlbumFlowPro-0-1x_U007emarketing-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/album-flow-pro/id390880051?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "EUR",
+        "formatted": "2,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "14 14 2010"
+    },
+    {
+      "rank": 58,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "333183750",
+      "name": "iLehra",
+      "developer": "Prasad Upasani",
+      "developerUrl": "https://apps.apple.com/fr/developer/prasad-upasani/id326115061?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/97/c4/2597c49c-a7ed-de78-0c2c-9f954571cf3a/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.jpeg/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/ilehra/id333183750?uo=2",
+      "price": {
+        "amount": 24.99,
+        "currency": "EUR",
+        "formatted": "24,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "7 07 2009"
+    },
+    {
+      "rank": 59,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6818329288",
+      "name": "Pragmatic Audio PEQ",
+      "developer": "KONECKTA LIMITED",
+      "developerUrl": "https://apps.apple.com/fr/developer/koneckta-limited/id1779735440?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f5/af/b4/f5afb4d9-7046-f656-ccee-543cefc578a2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/pragmatic-audio-peq/id6818329288?uo=2",
+      "price": {
+        "amount": 4.99,
+        "currency": "EUR",
+        "formatted": "4,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "14 14 2026"
+    },
+    {
+      "rank": 60,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "694670762",
+      "name": "Melodeon",
+      "developer": "Egert-Olger Lattemaa",
+      "developerUrl": "https://apps.apple.com/fr/developer/egert-olger-lattemaa/id795541184?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/0c/63/f90c6345-e389-9dd6-178e-53bfa1d36506/AppIcon-1x_U007epad-0-1-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/melodeon/id694670762?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "EUR",
+        "formatted": "9,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "6 06 2013"
+    },
+    {
+      "rank": 61,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "348861427",
+      "name": "JustDrones - Tunable Just Intonation Drones",
+      "developer": "Michael Eskin",
+      "developerUrl": "https://apps.apple.com/fr/developer/michael-eskin/id342739369?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple1/v4/67/0e/34/670e3415-2c21-a48e-7e01-fdc7dfb4c39e/pr_source.jpg/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/justdrones-tunable-just-intonation-drones/id348861427?uo=2",
+      "price": {
+        "amount": 0.99,
+        "currency": "EUR",
+        "formatted": "0,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "6 06 2010"
+    },
+    {
+      "rank": 62,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "966030326",
+      "name": "KORG iM1",
+      "developer": "KORG INC.",
+      "developerUrl": "https://apps.apple.com/fr/developer/korg-inc/id363714046?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/33/d9/4133d967-de90-eb6b-1e9f-9dd1a1b2bb44/AppIcon-1x_U007epad-0-0-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/korg-im1/id966030326?uo=2",
+      "price": {
+        "amount": 17.99,
+        "currency": "EUR",
+        "formatted": "17,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "24 24 2015"
+    },
+    {
+      "rank": 63,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6469520688",
+      "name": "Watch Métronome - BPM",
+      "developer": "Sylvain Huon",
+      "developerUrl": "https://apps.apple.com/fr/developer/sylvain-huon/id1552904209?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/67/32/43/6732431d-b3ea-0d32-f3d4-e100635e18f7/AppIcon-0-0-1x_U007ewatch-0-1-85-220.jpeg/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/watch-m%C3%A9tronome-bpm/id6469520688?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "EUR",
+        "formatted": "2,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "18 18 2023"
+    },
+    {
+      "rank": 64,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6740334994",
+      "name": "Jazz Chorus Guitar Amplifier",
+      "developer": "Nembrini Audio",
+      "developerUrl": "https://apps.apple.com/fr/developer/nembrini-audio/id1493296895?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/05/35/9b0535e1-5438-e18f-e05c-2c7d85f3747f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/jazz-chorus-guitar-amplifier/id6740334994?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "EUR",
+        "formatted": "9,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "4 04 2025"
+    },
+    {
+      "rank": 65,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1512190577",
+      "name": "BLEASS Shimmer",
+      "developer": "BLEASS",
+      "developerUrl": "https://apps.apple.com/fr/developer/bleass/id1220444177?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/35/00/b5/3500b534-0cc4-53e6-32e4-bc0eace4f4a2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/bleass-shimmer/id1512190577?uo=2",
+      "price": {
+        "amount": 3.99,
+        "currency": "EUR",
+        "formatted": "3,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "17 17 2020"
+    },
+    {
+      "rank": 66,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6756457473",
+      "name": "DudukPro",
+      "developer": "Markus Drayss",
+      "developerUrl": "https://apps.apple.com/fr/developer/markus-drayss/id1860731977?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fa/b2/f8/fab2f8a7-894b-d0ce-14dd-8ea0ac420ebe/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/dudukpro/id6756457473?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "EUR",
+        "formatted": "9,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "29 29 2025"
+    },
+    {
+      "rank": 67,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6762256659",
+      "name": "RetroLab - Vintage FX",
+      "developer": "4Pockets.com",
+      "developerUrl": "https://apps.apple.com/fr/developer/4pockets-com/id370131860?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/2a/78/7d2a78b4-48de-bd62-af17-7297e9509d69/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/retrolab-vintage-fx/id6762256659?uo=2",
+      "price": {
+        "amount": 7.99,
+        "currency": "EUR",
+        "formatted": "7,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "1 01 2026"
+    },
+    {
+      "rank": 68,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6800424988",
+      "name": "MNTRP - Drone Synth",
+      "developer": "LASZLO DOBROVOLSZKI",
+      "developerUrl": "https://apps.apple.com/fr/developer/laszlo-dobrovolszki/id6779159106?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/11/76/b6/1176b650-7dad-809f-1d8b-291c2af210ff/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/mntrp-drone-synth/id6800424988?uo=2",
+      "price": {
+        "amount": 7.99,
+        "currency": "EUR",
+        "formatted": "7,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "2 02 2026"
+    },
+    {
+      "rank": 69,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6774789414",
+      "name": "iChanges – Accords jazz",
+      "developer": "Klaus Storck",
+      "developerUrl": "https://apps.apple.com/fr/developer/klaus-storck/id6774789416?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/eb/f6/0b/ebf60b73-6393-5b3b-9ce9-d7df34176f52/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/ichanges-accords-jazz/id6774789414?uo=2",
+      "price": {
+        "amount": 3.99,
+        "currency": "EUR",
+        "formatted": "3,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "7 07 2026"
+    },
+    {
+      "rank": 70,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6755942832",
+      "name": "Real Shuffle",
+      "developer": "Gonzalo Casal",
+      "developerUrl": "https://apps.apple.com/fr/developer/gonzalo-casal/id1857509867?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/31/ba/e231ba2e-472c-37a9-a696-8158c4e00970/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/real-shuffle/id6755942832?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "EUR",
+        "formatted": "2,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "21 21 2025"
+    },
+    {
+      "rank": 71,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6819281918",
+      "name": "FreezeSlice",
+      "developer": "BRADLEY WAYNE MYERS",
+      "developerUrl": "https://apps.apple.com/fr/developer/bradley-wayne-myers/id6795993319?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/5c/b5/ad5cb510-60ad-efca-b0d7-4739190196d2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/freezeslice/id6819281918?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "EUR",
+        "formatted": "2,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "5 05 2026"
+    },
+    {
+      "rank": 72,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6840034104",
+      "name": "LOVE EQ",
+      "developer": "NAVARRETE DIDIER",
+      "developerUrl": "https://apps.apple.com/fr/developer/navarrete-didier/id6840034106?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/4d/79/464d79dc-aa03-4e5b-50da-369852bfe1a9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/love-eq/id6840034104?uo=2",
+      "price": {
+        "amount": 7.99,
+        "currency": "EUR",
+        "formatted": "7,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "30 30 2026"
+    },
+    {
+      "rank": 73,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6839839866",
+      "name": "Telaria",
+      "developer": "Martin Adler",
+      "developerUrl": "https://apps.apple.com/fr/developer/martin-adler/id1896354791?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/69/b2/3a69b2cc-5da8-01a7-22e9-22c82a09fe94/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/telaria/id6839839866?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "EUR",
+        "formatted": "2,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "30 30 2026"
+    },
+    {
+      "rank": 74,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6814180831",
+      "name": "Recursion by folina",
+      "developer": "Jeremy Phillips",
+      "developerUrl": "https://apps.apple.com/fr/developer/jeremy-phillips/id6777857703?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/1e/f0/861ef094-43ba-31da-eb3d-050079d1e03d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/recursion-by-folina/id6814180831?uo=2",
+      "price": {
+        "amount": 3.99,
+        "currency": "EUR",
+        "formatted": "3,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "13 13 2026"
+    },
+    {
+      "rank": 75,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6803481561",
+      "name": "OttavaBassa",
+      "developer": "Rob Jackson",
+      "developerUrl": "https://apps.apple.com/fr/developer/rob-jackson/id1072346998?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a8/dd/13/a8dd131f-142f-806b-9bc3-a9d2876bed59/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/ottavabassa/id6803481561?uo=2",
+      "price": {
+        "amount": 3.99,
+        "currency": "EUR",
+        "formatted": "3,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "1 01 2026"
+    },
+    {
+      "rank": 76,
+      "previousRank": 12,
+      "rankChange": -64,
+      "isNew": false,
+      "appleId": "325307477",
+      "name": "AudioTools, dB, Son & Audio",
+      "developer": "Andrew Smith",
+      "developerUrl": "https://apps.apple.com/fr/developer/andrew-smith/id291822462?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/1a/f9/261af96a-8509-1af5-3dd8-bc9cf6f4c9d7/AudioTools_Icons-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/audiotools-db-son-audio/id325307477?uo=2",
+      "price": {
+        "amount": 22.99,
+        "currency": "EUR",
+        "formatted": "22,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "8 08 2009"
+    },
+    {
+      "rank": 77,
+      "previousRank": 20,
+      "rankChange": -57,
+      "isNew": false,
+      "appleId": "286799607",
+      "name": "Cleartune",
+      "developer": "Bitcount ltd.",
+      "developerUrl": "https://apps.apple.com/fr/developer/bitcount-ltd/id286799610?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/99/ce/b3/99ceb32a-d82c-5d61-fabf-cf9797efec18/AppIcon-1x_U007emarketing-0-7-0-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/cleartune/id286799607?uo=2",
+      "price": {
+        "amount": 3.99,
+        "currency": "EUR",
+        "formatted": "3,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "13 13 2019"
+    },
+    {
+      "rank": 78,
+      "previousRank": 18,
+      "rankChange": -60,
+      "isNew": false,
+      "appleId": "6762268475",
+      "name": "HALion Sonic Play: Workstation",
+      "developer": "Steinberg Media Technologies GmbH",
+      "developerUrl": "https://apps.apple.com/fr/developer/steinberg-media-technologies-gmbh/id316698251?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/be/7c/6fbe7c2a-a25e-2742-718b-c152cf6f8ce1/HSP-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/halion-sonic-play-workstation/id6762268475?uo=2",
+      "price": {
+        "amount": 14.99,
+        "currency": "EUR",
+        "formatted": "14,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "3 03 2026"
+    },
+    {
+      "rank": 79,
+      "previousRank": 23,
+      "rankChange": -56,
+      "isNew": false,
+      "appleId": "677356259",
+      "name": "iMPC for iPhone",
+      "developer": "Akai Professional",
+      "developerUrl": "https://apps.apple.com/fr/developer/akai-professional/id373969727?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/d6/5a/51/d65a5152-9f06-6e42-d5b7-c6de48cf4318/AppIcon-0-1x_U007emarketing-85-220-3.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/impc-for-iphone/id677356259?uo=2",
+      "price": {
+        "amount": 7.99,
+        "currency": "EUR",
+        "formatted": "7,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "1 01 2013"
+    },
+    {
+      "rank": 80,
+      "previousRank": 24,
+      "rankChange": -56,
+      "isNew": false,
+      "appleId": "401438496",
+      "name": "TwistedWave Éditeur Audio",
+      "developer": "TwistedWave Software Ltd.",
+      "developerUrl": "https://apps.apple.com/fr/developer/twistedwave-software-ltd/id401438499?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/20/54/132054c7-771a-04c7-df70-8dcda5b93870/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/twistedwave-%C3%A9diteur-audio/id401438496?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "EUR",
+        "formatted": "9,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "8 08 2010"
+    },
+    {
+      "rank": 81,
+      "previousRank": 25,
+      "rankChange": -56,
+      "isNew": false,
+      "appleId": "1039388044",
+      "name": "MusicBuddy Pro: Vinyles & CD",
+      "developer": "Kimico, Ltd.",
+      "developerUrl": "https://apps.apple.com/fr/developer/kimico-ltd/id395149953?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/1d/51/b41d5126-065b-013c-587f-399a9de6c99e/AppIcon-Pro-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/musicbuddy-pro-vinyles-cd/id1039388044?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "EUR",
+        "formatted": "9,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "22 22 2015"
+    },
+    {
+      "rank": 82,
+      "previousRank": 26,
+      "rankChange": -56,
+      "isNew": false,
+      "appleId": "6838704179",
+      "name": "TA Record",
+      "developer": "Twelve Assistant",
+      "developerUrl": "https://apps.apple.com/fr/developer/twelve-assistant/id6838704181?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/9b/30/959b30ad-4439-30f1-ad4f-7522f3176fad/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/ta-record/id6838704179?uo=2",
+      "price": {
+        "amount": 19,
+        "currency": "EUR",
+        "formatted": "19,00 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "29 29 2026"
+    },
+    {
+      "rank": 83,
+      "previousRank": 28,
+      "rankChange": -55,
+      "isNew": false,
+      "appleId": "842218231",
+      "name": "Vocal Pitch Monitor",
+      "developer": "Tadao Yamaoka",
+      "developerUrl": "https://apps.apple.com/fr/developer/tadao-yamaoka/id832421013?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/37/0c/7e370c54-90ea-3dee-709d-add79b371332/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/vocal-pitch-monitor/id842218231?uo=2",
+      "price": {
+        "amount": 1.99,
+        "currency": "EUR",
+        "formatted": "1,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "28 28 2014"
+    },
+    {
+      "rank": 84,
+      "previousRank": 30,
+      "rankChange": -54,
+      "isNew": false,
+      "appleId": "478293637",
+      "name": "Anytune Pro+",
+      "developer": "Anytune Inc.",
+      "developerUrl": "https://apps.apple.com/fr/developer/anytune-inc/id382344236?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/bf/9c/a5bf9c7b-f83d-c727-1bf2-02b37c5221b6/AnytuneAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/anytune-pro/id478293637?uo=2",
+      "price": {
+        "amount": 17.99,
+        "currency": "EUR",
+        "formatted": "17,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "9 09 2011"
+    },
+    {
+      "rank": 85,
+      "previousRank": 31,
+      "rankChange": -54,
+      "isNew": false,
+      "appleId": "308296029",
+      "name": "iStroboSoft",
+      "developer": "Peterson Tuners",
+      "developerUrl": "https://apps.apple.com/fr/developer/peterson-tuners/id308296032?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/95/a1/ce/95a1ce0c-5ffc-e6b2-2acd-af171e24c3fe/AppIcon-1x_U007epad-0-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/istrobosoft/id308296029?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "EUR",
+        "formatted": "9,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "31 31 2009"
+    },
+    {
+      "rank": 86,
+      "previousRank": 32,
+      "rankChange": -54,
+      "isNew": false,
+      "appleId": "573140262",
+      "name": "Cubase iC Pro",
+      "developer": "Steinberg Media Technologies GmbH",
+      "developerUrl": "https://apps.apple.com/fr/developer/steinberg-media-technologies-gmbh/id316698251?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/f0/00/09f00016-b27e-8052-0f5c-f827903d9a3c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/cubase-ic-pro/id573140262?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "EUR",
+        "formatted": "9,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "20 20 2013"
+    },
+    {
+      "rank": 87,
+      "previousRank": 33,
+      "rankChange": -54,
+      "isNew": false,
+      "appleId": "932191687",
+      "name": "KORG Module Pro",
+      "developer": "KORG INC.",
+      "developerUrl": "https://apps.apple.com/fr/developer/korg-inc/id363714046?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/20/30/04203084-4f1c-4b2b-9570-18ca448cefb6/AppIcon-Pro-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/korg-module-pro/id932191687?uo=2",
+      "price": {
+        "amount": 22.99,
+        "currency": "EUR",
+        "formatted": "22,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "27 27 2014"
+    },
+    {
+      "rank": 88,
+      "previousRank": 35,
+      "rankChange": -53,
+      "isNew": false,
+      "appleId": "6777792345",
+      "name": "Blueprint 4-Track",
+      "developer": "MAX B HELGEMO",
+      "developerUrl": "https://apps.apple.com/fr/developer/max-b-helgemo/id6777792347?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/4e/f4/294ef4e6-39a9-a203-0ba9-db779a4fab6e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/blueprint-4-track/id6777792345?uo=2",
+      "price": {
+        "amount": 7.99,
+        "currency": "EUR",
+        "formatted": "7,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "17 17 2026"
+    },
+    {
+      "rank": 89,
+      "previousRank": 36,
+      "rankChange": -53,
+      "isNew": false,
+      "appleId": "1456153507",
+      "name": "Miximum: Smart Playlist Maker",
+      "developer": "Mike Clay",
+      "developerUrl": "https://apps.apple.com/fr/developer/mike-clay/id924491990?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/03/c2/5f/03c25f23-f294-d05d-bf81-65adae6a8e0a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/miximum-smart-playlist-maker/id1456153507?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "EUR",
+        "formatted": "2,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "27 27 2019"
+    },
+    {
+      "rank": 90,
+      "previousRank": 37,
+      "rankChange": -53,
+      "isNew": false,
+      "appleId": "6782250723",
+      "name": "Best Friend for K.O. II",
+      "developer": "Brian Holt",
+      "developerUrl": "https://apps.apple.com/fr/developer/brian-holt/id6782250725?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/6a/db/336adbea-f116-c451-a0b6-92fa9e73b05d/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/best-friend-for-k-o-ii/id6782250723?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "EUR",
+        "formatted": "9,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "3 03 2026"
+    },
+    {
+      "rank": 91,
+      "previousRank": 38,
+      "rankChange": -53,
+      "isNew": false,
+      "appleId": "655607914",
+      "name": "Drumtune PRO | Drum Tuner",
+      "developer": "EXALTD CO., Limited",
+      "developerUrl": "https://apps.apple.com/fr/developer/exaltd-co-limited/id1554472750?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e9/a6/e4/e9a6e47c-833d-e3aa-d30a-a4f8104e34ca/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/drumtune-pro-drum-tuner/id655607914?uo=2",
+      "price": {
+        "amount": 12.99,
+        "currency": "EUR",
+        "formatted": "12,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "5 05 2013"
+    },
+    {
+      "rank": 92,
+      "previousRank": 39,
+      "rankChange": -53,
+      "isNew": false,
+      "appleId": "1093798141",
+      "name": "Accordeur Chromatique",
+      "developer": "Aleksandar Mlazev",
+      "developerUrl": "https://apps.apple.com/fr/developer/aleksandar-mlazev/id1093798140?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/57/4a/40/574a4004-434d-d248-7524-da14f29e2746/AppIcon-0-1x_U007emarketing-0-85-220-0-7.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/accordeur-chromatique/id1093798141?uo=2",
+      "price": {
+        "amount": 0.99,
+        "currency": "EUR",
+        "formatted": "0,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "25 25 2016"
+    },
+    {
+      "rank": 93,
+      "previousRank": 40,
+      "rankChange": -53,
+      "isNew": false,
+      "appleId": "300309944",
+      "name": "Bebot - Robot Synth",
+      "developer": "Normalware",
+      "developerUrl": "https://apps.apple.com/fr/developer/normalware/id300309947?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/4c/e4/b4/4ce4b45b-584b-eb23-82a9-2517a4d679c1/mzl.wmvstaye.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/bebot-robot-synth/id300309944?uo=2",
+      "price": {
+        "amount": 1.99,
+        "currency": "EUR",
+        "formatted": "1,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "18 18 2008"
+    },
+    {
+      "rank": 94,
+      "previousRank": 42,
+      "rankChange": -52,
+      "isNew": false,
+      "appleId": "396302174",
+      "name": "Rhythm Sight Reading Trainer",
+      "developer": "Rolfs Apps",
+      "developerUrl": "https://apps.apple.com/fr/developer/rolfs-apps/id376191908?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/4d/78/564d7848-0562-d337-60ce-4d1018028237/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/rhythm-sight-reading-trainer/id396302174?uo=2",
+      "price": {
+        "amount": 3.99,
+        "currency": "EUR",
+        "formatted": "3,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "11 11 2010"
+    },
+    {
+      "rank": 95,
+      "previousRank": 41,
+      "rankChange": -54,
+      "isNew": false,
+      "appleId": "1670829465",
+      "name": "Handy Guitar Lab for B2 FOUR",
+      "developer": "ZOOM Corporation",
+      "developerUrl": "https://apps.apple.com/fr/developer/zoom-corporation/id566291782?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/11/7d/a0/117da0d5-f18e-c001-c9de-028035459343/AppIcon-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/handy-guitar-lab-for-b2-four/id1670829465?uo=2",
+      "price": {
+        "amount": 0.99,
+        "currency": "EUR",
+        "formatted": "0,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "21 21 2023"
+    },
+    {
+      "rank": 96,
+      "previousRank": 46,
+      "rankChange": -50,
+      "isNew": false,
+      "appleId": "394754767",
+      "name": "Chordbot",
+      "developer": "Contrasonic AB",
+      "developerUrl": "https://apps.apple.com/fr/developer/contrasonic-ab/id394754771?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/91/80/1f/91801f94-da37-a43d-671d-2595f9074fdf/AppIcon-1x_U007emarketing-85-220-6.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/chordbot/id394754767?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "EUR",
+        "formatted": "5,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "4 04 2010"
+    },
+    {
+      "rank": 97,
+      "previousRank": 47,
+      "rankChange": -50,
+      "isNew": false,
+      "appleId": "1271279395",
+      "name": "XAir Monitor Mixer",
+      "developer": "Eric Tetz",
+      "developerUrl": "https://apps.apple.com/fr/developer/eric-tetz/id1271279394?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/be/ec/22beece3-88d1-9803-a6fe-8b8262e7672d/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/xair-monitor-mixer/id1271279395?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "EUR",
+        "formatted": "5,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "6 06 2017"
+    },
+    {
+      "rank": 98,
+      "previousRank": 48,
+      "rankChange": -50,
+      "isNew": false,
+      "appleId": "1055636344",
+      "name": "AUM - Audio Mixer",
+      "developer": "Kymatica AB",
+      "developerUrl": "https://apps.apple.com/fr/developer/kymatica-ab/id522046659?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/12/dd/5e12dda5-bcd7-eb84-c4f7-2c92b30470be/AppIcon-0-0-1x_U007emarketing-0-5-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/aum-audio-mixer/id1055636344?uo=2",
+      "price": {
+        "amount": 29.99,
+        "currency": "EUR",
+        "formatted": "29,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "24 24 2016"
+    },
+    {
+      "rank": 99,
+      "previousRank": 49,
+      "rankChange": -50,
+      "isNew": false,
+      "appleId": "1491040724",
+      "name": "Drummer ITP - Rudiment Trainer",
+      "developer": "RT Sixty Ltd",
+      "developerUrl": "https://apps.apple.com/fr/developer/rt-sixty-ltd/id509606275?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/e4/df/b0e4df9e-ac63-94d3-3bb4-f07bda405cf2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/fr/app/drummer-itp-rudiment-trainer/id1491040724?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "EUR",
+        "formatted": "9,99 €"
+      },
+      "primaryCategory": {
+        "id": "6011",
+        "name": "Musique"
+      },
+      "releaseDate": "18 18 2019"
     }
   ]
 }

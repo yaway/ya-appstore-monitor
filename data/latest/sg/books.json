@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "snapshotDate": "2026-12-20",
-  "collectedAt": "2026-12-20T05:59:33.068Z",
-  "sourceUpdatedAt": "2026-12-19T21:59:32-07:00",
+  "snapshotDate": "2026-12-21",
+  "collectedAt": "2026-12-21T07:01:32.190Z",
+  "sourceUpdatedAt": "2026-12-20T23:01:31-07:00",
   "source": "Apple iTunes RSS",
   "sourceUrl": "https://itunes.apple.com/sg/rss/toppaidapplications/limit=100/genre=6018/json",
   "chartType": "paid",
@@ -21,12 +21,34 @@
   "actualCount": 99,
   "status": "complete",
   "issues": [],
-  "previousSnapshotDate": "2026-12-18",
+  "previousSnapshotDate": "2026-12-20",
   "apps": [
     {
       "rank": 1,
       "previousRank": 2,
       "rankChange": 1,
+      "isNew": false,
+      "appleId": "6836500792",
+      "name": "Calibre Web Companion",
+      "developer": "Daniel Muenstermann",
+      "developerUrl": "https://apps.apple.com/sg/developer/daniel-muenstermann/id6836500794?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/fd/5b/09fd5b07-7801-4821-ce43-833e12f7fa52/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/sg/app/calibre-web-companion/id6836500792?uo=2",
+      "price": {
+        "amount": 3.98,
+        "currency": "SGD",
+        "formatted": "S$ 3.98"
+      },
+      "primaryCategory": {
+        "id": "6018",
+        "name": "Books"
+      },
+      "releaseDate": "19 November 2026"
+    },
+    {
+      "rank": 2,
+      "previousRank": 1,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "301201602",
       "name": "Self Help Classics .",
@@ -44,28 +66,6 @@
         "name": "Books"
       },
       "releaseDate": "10 January 2009"
-    },
-    {
-      "rank": 2,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6836500792",
-      "name": "Calibre Web Companion",
-      "developer": "Daniel Muenstermann",
-      "developerUrl": "https://apps.apple.com/sg/developer/daniel-muenstermann/id6836500794?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/32/42/213242ec-2fbe-9e48-32b6-952a9b89b676/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/sg/app/calibre-web-companion/id6836500792?uo=2",
-      "price": {
-        "amount": 3.98,
-        "currency": "SGD",
-        "formatted": "S$ 3.98"
-      },
-      "primaryCategory": {
-        "id": "6018",
-        "name": "Books"
-      },
-      "releaseDate": "19 November 2026"
     },
     {
       "rank": 3,
@@ -292,28 +292,6 @@
       "previousRank": 14,
       "rankChange": 1,
       "isNew": false,
-      "appleId": "531204555",
-      "name": "eBook Search Pro - Book Finder",
-      "developer": "Inkstone Software, Inc.",
-      "developerUrl": "https://apps.apple.com/sg/developer/inkstone-software-inc/id333434589?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/d4/13/3a/d4133aee-b99c-57db-9949-517f5a3b4782/AppIcon-1x_U007emarketing-0-5-0-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/sg/app/ebook-search-pro-book-finder/id531204555?uo=2",
-      "price": {
-        "amount": 0.98,
-        "currency": "SGD",
-        "formatted": "S$ 0.98"
-      },
-      "primaryCategory": {
-        "id": "6018",
-        "name": "Books"
-      },
-      "releaseDate": "30 June 2012"
-    },
-    {
-      "rank": 14,
-      "previousRank": 13,
-      "rankChange": -1,
-      "isNew": false,
       "appleId": "1041727137",
       "name": "Bound - Audiobook Player",
       "developer": "Deadpan, LLC",
@@ -330,6 +308,28 @@
         "name": "Books"
       },
       "releaseDate": "16 December 2015"
+    },
+    {
+      "rank": 14,
+      "previousRank": 13,
+      "rankChange": -1,
+      "isNew": false,
+      "appleId": "531204555",
+      "name": "eBook Search Pro - Book Finder",
+      "developer": "Inkstone Software, Inc.",
+      "developerUrl": "https://apps.apple.com/sg/developer/inkstone-software-inc/id333434589?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/d4/13/3a/d4133aee-b99c-57db-9949-517f5a3b4782/AppIcon-1x_U007emarketing-0-5-0-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/sg/app/ebook-search-pro-book-finder/id531204555?uo=2",
+      "price": {
+        "amount": 0.98,
+        "currency": "SGD",
+        "formatted": "S$ 0.98"
+      },
+      "primaryCategory": {
+        "id": "6018",
+        "name": "Books"
+      },
+      "releaseDate": "30 June 2012"
     },
     {
       "rank": 15,
@@ -817,30 +817,8 @@
     },
     {
       "rank": 37,
-      "previousRank": 37,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "1300717402",
-      "name": "Nighty Night Forest",
-      "developer": "Fox and Sheep GmbH",
-      "developerUrl": "https://apps.apple.com/sg/developer/fox-and-sheep-gmbh/id666759463?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2f/ac/18/2fac187a-bb08-62e2-5e2c-346b9a914ecf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/sg/app/nighty-night-forest/id1300717402?uo=2",
-      "price": {
-        "amount": 5.98,
-        "currency": "SGD",
-        "formatted": "S$ 5.98"
-      },
-      "primaryCategory": {
-        "id": "6018",
-        "name": "Books"
-      },
-      "releaseDate": "21 November 2017"
-    },
-    {
-      "rank": 38,
       "previousRank": 38,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "981063067",
       "name": "Stotranidhi",
@@ -860,9 +838,9 @@
       "releaseDate": "20 April 2016"
     },
     {
-      "rank": 39,
+      "rank": 38,
       "previousRank": 39,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "418102178",
       "name": "iBunkoS",
@@ -882,9 +860,9 @@
       "releaseDate": "25 February 2011"
     },
     {
-      "rank": 40,
+      "rank": 39,
       "previousRank": 40,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "346447941",
       "name": "eBook: The Art of War",
@@ -902,6 +880,28 @@
         "name": "Books"
       },
       "releaseDate": "19 December 2009"
+    },
+    {
+      "rank": 40,
+      "previousRank": 37,
+      "rankChange": -3,
+      "isNew": false,
+      "appleId": "1300717402",
+      "name": "Nighty Night Forest",
+      "developer": "Fox and Sheep GmbH",
+      "developerUrl": "https://apps.apple.com/sg/developer/fox-and-sheep-gmbh/id666759463?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2f/ac/18/2fac187a-bb08-62e2-5e2c-346b9a914ecf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/sg/app/nighty-night-forest/id1300717402?uo=2",
+      "price": {
+        "amount": 5.98,
+        "currency": "SGD",
+        "formatted": "S$ 5.98"
+      },
+      "primaryCategory": {
+        "id": "6018",
+        "name": "Books"
+      },
+      "releaseDate": "21 November 2017"
     },
     {
       "rank": 41,
@@ -1081,8 +1081,8 @@
     },
     {
       "rank": 49,
-      "previousRank": 50,
-      "rankChange": 1,
+      "previousRank": 49,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "797171054",
       "name": "My Little Pony:Hearts & Hooves",
@@ -1103,8 +1103,8 @@
     },
     {
       "rank": 50,
-      "previousRank": 51,
-      "rankChange": 1,
+      "previousRank": 50,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1092651841",
       "name": "Horton Hears a Who!",
@@ -1125,8 +1125,8 @@
     },
     {
       "rank": 51,
-      "previousRank": 52,
-      "rankChange": 1,
+      "previousRank": 51,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1011476555",
       "name": "Green Eggs and Ham",
@@ -1147,8 +1147,8 @@
     },
     {
       "rank": 52,
-      "previousRank": 53,
-      "rankChange": 1,
+      "previousRank": 52,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "335582395",
       "name": "聖經 (繁體 和合本 真人朗讀發聲)(Cantonese)(粵語)",
@@ -1169,30 +1169,8 @@
     },
     {
       "rank": 53,
-      "previousRank": 49,
-      "rankChange": -4,
-      "isNew": false,
-      "appleId": "1017353772",
-      "name": "My Little Pony: Rarity Chic",
-      "developer": "PlayDate Digital",
-      "developerUrl": "https://apps.apple.com/sg/developer/playdate-digital/id652113715?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f4/7e/c6/f47ec64f-2c3b-5bc1-d362-2e0c9bafb1a1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/sg/app/my-little-pony-rarity-chic/id1017353772?uo=2",
-      "price": {
-        "amount": 3.98,
-        "currency": "SGD",
-        "formatted": "S$ 3.98"
-      },
-      "primaryCategory": {
-        "id": "6018",
-        "name": "Books"
-      },
-      "releaseDate": "27 August 2015"
-    },
-    {
-      "rank": 54,
       "previousRank": 54,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "372601049",
       "name": "Learn Tarot",
@@ -1212,9 +1190,9 @@
       "releaseDate": "26 May 2010"
     },
     {
-      "rank": 55,
+      "rank": 54,
       "previousRank": 55,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "418750972",
       "name": "두란노 성경&사전",
@@ -1232,6 +1210,28 @@
         "name": "Books"
       },
       "releaseDate": "15 February 2011"
+    },
+    {
+      "rank": 55,
+      "previousRank": 53,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "1017353772",
+      "name": "My Little Pony: Rarity Chic",
+      "developer": "PlayDate Digital",
+      "developerUrl": "https://apps.apple.com/sg/developer/playdate-digital/id652113715?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f4/7e/c6/f47ec64f-2c3b-5bc1-d362-2e0c9bafb1a1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/sg/app/my-little-pony-rarity-chic/id1017353772?uo=2",
+      "price": {
+        "amount": 3.98,
+        "currency": "SGD",
+        "formatted": "S$ 3.98"
+      },
+      "primaryCategory": {
+        "id": "6018",
+        "name": "Books"
+      },
+      "releaseDate": "27 August 2015"
     },
     {
       "rank": 56,
@@ -1433,30 +1433,8 @@
     },
     {
       "rank": 65,
-      "previousRank": 1,
-      "rankChange": -64,
-      "isNew": false,
-      "appleId": "6832929779",
-      "name": "MangaDuo: Manga & Comic Reader",
-      "developer": "arcion Inc.",
-      "developerUrl": "https://apps.apple.com/sg/developer/arcion-inc/id1889141132?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/82/83/4c/82834c90-b2d2-bc1c-c80a-486e5ffc94dc/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/sg/app/mangaduo-manga-comic-reader/id6832929779?uo=2",
-      "price": {
-        "amount": 3.98,
-        "currency": "SGD",
-        "formatted": "S$ 3.98"
-      },
-      "primaryCategory": {
-        "id": "6018",
-        "name": "Books"
-      },
-      "releaseDate": "10 November 2026"
-    },
-    {
-      "rank": 66,
-      "previousRank": 65,
-      "rankChange": -1,
+      "previousRank": 66,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1275266549",
       "name": "The Foot Book - Read & Learn",
@@ -1476,9 +1454,9 @@
       "releaseDate": "01 November 2017"
     },
     {
-      "rank": 67,
-      "previousRank": 66,
-      "rankChange": -1,
+      "rank": 66,
+      "previousRank": 67,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "600127635",
       "name": "Lai Siangtho",
@@ -1498,9 +1476,9 @@
       "releaseDate": "15 February 2013"
     },
     {
-      "rank": 68,
-      "previousRank": 67,
-      "rankChange": -1,
+      "rank": 67,
+      "previousRank": 68,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "356411065",
       "name": "Atheist Pocket Debater",
@@ -1520,9 +1498,9 @@
       "releaseDate": "02 April 2010"
     },
     {
-      "rank": 69,
-      "previousRank": 68,
-      "rankChange": -1,
+      "rank": 68,
+      "previousRank": 69,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "572367360",
       "name": "Livres Audio HQ",
@@ -1542,9 +1520,9 @@
       "releaseDate": "13 February 2013"
     },
     {
-      "rank": 70,
-      "previousRank": 69,
-      "rankChange": -1,
+      "rank": 69,
+      "previousRank": 70,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "377679807",
       "name": "聖書 新改訳 第3版",
@@ -1564,9 +1542,9 @@
       "releaseDate": "25 June 2010"
     },
     {
-      "rank": 71,
-      "previousRank": 70,
-      "rankChange": -1,
+      "rank": 70,
+      "previousRank": 71,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "860169741",
       "name": "MapleRead SE",
@@ -1586,9 +1564,9 @@
       "releaseDate": "28 May 2014"
     },
     {
-      "rank": 72,
-      "previousRank": 71,
-      "rankChange": -1,
+      "rank": 71,
+      "previousRank": 72,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "489506212",
       "name": "point it App",
@@ -1608,9 +1586,9 @@
       "releaseDate": "21 December 2011"
     },
     {
-      "rank": 73,
-      "previousRank": 72,
-      "rankChange": -1,
+      "rank": 72,
+      "previousRank": 73,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1512939054",
       "name": "Teach Monster: Reading for Fun",
@@ -1630,9 +1608,9 @@
       "releaseDate": "27 September 2021"
     },
     {
-      "rank": 74,
-      "previousRank": 73,
-      "rankChange": -1,
+      "rank": 73,
+      "previousRank": 74,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1106026010",
       "name": "Sahih Al-Bukhari in Indonesian",
@@ -1652,9 +1630,9 @@
       "releaseDate": "26 April 2016"
     },
     {
-      "rank": 75,
-      "previousRank": 74,
-      "rankChange": -1,
+      "rank": 74,
+      "previousRank": 75,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "474121500",
       "name": "planetarian - Dream of Little Star -",
@@ -1674,9 +1652,31 @@
       "releaseDate": "30 November 2011"
     },
     {
+      "rank": 75,
+      "previousRank": 65,
+      "rankChange": -10,
+      "isNew": false,
+      "appleId": "6832929779",
+      "name": "MangaDuo: Manga & Comic Reader",
+      "developer": "arcion Inc.",
+      "developerUrl": "https://apps.apple.com/sg/developer/arcion-inc/id1889141132?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/82/83/4c/82834c90-b2d2-bc1c-c80a-486e5ffc94dc/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/sg/app/mangaduo-manga-comic-reader/id6832929779?uo=2",
+      "price": {
+        "amount": 3.98,
+        "currency": "SGD",
+        "formatted": "S$ 3.98"
+      },
+      "primaryCategory": {
+        "id": "6018",
+        "name": "Books"
+      },
+      "releaseDate": "10 November 2026"
+    },
+    {
       "rank": 76,
-      "previousRank": 75,
-      "rankChange": -1,
+      "previousRank": 76,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "973610651",
       "name": "Billy's Coin Visits the Zoo",
@@ -1697,8 +1697,8 @@
     },
     {
       "rank": 77,
-      "previousRank": 76,
-      "rankChange": -1,
+      "previousRank": 77,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "701084505",
       "name": "My Little Pony Party of One",
@@ -1719,8 +1719,8 @@
     },
     {
       "rank": 78,
-      "previousRank": 77,
-      "rankChange": -1,
+      "previousRank": 78,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "492386475",
       "name": "福音有声APP",
@@ -1741,8 +1741,8 @@
     },
     {
       "rank": 79,
-      "previousRank": 78,
-      "rankChange": -1,
+      "previousRank": 79,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "441521818",
       "name": "ChmPlus Pro: CHM/EPUB Reader",
@@ -1763,8 +1763,8 @@
     },
     {
       "rank": 80,
-      "previousRank": 79,
-      "rankChange": -1,
+      "previousRank": 80,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "430616332",
       "name": "It's Tyrannosaurus Rex",
@@ -1785,8 +1785,8 @@
     },
     {
       "rank": 81,
-      "previousRank": 80,
-      "rankChange": -1,
+      "previousRank": 81,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "389029534",
       "name": "Twenty-Four Hours a Day",
@@ -1807,8 +1807,8 @@
     },
     {
       "rank": 82,
-      "previousRank": 81,
-      "rankChange": -1,
+      "previousRank": 82,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1549608440",
       "name": "MotoJitsu",
@@ -1829,8 +1829,8 @@
     },
     {
       "rank": 83,
-      "previousRank": 82,
-      "rankChange": -1,
+      "previousRank": 83,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "331403209",
       "name": "Optical Illusions - Images That Will Tease Your Brain",
@@ -1851,8 +1851,8 @@
     },
     {
       "rank": 84,
-      "previousRank": 83,
-      "rankChange": -1,
+      "previousRank": 84,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1141383133",
       "name": "Bukhari Sharif: Bangla Hadith",
@@ -1873,8 +1873,8 @@
     },
     {
       "rank": 85,
-      "previousRank": 84,
-      "rankChange": -1,
+      "previousRank": 85,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1092653027",
       "name": "Fox in Socks by Dr. Seuss",
@@ -1895,8 +1895,8 @@
     },
     {
       "rank": 86,
-      "previousRank": 85,
-      "rankChange": -1,
+      "previousRank": 86,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "662558935",
       "name": "LibriVox Audiobooks – Ad-Free",
