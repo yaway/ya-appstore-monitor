@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "snapshotDate": "2026-12-23",
-  "collectedAt": "2026-12-23T06:58:27.085Z",
-  "sourceUpdatedAt": "2026-12-22T22:58:26-07:00",
+  "snapshotDate": "2026-12-24",
+  "collectedAt": "2026-12-24T07:12:26.071Z",
+  "sourceUpdatedAt": "2026-12-23T23:12:25-07:00",
   "source": "Apple iTunes RSS",
   "sourceUrl": "https://itunes.apple.com/ca/rss/toppaidapplications/limit=100/genre=6018/json",
   "chartType": "paid",
@@ -17,16 +17,38 @@
     "name": "图书"
   },
   "requestedLimit": 100,
-  "expectedCount": 96,
-  "actualCount": 96,
+  "expectedCount": 97,
+  "actualCount": 97,
   "status": "complete",
   "issues": [],
-  "previousSnapshotDate": "2026-12-22",
+  "previousSnapshotDate": "2026-12-23",
   "apps": [
     {
       "rank": 1,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1490688435",
+      "name": "Mezgebe Haymanot",
+      "developer": "Getahun Ayalew",
+      "developerUrl": "https://apps.apple.com/ca/developer/getahun-ayalew/id1489799131?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/f0/63/0bf06357-e653-db98-45c4-0a9f00c00367/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/ca/app/mezgebe-haymanot/id1490688435?uo=2",
+      "price": {
+        "amount": 24.99,
+        "currency": "CAD",
+        "formatted": "$24.99"
+      },
+      "primaryCategory": {
+        "id": "6018",
+        "name": "Books"
+      },
+      "releaseDate": "March 11, 2020"
+    },
+    {
+      "rank": 2,
       "previousRank": 1,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1512939054",
       "name": "Teach Monster: Reading for Fun",
@@ -46,9 +68,9 @@
       "releaseDate": "July 28, 2021"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "previousRank": 2,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "389029534",
       "name": "Twenty-Four Hours a Day",
@@ -68,9 +90,9 @@
       "releaseDate": "August 30, 2010"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "previousRank": 3,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "394275498",
       "name": "Bluefire Reader",
@@ -88,28 +110,6 @@
         "name": "Books"
       },
       "releaseDate": "October 09, 2010"
-    },
-    {
-      "rank": 4,
-      "previousRank": 4,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "6829520007",
-      "name": "Berry eReader",
-      "developer": "Geoform LLC",
-      "developerUrl": "https://apps.apple.com/ca/developer/geoform-llc/id6816729855?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/8c/a2/f38ca2b8-4780-76ae-4d0b-6fe62410a728/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/ca/app/berry-ereader/id6829520007?uo=2",
-      "price": {
-        "amount": 4.99,
-        "currency": "CAD",
-        "formatted": "$4.99"
-      },
-      "primaryCategory": {
-        "id": "6018",
-        "name": "Books"
-      },
-      "releaseDate": "November 19, 2026"
     },
     {
       "rank": 5,
@@ -157,9 +157,31 @@
     },
     {
       "rank": 7,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
+      "previousRank": 4,
+      "rankChange": -3,
+      "isNew": false,
+      "appleId": "6829520007",
+      "name": "Berry eReader",
+      "developer": "Geoform LLC",
+      "developerUrl": "https://apps.apple.com/ca/developer/geoform-llc/id6816729855?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/68/d6/f1/68d6f119-5efb-d50a-70a1-932ec56b2054/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/ca/app/berry-ereader/id6829520007?uo=2",
+      "price": {
+        "amount": 4.99,
+        "currency": "CAD",
+        "formatted": "$4.99"
+      },
+      "primaryCategory": {
+        "id": "6018",
+        "name": "Books"
+      },
+      "releaseDate": "November 19, 2026"
+    },
+    {
+      "rank": 8,
+      "previousRank": 7,
+      "rankChange": -1,
+      "isNew": false,
       "appleId": "6775220909",
       "name": "Paperback Mobile",
       "developer": "Ty Gillespie",
@@ -178,10 +200,10 @@
       "releaseDate": "October 28, 2026"
     },
     {
-      "rank": 8,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
+      "rank": 9,
+      "previousRank": 8,
+      "rankChange": -1,
+      "isNew": false,
       "appleId": "6761862109",
       "name": "KO Reader",
       "developer": "James Carrell II",
@@ -200,9 +222,9 @@
       "releaseDate": "April 16, 2026"
     },
     {
-      "rank": 9,
-      "previousRank": 7,
-      "rankChange": -2,
+      "rank": 10,
+      "previousRank": 9,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "662254410",
       "name": "More Language of Letting Go",
@@ -222,9 +244,9 @@
       "releaseDate": "August 04, 2013"
     },
     {
-      "rank": 10,
-      "previousRank": 8,
-      "rankChange": -2,
+      "rank": 11,
+      "previousRank": 10,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1041727137",
       "name": "Bound - Audiobook Player",
@@ -244,9 +266,9 @@
       "releaseDate": "December 16, 2015"
     },
     {
-      "rank": 11,
-      "previousRank": 9,
-      "rankChange": -2,
+      "rank": 12,
+      "previousRank": 11,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1447612543",
       "name": "Mirror Study Bible",
@@ -266,9 +288,9 @@
       "releaseDate": "December 29, 2018"
     },
     {
-      "rank": 12,
-      "previousRank": 10,
-      "rankChange": -2,
+      "rank": 13,
+      "previousRank": 12,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6824040376",
       "name": "Read – Speed Reader",
@@ -288,97 +310,9 @@
       "releaseDate": "November 30, 2026"
     },
     {
-      "rank": 13,
-      "previousRank": 11,
-      "rankChange": -2,
-      "isNew": false,
-      "appleId": "841875549",
-      "name": "القاعدة النورانية",
-      "developer": "Furqan Group for Education& IT",
-      "developerUrl": "https://apps.apple.com/ca/developer/furqan-group-for-education-it/id841875552?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple127/v4/62/e2/b6/62e2b6e3-6b83-444a-f6e4-96ce40774bbe/mzl.tahkhsdk.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/ca/app/%D8%A7%D9%84%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%A7%D9%84%D9%86%D9%88%D8%B1%D8%A7%D9%86%D9%8A%D8%A9/id841875549?uo=2",
-      "price": {
-        "amount": 7.99,
-        "currency": "CAD",
-        "formatted": "$7.99"
-      },
-      "primaryCategory": {
-        "id": "6018",
-        "name": "Books"
-      },
-      "releaseDate": "April 29, 2014"
-    },
-    {
       "rank": 14,
-      "previousRank": 12,
-      "rankChange": -2,
-      "isNew": false,
-      "appleId": "1171440204",
-      "name": "Transformers Rescue Bots",
-      "developer": "PlayDate Digital",
-      "developerUrl": "https://apps.apple.com/ca/developer/playdate-digital/id652113715?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/33/de/3833de8b-06d4-e6f0-9494-43565e79450a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/ca/app/transformers-rescue-bots/id1171440204?uo=2",
-      "price": {
-        "amount": 4.99,
-        "currency": "CAD",
-        "formatted": "$4.99"
-      },
-      "primaryCategory": {
-        "id": "6018",
-        "name": "Books"
-      },
-      "releaseDate": "November 08, 2017"
-    },
-    {
-      "rank": 15,
-      "previousRank": 13,
-      "rankChange": -2,
-      "isNew": false,
-      "appleId": "1017354785",
-      "name": "Littlest Pet Shop: Pet Style",
-      "developer": "PlayDate Digital",
-      "developerUrl": "https://apps.apple.com/ca/developer/playdate-digital/id652113715?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple1/v4/ee/9e/ea/ee9eea54-4d44-3171-b59b-e015778902a0/pr_source.jpg/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/ca/app/littlest-pet-shop-pet-style/id1017354785?uo=2",
-      "price": {
-        "amount": 3.99,
-        "currency": "CAD",
-        "formatted": "$3.99"
-      },
-      "primaryCategory": {
-        "id": "6018",
-        "name": "Books"
-      },
-      "releaseDate": "October 14, 2015"
-    },
-    {
-      "rank": 16,
-      "previousRank": 14,
-      "rankChange": -2,
-      "isNew": false,
-      "appleId": "1080562426",
-      "name": "Bhagavad-gita As It Is",
-      "developer": "The Bhaktivedanta Book Trust International, Inc.",
-      "developerUrl": "https://apps.apple.com/ca/developer/the-bhaktivedanta-book-trust-international-inc/id1080562425?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/31/16/a1/3116a10d-9262-0e24-94a8-10925545295c/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.jpeg/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/ca/app/bhagavad-gita-as-it-is/id1080562426?uo=2",
-      "price": {
-        "amount": 6.99,
-        "currency": "CAD",
-        "formatted": "$6.99"
-      },
-      "primaryCategory": {
-        "id": "6018",
-        "name": "Books"
-      },
-      "releaseDate": "June 23, 2017"
-    },
-    {
-      "rank": 17,
-      "previousRank": 19,
-      "rankChange": 2,
+      "previousRank": 17,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "317776727",
       "name": "Free Books - 23,469 Classics For Less Than A Cup Of Coffee. An Extensive Ebooks And Audiobooks Library",
@@ -398,9 +332,9 @@
       "releaseDate": "June 19, 2009"
     },
     {
-      "rank": 18,
-      "previousRank": 20,
-      "rankChange": 2,
+      "rank": 15,
+      "previousRank": 18,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "352615816",
       "name": "Audiobooks - 5,239 Classics Ready to Listen",
@@ -420,9 +354,9 @@
       "releaseDate": "February 05, 2010"
     },
     {
-      "rank": 19,
-      "previousRank": 21,
-      "rankChange": 2,
+      "rank": 16,
+      "previousRank": 19,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "301201602",
       "name": "Self Help Classics .",
@@ -431,9 +365,9 @@
       "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/76/09/9a/76099ad1-2fae-cba4-3f9a-8273908f0bd5/AppIcon-1x_U007emarketing-85-220-0-9.png/100x100bb.png",
       "storeUrl": "https://apps.apple.com/ca/app/self-help-classics/id301201602?uo=2",
       "price": {
-        "amount": 2.99,
+        "amount": 6.99,
         "currency": "CAD",
-        "formatted": "$2.99"
+        "formatted": "$6.99"
       },
       "primaryCategory": {
         "id": "6018",
@@ -442,9 +376,9 @@
       "releaseDate": "January 10, 2009"
     },
     {
-      "rank": 20,
-      "previousRank": 22,
-      "rankChange": 2,
+      "rank": 17,
+      "previousRank": 20,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "387136454",
       "name": "MegaReader",
@@ -464,8 +398,30 @@
       "releaseDate": "August 28, 2010"
     },
     {
-      "rank": 21,
-      "previousRank": 23,
+      "rank": 18,
+      "previousRank": 22,
+      "rankChange": 4,
+      "isNew": false,
+      "appleId": "573235547",
+      "name": "Audiobooks HQ +",
+      "developer": "Inkstone Software, Inc.",
+      "developerUrl": "https://apps.apple.com/ca/developer/inkstone-software-inc/id333434589?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/e6/bb/01/e6bb0172-6eeb-cf8a-bdd9-e768ecb24cbc/AppIcon-0-0-1x_U007emarketing-0-0-0-9-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/ca/app/audiobooks-hq/id573235547?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "CAD",
+        "formatted": "$2.99"
+      },
+      "primaryCategory": {
+        "id": "6018",
+        "name": "Books"
+      },
+      "releaseDate": "December 10, 2012"
+    },
+    {
+      "rank": 19,
+      "previousRank": 21,
       "rankChange": 2,
       "isNew": false,
       "appleId": "409467802",
@@ -486,31 +442,9 @@
       "releaseDate": "December 21, 2010"
     },
     {
-      "rank": 22,
-      "previousRank": 24,
-      "rankChange": 2,
-      "isNew": false,
-      "appleId": "573235547",
-      "name": "Audiobooks HQ +",
-      "developer": "Inkstone Software, Inc.",
-      "developerUrl": "https://apps.apple.com/ca/developer/inkstone-software-inc/id333434589?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/e6/bb/01/e6bb0172-6eeb-cf8a-bdd9-e768ecb24cbc/AppIcon-0-0-1x_U007emarketing-0-0-0-9-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/ca/app/audiobooks-hq/id573235547?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "CAD",
-        "formatted": "$2.99"
-      },
-      "primaryCategory": {
-        "id": "6018",
-        "name": "Books"
-      },
-      "releaseDate": "December 10, 2012"
-    },
-    {
-      "rank": 23,
-      "previousRank": 25,
-      "rankChange": 2,
+      "rank": 20,
+      "previousRank": 23,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "331403209",
       "name": "Optical Illusions - Images That Will Tease Your Brain",
@@ -530,9 +464,9 @@
       "releaseDate": "September 21, 2009"
     },
     {
-      "rank": 24,
-      "previousRank": 26,
-      "rankChange": 2,
+      "rank": 21,
+      "previousRank": 24,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "405918513",
       "name": "Tarot & Runes: Wiccan Handbook",
@@ -552,9 +486,9 @@
       "releaseDate": "December 03, 2010"
     },
     {
-      "rank": 25,
-      "previousRank": 27,
-      "rankChange": 2,
+      "rank": 22,
+      "previousRank": 25,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "572367360",
       "name": "Livres Audio HQ",
@@ -574,9 +508,9 @@
       "releaseDate": "February 13, 2013"
     },
     {
-      "rank": 26,
-      "previousRank": 28,
-      "rankChange": 2,
+      "rank": 23,
+      "previousRank": 26,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "333441801",
       "name": "QuickReader - Speed Reading",
@@ -596,9 +530,9 @@
       "releaseDate": "October 15, 2009"
     },
     {
-      "rank": 27,
-      "previousRank": 29,
-      "rankChange": 2,
+      "rank": 24,
+      "previousRank": 27,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "395149950",
       "name": "BookBuddy Pro: Book Tracker",
@@ -618,9 +552,9 @@
       "releaseDate": "October 09, 2010"
     },
     {
-      "rank": 28,
-      "previousRank": 30,
-      "rankChange": 2,
+      "rank": 25,
+      "previousRank": 28,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "531204555",
       "name": "eBook Search Pro - Book Finder",
@@ -640,8 +574,30 @@
       "releaseDate": "July 01, 2012"
     },
     {
-      "rank": 29,
-      "previousRank": 31,
+      "rank": 26,
+      "previousRank": 13,
+      "rankChange": -13,
+      "isNew": false,
+      "appleId": "841875549",
+      "name": "القاعدة النورانية",
+      "developer": "Furqan Group for Education& IT",
+      "developerUrl": "https://apps.apple.com/ca/developer/furqan-group-for-education-it/id841875552?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple127/v4/62/e2/b6/62e2b6e3-6b83-444a-f6e4-96ce40774bbe/mzl.tahkhsdk.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/ca/app/%D8%A7%D9%84%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%A7%D9%84%D9%86%D9%88%D8%B1%D8%A7%D9%86%D9%8A%D8%A9/id841875549?uo=2",
+      "price": {
+        "amount": 7.99,
+        "currency": "CAD",
+        "formatted": "$7.99"
+      },
+      "primaryCategory": {
+        "id": "6018",
+        "name": "Books"
+      },
+      "releaseDate": "April 29, 2014"
+    },
+    {
+      "rank": 27,
+      "previousRank": 29,
       "rankChange": 2,
       "isNew": false,
       "appleId": "364871348",
@@ -662,8 +618,8 @@
       "releaseDate": "April 06, 2010"
     },
     {
-      "rank": 30,
-      "previousRank": 32,
+      "rank": 28,
+      "previousRank": 30,
       "rankChange": 2,
       "isNew": false,
       "appleId": "303601203",
@@ -684,8 +640,8 @@
       "releaseDate": "January 31, 2009"
     },
     {
-      "rank": 31,
-      "previousRank": 33,
+      "rank": 29,
+      "previousRank": 31,
       "rankChange": 2,
       "isNew": false,
       "appleId": "295866531",
@@ -706,8 +662,8 @@
       "releaseDate": "November 08, 2008"
     },
     {
-      "rank": 32,
-      "previousRank": 34,
+      "rank": 30,
+      "previousRank": 32,
       "rankChange": 2,
       "isNew": false,
       "appleId": "878704422",
@@ -728,8 +684,8 @@
       "releaseDate": "June 19, 2014"
     },
     {
-      "rank": 33,
-      "previousRank": 35,
+      "rank": 31,
+      "previousRank": 33,
       "rankChange": 2,
       "isNew": false,
       "appleId": "356411065",
@@ -750,8 +706,8 @@
       "releaseDate": "April 02, 2010"
     },
     {
-      "rank": 34,
-      "previousRank": 36,
+      "rank": 32,
+      "previousRank": 34,
       "rankChange": 2,
       "isNew": false,
       "appleId": "392186848",
@@ -772,8 +728,8 @@
       "releaseDate": "September 22, 2010"
     },
     {
-      "rank": 35,
-      "previousRank": 37,
+      "rank": 33,
+      "previousRank": 35,
       "rankChange": 2,
       "isNew": false,
       "appleId": "1061132313",
@@ -794,8 +750,8 @@
       "releaseDate": "January 27, 2016"
     },
     {
-      "rank": 36,
-      "previousRank": 38,
+      "rank": 34,
+      "previousRank": 36,
       "rankChange": 2,
       "isNew": false,
       "appleId": "507407813",
@@ -816,8 +772,8 @@
       "releaseDate": "March 26, 2012"
     },
     {
-      "rank": 37,
-      "previousRank": 39,
+      "rank": 35,
+      "previousRank": 37,
       "rankChange": 2,
       "isNew": false,
       "appleId": "526758956",
@@ -838,8 +794,8 @@
       "releaseDate": "June 10, 2012"
     },
     {
-      "rank": 38,
-      "previousRank": 40,
+      "rank": 36,
+      "previousRank": 38,
       "rankChange": 2,
       "isNew": false,
       "appleId": "304517588",
@@ -860,8 +816,8 @@
       "releaseDate": "February 12, 2009"
     },
     {
-      "rank": 39,
-      "previousRank": 41,
+      "rank": 37,
+      "previousRank": 39,
       "rankChange": 2,
       "isNew": false,
       "appleId": "1549608440",
@@ -882,8 +838,8 @@
       "releaseDate": "January 30, 2021"
     },
     {
-      "rank": 40,
-      "previousRank": 42,
+      "rank": 38,
+      "previousRank": 40,
       "rankChange": 2,
       "isNew": false,
       "appleId": "961648591",
@@ -904,8 +860,8 @@
       "releaseDate": "May 07, 2015"
     },
     {
-      "rank": 41,
-      "previousRank": 43,
+      "rank": 39,
+      "previousRank": 41,
       "rankChange": 2,
       "isNew": false,
       "appleId": "418019881",
@@ -926,8 +882,8 @@
       "releaseDate": "February 15, 2011"
     },
     {
-      "rank": 42,
-      "previousRank": 44,
+      "rank": 40,
+      "previousRank": 42,
       "rankChange": 2,
       "isNew": false,
       "appleId": "992098515",
@@ -948,8 +904,8 @@
       "releaseDate": "October 14, 2015"
     },
     {
-      "rank": 43,
-      "previousRank": 45,
+      "rank": 41,
+      "previousRank": 43,
       "rankChange": 2,
       "isNew": false,
       "appleId": "893619699",
@@ -970,8 +926,8 @@
       "releaseDate": "July 17, 2014"
     },
     {
-      "rank": 44,
-      "previousRank": 46,
+      "rank": 42,
+      "previousRank": 44,
       "rankChange": 2,
       "isNew": false,
       "appleId": "855056309",
@@ -992,8 +948,8 @@
       "releaseDate": "May 05, 2014"
     },
     {
-      "rank": 45,
-      "previousRank": 47,
+      "rank": 43,
+      "previousRank": 45,
       "rankChange": 2,
       "isNew": false,
       "appleId": "333345855",
@@ -1014,8 +970,8 @@
       "releaseDate": "October 08, 2009"
     },
     {
-      "rank": 46,
-      "previousRank": 48,
+      "rank": 44,
+      "previousRank": 46,
       "rankChange": 2,
       "isNew": false,
       "appleId": "662558935",
@@ -1036,8 +992,8 @@
       "releaseDate": "June 23, 2013"
     },
     {
-      "rank": 47,
-      "previousRank": 49,
+      "rank": 45,
+      "previousRank": 47,
       "rankChange": 2,
       "isNew": false,
       "appleId": "363992049",
@@ -1058,8 +1014,8 @@
       "releaseDate": "July 29, 2010"
     },
     {
-      "rank": 48,
-      "previousRank": 50,
+      "rank": 46,
+      "previousRank": 48,
       "rankChange": 2,
       "isNew": false,
       "appleId": "889580711",
@@ -1080,8 +1036,8 @@
       "releaseDate": "June 28, 2014"
     },
     {
-      "rank": 49,
-      "previousRank": 51,
+      "rank": 47,
+      "previousRank": 49,
       "rankChange": 2,
       "isNew": false,
       "appleId": "1515157357",
@@ -1102,8 +1058,8 @@
       "releaseDate": "December 22, 2021"
     },
     {
-      "rank": 50,
-      "previousRank": 52,
+      "rank": 48,
+      "previousRank": 50,
       "rankChange": 2,
       "isNew": false,
       "appleId": "731295538",
@@ -1124,8 +1080,8 @@
       "releaseDate": "January 04, 2014"
     },
     {
-      "rank": 51,
-      "previousRank": 53,
+      "rank": 49,
+      "previousRank": 51,
       "rankChange": 2,
       "isNew": false,
       "appleId": "1111754263",
@@ -1146,8 +1102,8 @@
       "releaseDate": "May 19, 2016"
     },
     {
-      "rank": 52,
-      "previousRank": 54,
+      "rank": 50,
+      "previousRank": 52,
       "rankChange": 2,
       "isNew": false,
       "appleId": "448799211",
@@ -1168,8 +1124,8 @@
       "releaseDate": "July 19, 2011"
     },
     {
-      "rank": 53,
-      "previousRank": 55,
+      "rank": 51,
+      "previousRank": 53,
       "rankChange": 2,
       "isNew": false,
       "appleId": "404678486",
@@ -1190,8 +1146,8 @@
       "releaseDate": "November 22, 2010"
     },
     {
-      "rank": 54,
-      "previousRank": 56,
+      "rank": 52,
+      "previousRank": 54,
       "rankChange": 2,
       "isNew": false,
       "appleId": "397843942",
@@ -1212,8 +1168,8 @@
       "releaseDate": "October 21, 2010"
     },
     {
-      "rank": 55,
-      "previousRank": 57,
+      "rank": 53,
+      "previousRank": 55,
       "rankChange": 2,
       "isNew": false,
       "appleId": "430616332",
@@ -1234,8 +1190,8 @@
       "releaseDate": "April 19, 2011"
     },
     {
-      "rank": 56,
-      "previousRank": 58,
+      "rank": 54,
+      "previousRank": 56,
       "rankChange": 2,
       "isNew": false,
       "appleId": "852694885",
@@ -1256,8 +1212,8 @@
       "releaseDate": "April 22, 2014"
     },
     {
-      "rank": 57,
-      "previousRank": 59,
+      "rank": 55,
+      "previousRank": 57,
       "rankChange": 2,
       "isNew": false,
       "appleId": "1065623382",
@@ -1278,8 +1234,8 @@
       "releaseDate": "April 06, 2016"
     },
     {
-      "rank": 58,
-      "previousRank": 60,
+      "rank": 56,
+      "previousRank": 58,
       "rankChange": 2,
       "isNew": false,
       "appleId": "571667540",
@@ -1300,8 +1256,8 @@
       "releaseDate": "December 07, 2012"
     },
     {
-      "rank": 59,
-      "previousRank": 61,
+      "rank": 57,
+      "previousRank": 59,
       "rankChange": 2,
       "isNew": false,
       "appleId": "1300717402",
@@ -1322,8 +1278,8 @@
       "releaseDate": "November 21, 2017"
     },
     {
-      "rank": 60,
-      "previousRank": 62,
+      "rank": 58,
+      "previousRank": 60,
       "rankChange": 2,
       "isNew": false,
       "appleId": "380460482",
@@ -1344,8 +1300,8 @@
       "releaseDate": "August 09, 2010"
     },
     {
-      "rank": 61,
-      "previousRank": 63,
+      "rank": 59,
+      "previousRank": 61,
       "rankChange": 2,
       "isNew": false,
       "appleId": "397846608",
@@ -1366,8 +1322,8 @@
       "releaseDate": "October 21, 2010"
     },
     {
-      "rank": 62,
-      "previousRank": 64,
+      "rank": 60,
+      "previousRank": 62,
       "rankChange": 2,
       "isNew": false,
       "appleId": "397833792",
@@ -1388,8 +1344,8 @@
       "releaseDate": "October 22, 2010"
     },
     {
-      "rank": 63,
-      "previousRank": 65,
+      "rank": 61,
+      "previousRank": 63,
       "rankChange": 2,
       "isNew": false,
       "appleId": "483024869",
@@ -1410,8 +1366,8 @@
       "releaseDate": "November 30, 2011"
     },
     {
-      "rank": 64,
-      "previousRank": 66,
+      "rank": 62,
+      "previousRank": 64,
       "rankChange": 2,
       "isNew": false,
       "appleId": "797171054",
@@ -1432,8 +1388,8 @@
       "releaseDate": "February 05, 2014"
     },
     {
-      "rank": 65,
-      "previousRank": 67,
+      "rank": 63,
+      "previousRank": 65,
       "rankChange": 2,
       "isNew": false,
       "appleId": "701084505",
@@ -1454,8 +1410,8 @@
       "releaseDate": "September 18, 2013"
     },
     {
-      "rank": 66,
-      "previousRank": 68,
+      "rank": 64,
+      "previousRank": 66,
       "rankChange": 2,
       "isNew": false,
       "appleId": "327742738",
@@ -1476,8 +1432,8 @@
       "releaseDate": "August 28, 2009"
     },
     {
-      "rank": 67,
-      "previousRank": 69,
+      "rank": 65,
+      "previousRank": 67,
       "rankChange": 2,
       "isNew": false,
       "appleId": "1489633019",
@@ -1498,8 +1454,8 @@
       "releaseDate": "December 03, 2019"
     },
     {
-      "rank": 68,
-      "previousRank": 70,
+      "rank": 66,
+      "previousRank": 68,
       "rankChange": 2,
       "isNew": false,
       "appleId": "361225439",
@@ -1520,31 +1476,9 @@
       "releaseDate": "March 15, 2010"
     },
     {
-      "rank": 69,
-      "previousRank": 71,
-      "rankChange": 2,
-      "isNew": false,
-      "appleId": "372601049",
-      "name": "Learn Tarot",
-      "developer": "MoodWorks",
-      "developerUrl": "https://apps.apple.com/ca/developer/moodworks/id369370194?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/b4/da/26/b4da265b-6df9-fcfb-bb16-21c150b8b8d0/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/ca/app/learn-tarot/id372601049?uo=2",
-      "price": {
-        "amount": 4.99,
-        "currency": "CAD",
-        "formatted": "$4.99"
-      },
-      "primaryCategory": {
-        "id": "6018",
-        "name": "Books"
-      },
-      "releaseDate": "May 26, 2010"
-    },
-    {
-      "rank": 70,
-      "previousRank": 72,
-      "rankChange": 2,
+      "rank": 67,
+      "previousRank": 70,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "993664103",
       "name": "iDoyle: Sherlock Holmes Story",
@@ -1564,8 +1498,30 @@
       "releaseDate": "June 22, 2016"
     },
     {
-      "rank": 71,
-      "previousRank": 73,
+      "rank": 68,
+      "previousRank": 69,
+      "rankChange": 1,
+      "isNew": false,
+      "appleId": "372601049",
+      "name": "Learn Tarot",
+      "developer": "MoodWorks",
+      "developerUrl": "https://apps.apple.com/ca/developer/moodworks/id369370194?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/b4/da/26/b4da265b-6df9-fcfb-bb16-21c150b8b8d0/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/ca/app/learn-tarot/id372601049?uo=2",
+      "price": {
+        "amount": 4.99,
+        "currency": "CAD",
+        "formatted": "$4.99"
+      },
+      "primaryCategory": {
+        "id": "6018",
+        "name": "Books"
+      },
+      "releaseDate": "May 26, 2010"
+    },
+    {
+      "rank": 69,
+      "previousRank": 71,
       "rankChange": 2,
       "isNew": false,
       "appleId": "324516521",
@@ -1586,8 +1542,8 @@
       "releaseDate": "July 30, 2009"
     },
     {
-      "rank": 72,
-      "previousRank": 74,
+      "rank": 70,
+      "previousRank": 72,
       "rankChange": 2,
       "isNew": false,
       "appleId": "368784454",
@@ -1608,9 +1564,31 @@
       "releaseDate": "April 22, 2010"
     },
     {
-      "rank": 73,
-      "previousRank": 75,
-      "rankChange": 2,
+      "rank": 71,
+      "previousRank": 14,
+      "rankChange": -57,
+      "isNew": false,
+      "appleId": "1171440204",
+      "name": "Transformers Rescue Bots",
+      "developer": "PlayDate Digital",
+      "developerUrl": "https://apps.apple.com/ca/developer/playdate-digital/id652113715?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/33/de/3833de8b-06d4-e6f0-9494-43565e79450a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/ca/app/transformers-rescue-bots/id1171440204?uo=2",
+      "price": {
+        "amount": 4.99,
+        "currency": "CAD",
+        "formatted": "$4.99"
+      },
+      "primaryCategory": {
+        "id": "6018",
+        "name": "Books"
+      },
+      "releaseDate": "November 08, 2017"
+    },
+    {
+      "rank": 72,
+      "previousRank": 73,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "988119206",
       "name": "ArtScroll Smart Siddur סדור",
@@ -1630,9 +1608,9 @@
       "releaseDate": "July 21, 2015"
     },
     {
-      "rank": 74,
-      "previousRank": 76,
-      "rankChange": 2,
+      "rank": 73,
+      "previousRank": 74,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1017447032",
       "name": "Transformers Rescue Bots:",
@@ -1652,9 +1630,9 @@
       "releaseDate": "November 01, 2016"
     },
     {
-      "rank": 75,
-      "previousRank": 77,
-      "rankChange": 2,
+      "rank": 74,
+      "previousRank": 75,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "335516575",
       "name": "Learn Italian",
@@ -1674,9 +1652,9 @@
       "releaseDate": "October 22, 2009"
     },
     {
-      "rank": 76,
-      "previousRank": 78,
-      "rankChange": 2,
+      "rank": 75,
+      "previousRank": 76,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "412707650",
       "name": "200+ Islamic Stories (Pro)",
@@ -1696,9 +1674,9 @@
       "releaseDate": "January 04, 2011"
     },
     {
-      "rank": 77,
-      "previousRank": 79,
-      "rankChange": 2,
+      "rank": 76,
+      "previousRank": 77,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "327389387",
       "name": "Dialing God",
@@ -1718,9 +1696,9 @@
       "releaseDate": "August 29, 2009"
     },
     {
-      "rank": 78,
-      "previousRank": 80,
-      "rankChange": 2,
+      "rank": 77,
+      "previousRank": 78,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "325486873",
       "name": "Santa Biblia Version Reina Valera (con audio)",
@@ -1740,9 +1718,9 @@
       "releaseDate": "September 23, 2009"
     },
     {
-      "rank": 79,
-      "previousRank": 81,
-      "rankChange": 2,
+      "rank": 78,
+      "previousRank": 79,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "572357798",
       "name": "Audio Bibles",
@@ -1762,9 +1740,31 @@
       "releaseDate": "January 23, 2013"
     },
     {
+      "rank": 79,
+      "previousRank": 15,
+      "rankChange": -64,
+      "isNew": false,
+      "appleId": "1017354785",
+      "name": "Littlest Pet Shop: Pet Style",
+      "developer": "PlayDate Digital",
+      "developerUrl": "https://apps.apple.com/ca/developer/playdate-digital/id652113715?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple1/v4/ee/9e/ea/ee9eea54-4d44-3171-b59b-e015778902a0/pr_source.jpg/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/ca/app/littlest-pet-shop-pet-style/id1017354785?uo=2",
+      "price": {
+        "amount": 3.99,
+        "currency": "CAD",
+        "formatted": "$3.99"
+      },
+      "primaryCategory": {
+        "id": "6018",
+        "name": "Books"
+      },
+      "releaseDate": "October 14, 2015"
+    },
+    {
       "rank": 80,
-      "previousRank": 82,
-      "rankChange": 2,
+      "previousRank": 80,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1114811228",
       "name": "New Star Soccer G-Story",
@@ -1785,8 +1785,8 @@
     },
     {
       "rank": 81,
-      "previousRank": 83,
-      "rankChange": 2,
+      "previousRank": 81,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "731295415",
       "name": "Siddur – Classic Edition",
@@ -1807,8 +1807,8 @@
     },
     {
       "rank": 82,
-      "previousRank": 84,
-      "rankChange": 2,
+      "previousRank": 82,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "507097008",
       "name": "Stones in Magick",
@@ -1829,8 +1829,8 @@
     },
     {
       "rank": 83,
-      "previousRank": 85,
-      "rankChange": 2,
+      "previousRank": 83,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "415169792",
       "name": "Pagan Deities",
@@ -1851,8 +1851,8 @@
     },
     {
       "rank": 84,
-      "previousRank": 86,
-      "rankChange": 2,
+      "previousRank": 84,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "295094302",
       "name": "ShortBook",
@@ -1873,8 +1873,8 @@
     },
     {
       "rank": 85,
-      "previousRank": 87,
-      "rankChange": 2,
+      "previousRank": 85,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1075875617",
       "name": "Feelings Buried Alive",
@@ -1895,8 +1895,8 @@
     },
     {
       "rank": 86,
-      "previousRank": 88,
-      "rankChange": 2,
+      "previousRank": 86,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "335582395",
       "name": "聖經 (繁體 和合本 真人朗讀發聲)(Cantonese)(粵語)",
@@ -1917,8 +1917,8 @@
     },
     {
       "rank": 87,
-      "previousRank": 89,
-      "rankChange": 2,
+      "previousRank": 87,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "675315890",
       "name": "SCP Foundation nn5n offline",
@@ -1939,8 +1939,8 @@
     },
     {
       "rank": 88,
-      "previousRank": 90,
-      "rankChange": 2,
+      "previousRank": 88,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "663537858",
       "name": "Gutenberg Book Reader",
@@ -1961,8 +1961,8 @@
     },
     {
       "rank": 89,
-      "previousRank": 91,
-      "rankChange": 2,
+      "previousRank": 89,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "738947482",
       "name": "TotalReader Pro - ePub, DjVu, MOBI, FB2 Reader",
@@ -1983,8 +1983,8 @@
     },
     {
       "rank": 90,
-      "previousRank": 92,
-      "rankChange": 2,
+      "previousRank": 90,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "904565251",
       "name": "Hat Monkey by Chris Haughton",
@@ -2005,8 +2005,8 @@
     },
     {
       "rank": 91,
-      "previousRank": 93,
-      "rankChange": 2,
+      "previousRank": 91,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "346447941",
       "name": "eBook: The Art of War",
@@ -2027,8 +2027,8 @@
     },
     {
       "rank": 92,
-      "previousRank": 15,
-      "rankChange": -77,
+      "previousRank": 92,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1386148836",
       "name": "Interlinear Bible",
@@ -2049,8 +2049,8 @@
     },
     {
       "rank": 93,
-      "previousRank": 94,
-      "rankChange": 1,
+      "previousRank": 93,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "408826738",
       "name": "The Berenstain Christmas Tree",
@@ -2071,8 +2071,8 @@
     },
     {
       "rank": 94,
-      "previousRank": 95,
-      "rankChange": 1,
+      "previousRank": 94,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "474839398",
       "name": "Morning Light / Night Light",
@@ -2093,8 +2093,8 @@
     },
     {
       "rank": 95,
-      "previousRank": 96,
-      "rankChange": 1,
+      "previousRank": 95,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "445260819",
       "name": "Books I Have Read",
@@ -2115,9 +2115,9 @@
     },
     {
       "rank": 96,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
+      "previousRank": 96,
+      "rankChange": 0,
+      "isNew": false,
       "appleId": "409177911",
       "name": "Cozmo's Day Off - Storybook",
       "developer": "Ayars Animation Inc.",
@@ -2134,6 +2134,28 @@
         "name": "Books"
       },
       "releaseDate": "December 20, 2010"
+    },
+    {
+      "rank": 97,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "973610651",
+      "name": "Billy's Coin Visits the Zoo",
+      "developer": "Little 10 Robot",
+      "developerUrl": "https://apps.apple.com/ca/developer/little-10-robot/id1246849142?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/82/9c/bd/829cbd9b-a097-7acd-a9f4-1f04f4f93e5b/AppIcon-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-6.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/ca/app/billys-coin-visits-the-zoo/id973610651?uo=2",
+      "price": {
+        "amount": 3.99,
+        "currency": "CAD",
+        "formatted": "$3.99"
+      },
+      "primaryCategory": {
+        "id": "6018",
+        "name": "Books"
+      },
+      "releaseDate": "April 15, 2015"
     }
   ]
 }
