@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "snapshotDate": "2026-12-25",
-  "collectedAt": "2026-12-25T07:31:16.592Z",
-  "sourceUpdatedAt": "2026-12-24T23:31:16-07:00",
+  "snapshotDate": "2026-12-26",
+  "collectedAt": "2026-12-26T07:04:20.978Z",
+  "sourceUpdatedAt": "2026-12-25T23:04:20-07:00",
   "source": "Apple iTunes RSS",
   "sourceUrl": "https://itunes.apple.com/kr/rss/toppaidapplications/limit=100/genre=6026/json",
   "chartType": "paid",
@@ -17,16 +17,38 @@
     "name": "开发工具"
   },
   "requestedLimit": 100,
-  "expectedCount": 99,
-  "actualCount": 99,
+  "expectedCount": 100,
+  "actualCount": 100,
   "status": "complete",
   "issues": [],
-  "previousSnapshotDate": "2026-12-24",
+  "previousSnapshotDate": "2026-12-25",
   "apps": [
     {
       "rank": 1,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6806714431",
+      "name": "CodeSlate",
+      "developer": "DOMINIK KRAEMER",
+      "developerUrl": "https://apps.apple.com/kr/developer/dominik-kraemer/id1815142889?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ad/32/fd/ad32fdfa-385c-9dfb-36f3-e9a447eb8a61/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/kr/app/codeslate/id6806714431?uo=2",
+      "price": {
+        "amount": 9900,
+        "currency": "KRW",
+        "formatted": "￦9,900"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "개발자 도구"
+      },
+      "releaseDate": "2026.10.05"
+    },
+    {
+      "rank": 2,
       "previousRank": 1,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6760011289",
       "name": "Attach - ssh & native tmux",
@@ -46,9 +68,9 @@
       "releaseDate": "2026.03.25"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "previousRank": 2,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1123855886",
       "name": "Colordrop: Color Picker",
@@ -68,9 +90,9 @@
       "releaseDate": "2018.07.27"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "previousRank": 3,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1512938504",
       "name": "Code App",
@@ -90,9 +112,9 @@
       "releaseDate": "2020.05.28"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "previousRank": 4,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1203594958",
       "name": "Inspect Browser",
@@ -112,9 +134,9 @@
       "releaseDate": "2017.06.06"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "previousRank": 5,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6758669847",
       "name": "Echo - SSH + Mosh Client",
@@ -134,9 +156,9 @@
       "releaseDate": "2026.02.07"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "previousRank": 6,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1567601472",
       "name": "ESP32 BLE Terminal",
@@ -156,9 +178,9 @@
       "releaseDate": "2021.06.01"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "previousRank": 7,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "386737169",
       "name": "LadderTouch",
@@ -178,9 +200,9 @@
       "releaseDate": "2011.11.01"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "previousRank": 8,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1095213378",
       "name": "Continuous .NET C# and F# IDE",
@@ -200,9 +222,9 @@
       "releaseDate": "2016.07.06"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "previousRank": 9,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1314212521",
       "name": "PPHub For GitHub - Developer",
@@ -222,9 +244,9 @@
       "releaseDate": "2017.11.20"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "previousRank": 10,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1260223542",
       "name": "SSH Tunnel: VPN & SOCKS5 프록시",
@@ -244,9 +266,9 @@
       "releaseDate": "2017.07.24"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "previousRank": 11,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1315744137",
       "name": "Juno Connect: Jupyter Client",
@@ -266,9 +288,9 @@
       "releaseDate": "2018.01.23"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "previousRank": 12,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6743685377",
       "name": "Termix Pro: SSH & SFTP Client",
@@ -288,9 +310,9 @@
       "releaseDate": "2025.03.24"
     },
     {
-      "rank": 13,
-      "previousRank": 14,
-      "rankChange": 1,
+      "rank": 14,
+      "previousRank": 13,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1061486140",
       "name": "Code Recipes Pro",
@@ -310,9 +332,9 @@
       "releaseDate": "2015.12.19"
     },
     {
-      "rank": 14,
-      "previousRank": 15,
-      "rankChange": 1,
+      "rank": 15,
+      "previousRank": 14,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "921385542",
       "name": "Source 3",
@@ -332,9 +354,9 @@
       "releaseDate": "2014.10.08"
     },
     {
-      "rank": 15,
-      "previousRank": 16,
-      "rankChange": 1,
+      "rank": 16,
+      "previousRank": 15,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "475312085",
       "name": "SQLed - SQL Database Manager",
@@ -352,28 +374,6 @@
         "name": "개발자 도구"
       },
       "releaseDate": "2011.11.15"
-    },
-    {
-      "rank": 16,
-      "previousRank": 13,
-      "rankChange": -3,
-      "isNew": false,
-      "appleId": "1558236648",
-      "name": "Packet Sender - UDP/TCP/HTTP",
-      "developer": "NagleCode, LLC",
-      "developerUrl": "https://apps.apple.com/kr/developer/naglecode-llc/id1338199853?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/a5/00/0ea50012-b8bd-92d0-b500-c069d2c7eb55/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/kr/app/packet-sender-udp-tcp-http/id1558236648?uo=2",
-      "price": {
-        "amount": 3300,
-        "currency": "KRW",
-        "formatted": "￦3,300"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "개발자 도구"
-      },
-      "releaseDate": "2021.03.20"
     },
     {
       "rank": 17,
@@ -399,8 +399,30 @@
     },
     {
       "rank": 18,
+      "previousRank": 16,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "1558236648",
+      "name": "Packet Sender - UDP/TCP/HTTP",
+      "developer": "NagleCode, LLC",
+      "developerUrl": "https://apps.apple.com/kr/developer/naglecode-llc/id1338199853?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/a5/00/0ea50012-b8bd-92d0-b500-c069d2c7eb55/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/kr/app/packet-sender-udp-tcp-http/id1558236648?uo=2",
+      "price": {
+        "amount": 3300,
+        "currency": "KRW",
+        "formatted": "￦3,300"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "개발자 도구"
+      },
+      "releaseDate": "2021.03.20"
+    },
+    {
+      "rank": 19,
       "previousRank": 18,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "704834976",
       "name": "FTP On The Go PRO",
@@ -420,9 +442,9 @@
       "releaseDate": "2013.09.25"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "previousRank": 19,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6446626905",
       "name": "Cookie Editor For Safari",
@@ -442,9 +464,9 @@
       "releaseDate": "2023.04.05"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "previousRank": 20,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6443893597",
       "name": "Simple Server: HTTP Server",
@@ -464,9 +486,9 @@
       "releaseDate": "2022.10.18"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "previousRank": 21,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1534470128",
       "name": "Node-PAD",
@@ -486,9 +508,9 @@
       "releaseDate": "2020.10.14"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "previousRank": 22,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1237825358",
       "name": "MongoLime - manage databases",
@@ -508,9 +530,9 @@
       "releaseDate": "2017.08.17"
     },
     {
-      "rank": 23,
+      "rank": 24,
       "previousRank": 23,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1463315864",
       "name": "iHTTP Tracker -Network monitor",
@@ -530,9 +552,9 @@
       "releaseDate": "2019.05.21"
     },
     {
-      "rank": 24,
+      "rank": 25,
       "previousRank": 24,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1054670022",
       "name": "Adaptivity (A)",
@@ -552,9 +574,9 @@
       "releaseDate": "2015.11.16"
     },
     {
-      "rank": 25,
+      "rank": 26,
       "previousRank": 25,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1532669250",
       "name": "Scarlet",
@@ -574,9 +596,9 @@
       "releaseDate": "2021.06.02"
     },
     {
-      "rank": 26,
+      "rank": 27,
       "previousRank": 26,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1515506950",
       "name": "Code - Compile & Run Program",
@@ -596,9 +618,9 @@
       "releaseDate": "2020.06.09"
     },
     {
-      "rank": 27,
+      "rank": 28,
       "previousRank": 27,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "908937788",
       "name": "C/C++$-LLVM Clang",
@@ -618,9 +640,9 @@
       "releaseDate": "2015.06.12"
     },
     {
-      "rank": 28,
-      "previousRank": 29,
-      "rankChange": 1,
+      "rank": 29,
+      "previousRank": 28,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6760799367",
       "name": "TDInput",
@@ -640,9 +662,9 @@
       "releaseDate": "2026.03.23"
     },
     {
-      "rank": 29,
-      "previousRank": 30,
-      "rankChange": 1,
+      "rank": 30,
+      "previousRank": 29,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "932296259",
       "name": "websta$-learn html css and js",
@@ -660,28 +682,6 @@
         "name": "개발자 도구"
       },
       "releaseDate": "2014.11.12"
-    },
-    {
-      "rank": 30,
-      "previousRank": 28,
-      "rankChange": -2,
-      "isNew": false,
-      "appleId": "6782208958",
-      "name": "MongoDB Client: DB GUI",
-      "developer": "Serhan Cetin",
-      "developerUrl": "https://apps.apple.com/kr/developer/serhan-cetin/id1788346221?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ae/71/34/ae713484-0a51-a359-e2f4-5709b239f03e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/kr/app/mongodb-client-db-gui/id6782208958?uo=2",
-      "price": {
-        "amount": 7700,
-        "currency": "KRW",
-        "formatted": "￦7,700"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "개발자 도구"
-      },
-      "releaseDate": "2026.06.24"
     },
     {
       "rank": 31,
@@ -795,8 +795,30 @@
     },
     {
       "rank": 36,
+      "previousRank": 30,
+      "rankChange": -6,
+      "isNew": false,
+      "appleId": "6782208958",
+      "name": "MongoDB Client: DB GUI",
+      "developer": "Serhan Cetin",
+      "developerUrl": "https://apps.apple.com/kr/developer/serhan-cetin/id1788346221?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ae/71/34/ae713484-0a51-a359-e2f4-5709b239f03e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/kr/app/mongodb-client-db-gui/id6782208958?uo=2",
+      "price": {
+        "amount": 7700,
+        "currency": "KRW",
+        "formatted": "￦7,700"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "개발자 도구"
+      },
+      "releaseDate": "2026.06.24"
+    },
+    {
+      "rank": 37,
       "previousRank": 36,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1481149807",
       "name": "OpenTerm",
@@ -816,9 +838,9 @@
       "releaseDate": "2019.12.15"
     },
     {
-      "rank": 37,
+      "rank": 38,
       "previousRank": 37,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1469009452",
       "name": "MQTT Terminal Pro",
@@ -838,9 +860,9 @@
       "releaseDate": "2019.09.03"
     },
     {
-      "rank": 38,
+      "rank": 39,
       "previousRank": 38,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "593757593",
       "name": "DraftCode for PHP IDE",
@@ -860,15 +882,15 @@
       "releaseDate": "2013.02.12"
     },
     {
-      "rank": 39,
+      "rank": 40,
       "previousRank": 39,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6757679404",
       "name": "CUStats Go - AI Usage Tracker",
       "developer": "Luong NGUYEN",
       "developerUrl": "https://apps.apple.com/kr/developer/luong-nguyen/id1860138226?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/c7/14/f6c7140a-70bc-ce09-d0a8-7ba237fc6dd1/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b7/f1/74/b7f1748f-3e9c-fe4f-da19-2cde9c40641f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
       "storeUrl": "https://apps.apple.com/kr/app/custats-go-ai-usage-tracker/id6757679404?uo=2",
       "price": {
         "amount": 9900,
@@ -882,9 +904,9 @@
       "releaseDate": "2026.01.22"
     },
     {
-      "rank": 40,
+      "rank": 41,
       "previousRank": 40,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1586466815",
       "name": "DashTabs: Firebase, AdMob …",
@@ -904,9 +926,9 @@
       "releaseDate": "2021.09.19"
     },
     {
-      "rank": 41,
+      "rank": 42,
       "previousRank": 41,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1572726721",
       "name": "Python Recipes Pro",
@@ -926,9 +948,9 @@
       "releaseDate": "2021.06.21"
     },
     {
-      "rank": 42,
+      "rank": 43,
       "previousRank": 42,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1525322870",
       "name": "Netdata server monitoring",
@@ -948,9 +970,9 @@
       "releaseDate": "2020.09.16"
     },
     {
-      "rank": 43,
+      "rank": 44,
       "previousRank": 43,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1461666739",
       "name": "Kuber - Kubernetes Dashboard",
@@ -970,9 +992,9 @@
       "releaseDate": "2019.05.03"
     },
     {
-      "rank": 44,
+      "rank": 45,
       "previousRank": 44,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1245341806",
       "name": "My Lisp",
@@ -992,9 +1014,9 @@
       "releaseDate": "2017.11.07"
     },
     {
-      "rank": 45,
-      "previousRank": 46,
-      "rankChange": 1,
+      "rank": 46,
+      "previousRank": 45,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6746725511",
       "name": "Web Inspector for Safari",
@@ -1014,9 +1036,9 @@
       "releaseDate": "2025.06.03"
     },
     {
-      "rank": 46,
-      "previousRank": 47,
-      "rankChange": 1,
+      "rank": 47,
+      "previousRank": 46,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1581312955",
       "name": "MermaidEditor",
@@ -1036,9 +1058,9 @@
       "releaseDate": "2021.08.15"
     },
     {
-      "rank": 47,
-      "previousRank": 48,
-      "rankChange": 1,
+      "rank": 48,
+      "previousRank": 47,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1576100771",
       "name": "MarkGit",
@@ -1058,9 +1080,9 @@
       "releaseDate": "2021.12.22"
     },
     {
-      "rank": 48,
-      "previousRank": 49,
-      "rankChange": 1,
+      "rank": 49,
+      "previousRank": 48,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1517211662",
       "name": "TinyServer",
@@ -1080,9 +1102,9 @@
       "releaseDate": "2020.06.07"
     },
     {
-      "rank": 49,
-      "previousRank": 50,
-      "rankChange": 1,
+      "rank": 50,
+      "previousRank": 49,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1511763524",
       "name": "RegEx+",
@@ -1102,9 +1124,9 @@
       "releaseDate": "2020.05.06"
     },
     {
-      "rank": 50,
-      "previousRank": 51,
-      "rankChange": 1,
+      "rank": 51,
+      "previousRank": 50,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1439354562",
       "name": "Face Mesh",
@@ -1122,28 +1144,6 @@
         "name": "개발자 도구"
       },
       "releaseDate": "2018.10.23"
-    },
-    {
-      "rank": 51,
-      "previousRank": 45,
-      "rankChange": -6,
-      "isNew": false,
-      "appleId": "6802210749",
-      "name": "WebInspect - Web Debugger",
-      "developer": "HaoHong Yang",
-      "developerUrl": "https://apps.apple.com/kr/developer/haohong-yang/id6802210751?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a0/d7/86/a0d786a5-f0ce-4698-335e-56efad8dc0f0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/kr/app/webinspect-web-debugger/id6802210749?uo=2",
-      "price": {
-        "amount": 7700,
-        "currency": "KRW",
-        "formatted": "￦7,700"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "개발자 도구"
-      },
-      "releaseDate": "2026.08.26"
     },
     {
       "rank": 52,
@@ -1279,8 +1279,30 @@
     },
     {
       "rank": 58,
+      "previousRank": 51,
+      "rankChange": -7,
+      "isNew": false,
+      "appleId": "6802210749",
+      "name": "WebInspect - Web Debugger",
+      "developer": "HaoHong Yang",
+      "developerUrl": "https://apps.apple.com/kr/developer/haohong-yang/id6802210751?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a0/d7/86/a0d786a5-f0ce-4698-335e-56efad8dc0f0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/kr/app/webinspect-web-debugger/id6802210749?uo=2",
+      "price": {
+        "amount": 7700,
+        "currency": "KRW",
+        "formatted": "￦7,700"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "개발자 도구"
+      },
+      "releaseDate": "2026.08.26"
+    },
+    {
+      "rank": 59,
       "previousRank": 58,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6787457752",
       "name": "MuxPad: tmux SSH 터미널",
@@ -1300,9 +1322,9 @@
       "releaseDate": "2026.07.14"
     },
     {
-      "rank": 59,
+      "rank": 60,
       "previousRank": 59,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6759809062",
       "name": "CodeMan - VSCode",
@@ -1322,15 +1344,15 @@
       "releaseDate": "2026.03.16"
     },
     {
-      "rank": 60,
+      "rank": 61,
       "previousRank": 60,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6759213045",
       "name": "SSH Term X - 한글 입력 SSH 터미널",
       "developer": "Haga Kunihiko",
       "developerUrl": "https://apps.apple.com/kr/developer/haga-kunihiko/id1553088822?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/14/67/52146701-cd0e-2036-b584-34144f230bf5/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/6f/20/636f2094-c712-96b4-8336-9ad951717364/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
       "storeUrl": "https://apps.apple.com/kr/app/ssh-term-x-%ED%95%9C%EA%B8%80-%EC%9E%85%EB%A0%A5-ssh-%ED%84%B0%EB%AF%B8%EB%84%90/id6759213045?uo=2",
       "price": {
         "amount": 7700,
@@ -1344,9 +1366,9 @@
       "releaseDate": "2026.02.24"
     },
     {
-      "rank": 61,
+      "rank": 62,
       "previousRank": 61,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6757485881",
       "name": "Assembly Lab: 8086 NASM IDE",
@@ -1366,9 +1388,9 @@
       "releaseDate": "2026.01.09"
     },
     {
-      "rank": 62,
+      "rank": 63,
       "previousRank": 62,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1643868615",
       "name": "TFLite LiteRT TensorFlow 벤치마크",
@@ -1388,9 +1410,9 @@
       "releaseDate": "2023.05.09"
     },
     {
-      "rank": 63,
+      "rank": 64,
       "previousRank": 63,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1573516638",
       "name": "JavaScript Recipes Pro",
@@ -1410,9 +1432,9 @@
       "releaseDate": "2021.06.24"
     },
     {
-      "rank": 64,
+      "rank": 65,
       "previousRank": 64,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1564422794",
       "name": "MQTT Spy",
@@ -1432,9 +1454,9 @@
       "releaseDate": "2021.05.26"
     },
     {
-      "rank": 65,
+      "rank": 66,
       "previousRank": 65,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1468880337",
       "name": "Hexer — Hex File Viewer",
@@ -1454,9 +1476,9 @@
       "releaseDate": "2019.10.01"
     },
     {
-      "rank": 66,
+      "rank": 67,
       "previousRank": 66,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1425213172",
       "name": "View Source Premier",
@@ -1476,9 +1498,9 @@
       "releaseDate": "2018.08.18"
     },
     {
-      "rank": 67,
+      "rank": 68,
       "previousRank": 67,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1356241530",
       "name": "a11yTools - Web Accessibility",
@@ -1498,9 +1520,9 @@
       "releaseDate": "2018.03.14"
     },
     {
-      "rank": 68,
+      "rank": 69,
       "previousRank": 68,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6759902048",
       "name": "TextNova",
@@ -1520,9 +1542,9 @@
       "releaseDate": "2026.03.24"
     },
     {
-      "rank": 69,
+      "rank": 70,
       "previousRank": 69,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6744863722",
       "name": "neightn remote",
@@ -1542,9 +1564,9 @@
       "releaseDate": "2025.04.22"
     },
     {
-      "rank": 70,
+      "rank": 71,
       "previousRank": 70,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1506388148",
       "name": "Neural Object Detector",
@@ -1564,9 +1586,9 @@
       "releaseDate": "2020.04.14"
     },
     {
-      "rank": 71,
+      "rank": 72,
       "previousRank": 71,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1503486606",
       "name": "C Code Develop",
@@ -1586,9 +1608,9 @@
       "releaseDate": "2021.01.06"
     },
     {
-      "rank": 72,
+      "rank": 73,
       "previousRank": 72,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1490043916",
       "name": "Http Traffic pro - sniffer",
@@ -1608,9 +1630,9 @@
       "releaseDate": "2019.12.03"
     },
     {
-      "rank": 73,
+      "rank": 74,
       "previousRank": 73,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1191488320",
       "name": "PasteMe - Pastebin Client",
@@ -1630,9 +1652,9 @@
       "releaseDate": "2017.01.12"
     },
     {
-      "rank": 74,
+      "rank": 75,
       "previousRank": 74,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6807917079",
       "name": "Herdy - Your herdr companion",
@@ -1652,9 +1674,9 @@
       "releaseDate": "2026.09.15"
     },
     {
-      "rank": 75,
+      "rank": 76,
       "previousRank": 75,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6770717276",
       "name": "Edit HTTP Headers for Safari",
@@ -1674,9 +1696,9 @@
       "releaseDate": "2026.05.21"
     },
     {
-      "rank": 76,
+      "rank": 77,
       "previousRank": 76,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6759411482",
       "name": "Website to Markdown for Safari",
@@ -1696,9 +1718,9 @@
       "releaseDate": "2026.02.23"
     },
     {
-      "rank": 77,
+      "rank": 78,
       "previousRank": 77,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6758965221",
       "name": "VibeShell",
@@ -1718,9 +1740,9 @@
       "releaseDate": "2026.03.07"
     },
     {
-      "rank": 78,
+      "rank": 79,
       "previousRank": 78,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6757315226",
       "name": "MDC - Markdown Copier",
@@ -1740,9 +1762,9 @@
       "releaseDate": "2026.01.08"
     },
     {
-      "rank": 79,
+      "rank": 80,
       "previousRank": 79,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6754510277",
       "name": "GrafanaUI",
@@ -1762,9 +1784,9 @@
       "releaseDate": "2025.11.07"
     },
     {
-      "rank": 80,
+      "rank": 81,
       "previousRank": 80,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6737245127",
       "name": "SourceView Pro - Web Inspector",
@@ -1784,9 +1806,9 @@
       "releaseDate": "2024.10.24"
     },
     {
-      "rank": 81,
+      "rank": 82,
       "previousRank": 81,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6578456621",
       "name": "Markdown Editor for Safari",
@@ -1806,9 +1828,9 @@
       "releaseDate": "2024.07.27"
     },
     {
-      "rank": 82,
+      "rank": 83,
       "previousRank": 82,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6474973643",
       "name": "Rust IDE - Minimal Code",
@@ -1828,9 +1850,9 @@
       "releaseDate": "2023.12.30"
     },
     {
-      "rank": 83,
+      "rank": 84,
       "previousRank": 83,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6469319815",
       "name": "CSS Inspector for Safari",
@@ -1850,9 +1872,9 @@
       "releaseDate": "2023.10.16"
     },
     {
-      "rank": 84,
+      "rank": 85,
       "previousRank": 84,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1608692600",
       "name": "CodeXplore",
@@ -1872,9 +1894,9 @@
       "releaseDate": "2022.03.12"
     },
     {
-      "rank": 85,
+      "rank": 86,
       "previousRank": 85,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1574609188",
       "name": "Golang Recipes Pro",
@@ -1894,9 +1916,9 @@
       "releaseDate": "2021.07.01"
     },
     {
-      "rank": 86,
+      "rank": 87,
       "previousRank": 86,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1569922579",
       "name": "KodeLife",
@@ -1916,9 +1938,9 @@
       "releaseDate": "2021.07.24"
     },
     {
-      "rank": 87,
+      "rank": 88,
       "previousRank": 87,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1534485108",
       "name": "Nan - Packet Capture",
@@ -1938,9 +1960,9 @@
       "releaseDate": "2020.11.06"
     },
     {
-      "rank": 88,
+      "rank": 89,
       "previousRank": 88,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "585637688",
       "name": "python3$",
@@ -1960,9 +1982,9 @@
       "releaseDate": "2014.10.07"
     },
     {
-      "rank": 89,
+      "rank": 90,
       "previousRank": 89,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "511639148",
       "name": "Source Code Reader",
@@ -1982,9 +2004,9 @@
       "releaseDate": "2012.03.25"
     },
     {
-      "rank": 90,
+      "rank": 91,
       "previousRank": 90,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6805392341",
       "name": "SSHHEE",
@@ -2004,9 +2026,9 @@
       "releaseDate": "2026.08.31"
     },
     {
-      "rank": 91,
+      "rank": 92,
       "previousRank": 91,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6760124487",
       "name": "8086 어셈블리어 컴파일러 및 에뮬레이터",
@@ -2026,9 +2048,9 @@
       "releaseDate": "2026.03.05"
     },
     {
-      "rank": 92,
+      "rank": 93,
       "previousRank": 92,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6749019257",
       "name": "ViewChanger – PC사이트 모바일 보기",
@@ -2048,9 +2070,9 @@
       "releaseDate": "2025.07.25"
     },
     {
-      "rank": 93,
+      "rank": 94,
       "previousRank": 93,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6742906138",
       "name": "Simple cURL",
@@ -2070,9 +2092,9 @@
       "releaseDate": "2025.03.08"
     },
     {
-      "rank": 94,
+      "rank": 95,
       "previousRank": 94,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6478643561",
       "name": "WebTraffic - Inspect network",
@@ -2092,9 +2114,9 @@
       "releaseDate": "2024.02.29"
     },
     {
-      "rank": 95,
+      "rank": 96,
       "previousRank": 95,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6450674361",
       "name": "Nmap Handbook",
@@ -2114,9 +2136,9 @@
       "releaseDate": "2023.06.28"
     },
     {
-      "rank": 96,
+      "rank": 97,
       "previousRank": 96,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6450014845",
       "name": "ARM Assembly",
@@ -2136,9 +2158,9 @@
       "releaseDate": "2023.07.02"
     },
     {
-      "rank": 97,
+      "rank": 98,
       "previousRank": 97,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6446419487",
       "name": "Tanuki for GitLab",
@@ -2158,9 +2180,9 @@
       "releaseDate": "2023.03.22"
     },
     {
-      "rank": 98,
+      "rank": 99,
       "previousRank": 98,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6444493151",
       "name": "VSCoW - Code Wrapper",
@@ -2180,9 +2202,9 @@
       "releaseDate": "2022.12.12"
     },
     {
-      "rank": 99,
+      "rank": 100,
       "previousRank": 99,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1661684144",
       "name": "Bee - Cookie Editor For Safari",

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "snapshotDate": "2026-12-25",
-  "collectedAt": "2026-12-25T07:30:56.066Z",
-  "sourceUpdatedAt": "2026-12-24T23:30:55-07:00",
+  "snapshotDate": "2026-12-26",
+  "collectedAt": "2026-12-26T07:04:02.343Z",
+  "sourceUpdatedAt": "2026-12-25T23:04:01-07:00",
   "source": "Apple iTunes RSS",
   "sourceUrl": "https://itunes.apple.com/de/rss/toppaidapplications/limit=100/genre=6015/json",
   "chartType": "paid",
@@ -17,16 +17,38 @@
     "name": "财务"
   },
   "requestedLimit": 100,
-  "expectedCount": 99,
-  "actualCount": 99,
+  "expectedCount": 98,
+  "actualCount": 98,
   "status": "complete",
   "issues": [],
-  "previousSnapshotDate": "2026-12-24",
+  "previousSnapshotDate": "2026-12-25",
   "apps": [
     {
       "rank": 1,
+      "previousRank": 5,
+      "rankChange": 4,
+      "isNew": false,
+      "appleId": "488892606",
+      "name": "Mein Haushaltsbuch",
+      "developer": "Christian Drapatz",
+      "developerUrl": "https://apps.apple.com/de/developer/christian-drapatz/id408258686?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/4a/38/9b4a3827-6e67-d732-ba28-77cae083c989/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/mein-haushaltsbuch/id488892606?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "EUR",
+        "formatted": "2,99 €"
+      },
+      "primaryCategory": {
+        "id": "6015",
+        "name": "Finanzen"
+      },
+      "releaseDate": "09.02.2012"
+    },
+    {
+      "rank": 2,
       "previousRank": 1,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "564730202",
       "name": "Money Manager (Remove Ads)",
@@ -46,53 +68,31 @@
       "releaseDate": "03.10.2012"
     },
     {
-      "rank": 2,
-      "previousRank": 9,
-      "rankChange": 7,
-      "isNew": false,
-      "appleId": "973460116",
-      "name": "Bruno Pro",
-      "developer": "Supershift GmbH",
-      "developerUrl": "https://apps.apple.com/de/developer/supershift-gmbh/id956081909?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/36/8d/af/368daf32-de5f-a151-ec59-295421e19a39/AppIconPro-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/bruno-pro/id973460116?uo=2",
-      "price": {
-        "amount": 4.99,
-        "currency": "EUR",
-        "formatted": "4,99 €"
-      },
-      "primaryCategory": {
-        "id": "6015",
-        "name": "Finanzen"
-      },
-      "releaseDate": "03.07.2015"
-    },
-    {
       "rank": 3,
-      "previousRank": 10,
-      "rankChange": 7,
+      "previousRank": 34,
+      "rankChange": 31,
       "isNew": false,
-      "appleId": "1500241909",
-      "name": "iFinance 5",
-      "developer": "Synium Software GmbH",
-      "developerUrl": "https://apps.apple.com/de/developer/synium-software-gmbh/id284959715?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/12/73/92/127392a2-5460-3dc6-311c-454c677a4c0d/iFinance-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/ifinance-5/id1500241909?uo=2",
+      "appleId": "918609651",
+      "name": "Money Pro: Personal Finance AR",
+      "developer": "iBear LLC",
+      "developerUrl": "https://apps.apple.com/de/developer/ibear-llc/id347886453?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/8d/29/408d29e9-0545-77bf-3a58-d56d7fb8cbb1/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/money-pro-personal-finance-ar/id918609651?uo=2",
       "price": {
-        "amount": 19.99,
+        "amount": 0.99,
         "currency": "EUR",
-        "formatted": "19,99 €"
+        "formatted": "0,99 €"
       },
       "primaryCategory": {
         "id": "6015",
         "name": "Finanzen"
       },
-      "releaseDate": "18.07.2022"
+      "releaseDate": "22.10.2014"
     },
     {
       "rank": 4,
-      "previousRank": 31,
-      "rankChange": 27,
+      "previousRank": 4,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6745961146",
       "name": "EÜR Einfach Kleinunternehmer",
@@ -113,96 +113,8 @@
     },
     {
       "rank": 5,
-      "previousRank": 2,
-      "rankChange": -3,
-      "isNew": false,
-      "appleId": "488892606",
-      "name": "Mein Haushaltsbuch",
-      "developer": "Christian Drapatz",
-      "developerUrl": "https://apps.apple.com/de/developer/christian-drapatz/id408258686?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/4a/38/9b4a3827-6e67-d732-ba28-77cae083c989/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/mein-haushaltsbuch/id488892606?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "EUR",
-        "formatted": "2,99 €"
-      },
-      "primaryCategory": {
-        "id": "6015",
-        "name": "Finanzen"
-      },
-      "releaseDate": "09.02.2012"
-    },
-    {
-      "rank": 6,
-      "previousRank": 3,
-      "rankChange": -3,
-      "isNew": false,
-      "appleId": "6847265664",
-      "name": "EVA – Dein Finanzplaner",
-      "developer": "Andre Eva",
-      "developerUrl": "https://apps.apple.com/de/developer/andre-eva/id6847265666?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/65/a9/54/65a9548d-4fd4-74e5-cf21-33ce9e16e563/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/eva-dein-finanzplaner/id6847265664?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "EUR",
-        "formatted": "2,99 €"
-      },
-      "primaryCategory": {
-        "id": "6015",
-        "name": "Finanzen"
-      },
-      "releaseDate": "18.12.2026"
-    },
-    {
-      "rank": 7,
-      "previousRank": 4,
-      "rankChange": -3,
-      "isNew": false,
-      "appleId": "6443707329",
-      "name": "ETF Rechner Pro - Sparplan",
-      "developer": "Toni Dominik Hoffmann",
-      "developerUrl": "https://apps.apple.com/de/developer/toni-dominik-hoffmann/id1545228558?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/54/6e/be546eff-04ea-16ef-3148-10a926544988/AppIcon-Calculator-Pro-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/etf-rechner-pro-sparplan/id6443707329?uo=2",
-      "price": {
-        "amount": 0.99,
-        "currency": "EUR",
-        "formatted": "0,99 €"
-      },
-      "primaryCategory": {
-        "id": "6015",
-        "name": "Finanzen"
-      },
-      "releaseDate": "06.10.2022"
-    },
-    {
-      "rank": 8,
-      "previousRank": 5,
-      "rankChange": -3,
-      "isNew": false,
-      "appleId": "6761332365",
-      "name": "Rechnung Direkt: E-Rechnung",
-      "developer": "Michael Welzel",
-      "developerUrl": "https://apps.apple.com/de/developer/michael-welzel/id1636424419?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/de/30/5cde3005-6319-0c89-dbda-4fd46b71c312/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/rechnung-direkt-e-rechnung/id6761332365?uo=2",
-      "price": {
-        "amount": 49.99,
-        "currency": "EUR",
-        "formatted": "49,99 €"
-      },
-      "primaryCategory": {
-        "id": "6015",
-        "name": "Finanzen"
-      },
-      "releaseDate": "02.04.2026"
-    },
-    {
-      "rank": 9,
-      "previousRank": 6,
-      "rankChange": -3,
+      "previousRank": 9,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "1333174950",
       "name": "Haushaltsbuch MoneyStats Pro",
@@ -222,31 +134,119 @@
       "releaseDate": "14.01.2018"
     },
     {
-      "rank": 10,
-      "previousRank": 7,
-      "rankChange": -3,
+      "rank": 6,
+      "previousRank": 35,
+      "rankChange": 29,
       "isNew": false,
-      "appleId": "6825677063",
-      "name": "Lohn Brutto-Netto",
-      "developer": "Dirk Kerpen",
-      "developerUrl": "https://apps.apple.com/de/developer/dirk-kerpen/id667532855?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/c9/6e/b0c96e37-bded-496e-87b6-c1e5e75dd3fe/AppIcon-Lohn-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/lohn-brutto-netto/id6825677063?uo=2",
+      "appleId": "592962356",
+      "name": "DataMan - Data Usage Widget",
+      "developer": "Johnny Ixe",
+      "developerUrl": "https://apps.apple.com/de/developer/johnny-ixe/id326568233?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e0/be/bc/e0bebc5e-888c-285b-5b92-24d2f6a33e36/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/dataman-data-usage-widget/id592962356?uo=2",
       "price": {
-        "amount": 6.99,
+        "amount": 0.99,
         "currency": "EUR",
-        "formatted": "6,99 €"
+        "formatted": "0,99 €"
       },
       "primaryCategory": {
         "id": "6015",
         "name": "Finanzen"
       },
-      "releaseDate": "18.11.2026"
+      "releaseDate": "17.01.2013"
+    },
+    {
+      "rank": 7,
+      "previousRank": 2,
+      "rankChange": -5,
+      "isNew": false,
+      "appleId": "973460116",
+      "name": "Bruno Pro",
+      "developer": "Supershift GmbH",
+      "developerUrl": "https://apps.apple.com/de/developer/supershift-gmbh/id956081909?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/36/8d/af/368daf32-de5f-a151-ec59-295421e19a39/AppIconPro-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/bruno-pro/id973460116?uo=2",
+      "price": {
+        "amount": 4.99,
+        "currency": "EUR",
+        "formatted": "4,99 €"
+      },
+      "primaryCategory": {
+        "id": "6015",
+        "name": "Finanzen"
+      },
+      "releaseDate": "03.07.2015"
+    },
+    {
+      "rank": 8,
+      "previousRank": 3,
+      "rankChange": -5,
+      "isNew": false,
+      "appleId": "1500241909",
+      "name": "iFinance 5",
+      "developer": "Synium Software GmbH",
+      "developerUrl": "https://apps.apple.com/de/developer/synium-software-gmbh/id284959715?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/12/73/92/127392a2-5460-3dc6-311c-454c677a4c0d/iFinance-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/ifinance-5/id1500241909?uo=2",
+      "price": {
+        "amount": 19.99,
+        "currency": "EUR",
+        "formatted": "19,99 €"
+      },
+      "primaryCategory": {
+        "id": "6015",
+        "name": "Finanzen"
+      },
+      "releaseDate": "18.07.2022"
+    },
+    {
+      "rank": 9,
+      "previousRank": 21,
+      "rankChange": 12,
+      "isNew": false,
+      "appleId": "508439497",
+      "name": "Banking4 Home",
+      "developer": "Subsembly GmbH",
+      "developerUrl": "https://apps.apple.com/de/developer/subsembly-gmbh/id501043737?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/e5/43/e6e543e5-255a-ba6a-e117-e0d65eb2cdb6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/banking4-home/id508439497?uo=2",
+      "price": {
+        "amount": 9.99,
+        "currency": "EUR",
+        "formatted": "9,99 €"
+      },
+      "primaryCategory": {
+        "id": "6015",
+        "name": "Finanzen"
+      },
+      "releaseDate": "18.04.2012"
+    },
+    {
+      "rank": 10,
+      "previousRank": 8,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "6761332365",
+      "name": "Rechnung Direkt: E-Rechnung",
+      "developer": "Michael Welzel",
+      "developerUrl": "https://apps.apple.com/de/developer/michael-welzel/id1636424419?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/de/30/5cde3005-6319-0c89-dbda-4fd46b71c312/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/rechnung-direkt-e-rechnung/id6761332365?uo=2",
+      "price": {
+        "amount": 49.99,
+        "currency": "EUR",
+        "formatted": "49,99 €"
+      },
+      "primaryCategory": {
+        "id": "6015",
+        "name": "Finanzen"
+      },
+      "releaseDate": "02.04.2026"
     },
     {
       "rank": 11,
-      "previousRank": 8,
-      "rankChange": -3,
+      "previousRank": 11,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6451002788",
       "name": "Finanzrechner - MarkMoneyPro3",
@@ -267,228 +267,8 @@
     },
     {
       "rank": 12,
-      "previousRank": 11,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "298398207",
-      "name": "Road Trip MPG",
-      "developer": "Darren Stone",
-      "developerUrl": "https://apps.apple.com/de/developer/darren-stone/id298398210?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/4a/9c/f24a9cb1-438c-b12d-d4d6-232c4bce4e28/AppIcon-RT-v20-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/road-trip-mpg/id298398207?uo=2",
-      "price": {
-        "amount": 7.99,
-        "currency": "EUR",
-        "formatted": "7,99 €"
-      },
-      "primaryCategory": {
-        "id": "6015",
-        "name": "Finanzen"
-      },
-      "releaseDate": "03.12.2008"
-    },
-    {
-      "rank": 13,
-      "previousRank": 12,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "1038175626",
-      "name": "WalletApp",
-      "developer": "Gaivoronski Andrei Vyacheslavovich, IP",
-      "developerUrl": "https://apps.apple.com/de/developer/gaivoronski-andrei-vyacheslavovich-ip/id1038175625?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/6b/3c/016b3cc0-ecee-8c53-922d-a00f44eca488/Icon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/walletapp/id1038175626?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "EUR",
-        "formatted": "2,99 €"
-      },
-      "primaryCategory": {
-        "id": "6015",
-        "name": "Finanzen"
-      },
-      "releaseDate": "21.09.2015"
-    },
-    {
-      "rank": 14,
-      "previousRank": 13,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "6447632255",
-      "name": "14 28",
-      "developer": "Benjamin Graf",
-      "developerUrl": "https://apps.apple.com/de/developer/benjamin-graf/id1545255558?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/12/96/f1/1296f193-5afb-e0c9-f2a7-427922a1a7cd/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/14-28/id6447632255?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "EUR",
-        "formatted": "5,99 €"
-      },
-      "primaryCategory": {
-        "id": "6015",
-        "name": "Finanzen"
-      },
-      "releaseDate": "21.04.2023"
-    },
-    {
-      "rank": 15,
-      "previousRank": 14,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "6761748870",
-      "name": "PulseFolio",
-      "developer": "Jeannot Muller",
-      "developerUrl": "https://apps.apple.com/de/developer/jeannot-muller/id1671035452?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/08/3f/b6/083fb696-3801-02e9-9007-08664d24f47b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/pulsefolio/id6761748870?uo=2",
-      "price": {
-        "amount": 4.99,
-        "currency": "EUR",
-        "formatted": "4,99 €"
-      },
-      "primaryCategory": {
-        "id": "6015",
-        "name": "Finanzen"
-      },
-      "releaseDate": "21.04.2026"
-    },
-    {
-      "rank": 16,
-      "previousRank": 15,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "1175591328",
-      "name": "SayMoney - Finanzen & Belege",
-      "developer": "Weber IT & Apps",
-      "developerUrl": "https://apps.apple.com/de/developer/weber-it-apps/id1772561990?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/61/ed/06/61ed065f-6692-bc04-5bb4-92a306b0ab47/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/saymoney-finanzen-belege/id1175591328?uo=2",
-      "price": {
-        "amount": 4.99,
-        "currency": "EUR",
-        "formatted": "4,99 €"
-      },
-      "primaryCategory": {
-        "id": "6015",
-        "name": "Finanzen"
-      },
-      "releaseDate": "03.12.2016"
-    },
-    {
-      "rank": 17,
-      "previousRank": 16,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "1526128690",
-      "name": "Finance Do-It-Yourself",
-      "developer": "Dr. Hultzsch & speak2doc.de",
-      "developerUrl": "https://apps.apple.com/de/developer/dr-hultzsch-speak2doc-de/id457862713?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/24/93/ab249370-63b4-6bd1-5b2d-b023b2b2b4cc/AppIcon-1x_U007emarketing-0-8-0-0-sRGB-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/finance-do-it-yourself/id1526128690?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "EUR",
-        "formatted": "1,99 €"
-      },
-      "primaryCategory": {
-        "id": "6015",
-        "name": "Finanzen"
-      },
-      "releaseDate": "15.09.2020"
-    },
-    {
-      "rank": 18,
-      "previousRank": 18,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "6446314789",
-      "name": "BeanWise - Beancount",
-      "developer": "LUTHAI INTERNATIONAL LIMITED",
-      "developerUrl": "https://apps.apple.com/de/developer/luthai-international-limited/id1477711448?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/34/64/b9/3464b99e-27ba-51de-90e1-95bfc5279488/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/beanwise-beancount/id6446314789?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "EUR",
-        "formatted": "5,99 €"
-      },
-      "primaryCategory": {
-        "id": "6015",
-        "name": "Finanzen"
-      },
-      "releaseDate": "27.04.2023"
-    },
-    {
-      "rank": 19,
-      "previousRank": 17,
-      "rankChange": -2,
-      "isNew": false,
-      "appleId": "6842043449",
-      "name": "Cash Stuffing",
-      "developer": "Markus Ehlhardt",
-      "developerUrl": "https://apps.apple.com/de/developer/markus-ehlhardt/id6842043691?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/1c/ed/6b1cedc3-1a89-c15b-96d9-22ee02a8ba5b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/cash-stuffing/id6842043449?uo=2",
-      "price": {
-        "amount": 7.99,
-        "currency": "EUR",
-        "formatted": "7,99 €"
-      },
-      "primaryCategory": {
-        "id": "6015",
-        "name": "Finanzen"
-      },
-      "releaseDate": "11.12.2026"
-    },
-    {
-      "rank": 20,
-      "previousRank": 19,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "6824056121",
-      "name": "Centamo: Ausgaben & Abos",
-      "developer": "Dennis Donner",
-      "developerUrl": "https://apps.apple.com/de/developer/dennis-donner/id815542510?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/ad/d9/79add9c6-7a2f-9b9a-cc85-f16b1b26405d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/centamo-ausgaben-abos/id6824056121?uo=2",
-      "price": {
-        "amount": 0.99,
-        "currency": "EUR",
-        "formatted": "0,99 €"
-      },
-      "primaryCategory": {
-        "id": "6015",
-        "name": "Finanzen"
-      },
-      "releaseDate": "31.10.2026"
-    },
-    {
-      "rank": 21,
-      "previousRank": 20,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "508439497",
-      "name": "Banking4 Home",
-      "developer": "Subsembly GmbH",
-      "developerUrl": "https://apps.apple.com/de/developer/subsembly-gmbh/id501043737?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/e5/43/e6e543e5-255a-ba6a-e117-e0d65eb2cdb6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/banking4-home/id508439497?uo=2",
-      "price": {
-        "amount": 9.99,
-        "currency": "EUR",
-        "formatted": "9,99 €"
-      },
-      "primaryCategory": {
-        "id": "6015",
-        "name": "Finanzen"
-      },
-      "releaseDate": "18.04.2012"
-    },
-    {
-      "rank": 22,
-      "previousRank": 21,
-      "rankChange": -1,
+      "previousRank": 22,
+      "rankChange": 10,
       "isNew": false,
       "appleId": "525997288",
       "name": "CalcTape Taschenrechner",
@@ -508,185 +288,9 @@
       "releaseDate": "16.05.2012"
     },
     {
-      "rank": 23,
-      "previousRank": 22,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "1107519108",
-      "name": "DOC%ZINS",
-      "developer": "FinTeachWorld GmbH & Co. KG",
-      "developerUrl": "https://apps.apple.com/de/developer/finteachworld-gmbh-co-kg/id1717763542?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/83/d9/2683d9db-3fd0-0a69-f270-76eeff05c383/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/doc-zins/id1107519108?uo=2",
-      "price": {
-        "amount": 12.99,
-        "currency": "EUR",
-        "formatted": "12,99 €"
-      },
-      "primaryCategory": {
-        "id": "6015",
-        "name": "Finanzen"
-      },
-      "releaseDate": "15.06.2016"
-    },
-    {
-      "rank": 24,
-      "previousRank": 23,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "6463803539",
-      "name": "Finanzrechner MarkMoney3",
-      "developer": "Thomas Mark",
-      "developerUrl": "https://apps.apple.com/de/developer/thomas-mark/id345090689?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/c5/5b/78/c55b780a-eb86-f555-d4b3-24aa36988c17/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/finanzrechner-markmoney3/id6463803539?uo=2",
-      "price": {
-        "amount": 3.99,
-        "currency": "EUR",
-        "formatted": "3,99 €"
-      },
-      "primaryCategory": {
-        "id": "6015",
-        "name": "Finanzen"
-      },
-      "releaseDate": "11.09.2023"
-    },
-    {
-      "rank": 25,
-      "previousRank": 24,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "6758020894",
-      "name": "TeamBill",
-      "developer": "Michael-Armin Luttenberger",
-      "developerUrl": "https://apps.apple.com/de/developer/michael-armin-luttenberger/id1870289231?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/af/d8/c0/afd8c0ef-2344-80de-26d2-8f367c7e340b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/teambill/id6758020894?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "EUR",
-        "formatted": "1,99 €"
-      },
-      "primaryCategory": {
-        "id": "6015",
-        "name": "Finanzen"
-      },
-      "releaseDate": "30.01.2026"
-    },
-    {
-      "rank": 26,
-      "previousRank": 25,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "6761293458",
-      "name": "ERA-Gehaltsrechner",
-      "developer": "Andreas Fleps",
-      "developerUrl": "https://apps.apple.com/de/developer/andreas-fleps/id1869671406?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/da/4b/83/da4b83dd-5ff1-5077-dc01-4d11107833bd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/era-gehaltsrechner/id6761293458?uo=2",
-      "price": {
-        "amount": 0.99,
-        "currency": "EUR",
-        "formatted": "0,99 €"
-      },
-      "primaryCategory": {
-        "id": "6015",
-        "name": "Finanzen"
-      },
-      "releaseDate": "28.03.2026"
-    },
-    {
-      "rank": 27,
-      "previousRank": 26,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "6738746775",
-      "name": "Businesstracker - StaRUG Check",
-      "developer": "Cheftresor Solutio GmbH",
-      "developerUrl": "https://apps.apple.com/de/developer/cheftresor-solutio-gmbh/id1750767350?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/aa/8a/45/aa8a4590-8ca3-dfc7-2c25-3671cdb60476/btproductionAppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/businesstracker-starug-check/id6738746775?uo=2",
-      "price": {
-        "amount": 4.99,
-        "currency": "EUR",
-        "formatted": "4,99 €"
-      },
-      "primaryCategory": {
-        "id": "6015",
-        "name": "Finanzen"
-      },
-      "releaseDate": "13.12.2024"
-    },
-    {
-      "rank": 28,
-      "previousRank": 27,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "6808820754",
-      "name": "Rechner mit Notizen",
-      "developer": "Christopher Flores Rimac",
-      "developerUrl": "https://apps.apple.com/de/developer/christopher-flores-rimac/id1239121435?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/c3/7e/b1c37e60-b694-f7a2-0638-cce408126320/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/rechner-mit-notizen/id6808820754?uo=2",
-      "price": {
-        "amount": 0.99,
-        "currency": "EUR",
-        "formatted": "0,99 €"
-      },
-      "primaryCategory": {
-        "id": "6015",
-        "name": "Finanzen"
-      },
-      "releaseDate": "15.09.2026"
-    },
-    {
-      "rank": 29,
-      "previousRank": 28,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "6760923542",
-      "name": "Loose Money Log",
-      "developer": "YUKI ISHINO",
-      "developerUrl": "https://apps.apple.com/de/developer/yuki-ishino/id1823631470?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/f4/df/acf4df16-8fca-8d96-5e10-91cc3a41eb11/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/loose-money-log/id6760923542?uo=2",
-      "price": {
-        "amount": 3,
-        "currency": "EUR",
-        "formatted": "3,00 €"
-      },
-      "primaryCategory": {
-        "id": "6015",
-        "name": "Finanzen"
-      },
-      "releaseDate": "24.03.2026"
-    },
-    {
-      "rank": 30,
-      "previousRank": 29,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "1525850466",
-      "name": "SilverBug",
-      "developer": "Bart Beekwilder",
-      "developerUrl": "https://apps.apple.com/de/developer/bart-beekwilder/id1085809088?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/97/07/88/97078823-6c6c-da8e-eeee-72bdc36b77fd/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/silverbug/id1525850466?uo=2",
-      "price": {
-        "amount": 3.99,
-        "currency": "EUR",
-        "formatted": "3,99 €"
-      },
-      "primaryCategory": {
-        "id": "6015",
-        "name": "Finanzen"
-      },
-      "releaseDate": "01.08.2020"
-    },
-    {
-      "rank": 31,
-      "previousRank": 30,
-      "rankChange": -1,
+      "rank": 13,
+      "previousRank": 31,
+      "rankChange": 18,
       "isNew": false,
       "appleId": "1498045251",
       "name": "Banking4 Business",
@@ -706,97 +310,31 @@
       "releaseDate": "10.08.2020"
     },
     {
-      "rank": 32,
+      "rank": 14,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6766085390",
+      "name": "ContractLife: Verträge & Abos",
+      "developer": "Fabian Lehmann",
+      "developerUrl": "https://apps.apple.com/de/developer/fabian-lehmann/id1890464868?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/d7/00/8bd70073-a8d3-354c-358c-bcaf4b90981d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/contractlife-vertr%C3%A4ge-abos/id6766085390?uo=2",
+      "price": {
+        "amount": 4.99,
+        "currency": "EUR",
+        "formatted": "4,99 €"
+      },
+      "primaryCategory": {
+        "id": "6015",
+        "name": "Finanzen"
+      },
+      "releaseDate": "20.05.2026"
+    },
+    {
+      "rank": 15,
       "previousRank": 36,
-      "rankChange": 4,
-      "isNew": false,
-      "appleId": "358228999",
-      "name": "Meine Ausgaben",
-      "developer": "Block21 AB",
-      "developerUrl": "https://apps.apple.com/de/developer/block21-ab/id358229002?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/31/95/da31954a-6ed8-f2db-2f87-1b1e72109086/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/meine-ausgaben/id358228999?uo=2",
-      "price": {
-        "amount": 1.99,
-        "currency": "EUR",
-        "formatted": "1,99 €"
-      },
-      "primaryCategory": {
-        "id": "6015",
-        "name": "Finanzen"
-      },
-      "releaseDate": "02.03.2010"
-    },
-    {
-      "rank": 33,
-      "previousRank": 37,
-      "rankChange": 4,
-      "isNew": false,
-      "appleId": "284947174",
-      "name": "iXpenseIt Pro: Finanzen",
-      "developer": "FYI Mobileware, Inc.",
-      "developerUrl": "https://apps.apple.com/de/developer/fyi-mobileware-inc/id284947177?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/7d/ce/9d7dce53-c77d-f792-932a-6ead88e98fa0/iXProNew-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/ixpenseit-pro-finanzen/id284947174?uo=2",
-      "price": {
-        "amount": 5.99,
-        "currency": "EUR",
-        "formatted": "5,99 €"
-      },
-      "primaryCategory": {
-        "id": "6015",
-        "name": "Finanzen"
-      },
-      "releaseDate": "12.02.2019"
-    },
-    {
-      "rank": 34,
-      "previousRank": 38,
-      "rankChange": 4,
-      "isNew": false,
-      "appleId": "918609651",
-      "name": "Money Pro: Personal Finance AR",
-      "developer": "iBear LLC",
-      "developerUrl": "https://apps.apple.com/de/developer/ibear-llc/id347886453?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/8d/29/408d29e9-0545-77bf-3a58-d56d7fb8cbb1/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/money-pro-personal-finance-ar/id918609651?uo=2",
-      "price": {
-        "amount": 0.99,
-        "currency": "EUR",
-        "formatted": "0,99 €"
-      },
-      "primaryCategory": {
-        "id": "6015",
-        "name": "Finanzen"
-      },
-      "releaseDate": "22.10.2014"
-    },
-    {
-      "rank": 35,
-      "previousRank": 39,
-      "rankChange": 4,
-      "isNew": false,
-      "appleId": "592962356",
-      "name": "DataMan - Data Usage Widget",
-      "developer": "Johnny Ixe",
-      "developerUrl": "https://apps.apple.com/de/developer/johnny-ixe/id326568233?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e0/be/bc/e0bebc5e-888c-285b-5b92-24d2f6a33e36/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/dataman-data-usage-widget/id592962356?uo=2",
-      "price": {
-        "amount": 0.99,
-        "currency": "EUR",
-        "formatted": "0,99 €"
-      },
-      "primaryCategory": {
-        "id": "6015",
-        "name": "Finanzen"
-      },
-      "releaseDate": "17.01.2013"
-    },
-    {
-      "rank": 36,
-      "previousRank": 40,
-      "rankChange": 4,
+      "rankChange": 21,
       "isNew": false,
       "appleId": "1125952051",
       "name": "Das Kassenbuch",
@@ -816,9 +354,361 @@
       "releaseDate": "04.07.2016"
     },
     {
-      "rank": 37,
-      "previousRank": 41,
-      "rankChange": 4,
+      "rank": 16,
+      "previousRank": 87,
+      "rankChange": 71,
+      "isNew": false,
+      "appleId": "1510560467",
+      "name": "Kindesunterhalt PRO",
+      "developer": "Eric Seesemann",
+      "developerUrl": "https://apps.apple.com/de/developer/eric-seesemann/id1510560466?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2f/d0/77/2fd077b0-f4d3-2894-751f-3df754867f96/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/kindesunterhalt-pro/id1510560467?uo=2",
+      "price": {
+        "amount": 6.99,
+        "currency": "EUR",
+        "formatted": "6,99 €"
+      },
+      "primaryCategory": {
+        "id": "6015",
+        "name": "Finanzen"
+      },
+      "releaseDate": "16.11.2020"
+    },
+    {
+      "rank": 17,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6757406756",
+      "name": "Einnahmen-Ausgaben-Tracker EÜR",
+      "developer": "Julian Kuerten",
+      "developerUrl": "https://apps.apple.com/de/developer/julian-kuerten/id1866681039?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/61/77/a9/6177a975-4a97-4d56-0282-30fe78419206/AppIcon-1x_U007emarketing-0-7-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/einnahmen-ausgaben-tracker-e%C3%BCr/id6757406756?uo=2",
+      "price": {
+        "amount": 3.89,
+        "currency": "EUR",
+        "formatted": "3,89 €"
+      },
+      "primaryCategory": {
+        "id": "6015",
+        "name": "Finanzen"
+      },
+      "releaseDate": "09.01.2026"
+    },
+    {
+      "rank": 18,
+      "previousRank": 6,
+      "rankChange": -12,
+      "isNew": false,
+      "appleId": "6847265664",
+      "name": "EVA – Dein Finanzplaner",
+      "developer": "Andre Eva",
+      "developerUrl": "https://apps.apple.com/de/developer/andre-eva/id6847265666?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/65/a9/54/65a9548d-4fd4-74e5-cf21-33ce9e16e563/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/eva-dein-finanzplaner/id6847265664?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "EUR",
+        "formatted": "2,99 €"
+      },
+      "primaryCategory": {
+        "id": "6015",
+        "name": "Finanzen"
+      },
+      "releaseDate": "18.12.2026"
+    },
+    {
+      "rank": 19,
+      "previousRank": 7,
+      "rankChange": -12,
+      "isNew": false,
+      "appleId": "6443707329",
+      "name": "ETF Rechner Pro - Sparplan",
+      "developer": "Toni Dominik Hoffmann",
+      "developerUrl": "https://apps.apple.com/de/developer/toni-dominik-hoffmann/id1545228558?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/54/6e/be546eff-04ea-16ef-3148-10a926544988/AppIcon-Calculator-Pro-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/etf-rechner-pro-sparplan/id6443707329?uo=2",
+      "price": {
+        "amount": 0.99,
+        "currency": "EUR",
+        "formatted": "0,99 €"
+      },
+      "primaryCategory": {
+        "id": "6015",
+        "name": "Finanzen"
+      },
+      "releaseDate": "06.10.2022"
+    },
+    {
+      "rank": 20,
+      "previousRank": 10,
+      "rankChange": -10,
+      "isNew": false,
+      "appleId": "6825677063",
+      "name": "Lohn Brutto-Netto",
+      "developer": "Dirk Kerpen",
+      "developerUrl": "https://apps.apple.com/de/developer/dirk-kerpen/id667532855?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/c9/6e/b0c96e37-bded-496e-87b6-c1e5e75dd3fe/AppIcon-Lohn-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/lohn-brutto-netto/id6825677063?uo=2",
+      "price": {
+        "amount": 6.99,
+        "currency": "EUR",
+        "formatted": "6,99 €"
+      },
+      "primaryCategory": {
+        "id": "6015",
+        "name": "Finanzen"
+      },
+      "releaseDate": "18.11.2026"
+    },
+    {
+      "rank": 21,
+      "previousRank": 12,
+      "rankChange": -9,
+      "isNew": false,
+      "appleId": "298398207",
+      "name": "Road Trip MPG",
+      "developer": "Darren Stone",
+      "developerUrl": "https://apps.apple.com/de/developer/darren-stone/id298398210?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/4a/9c/f24a9cb1-438c-b12d-d4d6-232c4bce4e28/AppIcon-RT-v20-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/road-trip-mpg/id298398207?uo=2",
+      "price": {
+        "amount": 7.99,
+        "currency": "EUR",
+        "formatted": "7,99 €"
+      },
+      "primaryCategory": {
+        "id": "6015",
+        "name": "Finanzen"
+      },
+      "releaseDate": "03.12.2008"
+    },
+    {
+      "rank": 22,
+      "previousRank": 13,
+      "rankChange": -9,
+      "isNew": false,
+      "appleId": "1038175626",
+      "name": "WalletApp",
+      "developer": "Gaivoronski Andrei Vyacheslavovich, IP",
+      "developerUrl": "https://apps.apple.com/de/developer/gaivoronski-andrei-vyacheslavovich-ip/id1038175625?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/6b/3c/016b3cc0-ecee-8c53-922d-a00f44eca488/Icon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/walletapp/id1038175626?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "EUR",
+        "formatted": "2,99 €"
+      },
+      "primaryCategory": {
+        "id": "6015",
+        "name": "Finanzen"
+      },
+      "releaseDate": "21.09.2015"
+    },
+    {
+      "rank": 23,
+      "previousRank": 14,
+      "rankChange": -9,
+      "isNew": false,
+      "appleId": "6447632255",
+      "name": "14 28",
+      "developer": "Benjamin Graf",
+      "developerUrl": "https://apps.apple.com/de/developer/benjamin-graf/id1545255558?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/12/96/f1/1296f193-5afb-e0c9-f2a7-427922a1a7cd/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/14-28/id6447632255?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "EUR",
+        "formatted": "5,99 €"
+      },
+      "primaryCategory": {
+        "id": "6015",
+        "name": "Finanzen"
+      },
+      "releaseDate": "21.04.2023"
+    },
+    {
+      "rank": 24,
+      "previousRank": 15,
+      "rankChange": -9,
+      "isNew": false,
+      "appleId": "6761748870",
+      "name": "PulseFolio",
+      "developer": "Jeannot Muller",
+      "developerUrl": "https://apps.apple.com/de/developer/jeannot-muller/id1671035452?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/08/3f/b6/083fb696-3801-02e9-9007-08664d24f47b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/pulsefolio/id6761748870?uo=2",
+      "price": {
+        "amount": 4.99,
+        "currency": "EUR",
+        "formatted": "4,99 €"
+      },
+      "primaryCategory": {
+        "id": "6015",
+        "name": "Finanzen"
+      },
+      "releaseDate": "21.04.2026"
+    },
+    {
+      "rank": 25,
+      "previousRank": 16,
+      "rankChange": -9,
+      "isNew": false,
+      "appleId": "1175591328",
+      "name": "SayMoney - Finanzen & Belege",
+      "developer": "Weber IT & Apps",
+      "developerUrl": "https://apps.apple.com/de/developer/weber-it-apps/id1772561990?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/fb/84/c4fb8403-cb27-12f9-58f2-b426f526f444/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/saymoney-finanzen-belege/id1175591328?uo=2",
+      "price": {
+        "amount": 4.99,
+        "currency": "EUR",
+        "formatted": "4,99 €"
+      },
+      "primaryCategory": {
+        "id": "6015",
+        "name": "Finanzen"
+      },
+      "releaseDate": "03.12.2016"
+    },
+    {
+      "rank": 26,
+      "previousRank": 17,
+      "rankChange": -9,
+      "isNew": false,
+      "appleId": "1526128690",
+      "name": "Finance Do-It-Yourself",
+      "developer": "Dr. Hultzsch & speak2doc.de",
+      "developerUrl": "https://apps.apple.com/de/developer/dr-hultzsch-speak2doc-de/id457862713?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/24/93/ab249370-63b4-6bd1-5b2d-b023b2b2b4cc/AppIcon-1x_U007emarketing-0-8-0-0-sRGB-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/finance-do-it-yourself/id1526128690?uo=2",
+      "price": {
+        "amount": 1.99,
+        "currency": "EUR",
+        "formatted": "1,99 €"
+      },
+      "primaryCategory": {
+        "id": "6015",
+        "name": "Finanzen"
+      },
+      "releaseDate": "15.09.2020"
+    },
+    {
+      "rank": 27,
+      "previousRank": 18,
+      "rankChange": -9,
+      "isNew": false,
+      "appleId": "6446314789",
+      "name": "BeanWise - Beancount",
+      "developer": "LUTHAI INTERNATIONAL LIMITED",
+      "developerUrl": "https://apps.apple.com/de/developer/luthai-international-limited/id1477711448?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/34/64/b9/3464b99e-27ba-51de-90e1-95bfc5279488/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/beanwise-beancount/id6446314789?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "EUR",
+        "formatted": "5,99 €"
+      },
+      "primaryCategory": {
+        "id": "6015",
+        "name": "Finanzen"
+      },
+      "releaseDate": "27.04.2023"
+    },
+    {
+      "rank": 28,
+      "previousRank": 19,
+      "rankChange": -9,
+      "isNew": false,
+      "appleId": "6842043449",
+      "name": "Cash Stuffing",
+      "developer": "Markus Ehlhardt",
+      "developerUrl": "https://apps.apple.com/de/developer/markus-ehlhardt/id6842043691?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/1c/ed/6b1cedc3-1a89-c15b-96d9-22ee02a8ba5b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/cash-stuffing/id6842043449?uo=2",
+      "price": {
+        "amount": 7.99,
+        "currency": "EUR",
+        "formatted": "7,99 €"
+      },
+      "primaryCategory": {
+        "id": "6015",
+        "name": "Finanzen"
+      },
+      "releaseDate": "11.12.2026"
+    },
+    {
+      "rank": 29,
+      "previousRank": 20,
+      "rankChange": -9,
+      "isNew": false,
+      "appleId": "6824056121",
+      "name": "Centamo: Ausgaben & Abos",
+      "developer": "Dennis Donner",
+      "developerUrl": "https://apps.apple.com/de/developer/dennis-donner/id815542510?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/ad/d9/79add9c6-7a2f-9b9a-cc85-f16b1b26405d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/centamo-ausgaben-abos/id6824056121?uo=2",
+      "price": {
+        "amount": 0.99,
+        "currency": "EUR",
+        "formatted": "0,99 €"
+      },
+      "primaryCategory": {
+        "id": "6015",
+        "name": "Finanzen"
+      },
+      "releaseDate": "31.10.2026"
+    },
+    {
+      "rank": 30,
+      "previousRank": 32,
+      "rankChange": 2,
+      "isNew": false,
+      "appleId": "358228999",
+      "name": "Meine Ausgaben",
+      "developer": "Block21 AB",
+      "developerUrl": "https://apps.apple.com/de/developer/block21-ab/id358229002?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/31/95/da31954a-6ed8-f2db-2f87-1b1e72109086/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/meine-ausgaben/id358228999?uo=2",
+      "price": {
+        "amount": 1.99,
+        "currency": "EUR",
+        "formatted": "1,99 €"
+      },
+      "primaryCategory": {
+        "id": "6015",
+        "name": "Finanzen"
+      },
+      "releaseDate": "02.03.2010"
+    },
+    {
+      "rank": 31,
+      "previousRank": 33,
+      "rankChange": 2,
+      "isNew": false,
+      "appleId": "284947174",
+      "name": "iXpenseIt Pro: Finanzen",
+      "developer": "FYI Mobileware, Inc.",
+      "developerUrl": "https://apps.apple.com/de/developer/fyi-mobileware-inc/id284947177?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/7d/ce/9d7dce53-c77d-f792-932a-6ead88e98fa0/iXProNew-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/ixpenseit-pro-finanzen/id284947174?uo=2",
+      "price": {
+        "amount": 5.99,
+        "currency": "EUR",
+        "formatted": "5,99 €"
+      },
+      "primaryCategory": {
+        "id": "6015",
+        "name": "Finanzen"
+      },
+      "releaseDate": "12.02.2019"
+    },
+    {
+      "rank": 32,
+      "previousRank": 37,
+      "rankChange": 5,
       "isNew": false,
       "appleId": "747794925",
       "name": "Daily Budget Original Pro",
@@ -838,8 +728,30 @@
       "releaseDate": "19.11.2013"
     },
     {
-      "rank": 38,
-      "previousRank": 42,
+      "rank": 33,
+      "previousRank": 23,
+      "rankChange": -10,
+      "isNew": false,
+      "appleId": "1107519108",
+      "name": "DOC%ZINS",
+      "developer": "FinTeachWorld GmbH & Co. KG",
+      "developerUrl": "https://apps.apple.com/de/developer/finteachworld-gmbh-co-kg/id1717763542?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/83/d9/2683d9db-3fd0-0a69-f270-76eeff05c383/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/doc-zins/id1107519108?uo=2",
+      "price": {
+        "amount": 12.99,
+        "currency": "EUR",
+        "formatted": "12,99 €"
+      },
+      "primaryCategory": {
+        "id": "6015",
+        "name": "Finanzen"
+      },
+      "releaseDate": "15.06.2016"
+    },
+    {
+      "rank": 34,
+      "previousRank": 38,
       "rankChange": 4,
       "isNew": false,
       "appleId": "306257910",
@@ -860,8 +772,8 @@
       "releaseDate": "26.02.2009"
     },
     {
-      "rank": 39,
-      "previousRank": 43,
+      "rank": 35,
+      "previousRank": 39,
       "rankChange": 4,
       "isNew": false,
       "appleId": "529090535",
@@ -882,8 +794,8 @@
       "releaseDate": "02.10.2012"
     },
     {
-      "rank": 40,
-      "previousRank": 44,
+      "rank": 36,
+      "previousRank": 40,
       "rankChange": 4,
       "isNew": false,
       "appleId": "505542552",
@@ -904,8 +816,8 @@
       "releaseDate": "22.03.2012"
     },
     {
-      "rank": 41,
-      "previousRank": 45,
+      "rank": 37,
+      "previousRank": 41,
       "rankChange": 4,
       "isNew": false,
       "appleId": "352650025",
@@ -926,8 +838,8 @@
       "releaseDate": "27.01.2010"
     },
     {
-      "rank": 42,
-      "previousRank": 46,
+      "rank": 38,
+      "previousRank": 42,
       "rankChange": 4,
       "isNew": false,
       "appleId": "305709452",
@@ -948,8 +860,8 @@
       "releaseDate": "21.02.2009"
     },
     {
-      "rank": 43,
-      "previousRank": 47,
+      "rank": 39,
+      "previousRank": 43,
       "rankChange": 4,
       "isNew": false,
       "appleId": "302334852",
@@ -970,8 +882,8 @@
       "releaseDate": "15.01.2009"
     },
     {
-      "rank": 44,
-      "previousRank": 48,
+      "rank": 40,
+      "previousRank": 44,
       "rankChange": 4,
       "isNew": false,
       "appleId": "443693213",
@@ -992,9 +904,31 @@
       "releaseDate": "21.06.2011"
     },
     {
-      "rank": 45,
-      "previousRank": 49,
-      "rankChange": 4,
+      "rank": 41,
+      "previousRank": 24,
+      "rankChange": -17,
+      "isNew": false,
+      "appleId": "6463803539",
+      "name": "Finanzrechner MarkMoney3",
+      "developer": "Thomas Mark",
+      "developerUrl": "https://apps.apple.com/de/developer/thomas-mark/id345090689?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/c5/5b/78/c55b780a-eb86-f555-d4b3-24aa36988c17/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/finanzrechner-markmoney3/id6463803539?uo=2",
+      "price": {
+        "amount": 3.99,
+        "currency": "EUR",
+        "formatted": "3,99 €"
+      },
+      "primaryCategory": {
+        "id": "6015",
+        "name": "Finanzen"
+      },
+      "releaseDate": "11.09.2023"
+    },
+    {
+      "rank": 42,
+      "previousRank": 45,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "679044544",
       "name": "AndroMoney",
@@ -1014,15 +948,15 @@
       "releaseDate": "05.08.2013"
     },
     {
-      "rank": 46,
-      "previousRank": 50,
-      "rankChange": 4,
+      "rank": 43,
+      "previousRank": 46,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "1224988685",
       "name": "SayMoney Pro: Finanzen, Belege",
       "developer": "Weber IT & Apps",
       "developerUrl": "https://apps.apple.com/de/developer/weber-it-apps/id1772561990?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/27/ab/d727ab02-db18-b8a4-03cf-87328e140092/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/100x100bb.png",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/1a/c3/9d1ac3b3-971e-98e7-0f69-e2485a6f0cc2/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/100x100bb.png",
       "storeUrl": "https://apps.apple.com/de/app/saymoney-pro-finanzen-belege/id1224988685?uo=2",
       "price": {
         "amount": 9.99,
@@ -1036,9 +970,9 @@
       "releaseDate": "12.04.2017"
     },
     {
-      "rank": 47,
-      "previousRank": 51,
-      "rankChange": 4,
+      "rank": 44,
+      "previousRank": 47,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "441683476",
       "name": "Weple Money Pro",
@@ -1058,9 +992,9 @@
       "releaseDate": "05.08.2011"
     },
     {
-      "rank": 48,
-      "previousRank": 52,
-      "rankChange": 4,
+      "rank": 45,
+      "previousRank": 48,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "611717629",
       "name": "Mein Geld Deluxe",
@@ -1080,9 +1014,9 @@
       "releaseDate": "27.03.2013"
     },
     {
-      "rank": 49,
-      "previousRank": 53,
-      "rankChange": 4,
+      "rank": 46,
+      "previousRank": 49,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "290874373",
       "name": "XpenseTracker",
@@ -1102,9 +1036,9 @@
       "releaseDate": "12.02.2019"
     },
     {
-      "rank": 50,
-      "previousRank": 54,
-      "rankChange": 4,
+      "rank": 47,
+      "previousRank": 50,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "719162125",
       "name": "Currenzy",
@@ -1124,9 +1058,9 @@
       "releaseDate": "31.10.2013"
     },
     {
-      "rank": 51,
-      "previousRank": 55,
-      "rankChange": 4,
+      "rank": 48,
+      "previousRank": 51,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "427714758",
       "name": "Currency+ (Currency Converter)",
@@ -1146,9 +1080,9 @@
       "releaseDate": "01.04.2011"
     },
     {
-      "rank": 52,
-      "previousRank": 56,
-      "rankChange": 4,
+      "rank": 49,
+      "previousRank": 52,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "420224323",
       "name": "CalConvert: Pro Rechner $",
@@ -1168,9 +1102,9 @@
       "releaseDate": "27.03.2011"
     },
     {
-      "rank": 53,
-      "previousRank": 57,
-      "rankChange": 4,
+      "rank": 50,
+      "previousRank": 53,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "662715855",
       "name": "Rollenpapier Taschenrechner Flat",
@@ -1190,9 +1124,9 @@
       "releaseDate": "01.07.2013"
     },
     {
-      "rank": 54,
-      "previousRank": 58,
-      "rankChange": 4,
+      "rank": 51,
+      "previousRank": 54,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "680266439",
       "name": "DER Rechner NEXT",
@@ -1212,9 +1146,9 @@
       "releaseDate": "07.08.2013"
     },
     {
-      "rank": 55,
-      "previousRank": 59,
-      "rankChange": 4,
+      "rank": 52,
+      "previousRank": 55,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "694047660",
       "name": "Budget ~ Persönliche Finanzen",
@@ -1234,9 +1168,9 @@
       "releaseDate": "10.09.2013"
     },
     {
-      "rank": 56,
-      "previousRank": 61,
-      "rankChange": 5,
+      "rank": 53,
+      "previousRank": 56,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "329739750",
       "name": "BA II Plus™ Financial Calc",
@@ -1256,8 +1190,8 @@
       "releaseDate": "15.09.2009"
     },
     {
-      "rank": 57,
-      "previousRank": 60,
+      "rank": 54,
+      "previousRank": 57,
       "rankChange": 3,
       "isNew": false,
       "appleId": "503641946",
@@ -1278,9 +1212,9 @@
       "releaseDate": "12.03.2012"
     },
     {
-      "rank": 58,
-      "previousRank": 62,
-      "rankChange": 4,
+      "rank": 55,
+      "previousRank": 58,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "847686147",
       "name": "Zwangsversteigerung",
@@ -1300,30 +1234,8 @@
       "releaseDate": "19.04.2014"
     },
     {
-      "rank": 59,
-      "previousRank": 63,
-      "rankChange": 4,
-      "isNew": false,
-      "appleId": "360256797",
-      "name": "10bii Financial Calculator",
-      "developer": "K2 Cashflow, Inc.",
-      "developerUrl": "https://apps.apple.com/de/developer/k2-cashflow-inc/id337470779?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a4/75/1d/a4751d1c-4094-6ca7-ecb8-faf40d997a7f/10bii_icon_composer-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/10bii-financial-calculator/id360256797?uo=2",
-      "price": {
-        "amount": 6.99,
-        "currency": "EUR",
-        "formatted": "6,99 €"
-      },
-      "primaryCategory": {
-        "id": "6015",
-        "name": "Finanzen"
-      },
-      "releaseDate": "04.10.2010"
-    },
-    {
-      "rank": 60,
-      "previousRank": 64,
+      "rank": 56,
+      "previousRank": 60,
       "rankChange": 4,
       "isNew": false,
       "appleId": "482380860",
@@ -1344,9 +1256,31 @@
       "releaseDate": "08.12.2011"
     },
     {
-      "rank": 61,
-      "previousRank": 65,
-      "rankChange": 4,
+      "rank": 57,
+      "previousRank": 59,
+      "rankChange": 2,
+      "isNew": false,
+      "appleId": "360256797",
+      "name": "10bii Financial Calculator",
+      "developer": "K2 Cashflow, Inc.",
+      "developerUrl": "https://apps.apple.com/de/developer/k2-cashflow-inc/id337470779?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a4/75/1d/a4751d1c-4094-6ca7-ecb8-faf40d997a7f/10bii_icon_composer-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/10bii-financial-calculator/id360256797?uo=2",
+      "price": {
+        "amount": 6.99,
+        "currency": "EUR",
+        "formatted": "6,99 €"
+      },
+      "primaryCategory": {
+        "id": "6015",
+        "name": "Finanzen"
+      },
+      "releaseDate": "04.10.2010"
+    },
+    {
+      "rank": 58,
+      "previousRank": 61,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "957335241",
       "name": "Haushaltsbuch to go",
@@ -1366,53 +1300,9 @@
       "releaseDate": "10.02.2015"
     },
     {
-      "rank": 62,
-      "previousRank": 67,
+      "rank": 59,
+      "previousRank": 64,
       "rankChange": 5,
-      "isNew": false,
-      "appleId": "1481937302",
-      "name": "Bank X Mobile 4",
-      "developer": "Application Systems Heidelberg Software GmbH",
-      "developerUrl": "https://apps.apple.com/de/developer/application-systems-heidelberg-software-gmbh/id324565007?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bd/0c/97/bd0c97bf-6ba7-902c-ac65-e0b78021da60/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/bank-x-mobile-4/id1481937302?uo=2",
-      "price": {
-        "amount": 3.99,
-        "currency": "EUR",
-        "formatted": "3,99 €"
-      },
-      "primaryCategory": {
-        "id": "6015",
-        "name": "Finanzen"
-      },
-      "releaseDate": "20.12.2019"
-    },
-    {
-      "rank": 63,
-      "previousRank": 66,
-      "rankChange": 3,
-      "isNew": false,
-      "appleId": "1553233995",
-      "name": "MeineVersicherungen Manager",
-      "developer": "Marco Taubert",
-      "developerUrl": "https://apps.apple.com/de/developer/marco-taubert/id1553233997?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/7a/ff/e47affcb-a215-66fb-bf8d-566955566221/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/meineversicherungen-manager/id1553233995?uo=2",
-      "price": {
-        "amount": 2.99,
-        "currency": "EUR",
-        "formatted": "2,99 €"
-      },
-      "primaryCategory": {
-        "id": "6015",
-        "name": "Finanzen"
-      },
-      "releaseDate": "22.02.2021"
-    },
-    {
-      "rank": 64,
-      "previousRank": 68,
-      "rankChange": 4,
       "isNew": false,
       "appleId": "299621048",
       "name": "Benzinverbrauch",
@@ -1432,9 +1322,53 @@
       "releaseDate": "14.12.2008"
     },
     {
-      "rank": 65,
-      "previousRank": 69,
-      "rankChange": 4,
+      "rank": 60,
+      "previousRank": 62,
+      "rankChange": 2,
+      "isNew": false,
+      "appleId": "1481937302",
+      "name": "Bank X Mobile 4",
+      "developer": "Application Systems Heidelberg Software GmbH",
+      "developerUrl": "https://apps.apple.com/de/developer/application-systems-heidelberg-software-gmbh/id324565007?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bd/0c/97/bd0c97bf-6ba7-902c-ac65-e0b78021da60/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/bank-x-mobile-4/id1481937302?uo=2",
+      "price": {
+        "amount": 3.99,
+        "currency": "EUR",
+        "formatted": "3,99 €"
+      },
+      "primaryCategory": {
+        "id": "6015",
+        "name": "Finanzen"
+      },
+      "releaseDate": "20.12.2019"
+    },
+    {
+      "rank": 61,
+      "previousRank": 63,
+      "rankChange": 2,
+      "isNew": false,
+      "appleId": "1553233995",
+      "name": "MeineVersicherungen Manager",
+      "developer": "Marco Taubert",
+      "developerUrl": "https://apps.apple.com/de/developer/marco-taubert/id1553233997?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/7a/ff/e47affcb-a215-66fb-bf8d-566955566221/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/meineversicherungen-manager/id1553233995?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "EUR",
+        "formatted": "2,99 €"
+      },
+      "primaryCategory": {
+        "id": "6015",
+        "name": "Finanzen"
+      },
+      "releaseDate": "22.02.2021"
+    },
+    {
+      "rank": 62,
+      "previousRank": 65,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "961048437",
       "name": "Income OK - income & expenses",
@@ -1454,9 +1388,9 @@
       "releaseDate": "03.02.2015"
     },
     {
-      "rank": 66,
-      "previousRank": 70,
-      "rankChange": 4,
+      "rank": 63,
+      "previousRank": 66,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "293047420",
       "name": "Share-a-bill",
@@ -1476,9 +1410,9 @@
       "releaseDate": "13.10.2008"
     },
     {
-      "rank": 67,
-      "previousRank": 71,
-      "rankChange": 4,
+      "rank": 64,
+      "previousRank": 67,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "316520188",
       "name": "Poker Income Bankroll Tracker",
@@ -1498,9 +1432,9 @@
       "releaseDate": "22.05.2009"
     },
     {
-      "rank": 68,
-      "previousRank": 72,
-      "rankChange": 4,
+      "rank": 65,
+      "previousRank": 68,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "328224790",
       "name": "HP 12C Platinum Rechner",
@@ -1520,9 +1454,9 @@
       "releaseDate": "29.08.2009"
     },
     {
-      "rank": 69,
-      "previousRank": 73,
-      "rankChange": 4,
+      "rank": 66,
+      "previousRank": 69,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "293670532",
       "name": "Zinsrechner",
@@ -1542,9 +1476,9 @@
       "releaseDate": "17.10.2008"
     },
     {
-      "rank": 70,
-      "previousRank": 74,
-      "rankChange": 4,
+      "rank": 67,
+      "previousRank": 70,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "315627512",
       "name": "Rates",
@@ -1564,9 +1498,9 @@
       "releaseDate": "21.05.2009"
     },
     {
-      "rank": 71,
-      "previousRank": 75,
-      "rankChange": 4,
+      "rank": 68,
+      "previousRank": 71,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "457169003",
       "name": "MwSt Rechner IOS",
@@ -1586,9 +1520,9 @@
       "releaseDate": "17.08.2011"
     },
     {
-      "rank": 72,
-      "previousRank": 76,
-      "rankChange": 4,
+      "rank": 69,
+      "previousRank": 72,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "500639700",
       "name": "Leasing 1x1",
@@ -1608,9 +1542,9 @@
       "releaseDate": "13.02.2012"
     },
     {
-      "rank": 73,
-      "previousRank": 77,
-      "rankChange": 4,
+      "rank": 70,
+      "previousRank": 73,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "913748514",
       "name": "Kraftstoff Legacy",
@@ -1630,9 +1564,9 @@
       "releaseDate": "08.09.2014"
     },
     {
-      "rank": 74,
-      "previousRank": 78,
-      "rankChange": 4,
+      "rank": 71,
+      "previousRank": 74,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "1517829258",
       "name": "Meine Einkäufe",
@@ -1652,9 +1586,9 @@
       "releaseDate": "21.07.2020"
     },
     {
-      "rank": 75,
-      "previousRank": 79,
-      "rankChange": 4,
+      "rank": 72,
+      "previousRank": 75,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "395153197",
       "name": "Easy Household Classic",
@@ -1674,9 +1608,9 @@
       "releaseDate": "05.10.2010"
     },
     {
-      "rank": 76,
-      "previousRank": 80,
-      "rankChange": 4,
+      "rank": 73,
+      "previousRank": 76,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "820210381",
       "name": "Zahlungserinnerung",
@@ -1696,9 +1630,9 @@
       "releaseDate": "20.02.2014"
     },
     {
-      "rank": 77,
-      "previousRank": 81,
-      "rankChange": 4,
+      "rank": 74,
+      "previousRank": 77,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "525680913",
       "name": "Loan Calculator with Extras",
@@ -1718,9 +1652,9 @@
       "releaseDate": "31.07.2012"
     },
     {
-      "rank": 78,
-      "previousRank": 82,
-      "rankChange": 4,
+      "rank": 75,
+      "previousRank": 78,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "440993724",
       "name": "EUR/USD Exchange Rate Live",
@@ -1740,9 +1674,9 @@
       "releaseDate": "06.06.2011"
     },
     {
-      "rank": 79,
-      "previousRank": 83,
-      "rankChange": 4,
+      "rank": 76,
+      "previousRank": 79,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "1168043234",
       "name": "MetaCanvas - Business Design",
@@ -1762,9 +1696,9 @@
       "releaseDate": "25.01.2017"
     },
     {
-      "rank": 80,
-      "previousRank": 84,
-      "rankChange": 4,
+      "rank": 77,
+      "previousRank": 80,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "436402486",
       "name": "Gold - Live Badge Price",
@@ -1784,9 +1718,9 @@
       "releaseDate": "13.05.2011"
     },
     {
-      "rank": 81,
-      "previousRank": 85,
-      "rankChange": 4,
+      "rank": 78,
+      "previousRank": 81,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "1054634018",
       "name": "WifiMan from DataMan",
@@ -1806,9 +1740,9 @@
       "releaseDate": "08.11.2015"
     },
     {
-      "rank": 82,
-      "previousRank": 86,
-      "rankChange": 4,
+      "rank": 79,
+      "previousRank": 82,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "757904915",
       "name": "Finanzmathematik Rechner",
@@ -1828,9 +1762,9 @@
       "releaseDate": "22.11.2013"
     },
     {
-      "rank": 83,
-      "previousRank": 32,
-      "rankChange": -51,
+      "rank": 80,
+      "previousRank": 83,
+      "rankChange": 3,
       "isNew": false,
       "appleId": "336200559",
       "name": "BruttoNetto – Gehaltsrechner",
@@ -1850,8 +1784,8 @@
       "releaseDate": "31.10.2009"
     },
     {
-      "rank": 84,
-      "previousRank": 87,
+      "rank": 81,
+      "previousRank": 84,
       "rankChange": 3,
       "isNew": false,
       "appleId": "386493543",
@@ -1872,8 +1806,8 @@
       "releaseDate": "17.08.2010"
     },
     {
-      "rank": 85,
-      "previousRank": 88,
+      "rank": 82,
+      "previousRank": 85,
       "rankChange": 3,
       "isNew": false,
       "appleId": "1059668188",
@@ -1894,8 +1828,8 @@
       "releaseDate": "02.12.2015"
     },
     {
-      "rank": 86,
-      "previousRank": 89,
+      "rank": 83,
+      "previousRank": 86,
       "rankChange": 3,
       "isNew": false,
       "appleId": "338971047",
@@ -1916,31 +1850,9 @@
       "releaseDate": "20.11.2009"
     },
     {
-      "rank": 87,
-      "previousRank": 90,
-      "rankChange": 3,
-      "isNew": false,
-      "appleId": "1510560467",
-      "name": "Kindesunterhalt PRO",
-      "developer": "Eric Seesemann",
-      "developerUrl": "https://apps.apple.com/de/developer/eric-seesemann/id1510560466?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2f/d0/77/2fd077b0-f4d3-2894-751f-3df754867f96/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/de/app/kindesunterhalt-pro/id1510560467?uo=2",
-      "price": {
-        "amount": 6.99,
-        "currency": "EUR",
-        "formatted": "6,99 €"
-      },
-      "primaryCategory": {
-        "id": "6015",
-        "name": "Finanzen"
-      },
-      "releaseDate": "16.11.2020"
-    },
-    {
-      "rank": 88,
-      "previousRank": 91,
-      "rankChange": 3,
+      "rank": 84,
+      "previousRank": 88,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "926076608",
       "name": "1SecMoney",
@@ -1960,9 +1872,9 @@
       "releaseDate": "02.11.2014"
     },
     {
-      "rank": 89,
-      "previousRank": 92,
-      "rankChange": 3,
+      "rank": 85,
+      "previousRank": 89,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "400147868",
       "name": "Vicinno Financial Calculator",
@@ -1982,9 +1894,9 @@
       "releaseDate": "01.11.2010"
     },
     {
-      "rank": 90,
-      "previousRank": 93,
-      "rankChange": 3,
+      "rank": 86,
+      "previousRank": 90,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "293653078",
       "name": "MathU RPN Calc",
@@ -2004,9 +1916,9 @@
       "releaseDate": "17.10.2008"
     },
     {
-      "rank": 91,
-      "previousRank": 94,
-      "rankChange": 3,
+      "rank": 87,
+      "previousRank": 91,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "734187686",
       "name": "10bii+ Financial Calculator",
@@ -2026,9 +1938,9 @@
       "releaseDate": "05.11.2013"
     },
     {
-      "rank": 92,
-      "previousRank": 95,
-      "rankChange": 3,
+      "rank": 88,
+      "previousRank": 92,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "437238261",
       "name": "Easy Spending Budget",
@@ -2048,9 +1960,9 @@
       "releaseDate": "20.07.2011"
     },
     {
-      "rank": 93,
-      "previousRank": 96,
-      "rankChange": 3,
+      "rank": 89,
+      "previousRank": 93,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "359056766",
       "name": "Finanzierungs-Rechner +",
@@ -2070,9 +1982,9 @@
       "releaseDate": "03.03.2010"
     },
     {
-      "rank": 94,
-      "previousRank": 97,
-      "rankChange": 3,
+      "rank": 90,
+      "previousRank": 94,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "299972304",
       "name": "StockSpy: Real-time Quotes",
@@ -2092,9 +2004,9 @@
       "releaseDate": "16.12.2008"
     },
     {
-      "rank": 95,
-      "previousRank": 98,
-      "rankChange": 3,
+      "rank": 91,
+      "previousRank": 95,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "1035430719",
       "name": "My Currency Converter Pro",
@@ -2114,9 +2026,9 @@
       "releaseDate": "16.09.2015"
     },
     {
-      "rank": 96,
-      "previousRank": 99,
-      "rankChange": 3,
+      "rank": 92,
+      "previousRank": 96,
+      "rankChange": 4,
       "isNew": false,
       "appleId": "635033086",
       "name": "Inseries Pro: Smarter Rechner",
@@ -2136,10 +2048,10 @@
       "releaseDate": "18.04.2013"
     },
     {
-      "rank": 97,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
+      "rank": 93,
+      "previousRank": 97,
+      "rankChange": 4,
+      "isNew": false,
       "appleId": "348545747",
       "name": "Tankomat Pro",
       "developer": "WiggeSoftDev",
@@ -2158,10 +2070,10 @@
       "releaseDate": "29.12.2009"
     },
     {
-      "rank": 98,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
+      "rank": 94,
+      "previousRank": 98,
+      "rankChange": 4,
+      "isNew": false,
       "appleId": "924601571",
       "name": "Deposit - Zinseszins-Rechner mit periodischen Zugängen und Entnahmen",
       "developer": "Iaroslav Mironov",
@@ -2180,10 +2092,10 @@
       "releaseDate": "31.10.2014"
     },
     {
-      "rank": 99,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
+      "rank": 95,
+      "previousRank": 99,
+      "rankChange": 4,
+      "isNew": false,
       "appleId": "6505064460",
       "name": "Mehrwertsteuer Rechner PRO",
       "developer": "Primus Vision UG (haftungsbeschrankt)",
@@ -2200,6 +2112,72 @@
         "name": "Finanzen"
       },
       "releaseDate": "01.07.2024"
+    },
+    {
+      "rank": 96,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "932687167",
+      "name": "iSpreadsheet™",
+      "developer": "Savy Soda Pty Ltd",
+      "developerUrl": "https://apps.apple.com/de/developer/savy-soda-pty-ltd/id295726257?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c3/9d/62/c39d6288-2d04-630d-0714-3eb76db353f0/iSpreadsheetPlusAppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/ispreadsheet/id932687167?uo=2",
+      "price": {
+        "amount": 2.99,
+        "currency": "EUR",
+        "formatted": "2,99 €"
+      },
+      "primaryCategory": {
+        "id": "6015",
+        "name": "Finanzen"
+      },
+      "releaseDate": "04.11.2014"
+    },
+    {
+      "rank": 97,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1481719060",
+      "name": "BA Financial Calculator (PRO)",
+      "developer": "Angel Montana",
+      "developerUrl": "https://apps.apple.com/de/developer/angel-montana/id1479219211?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/37/38/06/37380601-e4a0-4837-9fbc-c788f90426c1/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/ba-financial-calculator-pro/id1481719060?uo=2",
+      "price": {
+        "amount": 3.99,
+        "currency": "EUR",
+        "formatted": "3,99 €"
+      },
+      "primaryCategory": {
+        "id": "6015",
+        "name": "Finanzen"
+      },
+      "releaseDate": "05.10.2019"
+    },
+    {
+      "rank": 98,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1149769928",
+      "name": "iCompta 6",
+      "developer": "LyricApps",
+      "developerUrl": "https://apps.apple.com/de/developer/lyricapps/id294191198?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/68/78/a768784e-bc00-2a8a-aaf0-7f14649232ee/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/de/app/icompta-6/id1149769928?uo=2",
+      "price": {
+        "amount": 4.99,
+        "currency": "EUR",
+        "formatted": "4,99 €"
+      },
+      "primaryCategory": {
+        "id": "6015",
+        "name": "Finanzen"
+      },
+      "releaseDate": "17.01.2017"
     }
   ]
 }

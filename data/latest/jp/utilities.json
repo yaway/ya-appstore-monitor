@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "snapshotDate": "2026-12-25",
-  "collectedAt": "2026-12-25T07:30:45.242Z",
-  "sourceUpdatedAt": "2026-12-24T23:30:44-07:00",
+  "snapshotDate": "2026-12-26",
+  "collectedAt": "2026-12-26T07:03:51.164Z",
+  "sourceUpdatedAt": "2026-12-25T23:03:50-07:00",
   "source": "Apple iTunes RSS",
   "sourceUrl": "https://itunes.apple.com/jp/rss/toppaidapplications/limit=100/genre=6002/json",
   "chartType": "paid",
@@ -17,11 +17,11 @@
     "name": "工具"
   },
   "requestedLimit": 100,
-  "expectedCount": 98,
-  "actualCount": 98,
+  "expectedCount": 99,
+  "actualCount": 99,
   "status": "complete",
   "issues": [],
-  "previousSnapshotDate": "2026-12-24",
+  "previousSnapshotDate": "2026-12-25",
   "apps": [
     {
       "rank": 1,
@@ -69,8 +69,30 @@
     },
     {
       "rank": 3,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6850276186",
+      "name": "メタモルキーボード",
+      "developer": "Shu Saito",
+      "developerUrl": "https://apps.apple.com/jp/developer/shu-saito/id1330318148?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/81/04/7c81043b-c2d9-8e41-968a-43675fbe0229/Metamoru-0-0-1x_U007ephone-0-1-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/%E3%83%A1%E3%82%BF%E3%83%A2%E3%83%AB%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89/id6850276186?uo=2",
+      "price": {
+        "amount": 500,
+        "currency": "JPY",
+        "formatted": "¥500"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年12月22日"
+    },
+    {
+      "rank": 4,
       "previousRank": 3,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6824606746",
       "name": "FlickMe",
@@ -90,9 +112,9 @@
       "releaseDate": "2026年10月20日"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "previousRank": 4,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1126386264",
       "name": "AdGuard Pro - 本格的な広告ブロック",
@@ -112,9 +134,9 @@
       "releaseDate": "2016年9月30日"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "previousRank": 5,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6499201223",
       "name": "CalCs - Calendar Complications",
@@ -134,53 +156,9 @@
       "releaseDate": "2024年4月24日"
     },
     {
-      "rank": 6,
-      "previousRank": 8,
-      "rankChange": 2,
-      "isNew": false,
-      "appleId": "1033342465",
-      "name": "Just Press Record",
-      "developer": "Open Planet Software",
-      "developerUrl": "https://apps.apple.com/jp/developer/open-planet-software/id307887935?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5a/85/42/5a854288-edfa-47ba-3f3a-cc4870e49752/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/just-press-record/id1033342465?uo=2",
-      "price": {
-        "amount": 1100,
-        "currency": "JPY",
-        "formatted": "¥1,100"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2015年9月21日"
-    },
-    {
       "rank": 7,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6823622575",
-      "name": "RPM Memory",
-      "developer": "NAOFUMI NOMOTO",
-      "developerUrl": "https://apps.apple.com/jp/developer/naofumi-nomoto/id6823622577?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/17/19/4a171900-74e6-1abe-7fc9-2ea6a47d4c5b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/rpm-memory/id6823622575?uo=2",
-      "price": {
-        "amount": 300,
-        "currency": "JPY",
-        "formatted": "¥300"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2026年11月12日"
-    },
-    {
-      "rank": 8,
-      "previousRank": 10,
-      "rankChange": 2,
+      "previousRank": 8,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "6789723496",
       "name": "まもるくん：スマホ置き忘れ防止",
@@ -200,53 +178,75 @@
       "releaseDate": "2026年7月15日"
     },
     {
-      "rank": 9,
-      "previousRank": 15,
-      "rankChange": 6,
+      "rank": 8,
+      "previousRank": 6,
+      "rankChange": -2,
       "isNew": false,
-      "appleId": "1596063349",
-      "name": "Stash - Rule Based Proxy",
-      "developer": "STASH NETWORKS LIMITED",
-      "developerUrl": "https://apps.apple.com/jp/developer/stash-networks-limited/id1596063351?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/88/9b/6b889b86-090f-109f-06f3-92fe0e284101/StashIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/stash-rule-based-proxy/id1596063349?uo=2",
+      "appleId": "1033342465",
+      "name": "Just Press Record",
+      "developer": "Open Planet Software",
+      "developerUrl": "https://apps.apple.com/jp/developer/open-planet-software/id307887935?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5a/85/42/5a854288-edfa-47ba-3f3a-cc4870e49752/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/just-press-record/id1033342465?uo=2",
       "price": {
-        "amount": 1000,
+        "amount": 1100,
         "currency": "JPY",
-        "formatted": "¥1,000"
+        "formatted": "¥1,100"
       },
       "primaryCategory": {
         "id": "6002",
         "name": "ユーティリティ"
       },
-      "releaseDate": "2021年12月10日"
+      "releaseDate": "2015年9月21日"
+    },
+    {
+      "rank": 9,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6846449417",
+      "name": "かけがみ: のし紙・ご祝儀袋 印刷",
+      "developer": "Ryo Tsudukihashi",
+      "developerUrl": "https://apps.apple.com/jp/developer/ryo-tsudukihashi/id1320583602?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/b3/eb/1bb3eb3a-ea6e-bbe6-dcc1-acb0233407f9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/%E3%81%8B%E3%81%91%E3%81%8C%E3%81%BF-%E3%81%AE%E3%81%97%E7%B4%99-%E3%81%94%E7%A5%9D%E5%84%80%E8%A2%8B-%E5%8D%B0%E5%88%B7/id6846449417?uo=2",
+      "price": {
+        "amount": 300,
+        "currency": "JPY",
+        "formatted": "¥300"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年12月12日"
     },
     {
       "rank": 10,
-      "previousRank": 23,
-      "rankChange": 13,
+      "previousRank": 12,
+      "rankChange": 2,
       "isNew": false,
-      "appleId": "672649451",
-      "name": "関数電卓 Panecal Plus",
-      "developer": "Noriyasu Kutsuzawa",
-      "developerUrl": "https://apps.apple.com/jp/developer/noriyasu-kutsuzawa/id668500806?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/cb/41/7fcb4117-5591-b150-3af5-8ed71f7c3fab/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/%E9%96%A2%E6%95%B0%E9%9B%BB%E5%8D%93-panecal-plus/id672649451?uo=2",
+      "appleId": "6826861752",
+      "name": "Wingboard｜片手・左右・折りたたみキーボード",
+      "developer": "Kanana Studio",
+      "developerUrl": "https://apps.apple.com/jp/developer/kanana-studio/id6808523880?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/a9/f3/8ca9f393-8b8a-c3d5-aaa0-4bc00b04c981/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/wingboard-%E7%89%87%E6%89%8B-%E5%B7%A6%E5%8F%B3-%E6%8A%98%E3%82%8A%E3%81%9F%E3%81%9F%E3%81%BF%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89/id6826861752?uo=2",
       "price": {
-        "amount": 480,
+        "amount": 150,
         "currency": "JPY",
-        "formatted": "¥480"
+        "formatted": "¥150"
       },
       "primaryCategory": {
         "id": "6002",
         "name": "ユーティリティ"
       },
-      "releaseDate": "2013年7月24日"
+      "releaseDate": "2026年10月31日"
     },
     {
       "rank": 11,
-      "previousRank": 7,
-      "rankChange": -4,
+      "previousRank": 11,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1516365841",
       "name": "FX検証",
@@ -267,52 +267,52 @@
     },
     {
       "rank": 12,
-      "previousRank": 27,
-      "rankChange": 15,
+      "previousRank": 9,
+      "rankChange": -3,
       "isNew": false,
-      "appleId": "6826861752",
-      "name": "Wingboard｜片手・左右・折りたたみキーボード",
-      "developer": "Kanana Studio",
-      "developerUrl": "https://apps.apple.com/jp/developer/kanana-studio/id6808523880?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/a9/f3/8ca9f393-8b8a-c3d5-aaa0-4bc00b04c981/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/wingboard-%E7%89%87%E6%89%8B-%E5%B7%A6%E5%8F%B3-%E6%8A%98%E3%82%8A%E3%81%9F%E3%81%9F%E3%81%BF%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89/id6826861752?uo=2",
+      "appleId": "1596063349",
+      "name": "Stash - Rule Based Proxy",
+      "developer": "STASH NETWORKS LIMITED",
+      "developerUrl": "https://apps.apple.com/jp/developer/stash-networks-limited/id1596063351?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/88/9b/6b889b86-090f-109f-06f3-92fe0e284101/StashIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/stash-rule-based-proxy/id1596063349?uo=2",
       "price": {
-        "amount": 150,
+        "amount": 1000,
         "currency": "JPY",
-        "formatted": "¥150"
+        "formatted": "¥1,000"
       },
       "primaryCategory": {
         "id": "6002",
         "name": "ユーティリティ"
       },
-      "releaseDate": "2026年10月31日"
+      "releaseDate": "2021年12月10日"
     },
     {
       "rank": 13,
-      "previousRank": 13,
-      "rankChange": 0,
+      "previousRank": 10,
+      "rankChange": -3,
       "isNew": false,
-      "appleId": "6830036239",
-      "name": "MiraiToki",
-      "developer": "Stars again LLC",
-      "developerUrl": "https://apps.apple.com/jp/developer/stars-again-llc/id6830036241?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d6/92/77/d69277d4-4807-6396-e2f1-4d10d0447cdc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/miraitoki/id6830036239?uo=2",
+      "appleId": "672649451",
+      "name": "関数電卓 Panecal Plus",
+      "developer": "Noriyasu Kutsuzawa",
+      "developerUrl": "https://apps.apple.com/jp/developer/noriyasu-kutsuzawa/id668500806?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/cb/41/7fcb4117-5591-b150-3af5-8ed71f7c3fab/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/%E9%96%A2%E6%95%B0%E9%9B%BB%E5%8D%93-panecal-plus/id672649451?uo=2",
       "price": {
-        "amount": 1500,
+        "amount": 480,
         "currency": "JPY",
-        "formatted": "¥1,500"
+        "formatted": "¥480"
       },
       "primaryCategory": {
         "id": "6002",
         "name": "ユーティリティ"
       },
-      "releaseDate": "2026年12月21日"
+      "releaseDate": "2013年7月24日"
     },
     {
       "rank": 14,
-      "previousRank": 6,
-      "rankChange": -8,
+      "previousRank": 14,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6848340348",
       "name": "ライブキー | ライブ変換キーボード",
@@ -333,52 +333,30 @@
     },
     {
       "rank": 15,
-      "previousRank": 11,
-      "rankChange": -4,
-      "isNew": false,
-      "appleId": "6847687077",
-      "name": "PureBlock: 広告ブロック for Safari",
-      "developer": "CROSSEDGE Inc.",
-      "developerUrl": "https://apps.apple.com/jp/developer/crossedge-inc/id898646263?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5a/98/9d/5a989d4f-d901-f334-8e22-51a8aa0840db/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/pureblock-%E5%BA%83%E5%91%8A%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF-for-safari/id6847687077?uo=2",
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1324927779",
+      "name": "Simple Calculator. +",
+      "developer": "tasser gyati",
+      "developerUrl": "https://apps.apple.com/jp/developer/tasser-gyati/id1324926550?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c6/ba/a6/c6baa6af-fde6-7467-e948-a1a0b1d8900b/AppIcon-pro-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/simple-calculator/id1324927779?uo=2",
       "price": {
-        "amount": 200,
+        "amount": 300,
         "currency": "JPY",
-        "formatted": "¥200"
+        "formatted": "¥300"
       },
       "primaryCategory": {
         "id": "6002",
         "name": "ユーティリティ"
       },
-      "releaseDate": "2026年12月17日"
+      "releaseDate": "2017年12月18日"
     },
     {
       "rank": 16,
-      "previousRank": 9,
-      "rankChange": -7,
-      "isNew": false,
-      "appleId": "499470113",
-      "name": "FE File Explorer - SMB & FTP",
-      "developer": "Skyjos Co., Ltd.",
-      "developerUrl": "https://apps.apple.com/jp/developer/skyjos-co-ltd/id499470116?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/cb/08/24cb08b7-b88a-1ad5-706e-3365019aaac6/FEAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/fe-file-explorer-smb-ftp/id499470113?uo=2",
-      "price": {
-        "amount": 800,
-        "currency": "JPY",
-        "formatted": "¥800"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2012年2月28日"
-    },
-    {
-      "rank": 17,
-      "previousRank": 29,
-      "rankChange": 12,
+      "previousRank": 17,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "6744550524",
       "name": "写真ぽいぽい - 写真整理フォトクリーナーアプリ",
@@ -398,1637 +376,53 @@
       "releaseDate": "2025年4月30日"
     },
     {
-      "rank": 18,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "983719927",
-      "name": "PiPO",
-      "developer": "Kaji Takatsugu",
-      "developerUrl": "https://apps.apple.com/jp/developer/kaji-takatsugu/id465688467?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple60/v4/19/17/3f/19173fcb-121e-8d28-0a9e-2463c50e5dd8/mzl.nejunnkm.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/pipo/id983719927?uo=2",
+      "rank": 17,
+      "previousRank": 16,
+      "rankChange": -1,
+      "isNew": false,
+      "appleId": "499470113",
+      "name": "FE File Explorer - SMB & FTP",
+      "developer": "Skyjos Co., Ltd.",
+      "developerUrl": "https://apps.apple.com/jp/developer/skyjos-co-ltd/id499470116?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/cb/08/24cb08b7-b88a-1ad5-706e-3365019aaac6/FEAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/fe-file-explorer-smb-ftp/id499470113?uo=2",
       "price": {
-        "amount": 500,
+        "amount": 800,
         "currency": "JPY",
-        "formatted": "¥500"
+        "formatted": "¥800"
       },
       "primaryCategory": {
         "id": "6002",
         "name": "ユーティリティ"
       },
-      "releaseDate": "2015年5月26日"
+      "releaseDate": "2012年2月28日"
+    },
+    {
+      "rank": 18,
+      "previousRank": 7,
+      "rankChange": -11,
+      "isNew": false,
+      "appleId": "6823622575",
+      "name": "RPM Memory",
+      "developer": "NAOFUMI NOMOTO",
+      "developerUrl": "https://apps.apple.com/jp/developer/naofumi-nomoto/id6823622577?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/20/b5/0920b51b-b9a8-96cb-c404-f791ddd69e89/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/rpm-memory/id6823622575?uo=2",
+      "price": {
+        "amount": 300,
+        "currency": "JPY",
+        "formatted": "¥300"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年11月12日"
     },
     {
       "rank": 19,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6842975567",
-      "name": "動画コントローラー for Safari",
-      "developer": "Seiya.k",
-      "developerUrl": "https://apps.apple.com/jp/developer/seiya-k/id383021944?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/4b/ea/a54bea99-418a-9a34-eba2-cf5c48a47804/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/%E5%8B%95%E7%94%BB%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AD%E3%83%BC%E3%83%A9%E3%83%BC-for-safari/id6842975567?uo=2",
-      "price": {
-        "amount": 400,
-        "currency": "JPY",
-        "formatted": "¥400"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2026年12月5日"
-    },
-    {
-      "rank": 20,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6768519249",
-      "name": "ちえちゃんと秋ちゃん forニコ生コメビュ",
-      "developer": "RYUNOSUKE NAKAMURA",
-      "developerUrl": "https://apps.apple.com/jp/developer/ryunosuke-nakamura/id1894596105?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/6d/5c/d16d5c4d-927a-0325-8382-9b26d26321bb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/%E3%81%A1%E3%81%88%E3%81%A1%E3%82%83%E3%82%93%E3%81%A8%E7%A7%8B%E3%81%A1%E3%82%83%E3%82%93-for%E3%83%8B%E3%82%B3%E7%94%9F%E3%82%B3%E3%83%A1%E3%83%93%E3%83%A5/id6768519249?uo=2",
-      "price": {
-        "amount": 500,
-        "currency": "JPY",
-        "formatted": "¥500"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2026年6月26日"
-    },
-    {
-      "rank": 21,
-      "previousRank": 24,
-      "rankChange": 3,
-      "isNew": false,
-      "appleId": "6788989728",
-      "name": "EasyTier",
-      "developer": "Chengdu Yisitai Technology Co., Ltd.",
-      "developerUrl": "https://apps.apple.com/jp/developer/chengdu-yisitai-technology-co-ltd/id6788989730?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/d2/1f/fbd21f87-f6e1-8f8a-039f-2e63781fdaf3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/easytier/id6788989728?uo=2",
-      "price": {
-        "amount": 150,
-        "currency": "JPY",
-        "formatted": "¥150"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2026年8月18日"
-    },
-    {
-      "rank": 22,
-      "previousRank": 58,
-      "rankChange": 36,
-      "isNew": false,
-      "appleId": "402656416",
-      "name": "IP Cam Viewer Pro",
-      "developer": "NibblesnBits",
-      "developerUrl": "https://apps.apple.com/jp/developer/nibblesnbits/id386263851?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/e2/c6/8d/e2c68d3b-32b5-7518-a290-518f00705bbf/AppIcon-1x_U007emarketing-0-6-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/ip-cam-viewer-pro/id402656416?uo=2",
-      "price": {
-        "amount": 800,
-        "currency": "JPY",
-        "formatted": "¥800"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2010年11月26日"
-    },
-    {
-      "rank": 23,
-      "previousRank": 12,
-      "rankChange": -11,
-      "isNew": false,
-      "appleId": "1591303229",
-      "name": "Vinegar - Tube Cleaner",
-      "developer": "And a Dinosaur",
-      "developerUrl": "https://apps.apple.com/jp/developer/and-a-dinosaur/id475577301?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/f3/0c/6bf30ca4-6aa2-3cfa-eaf1-42797c2dfacd/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/vinegar-tube-cleaner/id1591303229?uo=2",
-      "price": {
-        "amount": 300,
-        "currency": "JPY",
-        "formatted": "¥300"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2021年11月6日"
-    },
-    {
-      "rank": 24,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1488937601",
-      "name": "Magic Packet: WOL Wake-on-LAN",
-      "developer": "Nikita Somenkov",
-      "developerUrl": "https://apps.apple.com/jp/developer/nikita-somenkov/id1488937600?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/42/69/40/42694049-c72c-8be2-b245-9de36aa5c038/app.icon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/magic-packet-wol-wake-on-lan/id1488937601?uo=2",
-      "price": {
-        "amount": 400,
-        "currency": "JPY",
-        "formatted": "¥400"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2019年12月3日"
-    },
-    {
-      "rank": 25,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "926102392",
-      "name": "手書きキーボード",
-      "developer": "Catalystwo",
-      "developerUrl": "https://apps.apple.com/jp/developer/catalystwo/id1651079501?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/06/2c/a5062c69-8752-2f3b-61c9-889257a8f934/HandwritingKeyboard-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/%E6%89%8B%E6%9B%B8%E3%81%8D%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89/id926102392?uo=2",
-      "price": {
-        "amount": 600,
-        "currency": "JPY",
-        "formatted": "¥600"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2014年10月12日"
-    },
-    {
-      "rank": 26,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1154032477",
-      "name": "Uuu",
-      "developer": "Kaji Takatsugu",
-      "developerUrl": "https://apps.apple.com/jp/developer/kaji-takatsugu/id465688467?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d4/fa/8d/d4fa8d18-f05c-1ffd-c1ad-ac1a2085c05f/AppIcon-0-0-1x_U007emarketing-0-4-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/uuu/id1154032477?uo=2",
-      "price": {
-        "amount": 300,
-        "currency": "JPY",
-        "formatted": "¥300"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2016年9月18日"
-    },
-    {
-      "rank": 27,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1629352527",
-      "name": "Scrcpy Remote",
-      "developer": "森 王",
-      "developerUrl": "https://apps.apple.com/jp/developer/%E6%A3%AE-%E7%8E%8B/id1522405790?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/42/d6/14/42d614a4-ee06-306d-15e1-b95128572909/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/scrcpy-remote/id1629352527?uo=2",
-      "price": {
-        "amount": 500,
-        "currency": "JPY",
-        "formatted": "¥500"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2022年6月19日"
-    },
-    {
-      "rank": 28,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1436701776",
-      "name": "My Leaf for Nissan EV",
-      "developer": "Tobias Kjeldsen",
-      "developerUrl": "https://apps.apple.com/jp/developer/tobias-kjeldsen/id1436701775?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/82/4d/7e824d47-e1bd-4b4a-7969-ff3e6e697659/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/my-leaf-for-nissan-ev/id1436701776?uo=2",
-      "price": {
-        "amount": 150,
-        "currency": "JPY",
-        "formatted": "¥150"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2018年9月25日"
-    },
-    {
-      "rank": 29,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6801364350",
-      "name": "OvpnSpider Connect",
-      "developer": "ARCNICE PTE. LTD.",
-      "developerUrl": "https://apps.apple.com/jp/developer/arcnice-pte-ltd/id1815049563?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/47/25/60/4725603d-12b7-8050-3265-0ede75c75b3a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/ovpnspider-connect/id6801364350?uo=2",
-      "price": {
-        "amount": 500,
-        "currency": "JPY",
-        "formatted": "¥500"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2026年8月24日"
-    },
-    {
-      "rank": 30,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6804501930",
-      "name": "SMBDrop: 写真をNASにバックアップ",
-      "developer": "Isaac Griffiths",
-      "developerUrl": "https://apps.apple.com/jp/developer/isaac-griffiths/id1847452490?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/14/08/19/140819a9-2db3-9521-8a10-97bc93649db2/AppIcon-SnowOnTop-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/smbdrop-%E5%86%99%E7%9C%9F%E3%82%92nas%E3%81%AB%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97/id6804501930?uo=2",
-      "price": {
-        "amount": 1500,
-        "currency": "JPY",
-        "formatted": "¥1,500"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2026年9月9日"
-    },
-    {
-      "rank": 31,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6844749435",
-      "name": "Volume Booster for Safari",
-      "developer": "Joao Pedro Oliveira Silva",
-      "developerUrl": "https://apps.apple.com/jp/developer/joao-pedro-oliveira-silva/id1733478583?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5a/e8/7b/5ae87bc8-5b8d-c221-99a7-92def26aa000/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/volume-booster-for-safari/id6844749435?uo=2",
-      "price": {
-        "amount": 500,
-        "currency": "JPY",
-        "formatted": "¥500"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2026年12月10日"
-    },
-    {
-      "rank": 32,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6835221238",
-      "name": "かわったら - 自動リロード・サイト更新通知",
-      "developer": "Ryo Tsudukihashi",
-      "developerUrl": "https://apps.apple.com/jp/developer/ryo-tsudukihashi/id1320583602?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/4f/60/7a4f6049-fa0c-d85e-a950-9cd60e428af3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/%E3%81%8B%E3%82%8F%E3%81%A3%E3%81%9F%E3%82%89-%E8%87%AA%E5%8B%95%E3%83%AA%E3%83%AD%E3%83%BC%E3%83%89-%E3%82%B5%E3%82%A4%E3%83%88%E6%9B%B4%E6%96%B0%E9%80%9A%E7%9F%A5/id6835221238?uo=2",
-      "price": {
-        "amount": 280,
-        "currency": "JPY",
-        "formatted": "¥280"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2026年11月29日"
-    },
-    {
-      "rank": 33,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "360985167",
-      "name": "Analog Digital Clock",
-      "developer": "Jan Svarovsky",
-      "developerUrl": "https://apps.apple.com/jp/developer/jan-svarovsky/id6817430440?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/29/2b/6f/292b6f12-b9ec-6a0a-8279-b44582176fc0/AppIcon-0-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-9.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/analog-digital-clock/id360985167?uo=2",
-      "price": {
-        "amount": 150,
-        "currency": "JPY",
-        "formatted": "¥150"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2010年4月10日"
-    },
-    {
-      "rank": 34,
-      "previousRank": 28,
-      "rankChange": -6,
-      "isNew": false,
-      "appleId": "6461722709",
-      "name": "Y!News Excluder for Safari",
-      "developer": "NOZE INC.",
-      "developerUrl": "https://apps.apple.com/jp/developer/noze-inc/id1702645084?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/11/b1/65/11b16551-c096-327f-9a1e-01c9eccff12a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/y-news-excluder-for-safari/id6461722709?uo=2",
-      "price": {
-        "amount": 120,
-        "currency": "JPY",
-        "formatted": "¥120"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2023年8月21日"
-    },
-    {
-      "rank": 35,
-      "previousRank": 34,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "6761459488",
-      "name": "フリマ王コピー出品",
-      "developer": "Villness Inc.",
-      "developerUrl": "https://apps.apple.com/jp/developer/villness-inc/id530778208?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/49/15/0549154c-6726-52ca-4c43-c6813f0bf2c4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/%E3%83%95%E3%83%AA%E3%83%9E%E7%8E%8B%E3%82%B3%E3%83%94%E3%83%BC%E5%87%BA%E5%93%81/id6761459488?uo=2",
-      "price": {
-        "amount": 500,
-        "currency": "JPY",
-        "formatted": "¥500"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2026年5月4日"
-    },
-    {
-      "rank": 36,
-      "previousRank": 44,
-      "rankChange": 8,
-      "isNew": false,
-      "appleId": "1271732065",
-      "name": "RightFont - フォントをインストールします",
-      "developer": "立毅 成",
-      "developerUrl": "https://apps.apple.com/jp/developer/%E7%AB%8B%E6%AF%85-%E6%88%90/id967581699?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/09/08/32/09083299-c888-6693-a2a0-c8117cfa162a/AppIcon-0-0-1x_U007emarketing-0-7-0-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/rightfont-%E3%83%95%E3%82%A9%E3%83%B3%E3%83%88%E3%82%92%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%97%E3%81%BE%E3%81%99/id1271732065?uo=2",
-      "price": {
-        "amount": 500,
-        "currency": "JPY",
-        "formatted": "¥500"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2018年1月31日"
-    },
-    {
-      "rank": 37,
-      "previousRank": 45,
-      "rankChange": 8,
-      "isNew": false,
-      "appleId": "1261944766",
-      "name": "Alookブラウザ - 8倍速",
-      "developer": "Baoding Lehuo Network Technology Co., Ltd.",
-      "developerUrl": "https://apps.apple.com/jp/developer/baoding-lehuo-network-technology-co-ltd/id1016500362?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d8/8f/b5/d88fb529-5064-2f01-5ca3-32ed6a9e115b/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/alook%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6-8%E5%80%8D%E9%80%9F/id1261944766?uo=2",
-      "price": {
-        "amount": 150,
-        "currency": "JPY",
-        "formatted": "¥150"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2017年7月28日"
-    },
-    {
-      "rank": 38,
-      "previousRank": 88,
-      "rankChange": 50,
-      "isNew": false,
-      "appleId": "6828724311",
-      "name": "Trila",
-      "developer": "Yoshinori Suzuki",
-      "developerUrl": "https://apps.apple.com/jp/developer/yoshinori-suzuki/id6775790310?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/eb/04/1a/eb041a98-1e42-20e1-5500-f7af24c6d8a6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/trila/id6828724311?uo=2",
-      "price": {
-        "amount": 360,
-        "currency": "JPY",
-        "formatted": "¥360"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2026年11月13日"
-    },
-    {
-      "rank": 39,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6760211479",
-      "name": "Watt Charging Speed：充電速度チェッカー",
-      "developer": "Sindre Sørensen",
-      "developerUrl": "https://apps.apple.com/jp/developer/sindre-s%C3%B8rensen/id1881331882?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/eb/47/1b/eb471b48-9b3c-2cfe-2191-b38d1b6eeda4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/watt-charging-speed-%E5%85%85%E9%9B%BB%E9%80%9F%E5%BA%A6%E3%83%81%E3%82%A7%E3%83%83%E3%82%AB%E3%83%BC/id6760211479?uo=2",
-      "price": {
-        "amount": 300,
-        "currency": "JPY",
-        "formatted": "¥300"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2026年3月10日"
-    },
-    {
-      "rank": 40,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6836861833",
-      "name": "ID.Control",
-      "developer": "Ulla ApS",
-      "developerUrl": "https://apps.apple.com/jp/developer/ulla-aps/id6836861836?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/62/d1/c962d132-3540-f502-acf0-e8f3dc4221ae/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/id-control/id6836861833?uo=2",
-      "price": {
-        "amount": 4500,
-        "currency": "JPY",
-        "formatted": "¥4,500"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2026年12月14日"
-    },
-    {
-      "rank": 41,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "380450781",
-      "name": "Remote Mouse Pro",
-      "developer": "耀 阮",
-      "developerUrl": "https://apps.apple.com/jp/developer/%E8%80%80-%E9%98%AE/id1263363549?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1d/ec/41/1dec4162-7b35-3d1d-ead6-cf12b47c0a16/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/remote-mouse-pro/id380450781?uo=2",
-      "price": {
-        "amount": 2500,
-        "currency": "JPY",
-        "formatted": "¥2,500"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2010年7月19日"
-    },
-    {
-      "rank": 42,
-      "previousRank": 16,
-      "rankChange": -26,
-      "isNew": false,
-      "appleId": "1373567447",
-      "name": "Loon",
-      "developer": "Loon Lab Limited",
-      "developerUrl": "https://apps.apple.com/jp/developer/loon-lab-limited/id1631584654?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/11/48/4a114870-ff63-a268-ac70-e922a3adda6c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/loon/id1373567447?uo=2",
-      "price": {
-        "amount": 1300,
-        "currency": "JPY",
-        "formatted": "¥1,300"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2018年5月9日"
-    },
-    {
-      "rank": 43,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6763795752",
-      "name": "Mojee: あなたのAIステッカー",
-      "developer": "Espero Incorporated",
-      "developerUrl": "https://apps.apple.com/jp/developer/espero-incorporated/id1879782110?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/42/83/c74283dc-8cce-3df7-74ac-63904b0c1b83/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/mojee-%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AEai%E3%82%B9%E3%83%86%E3%83%83%E3%82%AB%E3%83%BC/id6763795752?uo=2",
-      "price": {
-        "amount": 500,
-        "currency": "JPY",
-        "formatted": "¥500"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2026年10月20日"
-    },
-    {
-      "rank": 44,
-      "previousRank": 18,
-      "rankChange": -26,
-      "isNew": false,
-      "appleId": "1154832936",
-      "name": "Call Ranger: 迷惑電話対策アプリ・着信拒否",
-      "developer": "Konstantinos Papadakis",
-      "developerUrl": "https://apps.apple.com/jp/developer/konstantinos-papadakis/id506133922?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/49/66/b1496652-f020-d249-6e66-b4bde3ca2fb6/CallRangerIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/call-ranger-%E8%BF%B7%E6%83%91%E9%9B%BB%E8%A9%B1%E5%AF%BE%E7%AD%96%E3%82%A2%E3%83%97%E3%83%AA-%E7%9D%80%E4%BF%A1%E6%8B%92%E5%90%A6/id1154832936?uo=2",
-      "price": {
-        "amount": 800,
-        "currency": "JPY",
-        "formatted": "¥800"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2016年10月25日"
-    },
-    {
-      "rank": 45,
-      "previousRank": 19,
-      "rankChange": -26,
-      "isNew": false,
-      "appleId": "842384706",
-      "name": "ORDERETTE",
-      "developer": "Takahiro Wakako",
-      "developerUrl": "https://apps.apple.com/jp/developer/takahiro-wakako/id842384709?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/1b/ea/c41bea0a-bfed-913f-9b22-4fc87f0f1efc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/orderette/id842384706?uo=2",
-      "price": {
-        "amount": 50,
-        "currency": "JPY",
-        "formatted": "¥50"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2014年4月8日"
-    },
-    {
-      "rank": 46,
-      "previousRank": 20,
-      "rankChange": -26,
-      "isNew": false,
-      "appleId": "479665601",
-      "name": "iZip Pro - Zip や Rar の圧縮・解凍ツール",
-      "developer": "ComcSoft Corporation",
-      "developerUrl": "https://apps.apple.com/jp/developer/comcsoft-corporation/id413971334?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/36/58/09/3658092d-dcd4-0b28-92bd-a451b9e1cb2b/AppIcon_pro-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/izip-pro-zip-%E3%82%84-rar-%E3%81%AE%E5%9C%A7%E7%B8%AE-%E8%A7%A3%E5%87%8D%E3%83%84%E3%83%BC%E3%83%AB/id479665601?uo=2",
-      "price": {
-        "amount": 1500,
-        "currency": "JPY",
-        "formatted": "¥1,500"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2011年11月15日"
-    },
-    {
-      "rank": 47,
-      "previousRank": 93,
-      "rankChange": 46,
-      "isNew": false,
-      "appleId": "402012828",
-      "name": "iSafe Pro",
-      "developer": "Fanship",
-      "developerUrl": "https://apps.apple.com/jp/developer/fanship/id327802296?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/4f/47/cd/4f47cd86-cff4-e19b-8cc6-87ab207e3bbb/AppIcon-0-0-1x_U007emarketing-0-0-0-10-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/isafe-pro/id402012828?uo=2",
-      "price": {
-        "amount": 150,
-        "currency": "JPY",
-        "formatted": "¥150"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2010年12月14日"
-    },
-    {
-      "rank": 48,
-      "previousRank": 32,
-      "rankChange": -16,
-      "isNew": false,
-      "appleId": "6443677513",
-      "name": "Keka •",
-      "developer": "Jorge Garcia Armero",
-      "developerUrl": "https://apps.apple.com/jp/developer/jorge-garcia-armero/id373208304?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/e5/af/00e5af1c-d230-13b7-3b95-ff9066c075c5/Keka-iOS-Smile-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/keka/id6443677513?uo=2",
-      "price": {
-        "amount": 600,
-        "currency": "JPY",
-        "formatted": "¥600"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2023年1月5日"
-    },
-    {
-      "rank": 49,
-      "previousRank": 38,
-      "rankChange": -11,
-      "isNew": false,
-      "appleId": "1502851960",
-      "name": "Calendar Timeline",
-      "developer": "Kevin Lieser",
-      "developerUrl": "https://apps.apple.com/jp/developer/kevin-lieser/id595988722?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f7/54/0f/f7540f4a-af12-63d7-dfdb-ae2f530e8721/AppIcon-1x_U007emarketing-0-10-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/calendar-timeline/id1502851960?uo=2",
-      "price": {
-        "amount": 300,
-        "currency": "JPY",
-        "formatted": "¥300"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2020年11月20日"
-    },
-    {
-      "rank": 50,
-      "previousRank": 14,
-      "rankChange": -36,
-      "isNew": false,
-      "appleId": "1581140954",
-      "name": "Noir - Dark Mode for Safari",
-      "developer": "Jeffrey Kuiken",
-      "developerUrl": "https://apps.apple.com/jp/developer/jeffrey-kuiken/id1163503860?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/08/a9/3a/08a93a96-8e7c-04f1-d69e-cf0e09a41b95/AppIcon-0-0-1x_U007epad-0-0-0-1-0-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/noir-dark-mode-for-safari/id1581140954?uo=2",
-      "price": {
-        "amount": 400,
-        "currency": "JPY",
-        "formatted": "¥400"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2021年9月20日"
-    },
-    {
-      "rank": 51,
-      "previousRank": 46,
-      "rankChange": -5,
-      "isNew": false,
-      "appleId": "1084225678",
-      "name": "KaNKaN",
-      "developer": "Kaji Takatsugu",
-      "developerUrl": "https://apps.apple.com/jp/developer/kaji-takatsugu/id465688467?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/fb/ce/a5fbcedb-0c88-c58a-6d71-d7543aa36f4b/AppIcon-0-0-1x_U007emarketing-0-4-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/kankan/id1084225678?uo=2",
-      "price": {
-        "amount": 500,
-        "currency": "JPY",
-        "formatted": "¥500"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2016年3月7日"
-    },
-    {
-      "rank": 52,
-      "previousRank": 96,
-      "rankChange": 44,
-      "isNew": false,
-      "appleId": "468368751",
-      "name": "LightSpectrum Pro",
-      "developer": "AM PowerSoftware",
-      "developerUrl": "https://apps.apple.com/jp/developer/am-powersoftware/id303958914?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/10/cd/5c/10cd5cc6-5be2-7d3b-8a62-ac540974cc9a/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/lightspectrum-pro/id468368751?uo=2",
-      "price": {
-        "amount": 300,
-        "currency": "JPY",
-        "formatted": "¥300"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2011年10月3日"
-    },
-    {
-      "rank": 53,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "516538625",
-      "name": "Disk Decipher",
-      "developer": "Richard Huveneers",
-      "developerUrl": "https://apps.apple.com/jp/developer/richard-huveneers/id516538628?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/62/b2/4062b2ed-f9a2-a465-ea02-836052e03229/ModernAppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/disk-decipher/id516538625?uo=2",
-      "price": {
-        "amount": 150,
-        "currency": "JPY",
-        "formatted": "¥150"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2012年4月24日"
-    },
-    {
-      "rank": 54,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1443988620",
-      "name": "Quantumult X",
-      "developer": "Cross Utility Ltd",
-      "developerUrl": "https://apps.apple.com/jp/developer/cross-utility-ltd/id1252015437?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/43/3b/72/433b7251-bd8f-1a43-ceb4-87b35cf3dc64/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/quantumult-x/id1443988620?uo=2",
-      "price": {
-        "amount": 1500,
-        "currency": "JPY",
-        "formatted": "¥1,500"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2019年10月11日"
-    },
-    {
-      "rank": 55,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1622138166",
-      "name": "Change Video Speed for Safari",
-      "developer": "Yoshiko Sato",
-      "developerUrl": "https://apps.apple.com/jp/developer/yoshiko-sato/id1558203658?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/ea/d3/57ead326-435b-cb39-4762-bef3e9e390e0/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/change-video-speed-for-safari/id1622138166?uo=2",
-      "price": {
-        "amount": 300,
-        "currency": "JPY",
-        "formatted": "¥300"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2022年5月4日"
-    },
-    {
-      "rank": 56,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6443750571",
-      "name": "EmoGuard - キーワードブロッカー",
-      "developer": "Tatsuya Sasaki",
-      "developerUrl": "https://apps.apple.com/jp/developer/tatsuya-sasaki/id1649038290?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/be/a5/94bea58a-9417-e45d-50d6-bc332161e13e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/emoguard-%E3%82%AD%E3%83%BC%E3%83%AF%E3%83%BC%E3%83%89%E3%83%96%E3%83%AD%E3%83%83%E3%82%AB%E3%83%BC/id6443750571?uo=2",
-      "price": {
-        "amount": 600,
-        "currency": "JPY",
-        "formatted": "¥600"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2022年10月18日"
-    },
-    {
-      "rank": 57,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "401457165",
-      "name": "System Status Pro: hw monitor",
-      "developer": "Techet",
-      "developerUrl": "https://apps.apple.com/jp/developer/techet/id401457168?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/97/4e/ea974e60-8a8a-911c-e4e9-93aa641db89f/AppIcon-0-0-1x_U007epad-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/system-status-pro-hw-monitor/id401457165?uo=2",
-      "price": {
-        "amount": 600,
-        "currency": "JPY",
-        "formatted": "¥600"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2010年11月13日"
-    },
-    {
-      "rank": 58,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "892347083",
-      "name": "FORScan Lite",
-      "developer": "Aleksei Savin",
-      "developerUrl": "https://apps.apple.com/jp/developer/aleksei-savin/id892347086?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/a9/fe/9ea9fe34-8fe5-abbf-369e-3eed999f9c9b/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/forscan-lite/id892347083?uo=2",
-      "price": {
-        "amount": 1100,
-        "currency": "JPY",
-        "formatted": "¥1,100"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2014年11月2日"
-    },
-    {
-      "rank": 59,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6771842665",
-      "name": "IITC Prime",
-      "developer": "Aleksandr Danilov",
-      "developerUrl": "https://apps.apple.com/jp/developer/aleksandr-danilov/id6771842667?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/5d/61/f95d61a2-abe4-720f-6934-5ab0bcd64ba5/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/iitc-prime/id6771842665?uo=2",
-      "price": {
-        "amount": 800,
-        "currency": "JPY",
-        "formatted": "¥800"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2026年10月15日"
-    },
-    {
-      "rank": 60,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "308111628",
-      "name": "iCab Mobile (Web Browser)",
-      "developer": "Alexander Clauss",
-      "developerUrl": "https://apps.apple.com/jp/developer/alexander-clauss/id286091996?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/e1/27/99e12743-1478-416c-6dad-b43c4d1fbc2d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/icab-mobile-web-browser/id308111628?uo=2",
-      "price": {
-        "amount": 600,
-        "currency": "JPY",
-        "formatted": "¥600"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2009年4月21日"
-    },
-    {
-      "rank": 61,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "691121579",
-      "name": "AdBlock",
-      "developer": "AdBlock Labs",
-      "developerUrl": "https://apps.apple.com/jp/developer/adblock-labs/id1709481333?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/2f/5a/65/2f5a653b-9f28-f6ab-0f51-8ad087fbbace/app-icon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/adblock/id691121579?uo=2",
-      "price": {
-        "amount": 300,
-        "currency": "JPY",
-        "formatted": "¥300"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2014年3月15日"
-    },
-    {
-      "rank": 62,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6831634956",
-      "name": "ベル打ち- 2タッチ入力キーボード",
-      "developer": "Yamamori Yuichi",
-      "developerUrl": "https://apps.apple.com/jp/developer/yamamori-yuichi/id6830064650?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/98/30/ee/9830eec5-91d1-9c43-9371-d738ad99f9f5/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/%E3%83%99%E3%83%AB%E6%89%93%E3%81%A1-2%E3%82%BF%E3%83%83%E3%83%81%E5%85%A5%E5%8A%9B%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89/id6831634956?uo=2",
-      "price": {
-        "amount": 600,
-        "currency": "JPY",
-        "formatted": "¥600"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2026年11月7日"
-    },
-    {
-      "rank": 63,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1589391989",
-      "name": "Mapper for Safari",
-      "developer": "Alex Kitcoff",
-      "developerUrl": "https://apps.apple.com/jp/developer/alex-kitcoff/id1348935577?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/00/c6/31/00c631fa-812e-09ca-4044-cbd99d825893/AppIcon-1x_U007epad-0-1-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/mapper-for-safari/id1589391989?uo=2",
-      "price": {
-        "amount": 300,
-        "currency": "JPY",
-        "formatted": "¥300"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2021年10月14日"
-    },
-    {
-      "rank": 64,
-      "previousRank": 17,
-      "rankChange": -47,
-      "isNew": false,
-      "appleId": "6744650366",
-      "name": "MyScoreTracker ボードゲーム",
-      "developer": "Fabrice Belot",
-      "developerUrl": "https://apps.apple.com/jp/developer/fabrice-belot/id1808695657?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/32/43/28/324328ff-62f6-4fed-917f-64c6f37f34e6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/myscoretracker-%E3%83%9C%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0/id6744650366?uo=2",
-      "price": {
-        "amount": 100,
-        "currency": "JPY",
-        "formatted": "¥100"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2025年4月20日"
-    },
-    {
-      "rank": 65,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "296273730",
-      "name": "iCam - Webcam Video Streaming",
-      "developer": "SKJM, LLC",
-      "developerUrl": "https://apps.apple.com/jp/developer/skjm-llc/id292563691?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/74/20/e1/7420e155-3f49-d70d-5c62-fdbb2d1450a7/AppIcon-0-0-1x_U007emarketing-0-0-0-6-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/icam-webcam-video-streaming/id296273730?uo=2",
-      "price": {
-        "amount": 800,
-        "currency": "JPY",
-        "formatted": "¥800"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2008年11月16日"
-    },
-    {
-      "rank": 66,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "615538630",
-      "name": "Geofency - 勤怠・GPS時間追跡",
-      "developer": "Karl Heinz Herbel",
-      "developerUrl": "https://apps.apple.com/jp/developer/karl-heinz-herbel/id891641490?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/ce/70/2cce7098-5e2e-f4a3-e510-a400e9962988/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/geofency-%E5%8B%A4%E6%80%A0-gps%E6%99%82%E9%96%93%E8%BF%BD%E8%B7%A1/id615538630?uo=2",
-      "price": {
-        "amount": 800,
-        "currency": "JPY",
-        "formatted": "¥800"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2013年3月23日"
-    },
-    {
-      "rank": 67,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6793551720",
-      "name": "Image Saver 画像保存",
-      "developer": "Dajiale",
-      "developerUrl": "https://apps.apple.com/jp/developer/dajiale/id516546398?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dd/94/cf/dd94cf51-695e-7fe1-e019-163b78bde104/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/image-saver-%E7%94%BB%E5%83%8F%E4%BF%9D%E5%AD%98/id6793551720?uo=2",
-      "price": {
-        "amount": 300,
-        "currency": "JPY",
-        "formatted": "¥300"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2026年7月30日"
-    },
-    {
-      "rank": 68,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "970161373",
-      "name": "Polar Scope Align Pro",
-      "developer": "Dimitrios Kechagias",
-      "developerUrl": "https://apps.apple.com/jp/developer/dimitrios-kechagias/id970157964?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/40/5e/1d405e1a-dd52-3a07-1bed-22667c7262e4/AppIconPro-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/polar-scope-align-pro/id970161373?uo=2",
-      "price": {
-        "amount": 800,
-        "currency": "JPY",
-        "formatted": "¥800"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2015年3月3日"
-    },
-    {
-      "rank": 69,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "304541500",
-      "name": "iconclock - ドット絵のアナログ時計・置き時計",
-      "developer": "forYou inc.",
-      "developerUrl": "https://apps.apple.com/jp/developer/foryou-inc/id295737238?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/94/9c/e0/949ce0f0-5463-69a1-c23b-954807eb0085/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/iconclock-%E3%83%89%E3%83%83%E3%83%88%E7%B5%B5%E3%81%AE%E3%82%A2%E3%83%8A%E3%83%AD%E3%82%B0%E6%99%82%E8%A8%88-%E7%BD%AE%E3%81%8D%E6%99%82%E8%A8%88/id304541500?uo=2",
-      "price": {
-        "amount": 100,
-        "currency": "JPY",
-        "formatted": "¥100"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2009年2月14日"
-    },
-    {
-      "rank": 70,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "886109671",
-      "name": "Sound Level Analyzer",
-      "developer": "TOON,LLC",
-      "developerUrl": "https://apps.apple.com/jp/developer/toon-llc/id633948723?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/29/be/0429beb4-53d5-5b43-f927-c83232eccf03/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/sound-level-analyzer/id886109671?uo=2",
-      "price": {
-        "amount": 1000,
-        "currency": "JPY",
-        "formatted": "¥1,000"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2014年6月9日"
-    },
-    {
-      "rank": 71,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6757446844",
-      "name": "ICS Toolkit",
-      "developer": "Pawel Karpinski",
-      "developerUrl": "https://apps.apple.com/jp/developer/pawel-karpinski/id1662830028?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5f/12/0c/5f120c82-92bc-63b0-2201-d1a023b238a3/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/ics-toolkit/id6757446844?uo=2",
-      "price": {
-        "amount": 200,
-        "currency": "JPY",
-        "formatted": "¥200"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2026年1月8日"
-    },
-    {
-      "rank": 72,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "342443050",
-      "name": "甘い電卓",
-      "developer": "Amaitorte",
-      "developerUrl": "https://apps.apple.com/jp/developer/amaitorte/id342443053?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/7e/6d/647e6d52-38a3-4cc2-ed09-d2264bf1a95b/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/%E7%94%98%E3%81%84%E9%9B%BB%E5%8D%93/id342443050?uo=2",
-      "price": {
-        "amount": 200,
-        "currency": "JPY",
-        "formatted": "¥200"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2009年12月4日"
-    },
-    {
-      "rank": 73,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6759988139",
-      "name": "AquAssist Note",
-      "developer": "Ryota Asonuma",
-      "developerUrl": "https://apps.apple.com/jp/developer/ryota-asonuma/id1882116253?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/df/8f/12/df8f1279-2c66-0582-a917-46b96bb1db18/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/aquassist-note/id6759988139?uo=2",
-      "price": {
-        "amount": 400,
-        "currency": "JPY",
-        "formatted": "¥400"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2026年3月16日"
-    },
-    {
-      "rank": 74,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1372476760",
-      "name": "重装机兵之红狼归来",
-      "developer": "春霞 胡",
-      "developerUrl": "https://apps.apple.com/jp/developer/%E6%98%A5%E9%9C%9E-%E8%83%A1/id1152898148?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/16/5d/0d/165d0d28-5d39-52b8-4c54-eb185ceaddd5/AppIcon-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/%E9%87%8D%E8%A3%85%E6%9C%BA%E5%85%B5%E4%B9%8B%E7%BA%A2%E7%8B%BC%E5%BD%92%E6%9D%A5/id1372476760?uo=2",
-      "price": {
-        "amount": 600,
-        "currency": "JPY",
-        "formatted": "¥600"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2018年4月22日"
-    },
-    {
-      "rank": 75,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6737914760",
-      "name": "HAMRS Pro",
-      "developer": "Cabin Interactive, LLC",
-      "developerUrl": "https://apps.apple.com/jp/developer/cabin-interactive-llc/id1778489847?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/10/a8/ed10a8cf-8878-4030-18a7-25888d830184/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/hamrs-pro/id6737914760?uo=2",
-      "price": {
-        "amount": 150,
-        "currency": "JPY",
-        "formatted": "¥150"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2025年1月29日"
-    },
-    {
-      "rank": 76,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6504041194",
-      "name": "エアコンリモコン",
-      "developer": "Aircondition Tech LLC",
-      "developerUrl": "https://apps.apple.com/jp/developer/aircondition-tech-llc/id1750709800?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b5/5c/42/b55c4290-c53c-acf1-f663-5c56eb8ddf98/AppIcon-1x_U007epad-0-11-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/%E3%82%A8%E3%82%A2%E3%82%B3%E3%83%B3%E3%83%AA%E3%83%A2%E3%82%B3%E3%83%B3/id6504041194?uo=2",
-      "price": {
-        "amount": 150,
-        "currency": "JPY",
-        "formatted": "¥150"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2024年6月7日"
-    },
-    {
-      "rank": 77,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1188020834",
-      "name": "OverPicture for Safari",
-      "developer": "Pedro Jose Pereira Vieito",
-      "developerUrl": "https://apps.apple.com/jp/developer/pedro-jose-pereira-vieito/id931232010?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7b/0b/6f/7b0b6f67-67b7-cf15-12ae-ae33cf4e0b61/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/overpicture-for-safari/id1188020834?uo=2",
-      "price": {
-        "amount": 600,
-        "currency": "JPY",
-        "formatted": "¥600"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2016年12月30日"
-    },
-    {
-      "rank": 78,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1182524791",
-      "name": "FlyToDiscover - Bebop",
-      "developer": "Stefano Russello",
-      "developerUrl": "https://apps.apple.com/jp/developer/stefano-russello/id543198306?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/6a/97/d36a9758-b02a-b861-06d1-9d0ef1210768/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/flytodiscover-bebop/id1182524791?uo=2",
-      "price": {
-        "amount": 1300,
-        "currency": "JPY",
-        "formatted": "¥1,300"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2016年12月22日"
-    },
-    {
-      "rank": 79,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1482995342",
-      "name": "Microphone Tap Sound Effect",
-      "developer": "Daniel Agustinus",
-      "developerUrl": "https://apps.apple.com/jp/developer/daniel-agustinus/id1481660731?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/5e/6b/3b/5e6b3b63-e29a-d74b-345f-3b357df22132/AppIcon-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/microphone-tap-sound-effect/id1482995342?uo=2",
-      "price": {
-        "amount": 150,
-        "currency": "JPY",
-        "formatted": "¥150"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2019年10月11日"
-    },
-    {
-      "rank": 80,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6748940731",
-      "name": "SysX Buddy",
-      "developer": "Ryouta Kira",
-      "developerUrl": "https://apps.apple.com/jp/developer/ryouta-kira/id862984358?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e9/8c/95/e98c95d2-a5f3-cbdb-b801-fc7e3aeacc2d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/sysx-buddy/id6748940731?uo=2",
-      "price": {
-        "amount": 1000,
-        "currency": "JPY",
-        "formatted": "¥1,000"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2025年7月22日"
-    },
-    {
-      "rank": 81,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6814175398",
-      "name": "DBIN - Bluetooth端末を探す",
-      "developer": "Mohamed El Mathari",
-      "developerUrl": "https://apps.apple.com/jp/developer/mohamed-el-mathari/id1812290470?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/8e/0b/998e0b8e-e3cd-cc3a-1afc-e527801c7a84/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/dbin-bluetooth%E7%AB%AF%E6%9C%AB%E3%82%92%E6%8E%A2%E3%81%99/id6814175398?uo=2",
-      "price": {
-        "amount": 600,
-        "currency": "JPY",
-        "formatted": "¥600"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2026年10月13日"
-    },
-    {
-      "rank": 82,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6803552143",
-      "name": "Adless: Clean Web",
-      "developer": "Andre Figueiredo",
-      "developerUrl": "https://apps.apple.com/jp/developer/andre-figueiredo/id6803552145?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c3/5a/fa/c35afa5d-80b7-3b6a-5e45-81bfe6f34be7/AppIcon-0-0-1x_U007emarketing-0-5-P3-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/adless-clean-web/id6803552143?uo=2",
-      "price": {
-        "amount": 600,
-        "currency": "JPY",
-        "formatted": "¥600"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2026年8月26日"
-    },
-    {
-      "rank": 83,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6747835279",
-      "name": "Remote Wake Up Mobile",
-      "developer": "Daniel Witt",
-      "developerUrl": "https://apps.apple.com/jp/developer/daniel-witt/id1438848391?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/fa/b1/41fab10d-195c-885b-fe5c-95907e69271b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/remote-wake-up-mobile/id6747835279?uo=2",
-      "price": {
-        "amount": 1500,
-        "currency": "JPY",
-        "formatted": "¥1,500"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2025年7月3日"
-    },
-    {
-      "rank": 84,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6846599568",
-      "name": "実寸定規",
-      "developer": "Takayoshi Yamada",
-      "developerUrl": "https://apps.apple.com/jp/developer/takayoshi-yamada/id6819582693?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6d/92/b8/6d92b8fb-ffeb-f30e-df6b-f18bef16859c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/%E5%AE%9F%E5%AF%B8%E5%AE%9A%E8%A6%8F/id6846599568?uo=2",
-      "price": {
-        "amount": 150,
-        "currency": "JPY",
-        "formatted": "¥150"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2026年12月13日"
-    },
-    {
-      "rank": 85,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6801975611",
-      "name": "リモパレット",
-      "developer": "Noritaka Sagoshi",
-      "developerUrl": "https://apps.apple.com/jp/developer/noritaka-sagoshi/id6801975613?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/56/31/f9563133-108d-78d1-298a-b2b35402215b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/%E3%83%AA%E3%83%A2%E3%83%91%E3%83%AC%E3%83%83%E3%83%88/id6801975611?uo=2",
-      "price": {
-        "amount": 800,
-        "currency": "JPY",
-        "formatted": "¥800"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2026年9月20日"
-    },
-    {
-      "rank": 86,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6801954250",
-      "name": "クルマ整備ノート - 車の整備記録・車検管理",
-      "developer": "TAKAYUKI ANZAI",
-      "developerUrl": "https://apps.apple.com/jp/developer/takayuki-anzai/id6801351744?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7b/1f/60/7b1f60cf-aa7e-b692-0b3a-d2e77d88f729/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/%E3%82%AF%E3%83%AB%E3%83%9E%E6%95%B4%E5%82%99%E3%83%8E%E3%83%BC%E3%83%88-%E8%BB%8A%E3%81%AE%E6%95%B4%E5%82%99%E8%A8%98%E9%8C%B2-%E8%BB%8A%E6%A4%9C%E7%AE%A1%E7%90%86/id6801954250?uo=2",
-      "price": {
-        "amount": 500,
-        "currency": "JPY",
-        "formatted": "¥500"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2026年8月23日"
-    },
-    {
-      "rank": 87,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6762310089",
-      "name": "DPF Companion",
-      "developer": "Nifty Noodle Limited",
-      "developerUrl": "https://apps.apple.com/jp/developer/nifty-noodle-limited/id1893758793?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/67/b2/6067b20a-1ffe-c02c-8227-7c99bba666b7/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/dpf-companion/id6762310089?uo=2",
-      "price": {
-        "amount": 2000,
-        "currency": "JPY",
-        "formatted": "¥2,000"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2026年11月6日"
-    },
-    {
-      "rank": 88,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6755379824",
-      "name": "シンプル割り勘 eVeN",
-      "developer": "靖淞 周",
-      "developerUrl": "https://apps.apple.com/jp/developer/%E9%9D%96%E6%B7%9E-%E5%91%A8/id1745826856?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c8/54/82/c8548273-4d5c-a066-b3d2-5277c34c371a/Even_icon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/%E3%82%B7%E3%83%B3%E3%83%97%E3%83%AB%E5%89%B2%E3%82%8A%E5%8B%98-even/id6755379824?uo=2",
-      "price": {
-        "amount": 100,
-        "currency": "JPY",
-        "formatted": "¥100"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2025年11月18日"
-    },
-    {
-      "rank": 89,
-      "previousRank": 21,
-      "rankChange": -68,
-      "isNew": false,
-      "appleId": "6502996298",
-      "name": "No Shorts：YouTubeショート非表示",
-      "developer": "Guillaume Claverie",
-      "developerUrl": "https://apps.apple.com/jp/developer/guillaume-claverie/id1223020090?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a0/c4/ea/a0c4ea2e-a2a6-a22e-36ca-a16d3b3a4acd/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/no-shorts-youtube%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%88%E9%9D%9E%E8%A1%A8%E7%A4%BA/id6502996298?uo=2",
-      "price": {
-        "amount": 290,
-        "currency": "JPY",
-        "formatted": "¥290"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2024年5月22日"
-    },
-    {
-      "rank": 90,
-      "previousRank": 22,
-      "rankChange": -68,
-      "isNew": false,
-      "appleId": "6830004679",
-      "name": "Sidefill: Safari用 横幅いっぱい表示",
-      "developer": "Trappist",
-      "developerUrl": "https://apps.apple.com/jp/developer/trappist/id1896658019?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/9f/3e/be9f3e24-00d7-8278-c37b-c466d794daae/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/sidefill-safari%E7%94%A8-%E6%A8%AA%E5%B9%85%E3%81%84%E3%81%A3%E3%81%B1%E3%81%84%E8%A1%A8%E7%A4%BA/id6830004679?uo=2",
-      "price": {
-        "amount": 300,
-        "currency": "JPY",
-        "formatted": "¥300"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2026年11月3日"
-    },
-    {
-      "rank": 91,
-      "previousRank": 25,
-      "rankChange": -66,
-      "isNew": false,
-      "appleId": "875152413",
-      "name": "計算機+ 式が見える電卓 Pro",
-      "developer": "SHIBUYA Masanori",
-      "developerUrl": "https://apps.apple.com/jp/developer/shibuya-masanori/id339986228?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/9b/f0/81/9bf081c3-5c6e-1443-fdc6-4d8aede61a22/AppIcon-0-1x_U007emarketing-0-4-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/%E8%A8%88%E7%AE%97%E6%A9%9F-%E5%BC%8F%E3%81%8C%E8%A6%8B%E3%81%88%E3%82%8B%E9%9B%BB%E5%8D%93-pro/id875152413?uo=2",
-      "price": {
-        "amount": 800,
-        "currency": "JPY",
-        "formatted": "¥800"
-      },
-      "primaryCategory": {
-        "id": "6002",
-        "name": "ユーティリティ"
-      },
-      "releaseDate": "2014年5月28日"
-    },
-    {
-      "rank": 92,
-      "previousRank": 26,
-      "rankChange": -66,
+      "previousRank": 92,
+      "rankChange": 73,
       "isNew": false,
       "appleId": "1534902360",
       "name": "DateGlance - コンプリケーション",
@@ -2048,60 +442,104 @@
       "releaseDate": "2020年10月7日"
     },
     {
-      "rank": 93,
-      "previousRank": 31,
-      "rankChange": -62,
-      "isNew": false,
-      "appleId": "6828266325",
-      "name": "秒針 - 秒表示の時計ウィジェット・秒時計",
-      "developer": "YUKI UMEDA",
-      "developerUrl": "https://apps.apple.com/jp/developer/yuki-umeda/id1835215302?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4e/33/4b/4e334b31-65cb-8227-a43a-f9bd3d81c435/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/%E7%A7%92%E9%87%9D-%E7%A7%92%E8%A1%A8%E7%A4%BA%E3%81%AE%E6%99%82%E8%A8%88%E3%82%A6%E3%82%A3%E3%82%B8%E3%82%A7%E3%83%83%E3%83%88-%E7%A7%92%E6%99%82%E8%A8%88/id6828266325?uo=2",
+      "rank": 20,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "702784955",
+      "name": "式と履歴が見れる電卓 PanecalST Plus",
+      "developer": "Noriyasu Kutsuzawa",
+      "developerUrl": "https://apps.apple.com/jp/developer/noriyasu-kutsuzawa/id668500806?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/23/94/cb/2394cbca-ee6c-4fc2-8160-2277d479e93f/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/%E5%BC%8F%E3%81%A8%E5%B1%A5%E6%AD%B4%E3%81%8C%E8%A6%8B%E3%82%8C%E3%82%8B%E9%9B%BB%E5%8D%93-panecalst-plus/id702784955?uo=2",
       "price": {
-        "amount": 100,
+        "amount": 300,
         "currency": "JPY",
-        "formatted": "¥100"
+        "formatted": "¥300"
       },
       "primaryCategory": {
         "id": "6002",
         "name": "ユーティリティ"
       },
-      "releaseDate": "2026年11月5日"
+      "releaseDate": "2013年9月16日"
     },
     {
-      "rank": 94,
-      "previousRank": 33,
-      "rankChange": -61,
-      "isNew": false,
-      "appleId": "1013803231",
-      "name": "DVDミレル for CDレコ",
-      "developer": "GreenBee, Inc",
-      "developerUrl": "https://apps.apple.com/jp/developer/greenbee-inc/id563496355?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/7e/6f/f1/7e6ff16b-9ef0-a3ac-5535-91caff9480d1/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-P3-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/dvd%E3%83%9F%E3%83%AC%E3%83%AB-for-cd%E3%83%AC%E3%82%B3/id1013803231?uo=2",
+      "rank": 21,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6756966178",
+      "name": "V2Box Pro - V2ray Client",
+      "developer": "Hexa Software",
+      "developerUrl": "https://apps.apple.com/jp/developer/hexa-software/id1702698881?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/0f/28/0f0f28b8-5bc4-8d83-20c7-2877d7d5f31d/V2boxPro-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/v2box-pro-v2ray-client/id6756966178?uo=2",
       "price": {
-        "amount": 2000,
+        "amount": 500,
         "currency": "JPY",
-        "formatted": "¥2,000"
+        "formatted": "¥500"
       },
       "primaryCategory": {
         "id": "6002",
         "name": "ユーティリティ"
       },
-      "releaseDate": "2015年8月26日"
+      "releaseDate": "2026年5月16日"
     },
     {
-      "rank": 95,
-      "previousRank": 35,
-      "rankChange": -60,
-      "isNew": false,
-      "appleId": "286567378",
-      "name": "Timer：音声付きインターバルタイマー",
-      "developer": "Francis Bonnin",
-      "developerUrl": "https://apps.apple.com/jp/developer/francis-bonnin/id284043095?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/e8/e8/b6e8e8d4-f11c-362e-618f-18c44a24adf8/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/timer-%E9%9F%B3%E5%A3%B0%E4%BB%98%E3%81%8D%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%90%E3%83%AB%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC/id286567378?uo=2",
+      "rank": 22,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1196584147",
+      "name": "Low Frequency Detector",
+      "developer": "TOON,LLC",
+      "developerUrl": "https://apps.apple.com/jp/developer/toon-llc/id633948723?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/aa/fa/ecaafa3f-c6f2-5804-40f1-e36596c5346c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/low-frequency-detector/id1196584147?uo=2",
+      "price": {
+        "amount": 1390,
+        "currency": "JPY",
+        "formatted": "¥1,390"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2017年1月26日"
+    },
+    {
+      "rank": 23,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "582268389",
+      "name": "日付電卓 - プロ版",
+      "developer": "山 钟",
+      "developerUrl": "https://apps.apple.com/jp/developer/%E5%B1%B1-%E9%92%9F/id1289109809?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/c4/14/06c41475-6425-30dc-151c-015432e28427/AppIcon-Pro-0-0-1x_U007ephone-0-5-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/%E6%97%A5%E4%BB%98%E9%9B%BB%E5%8D%93-%E3%83%97%E3%83%AD%E7%89%88/id582268389?uo=2",
+      "price": {
+        "amount": 150,
+        "currency": "JPY",
+        "formatted": "¥150"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2012年11月28日"
+    },
+    {
+      "rank": 24,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "821560738",
+      "name": "AnyFont",
+      "developer": "Evo Tec Labs @ Pepperbit Online",
+      "developerUrl": "https://apps.apple.com/jp/developer/evo-tec-labs-pepperbit-online/id1665371293?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fa/00/43/fa0043c6-e0cc-42c7-23f6-15de0caeed5c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/anyfont/id821560738?uo=2",
       "price": {
         "amount": 600,
         "currency": "JPY",
@@ -2111,12 +549,78 @@
         "id": "6002",
         "name": "ユーティリティ"
       },
-      "releaseDate": "2019年2月12日"
+      "releaseDate": "2014年2月20日"
     },
     {
-      "rank": 96,
-      "previousRank": 36,
-      "rankChange": -60,
+      "rank": 25,
+      "previousRank": 13,
+      "rankChange": -12,
+      "isNew": false,
+      "appleId": "6830036239",
+      "name": "MiraiToki",
+      "developer": "Stars again LLC",
+      "developerUrl": "https://apps.apple.com/jp/developer/stars-again-llc/id6830036241?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d6/92/77/d69277d4-4807-6396-e2f1-4d10d0447cdc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/miraitoki/id6830036239?uo=2",
+      "price": {
+        "amount": 1500,
+        "currency": "JPY",
+        "formatted": "¥1,500"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年12月21日"
+    },
+    {
+      "rank": 26,
+      "previousRank": 44,
+      "rankChange": 18,
+      "isNew": false,
+      "appleId": "1154832936",
+      "name": "Call Ranger: 迷惑電話対策アプリ・着信拒否",
+      "developer": "Konstantinos Papadakis",
+      "developerUrl": "https://apps.apple.com/jp/developer/konstantinos-papadakis/id506133922?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/49/66/b1496652-f020-d249-6e66-b4bde3ca2fb6/CallRangerIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/call-ranger-%E8%BF%B7%E6%83%91%E9%9B%BB%E8%A9%B1%E5%AF%BE%E7%AD%96%E3%82%A2%E3%83%97%E3%83%AA-%E7%9D%80%E4%BF%A1%E6%8B%92%E5%90%A6/id1154832936?uo=2",
+      "price": {
+        "amount": 800,
+        "currency": "JPY",
+        "formatted": "¥800"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2016年10月25日"
+    },
+    {
+      "rank": 27,
+      "previousRank": 15,
+      "rankChange": -12,
+      "isNew": false,
+      "appleId": "6847687077",
+      "name": "PureBlock: 広告ブロック for Safari",
+      "developer": "CROSSEDGE Inc.",
+      "developerUrl": "https://apps.apple.com/jp/developer/crossedge-inc/id898646263?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5a/98/9d/5a989d4f-d901-f334-8e22-51a8aa0840db/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/pureblock-%E5%BA%83%E5%91%8A%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF-for-safari/id6847687077?uo=2",
+      "price": {
+        "amount": 200,
+        "currency": "JPY",
+        "formatted": "¥200"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年12月17日"
+    },
+    {
+      "rank": 28,
+      "previousRank": 96,
+      "rankChange": 68,
       "isNew": false,
       "appleId": "1543667909",
       "name": "SSTP Connect",
@@ -2136,16 +640,16 @@
       "releaseDate": "2021年1月19日"
     },
     {
-      "rank": 97,
-      "previousRank": 37,
-      "rankChange": -60,
+      "rank": 29,
+      "previousRank": 61,
+      "rankChange": 32,
       "isNew": false,
-      "appleId": "6779098109",
-      "name": "秒時計 by Live Seconds",
-      "developer": "宗民 于",
-      "developerUrl": "https://apps.apple.com/jp/developer/%E5%AE%97%E6%B0%91-%E4%BA%8E/id1896763473?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d6/87/a2/d687a2b9-a711-d543-6820-fc4360c4d1e6/liveseconds-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/%E7%A7%92%E6%99%82%E8%A8%88-by-live-seconds/id6779098109?uo=2",
+      "appleId": "691121579",
+      "name": "AdBlock",
+      "developer": "AdBlock Labs",
+      "developerUrl": "https://apps.apple.com/jp/developer/adblock-labs/id1709481333?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/2f/5a/65/2f5a653b-9f28-f6ab-0f51-8ad087fbbace/app-icon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/adblock/id691121579?uo=2",
       "price": {
         "amount": 300,
         "currency": "JPY",
@@ -2155,19 +659,481 @@
         "id": "6002",
         "name": "ユーティリティ"
       },
-      "releaseDate": "2026年6月17日"
+      "releaseDate": "2014年3月15日"
     },
     {
-      "rank": 98,
-      "previousRank": 39,
-      "rankChange": -59,
+      "rank": 30,
+      "previousRank": 90,
+      "rankChange": 60,
       "isNew": false,
-      "appleId": "6846366567",
-      "name": "onsec",
-      "developer": "SHOGO KAJIYAMA",
-      "developerUrl": "https://apps.apple.com/jp/developer/shogo-kajiyama/id6823171908?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/14/28/0f142839-8b3b-ca46-5b0f-5d7c4c1d5ce3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/jp/app/onsec/id6846366567?uo=2",
+      "appleId": "6830004679",
+      "name": "Sidefill: Safari用 横幅いっぱい表示",
+      "developer": "Trappist",
+      "developerUrl": "https://apps.apple.com/jp/developer/trappist/id1896658019?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/9f/3e/be9f3e24-00d7-8278-c37b-c466d794daae/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/sidefill-safari%E7%94%A8-%E6%A8%AA%E5%B9%85%E3%81%84%E3%81%A3%E3%81%B1%E3%81%84%E8%A1%A8%E7%A4%BA/id6830004679?uo=2",
+      "price": {
+        "amount": 500,
+        "currency": "JPY",
+        "formatted": "¥500"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年11月3日"
+    },
+    {
+      "rank": 31,
+      "previousRank": 21,
+      "rankChange": -10,
+      "isNew": false,
+      "appleId": "6788989728",
+      "name": "EasyTier",
+      "developer": "Chengdu Yisitai Technology Co., Ltd.",
+      "developerUrl": "https://apps.apple.com/jp/developer/chengdu-yisitai-technology-co-ltd/id6788989730?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/d2/1f/fbd21f87-f6e1-8f8a-039f-2e63781fdaf3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/easytier/id6788989728?uo=2",
+      "price": {
+        "amount": 150,
+        "currency": "JPY",
+        "formatted": "¥150"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年8月18日"
+    },
+    {
+      "rank": 32,
+      "previousRank": 23,
+      "rankChange": -9,
+      "isNew": false,
+      "appleId": "1591303229",
+      "name": "Vinegar - Tube Cleaner",
+      "developer": "And a Dinosaur",
+      "developerUrl": "https://apps.apple.com/jp/developer/and-a-dinosaur/id475577301?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/f3/0c/6bf30ca4-6aa2-3cfa-eaf1-42797c2dfacd/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/vinegar-tube-cleaner/id1591303229?uo=2",
+      "price": {
+        "amount": 300,
+        "currency": "JPY",
+        "formatted": "¥300"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2021年11月6日"
+    },
+    {
+      "rank": 33,
+      "previousRank": 25,
+      "rankChange": -8,
+      "isNew": false,
+      "appleId": "926102392",
+      "name": "手書きキーボード",
+      "developer": "Catalystwo",
+      "developerUrl": "https://apps.apple.com/jp/developer/catalystwo/id1651079501?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/06/2c/a5062c69-8752-2f3b-61c9-889257a8f934/HandwritingKeyboard-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/%E6%89%8B%E6%9B%B8%E3%81%8D%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89/id926102392?uo=2",
+      "price": {
+        "amount": 600,
+        "currency": "JPY",
+        "formatted": "¥600"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2014年10月12日"
+    },
+    {
+      "rank": 34,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6448106860",
+      "name": "Private LLM - ローカルAIチャット",
+      "developer": "Numen Technologies Limited",
+      "developerUrl": "https://apps.apple.com/jp/developer/numen-technologies-limited/id1683507194?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/38/f5/7e38f5d8-7443-ee64-43e0-055ccf6d7c0a/AppIcon-0-0-1x_U007epad-0-11-0-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/private-llm-%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%ABai%E3%83%81%E3%83%A3%E3%83%83%E3%83%88/id6448106860?uo=2",
+      "price": {
+        "amount": 800,
+        "currency": "JPY",
+        "formatted": "¥800"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2023年6月5日"
+    },
+    {
+      "rank": 35,
+      "previousRank": 26,
+      "rankChange": -9,
+      "isNew": false,
+      "appleId": "1154032477",
+      "name": "Uuu",
+      "developer": "Kaji Takatsugu",
+      "developerUrl": "https://apps.apple.com/jp/developer/kaji-takatsugu/id465688467?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d4/fa/8d/d4fa8d18-f05c-1ffd-c1ad-ac1a2085c05f/AppIcon-0-0-1x_U007emarketing-0-4-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/uuu/id1154032477?uo=2",
+      "price": {
+        "amount": 300,
+        "currency": "JPY",
+        "formatted": "¥300"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2016年9月18日"
+    },
+    {
+      "rank": 36,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1599406759",
+      "name": "1Extn - Extensions & Shortcuts",
+      "developer": "Charles Kautsire",
+      "developerUrl": "https://apps.apple.com/jp/developer/charles-kautsire/id867911324?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/4e/25/514e25c9-5558-68ee-4ce3-94e54e9ddab9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/1extn-extensions-shortcuts/id1599406759?uo=2",
+      "price": {
+        "amount": 300,
+        "currency": "JPY",
+        "formatted": "¥300"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2021年12月12日"
+    },
+    {
+      "rank": 37,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6746368921",
+      "name": "The Big Keyboard",
+      "developer": "Defriction LLC",
+      "developerUrl": "https://apps.apple.com/jp/developer/defriction-llc/id1626590021?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/5e/07/095e07ff-ea86-2c72-630c-0372a73f5d42/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/the-big-keyboard/id6746368921?uo=2",
+      "price": {
+        "amount": 300,
+        "currency": "JPY",
+        "formatted": "¥300"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2025年6月2日"
+    },
+    {
+      "rank": 38,
+      "previousRank": 37,
+      "rankChange": -1,
+      "isNew": false,
+      "appleId": "1261944766",
+      "name": "Alookブラウザ - 8倍速",
+      "developer": "Baoding Lehuo Network Technology Co., Ltd.",
+      "developerUrl": "https://apps.apple.com/jp/developer/baoding-lehuo-network-technology-co-ltd/id1016500362?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d8/8f/b5/d88fb529-5064-2f01-5ca3-32ed6a9e115b/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/alook%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6-8%E5%80%8D%E9%80%9F/id1261944766?uo=2",
+      "price": {
+        "amount": 150,
+        "currency": "JPY",
+        "formatted": "¥150"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2017年7月28日"
+    },
+    {
+      "rank": 39,
+      "previousRank": 38,
+      "rankChange": -1,
+      "isNew": false,
+      "appleId": "6828724311",
+      "name": "Trila",
+      "developer": "Yoshinori Suzuki",
+      "developerUrl": "https://apps.apple.com/jp/developer/yoshinori-suzuki/id6775790310?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/eb/04/1a/eb041a98-1e42-20e1-5500-f7af24c6d8a6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/trila/id6828724311?uo=2",
+      "price": {
+        "amount": 360,
+        "currency": "JPY",
+        "formatted": "¥360"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年11月13日"
+    },
+    {
+      "rank": 40,
+      "previousRank": 41,
+      "rankChange": 1,
+      "isNew": false,
+      "appleId": "380450781",
+      "name": "Remote Mouse Pro",
+      "developer": "耀 阮",
+      "developerUrl": "https://apps.apple.com/jp/developer/%E8%80%80-%E9%98%AE/id1263363549?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1d/ec/41/1dec4162-7b35-3d1d-ead6-cf12b47c0a16/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/remote-mouse-pro/id380450781?uo=2",
+      "price": {
+        "amount": 2500,
+        "currency": "JPY",
+        "formatted": "¥2,500"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2010年7月19日"
+    },
+    {
+      "rank": 41,
+      "previousRank": 47,
+      "rankChange": 6,
+      "isNew": false,
+      "appleId": "402012828",
+      "name": "iSafe Pro",
+      "developer": "Fanship",
+      "developerUrl": "https://apps.apple.com/jp/developer/fanship/id327802296?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/4f/47/cd/4f47cd86-cff4-e19b-8cc6-87ab207e3bbb/AppIcon-0-0-1x_U007emarketing-0-0-0-10-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/isafe-pro/id402012828?uo=2",
+      "price": {
+        "amount": 150,
+        "currency": "JPY",
+        "formatted": "¥150"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2010年12月14日"
+    },
+    {
+      "rank": 42,
+      "previousRank": 50,
+      "rankChange": 8,
+      "isNew": false,
+      "appleId": "1581140954",
+      "name": "Noir - Dark Mode for Safari",
+      "developer": "Jeffrey Kuiken",
+      "developerUrl": "https://apps.apple.com/jp/developer/jeffrey-kuiken/id1163503860?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/08/a9/3a/08a93a96-8e7c-04f1-d69e-cf0e09a41b95/AppIcon-0-0-1x_U007epad-0-0-0-1-0-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/noir-dark-mode-for-safari/id1581140954?uo=2",
+      "price": {
+        "amount": 400,
+        "currency": "JPY",
+        "formatted": "¥400"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2021年9月20日"
+    },
+    {
+      "rank": 43,
+      "previousRank": 51,
+      "rankChange": 8,
+      "isNew": false,
+      "appleId": "1084225678",
+      "name": "KaNKaN",
+      "developer": "Kaji Takatsugu",
+      "developerUrl": "https://apps.apple.com/jp/developer/kaji-takatsugu/id465688467?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/fb/ce/a5fbcedb-0c88-c58a-6d71-d7543aa36f4b/AppIcon-0-0-1x_U007emarketing-0-4-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/kankan/id1084225678?uo=2",
+      "price": {
+        "amount": 500,
+        "currency": "JPY",
+        "formatted": "¥500"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2016年3月7日"
+    },
+    {
+      "rank": 44,
+      "previousRank": 18,
+      "rankChange": -26,
+      "isNew": false,
+      "appleId": "983719927",
+      "name": "PiPO",
+      "developer": "Kaji Takatsugu",
+      "developerUrl": "https://apps.apple.com/jp/developer/kaji-takatsugu/id465688467?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple60/v4/19/17/3f/19173fcb-121e-8d28-0a9e-2463c50e5dd8/mzl.nejunnkm.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/pipo/id983719927?uo=2",
+      "price": {
+        "amount": 500,
+        "currency": "JPY",
+        "formatted": "¥500"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2015年5月26日"
+    },
+    {
+      "rank": 45,
+      "previousRank": 19,
+      "rankChange": -26,
+      "isNew": false,
+      "appleId": "6842975567",
+      "name": "動画コントローラー for Safari",
+      "developer": "Seiya.k",
+      "developerUrl": "https://apps.apple.com/jp/developer/seiya-k/id383021944?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/4b/ea/a54bea99-418a-9a34-eba2-cf5c48a47804/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/%E5%8B%95%E7%94%BB%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AD%E3%83%BC%E3%83%A9%E3%83%BC-for-safari/id6842975567?uo=2",
+      "price": {
+        "amount": 400,
+        "currency": "JPY",
+        "formatted": "¥400"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年12月5日"
+    },
+    {
+      "rank": 46,
+      "previousRank": 56,
+      "rankChange": 10,
+      "isNew": false,
+      "appleId": "6443750571",
+      "name": "EmoGuard - キーワードブロッカー",
+      "developer": "Tatsuya Sasaki",
+      "developerUrl": "https://apps.apple.com/jp/developer/tatsuya-sasaki/id1649038290?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/be/a5/94bea58a-9417-e45d-50d6-bc332161e13e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/emoguard-%E3%82%AD%E3%83%BC%E3%83%AF%E3%83%BC%E3%83%89%E3%83%96%E3%83%AD%E3%83%83%E3%82%AB%E3%83%BC/id6443750571?uo=2",
+      "price": {
+        "amount": 600,
+        "currency": "JPY",
+        "formatted": "¥600"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2022年10月18日"
+    },
+    {
+      "rank": 47,
+      "previousRank": 62,
+      "rankChange": 15,
+      "isNew": false,
+      "appleId": "6831634956",
+      "name": "ベル打ち- 2タッチ入力キーボード",
+      "developer": "Yamamori Yuichi",
+      "developerUrl": "https://apps.apple.com/jp/developer/yamamori-yuichi/id6830064650?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/98/30/ee/9830eec5-91d1-9c43-9371-d738ad99f9f5/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/%E3%83%99%E3%83%AB%E6%89%93%E3%81%A1-2%E3%82%BF%E3%83%83%E3%83%81%E5%85%A5%E5%8A%9B%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89/id6831634956?uo=2",
+      "price": {
+        "amount": 600,
+        "currency": "JPY",
+        "formatted": "¥600"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年11月7日"
+    },
+    {
+      "rank": 48,
+      "previousRank": 66,
+      "rankChange": 18,
+      "isNew": false,
+      "appleId": "615538630",
+      "name": "Geofency - 勤怠・GPS時間追跡",
+      "developer": "Karl Heinz Herbel",
+      "developerUrl": "https://apps.apple.com/jp/developer/karl-heinz-herbel/id891641490?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/ce/70/2cce7098-5e2e-f4a3-e510-a400e9962988/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/geofency-%E5%8B%A4%E6%80%A0-gps%E6%99%82%E9%96%93%E8%BF%BD%E8%B7%A1/id615538630?uo=2",
+      "price": {
+        "amount": 800,
+        "currency": "JPY",
+        "formatted": "¥800"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2013年3月23日"
+    },
+    {
+      "rank": 49,
+      "previousRank": 67,
+      "rankChange": 18,
+      "isNew": false,
+      "appleId": "6793551720",
+      "name": "Image Saver 画像保存",
+      "developer": "Dajiale",
+      "developerUrl": "https://apps.apple.com/jp/developer/dajiale/id516546398?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dd/94/cf/dd94cf51-695e-7fe1-e019-163b78bde104/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/image-saver-%E7%94%BB%E5%83%8F%E4%BF%9D%E5%AD%98/id6793551720?uo=2",
+      "price": {
+        "amount": 300,
+        "currency": "JPY",
+        "formatted": "¥300"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年7月30日"
+    },
+    {
+      "rank": 50,
+      "previousRank": 20,
+      "rankChange": -30,
+      "isNew": false,
+      "appleId": "6768519249",
+      "name": "ちえちゃんと秋ちゃん forニコ生コメビュ",
+      "developer": "RYUNOSUKE NAKAMURA",
+      "developerUrl": "https://apps.apple.com/jp/developer/ryunosuke-nakamura/id1894596105?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/6d/5c/d16d5c4d-927a-0325-8382-9b26d26321bb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/%E3%81%A1%E3%81%88%E3%81%A1%E3%82%83%E3%82%93%E3%81%A8%E7%A7%8B%E3%81%A1%E3%82%83%E3%82%93-for%E3%83%8B%E3%82%B3%E7%94%9F%E3%82%B3%E3%83%A1%E3%83%93%E3%83%A5/id6768519249?uo=2",
+      "price": {
+        "amount": 500,
+        "currency": "JPY",
+        "formatted": "¥500"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年6月26日"
+    },
+    {
+      "rank": 51,
+      "previousRank": 93,
+      "rankChange": 42,
+      "isNew": false,
+      "appleId": "6828266325",
+      "name": "秒針 - 秒表示の時計ウィジェット・秒時計",
+      "developer": "YUKI UMEDA",
+      "developerUrl": "https://apps.apple.com/jp/developer/yuki-umeda/id1835215302?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4e/33/4b/4e334b31-65cb-8227-a43a-f9bd3d81c435/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/%E7%A7%92%E9%87%9D-%E7%A7%92%E8%A1%A8%E7%A4%BA%E3%81%AE%E6%99%82%E8%A8%88%E3%82%A6%E3%82%A3%E3%82%B8%E3%82%A7%E3%83%83%E3%83%88-%E7%A7%92%E6%99%82%E8%A8%88/id6828266325?uo=2",
       "price": {
         "amount": 100,
         "currency": "JPY",
@@ -2177,7 +1143,1063 @@
         "id": "6002",
         "name": "ユーティリティ"
       },
-      "releaseDate": "2026年12月13日"
+      "releaseDate": "2026年11月5日"
+    },
+    {
+      "rank": 52,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6804729626",
+      "name": "Haptic Interval Timer 振動タイマー",
+      "developer": "FatCouple OÜ",
+      "developerUrl": "https://apps.apple.com/jp/developer/fatcouple-o%C3%BC/id1883272580?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fa/c7/d7/fac7d771-6551-c53e-8246-20f14b70aa8d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/haptic-interval-timer-%E6%8C%AF%E5%8B%95%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC/id6804729626?uo=2",
+      "price": {
+        "amount": 500,
+        "currency": "JPY",
+        "formatted": "¥500"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年9月17日"
+    },
+    {
+      "rank": 53,
+      "previousRank": 22,
+      "rankChange": -31,
+      "isNew": false,
+      "appleId": "402656416",
+      "name": "IP Cam Viewer Pro",
+      "developer": "NibblesnBits",
+      "developerUrl": "https://apps.apple.com/jp/developer/nibblesnbits/id386263851?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/e2/c6/8d/e2c68d3b-32b5-7518-a290-518f00705bbf/AppIcon-1x_U007emarketing-0-6-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/ip-cam-viewer-pro/id402656416?uo=2",
+      "price": {
+        "amount": 800,
+        "currency": "JPY",
+        "formatted": "¥800"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2010年11月26日"
+    },
+    {
+      "rank": 54,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6847508033",
+      "name": "build time - 毎分、組み上がる時計",
+      "developer": "forYou inc.",
+      "developerUrl": "https://apps.apple.com/jp/developer/foryou-inc/id295737238?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/e7/d3/61e7d336-4e31-5db2-1278-e52e3c1c419f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/build-time-%E6%AF%8E%E5%88%86-%E7%B5%84%E3%81%BF%E4%B8%8A%E3%81%8C%E3%82%8B%E6%99%82%E8%A8%88/id6847508033?uo=2",
+      "price": {
+        "amount": 300,
+        "currency": "JPY",
+        "formatted": "¥300"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年12月16日"
+    },
+    {
+      "rank": 55,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1448798374",
+      "name": "CAR++",
+      "developer": "cheyoujia",
+      "developerUrl": "https://apps.apple.com/jp/developer/cheyoujia/id1382123626?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/c7/fa/55/c7fa55c0-9b85-5bcc-aef2-012e43e286d4/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/car/id1448798374?uo=2",
+      "price": {
+        "amount": 500,
+        "currency": "JPY",
+        "formatted": "¥500"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2019年1月12日"
+    },
+    {
+      "rank": 56,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6831792170",
+      "name": "Keynako",
+      "developer": "Takeru Sato",
+      "developerUrl": "https://apps.apple.com/jp/developer/takeru-sato/id6831792172?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/4b/56/b74b5664-47b9-74fd-5dd7-ee30a566cdee/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/keynako/id6831792170?uo=2",
+      "price": {
+        "amount": 600,
+        "currency": "JPY",
+        "formatted": "¥600"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年11月6日"
+    },
+    {
+      "rank": 57,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1661419573",
+      "name": "atvTools",
+      "developer": "Oleksandr Hamlii",
+      "developerUrl": "https://apps.apple.com/jp/developer/oleksandr-hamlii/id1661419575?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/45/49/8d4549e2-f4a0-1fda-bb46-5e67168a5cee/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/atvtools/id1661419573?uo=2",
+      "price": {
+        "amount": 150,
+        "currency": "JPY",
+        "formatted": "¥150"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2023年1月8日"
+    },
+    {
+      "rank": 58,
+      "previousRank": 24,
+      "rankChange": -34,
+      "isNew": false,
+      "appleId": "1488937601",
+      "name": "Magic Packet: WOL Wake-on-LAN",
+      "developer": "Nikita Somenkov",
+      "developerUrl": "https://apps.apple.com/jp/developer/nikita-somenkov/id1488937600?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/42/69/40/42694049-c72c-8be2-b245-9de36aa5c038/app.icon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/magic-packet-wol-wake-on-lan/id1488937601?uo=2",
+      "price": {
+        "amount": 400,
+        "currency": "JPY",
+        "formatted": "¥400"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2019年12月3日"
+    },
+    {
+      "rank": 59,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6759209795",
+      "name": "eBookSort：読書記録・本棚整理",
+      "developer": "GoGIS LLC",
+      "developerUrl": "https://apps.apple.com/jp/developer/gogis-llc/id1876041562?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9a/68/a7/9a68a77d-0a80-b143-7a38-9c39a28d05b7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/ebooksort-%E8%AA%AD%E6%9B%B8%E8%A8%98%E9%8C%B2-%E6%9C%AC%E6%A3%9A%E6%95%B4%E7%90%86/id6759209795?uo=2",
+      "price": {
+        "amount": 150,
+        "currency": "JPY",
+        "formatted": "¥150"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年2月17日"
+    },
+    {
+      "rank": 60,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6479395335",
+      "name": "RPGViewer",
+      "developer": "Ludan Cui",
+      "developerUrl": "https://apps.apple.com/jp/developer/ludan-cui/id1403694478?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/15/11/3f/15113fe0-dd1c-87d1-7714-5482cfacc838/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/rpgviewer/id6479395335?uo=2",
+      "price": {
+        "amount": 600,
+        "currency": "JPY",
+        "formatted": "¥600"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2024年4月7日"
+    },
+    {
+      "rank": 61,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1531068181",
+      "name": "TimeGlance - コンプリケーション",
+      "developer": "Andras Solyom",
+      "developerUrl": "https://apps.apple.com/jp/developer/andras-solyom/id1517401242?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/03/e5/f7/03e5f740-f0ff-b717-cc67-4b3e3706d0bf/AppIcon-0-0-1x_U007ewatch-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/timeglance-%E3%82%B3%E3%83%B3%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3/id1531068181?uo=2",
+      "price": {
+        "amount": 150,
+        "currency": "JPY",
+        "formatted": "¥150"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2020年9月16日"
+    },
+    {
+      "rank": 62,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1222417066",
+      "name": "通話タイマー(プレミアム版)ーX分かけ放題にピッタリ",
+      "developer": "Chunxu Qiu",
+      "developerUrl": "https://apps.apple.com/jp/developer/chunxu-qiu/id1239647293?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/7a/2a/9b7a2a28-eb3d-6917-b3a5-8b4a1248bdf7/AppIconPrime-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/%E9%80%9A%E8%A9%B1%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC-%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A2%E3%83%A0%E7%89%88-%E3%83%BCx%E5%88%86%E3%81%8B%E3%81%91%E6%94%BE%E9%A1%8C%E3%81%AB%E3%83%94%E3%83%83%E3%82%BF%E3%83%AA/id1222417066?uo=2",
+      "price": {
+        "amount": 600,
+        "currency": "JPY",
+        "formatted": "¥600"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2017年4月5日"
+    },
+    {
+      "rank": 63,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1673327509",
+      "name": "SDR-Control Mobile",
+      "developer": "Marcus Roskosch",
+      "developerUrl": "https://apps.apple.com/jp/developer/marcus-roskosch/id334053438?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/31/39/78313957-3aee-f823-9953-535e42c40d1a/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/sdr-control-mobile/id1673327509?uo=2",
+      "price": {
+        "amount": 7000,
+        "currency": "JPY",
+        "formatted": "¥7,000"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2023年2月23日"
+    },
+    {
+      "rank": 64,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6785884324",
+      "name": "おと電卓 〜気持ちいい音と触感〜",
+      "developer": "KAZUYA NAKAMURA",
+      "developerUrl": "https://apps.apple.com/jp/developer/kazuya-nakamura/id1876809428?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/af/fa/72affa22-932d-a796-bb39-b8afcf2b3eb3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/%E3%81%8A%E3%81%A8%E9%9B%BB%E5%8D%93-%E6%B0%97%E6%8C%81%E3%81%A1%E3%81%84%E3%81%84%E9%9F%B3%E3%81%A8%E8%A7%A6%E6%84%9F/id6785884324?uo=2",
+      "price": {
+        "amount": 200,
+        "currency": "JPY",
+        "formatted": "¥200"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年7月1日"
+    },
+    {
+      "rank": 65,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1064060287",
+      "name": "XP3Player",
+      "developer": "聃 张",
+      "developerUrl": "https://apps.apple.com/jp/developer/%E8%81%83-%E5%BC%A0/id1064060286?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/f8/88/a7f888f6-f414-841d-5bfd-a40560dd90ae/AppIcon-0-0-1x_U007emarketing-0-7-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/xp3player/id1064060287?uo=2",
+      "price": {
+        "amount": 1300,
+        "currency": "JPY",
+        "formatted": "¥1,300"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2016年3月20日"
+    },
+    {
+      "rank": 66,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "991367080",
+      "name": "Watch Tuner Timegrapher",
+      "developer": "Bartlomiej Swiatek",
+      "developerUrl": "https://apps.apple.com/jp/developer/bartlomiej-swiatek/id943509577?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/e8/ea/ebe8ea72-259c-fc59-4461-3d2a857f149b/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/watch-tuner-timegrapher/id991367080?uo=2",
+      "price": {
+        "amount": 500,
+        "currency": "JPY",
+        "formatted": "¥500"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2015年5月14日"
+    },
+    {
+      "rank": 67,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "409693155",
+      "name": "MonkeyMote for foobar2000",
+      "developer": "Martin Tofall",
+      "developerUrl": "https://apps.apple.com/jp/developer/martin-tofall/id406419205?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/4b/47/18/4b471842-7642-525e-8157-e44e592c4c4b/AppIcon-0-1x_U007emarketing-0-0-85-220-0-2.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/monkeymote-for-foobar2000/id409693155?uo=2",
+      "price": {
+        "amount": 300,
+        "currency": "JPY",
+        "formatted": "¥300"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2010年12月19日"
+    },
+    {
+      "rank": 68,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1504218030",
+      "name": "電波時計較正 - 世界6局の電波シミュレーション",
+      "developer": "瑜骏 朱",
+      "developerUrl": "https://apps.apple.com/jp/developer/%E7%91%9C%E9%AA%8F-%E6%9C%B1/id1504214687?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e7/56/fe/e756fe8e-9726-9b84-07e8-5dfd01ce36fa/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/%E9%9B%BB%E6%B3%A2%E6%99%82%E8%A8%88%E8%BC%83%E6%AD%A3-%E4%B8%96%E7%95%8C6%E5%B1%80%E3%81%AE%E9%9B%BB%E6%B3%A2%E3%82%B7%E3%83%9F%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3/id1504218030?uo=2",
+      "price": {
+        "amount": 150,
+        "currency": "JPY",
+        "formatted": "¥150"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2020年4月6日"
+    },
+    {
+      "rank": 69,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6808385909",
+      "name": "Repeating Beep",
+      "developer": "Samuel Devaney",
+      "developerUrl": "https://apps.apple.com/jp/developer/samuel-devaney/id6808385911?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2f/1e/78/2f1e7815-5639-7ee8-6ce4-48c5ec9ff818/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/repeating-beep/id6808385909?uo=2",
+      "price": {
+        "amount": 600,
+        "currency": "JPY",
+        "formatted": "¥600"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年9月11日"
+    },
+    {
+      "rank": 70,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1356726417",
+      "name": "ForzaTune Pro",
+      "developer": "Crosswise Ventures, LLC",
+      "developerUrl": "https://apps.apple.com/jp/developer/crosswise-ventures-llc/id329815590?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/9d/d6/159dd6d6-bf0e-a64c-f07e-04e2ec016d3d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/forzatune-pro/id1356726417?uo=2",
+      "price": {
+        "amount": 1000,
+        "currency": "JPY",
+        "formatted": "¥1,000"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2018年5月8日"
+    },
+    {
+      "rank": 71,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1487670819",
+      "name": "XML Viewer & converter to PDF",
+      "developer": "Beatcode Srl",
+      "developerUrl": "https://apps.apple.com/jp/developer/beatcode-srl/id1478673452?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/9f/35/3e/9f353e1d-b72c-fbd3-92f3-e55d4ee31ebb/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/xml-viewer-converter-to-pdf/id1487670819?uo=2",
+      "price": {
+        "amount": 300,
+        "currency": "JPY",
+        "formatted": "¥300"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2019年11月13日"
+    },
+    {
+      "rank": 72,
+      "previousRank": 27,
+      "rankChange": -45,
+      "isNew": false,
+      "appleId": "1629352527",
+      "name": "Scrcpy Remote",
+      "developer": "森 王",
+      "developerUrl": "https://apps.apple.com/jp/developer/%E6%A3%AE-%E7%8E%8B/id1522405790?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/42/d6/14/42d614a4-ee06-306d-15e1-b95128572909/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/scrcpy-remote/id1629352527?uo=2",
+      "price": {
+        "amount": 500,
+        "currency": "JPY",
+        "formatted": "¥500"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2022年6月19日"
+    },
+    {
+      "rank": 73,
+      "previousRank": 28,
+      "rankChange": -45,
+      "isNew": false,
+      "appleId": "1436701776",
+      "name": "My Leaf for Nissan EV",
+      "developer": "Tobias Kjeldsen",
+      "developerUrl": "https://apps.apple.com/jp/developer/tobias-kjeldsen/id1436701775?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/82/4d/7e824d47-e1bd-4b4a-7969-ff3e6e697659/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/my-leaf-for-nissan-ev/id1436701776?uo=2",
+      "price": {
+        "amount": 150,
+        "currency": "JPY",
+        "formatted": "¥150"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2018年9月25日"
+    },
+    {
+      "rank": 74,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6764233547",
+      "name": "VoiceMerge: ボイスメモ結合",
+      "developer": "NEXT APPS LLC",
+      "developerUrl": "https://apps.apple.com/jp/developer/next-apps-llc/id1737945720?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/89/cb/8689cbc2-e267-20de-db30-680695e81b09/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/voicemerge-%E3%83%9C%E3%82%A4%E3%82%B9%E3%83%A1%E3%83%A2%E7%B5%90%E5%90%88/id6764233547?uo=2",
+      "price": {
+        "amount": 150,
+        "currency": "JPY",
+        "formatted": "¥150"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年5月13日"
+    },
+    {
+      "rank": 75,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6773030637",
+      "name": "PagePing: 自動更新・ページ監視",
+      "developer": "Xu Wang",
+      "developerUrl": "https://apps.apple.com/jp/developer/xu-wang/id1216698112?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/08/da/4a/08da4a37-a5f9-a53c-1fb8-2aee466dd6a9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/pageping-%E8%87%AA%E5%8B%95%E6%9B%B4%E6%96%B0-%E3%83%9A%E3%83%BC%E3%82%B8%E7%9B%A3%E8%A6%96/id6773030637?uo=2",
+      "price": {
+        "amount": 150,
+        "currency": "JPY",
+        "formatted": "¥150"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年6月1日"
+    },
+    {
+      "rank": 76,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6758545989",
+      "name": "Brynhildr - Remote Desktop",
+      "developer": "LAUNCELOT, K.K.",
+      "developerUrl": "https://apps.apple.com/jp/developer/launcelot-k-k/id1449548237?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/e6/81/86e681db-5776-e20d-5830-a1ab108660de/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/brynhildr-remote-desktop/id6758545989?uo=2",
+      "price": {
+        "amount": 800,
+        "currency": "JPY",
+        "formatted": "¥800"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年3月3日"
+    },
+    {
+      "rank": 77,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6760341080",
+      "name": "Md Preview - マークダウン閲覧",
+      "developer": "CyberGame Limited",
+      "developerUrl": "https://apps.apple.com/jp/developer/cybergame-limited/id1778824442?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/26/16/25/26162532-8b93-a7b8-8898-922f9db407cf/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/md-preview-%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%80%E3%82%A6%E3%83%B3%E9%96%B2%E8%A6%A7/id6760341080?uo=2",
+      "price": {
+        "amount": 300,
+        "currency": "JPY",
+        "formatted": "¥300"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年3月11日"
+    },
+    {
+      "rank": 78,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6462811528",
+      "name": "キンダーブラウザ - こどもに安全なウェブブラウザ",
+      "developer": "StudyX G.K.",
+      "developerUrl": "https://apps.apple.com/jp/developer/studyx-g-k/id1451314118?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/1b/91/521b915e-641f-b743-372b-20a9e800ef51/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/%E3%82%AD%E3%83%B3%E3%83%80%E3%83%BC%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6-%E3%81%93%E3%81%A9%E3%82%82%E3%81%AB%E5%AE%89%E5%85%A8%E3%81%AA%E3%82%A6%E3%82%A7%E3%83%96%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6/id6462811528?uo=2",
+      "price": {
+        "amount": 1500,
+        "currency": "JPY",
+        "formatted": "¥1,500"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2023年9月19日"
+    },
+    {
+      "rank": 79,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6793452166",
+      "name": "カブクワ植生マップ",
+      "developer": "Suzuki Creative",
+      "developerUrl": "https://apps.apple.com/jp/developer/suzuki-creative/id404832413?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a0/c7/bd/a0c7bd0f-4df6-7578-bbf3-5d26a5ccec54/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/%E3%82%AB%E3%83%96%E3%82%AF%E3%83%AF%E6%A4%8D%E7%94%9F%E3%83%9E%E3%83%83%E3%83%97/id6793452166?uo=2",
+      "price": {
+        "amount": 300,
+        "currency": "JPY",
+        "formatted": "¥300"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年7月28日"
+    },
+    {
+      "rank": 80,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6759192769",
+      "name": "User Agent Switcher for Safari",
+      "developer": "Dzianis Milasheuski",
+      "developerUrl": "https://apps.apple.com/jp/developer/dzianis-milasheuski/id1877333731?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/a0/76/1fa0767f-a47e-b7f8-949a-80d430a42339/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/user-agent-switcher-for-safari/id6759192769?uo=2",
+      "price": {
+        "amount": 600,
+        "currency": "JPY",
+        "formatted": "¥600"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年2月18日"
+    },
+    {
+      "rank": 81,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6790673081",
+      "name": "懐中電灯 Safety Light・点滅ライト",
+      "developer": "Katarina Kralovicova",
+      "developerUrl": "https://apps.apple.com/jp/developer/katarina-kralovicova/id6780748263?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/d6/ad/7bd6ad16-0778-65f9-9391-b4e6067cce25/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/%E6%87%90%E4%B8%AD%E9%9B%BB%E7%81%AF-safety-light-%E7%82%B9%E6%BB%85%E3%83%A9%E3%82%A4%E3%83%88/id6790673081?uo=2",
+      "price": {
+        "amount": 150,
+        "currency": "JPY",
+        "formatted": "¥150"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年7月21日"
+    },
+    {
+      "rank": 82,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6477761211",
+      "name": "Video Looper - for Safari",
+      "developer": "Nick Dubov",
+      "developerUrl": "https://apps.apple.com/jp/developer/nick-dubov/id1692560158?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/79/69/6f/79696f52-890c-f85d-6215-a44f02b087d5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/video-looper-for-safari/id6477761211?uo=2",
+      "price": {
+        "amount": 500,
+        "currency": "JPY",
+        "formatted": "¥500"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2024年3月25日"
+    },
+    {
+      "rank": 83,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6832432299",
+      "name": "喵撲 Meowpuut・中国語キーボード",
+      "developer": "Wang Tianyu",
+      "developerUrl": "https://apps.apple.com/jp/developer/wang-tianyu/id6832432301?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/83/2a/ff/832aff77-7db9-f7be-aae2-3fa5f26c67a3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/%E5%96%B5%E6%92%B2-meowpuut-%E4%B8%AD%E5%9B%BD%E8%AA%9E%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89/id6832432299?uo=2",
+      "price": {
+        "amount": 150,
+        "currency": "JPY",
+        "formatted": "¥150"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年11月12日"
+    },
+    {
+      "rank": 84,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6821619401",
+      "name": "RTA Pro: Spectrum Analyzer",
+      "developer": "SORNSAWAN LIMITED",
+      "developerUrl": "https://apps.apple.com/jp/developer/sornsawan-limited/id6819823805?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9e/a6/b9/9ea6b9c0-9d72-cedc-3d8b-fbddb7089bae/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/rta-pro-spectrum-analyzer/id6821619401?uo=2",
+      "price": {
+        "amount": 300,
+        "currency": "JPY",
+        "formatted": "¥300"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年10月28日"
+    },
+    {
+      "rank": 85,
+      "previousRank": 29,
+      "rankChange": -56,
+      "isNew": false,
+      "appleId": "6801364350",
+      "name": "OvpnSpider Connect",
+      "developer": "ARCNICE PTE. LTD.",
+      "developerUrl": "https://apps.apple.com/jp/developer/arcnice-pte-ltd/id1815049563?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/47/25/60/4725603d-12b7-8050-3265-0ede75c75b3a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/ovpnspider-connect/id6801364350?uo=2",
+      "price": {
+        "amount": 500,
+        "currency": "JPY",
+        "formatted": "¥500"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年8月24日"
+    },
+    {
+      "rank": 86,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1541111060",
+      "name": "PDF Search PRO：AI書類リーダー",
+      "developer": "Muharrem Ozkan",
+      "developerUrl": "https://apps.apple.com/jp/developer/muharrem-ozkan/id443806426?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6a/4a/74/6a4a747a-535a-bf07-fc66-5787160d6f8d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/pdf-search-pro-ai%E6%9B%B8%E9%A1%9E%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC/id1541111060?uo=2",
+      "price": {
+        "amount": 7000,
+        "currency": "JPY",
+        "formatted": "¥7,000"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2020年11月20日"
+    },
+    {
+      "rank": 87,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6477999852",
+      "name": "MP Land Record- Bhulekh",
+      "developer": "LandVigil",
+      "developerUrl": "https://apps.apple.com/jp/developer/landvigil/id1713322995?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/e9/48/3be948fe-dc75-4d51-39c9-ebb134957a4c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/mp-land-record-bhulekh/id6477999852?uo=2",
+      "price": {
+        "amount": 150,
+        "currency": "JPY",
+        "formatted": "¥150"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2024年2月20日"
+    },
+    {
+      "rank": 88,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6810305202",
+      "name": "みんなのポーカーディーラー チップ管理",
+      "developer": "KANSUKE ITO",
+      "developerUrl": "https://apps.apple.com/jp/developer/kansuke-ito/id1785769548?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/54/e0/0e54e026-8e53-c95f-baed-7b64b3bf4719/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/%E3%81%BF%E3%82%93%E3%81%AA%E3%81%AE%E3%83%9D%E3%83%BC%E3%82%AB%E3%83%BC%E3%83%87%E3%82%A3%E3%83%BC%E3%83%A9%E3%83%BC-%E3%83%81%E3%83%83%E3%83%97%E7%AE%A1%E7%90%86/id6810305202?uo=2",
+      "price": {
+        "amount": 500,
+        "currency": "JPY",
+        "formatted": "¥500"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年9月14日"
+    },
+    {
+      "rank": 89,
+      "previousRank": 30,
+      "rankChange": -59,
+      "isNew": false,
+      "appleId": "6804501930",
+      "name": "SMBDrop: 写真をNASにバックアップ",
+      "developer": "Isaac Griffiths",
+      "developerUrl": "https://apps.apple.com/jp/developer/isaac-griffiths/id1847452490?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/14/08/19/140819a9-2db3-9521-8a10-97bc93649db2/AppIcon-SnowOnTop-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/smbdrop-%E5%86%99%E7%9C%9F%E3%82%92nas%E3%81%AB%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97/id6804501930?uo=2",
+      "price": {
+        "amount": 1500,
+        "currency": "JPY",
+        "formatted": "¥1,500"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年9月9日"
+    },
+    {
+      "rank": 90,
+      "previousRank": 31,
+      "rankChange": -59,
+      "isNew": false,
+      "appleId": "6844749435",
+      "name": "Volume Booster for Safari",
+      "developer": "Joao Pedro Oliveira Silva",
+      "developerUrl": "https://apps.apple.com/jp/developer/joao-pedro-oliveira-silva/id1733478583?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5a/e8/7b/5ae87bc8-5b8d-c221-99a7-92def26aa000/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/volume-booster-for-safari/id6844749435?uo=2",
+      "price": {
+        "amount": 500,
+        "currency": "JPY",
+        "formatted": "¥500"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年12月10日"
+    },
+    {
+      "rank": 91,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6837164827",
+      "name": "Speaker Rescue: Remove Water",
+      "developer": "Shalva Piruzashvili",
+      "developerUrl": "https://apps.apple.com/jp/developer/shalva-piruzashvili/id1721785780?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/ab/21/b6ab2126-0da5-bf21-b41f-1c58ca42d34d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/speaker-rescue-remove-water/id6837164827?uo=2",
+      "price": {
+        "amount": 500,
+        "currency": "JPY",
+        "formatted": "¥500"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年11月21日"
+    },
+    {
+      "rank": 92,
+      "previousRank": 32,
+      "rankChange": -60,
+      "isNew": false,
+      "appleId": "6835221238",
+      "name": "かわったら - 自動リロード・サイト更新通知",
+      "developer": "Ryo Tsudukihashi",
+      "developerUrl": "https://apps.apple.com/jp/developer/ryo-tsudukihashi/id1320583602?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/4f/60/7a4f6049-fa0c-d85e-a950-9cd60e428af3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/%E3%81%8B%E3%82%8F%E3%81%A3%E3%81%9F%E3%82%89-%E8%87%AA%E5%8B%95%E3%83%AA%E3%83%AD%E3%83%BC%E3%83%89-%E3%82%B5%E3%82%A4%E3%83%88%E6%9B%B4%E6%96%B0%E9%80%9A%E7%9F%A5/id6835221238?uo=2",
+      "price": {
+        "amount": 280,
+        "currency": "JPY",
+        "formatted": "¥280"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年11月29日"
+    },
+    {
+      "rank": 93,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6812939146",
+      "name": "Kerchunk",
+      "developer": "OpenAPRS",
+      "developerUrl": "https://apps.apple.com/jp/developer/openaprs/id360574557?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/07/85/60078534-b59d-275b-f82e-7b68c24a03f3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/kerchunk/id6812939146?uo=2",
+      "price": {
+        "amount": 150,
+        "currency": "JPY",
+        "formatted": "¥150"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年9月21日"
+    },
+    {
+      "rank": 94,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6760036129",
+      "name": "Sound Pick",
+      "developer": "照亮 黄",
+      "developerUrl": "https://apps.apple.com/jp/developer/%E7%85%A7%E4%BA%AE-%E9%BB%84/id1872415138?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bb/8e/ad/bb8ead06-14c5-e1e7-5855-250b320b595f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/sound-pick/id6760036129?uo=2",
+      "price": {
+        "amount": 300,
+        "currency": "JPY",
+        "formatted": "¥300"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年3月10日"
+    },
+    {
+      "rank": 95,
+      "previousRank": 33,
+      "rankChange": -62,
+      "isNew": false,
+      "appleId": "360985167",
+      "name": "Analog Digital Clock",
+      "developer": "Jan Svarovsky",
+      "developerUrl": "https://apps.apple.com/jp/developer/jan-svarovsky/id6817430440?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/29/2b/6f/292b6f12-b9ec-6a0a-8279-b44582176fc0/AppIcon-0-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-9.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/analog-digital-clock/id360985167?uo=2",
+      "price": {
+        "amount": 150,
+        "currency": "JPY",
+        "formatted": "¥150"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2010年4月10日"
+    },
+    {
+      "rank": 96,
+      "previousRank": 34,
+      "rankChange": -62,
+      "isNew": false,
+      "appleId": "6461722709",
+      "name": "Y!News Excluder for Safari",
+      "developer": "NOZE INC.",
+      "developerUrl": "https://apps.apple.com/jp/developer/noze-inc/id1702645084?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/11/b1/65/11b16551-c096-327f-9a1e-01c9eccff12a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/y-news-excluder-for-safari/id6461722709?uo=2",
+      "price": {
+        "amount": 120,
+        "currency": "JPY",
+        "formatted": "¥120"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2023年8月21日"
+    },
+    {
+      "rank": 97,
+      "previousRank": 35,
+      "rankChange": -62,
+      "isNew": false,
+      "appleId": "6761459488",
+      "name": "フリマ王コピー出品",
+      "developer": "Villness Inc.",
+      "developerUrl": "https://apps.apple.com/jp/developer/villness-inc/id530778208?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/49/15/0549154c-6726-52ca-4c43-c6813f0bf2c4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/%E3%83%95%E3%83%AA%E3%83%9E%E7%8E%8B%E3%82%B3%E3%83%94%E3%83%BC%E5%87%BA%E5%93%81/id6761459488?uo=2",
+      "price": {
+        "amount": 500,
+        "currency": "JPY",
+        "formatted": "¥500"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年5月4日"
+    },
+    {
+      "rank": 98,
+      "previousRank": 36,
+      "rankChange": -62,
+      "isNew": false,
+      "appleId": "1271732065",
+      "name": "RightFont - フォントをインストールします",
+      "developer": "立毅 成",
+      "developerUrl": "https://apps.apple.com/jp/developer/%E7%AB%8B%E6%AF%85-%E6%88%90/id967581699?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/09/08/32/09083299-c888-6693-a2a0-c8117cfa162a/AppIcon-0-0-1x_U007emarketing-0-7-0-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/rightfont-%E3%83%95%E3%82%A9%E3%83%B3%E3%83%88%E3%82%92%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%97%E3%81%BE%E3%81%99/id1271732065?uo=2",
+      "price": {
+        "amount": 500,
+        "currency": "JPY",
+        "formatted": "¥500"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2018年1月31日"
+    },
+    {
+      "rank": 99,
+      "previousRank": 39,
+      "rankChange": -60,
+      "isNew": false,
+      "appleId": "6760211479",
+      "name": "Watt Charging Speed：充電速度チェッカー",
+      "developer": "Sindre Sørensen",
+      "developerUrl": "https://apps.apple.com/jp/developer/sindre-s%C3%B8rensen/id1881331882?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/eb/47/1b/eb471b48-9b3c-2cfe-2191-b38d1b6eeda4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/jp/app/watt-charging-speed-%E5%85%85%E9%9B%BB%E9%80%9F%E5%BA%A6%E3%83%81%E3%82%A7%E3%83%83%E3%82%AB%E3%83%BC/id6760211479?uo=2",
+      "price": {
+        "amount": 300,
+        "currency": "JPY",
+        "formatted": "¥300"
+      },
+      "primaryCategory": {
+        "id": "6002",
+        "name": "ユーティリティ"
+      },
+      "releaseDate": "2026年3月10日"
     }
   ]
 }
