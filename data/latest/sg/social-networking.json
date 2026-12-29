@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "snapshotDate": "2026-12-28",
-  "collectedAt": "2026-12-28T07:53:59.283Z",
-  "sourceUpdatedAt": "2026-12-27T23:53:58-07:00",
+  "snapshotDate": "2026-12-29",
+  "collectedAt": "2026-12-29T07:59:28.175Z",
+  "sourceUpdatedAt": "2026-12-28T23:59:27-07:00",
   "source": "Apple iTunes RSS",
   "sourceUrl": "https://itunes.apple.com/sg/rss/toppaidapplications/limit=100/genre=6005/json",
   "chartType": "paid",
@@ -17,60 +17,16 @@
     "name": "社交"
   },
   "requestedLimit": 100,
-  "expectedCount": 98,
-  "actualCount": 98,
+  "expectedCount": 97,
+  "actualCount": 97,
   "status": "complete",
   "issues": [],
-  "previousSnapshotDate": "2026-12-27",
+  "previousSnapshotDate": "2026-12-28",
   "apps": [
     {
       "rank": 1,
-      "previousRank": 1,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "860809977",
-      "name": "Fongo World Edition",
-      "developer": "Fongo Inc.",
-      "developerUrl": "https://apps.apple.com/sg/developer/fongo-inc/id473770455?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/e1/24/c7e124c4-f648-a149-688b-91d99a1d5f7d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/sg/app/fongo-world-edition/id860809977?uo=2",
-      "price": {
-        "amount": 6.98,
-        "currency": "SGD",
-        "formatted": "S$ 6.98"
-      },
-      "primaryCategory": {
-        "id": "6005",
-        "name": "Social Networking"
-      },
-      "releaseDate": "19 July 2014"
-    },
-    {
-      "rank": 2,
-      "previousRank": 2,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "577628510",
-      "name": "TeamSpeak 3",
-      "developer": "TeamSpeak Systems Inc",
-      "developerUrl": "https://apps.apple.com/sg/developer/teamspeak-systems-inc/id577628513?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2f/68/c1/2f68c132-4533-d431-35b1-0a7447ba2d0c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/sg/app/teamspeak-3/id577628510?uo=2",
-      "price": {
-        "amount": 0.98,
-        "currency": "SGD",
-        "formatted": "S$ 0.98"
-      },
-      "primaryCategory": {
-        "id": "6005",
-        "name": "Social Networking"
-      },
-      "releaseDate": "10 December 2012"
-    },
-    {
-      "rank": 3,
       "previousRank": 3,
-      "rankChange": 0,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "578665578",
       "name": "Threema. The Secure Messenger",
@@ -90,9 +46,53 @@
       "releaseDate": "28 December 2012"
     },
     {
+      "rank": 2,
+      "previousRank": 1,
+      "rankChange": -1,
+      "isNew": false,
+      "appleId": "860809977",
+      "name": "Fongo World Edition",
+      "developer": "Fongo Inc.",
+      "developerUrl": "https://apps.apple.com/sg/developer/fongo-inc/id473770455?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/e1/24/c7e124c4-f648-a149-688b-91d99a1d5f7d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/sg/app/fongo-world-edition/id860809977?uo=2",
+      "price": {
+        "amount": 6.98,
+        "currency": "SGD",
+        "formatted": "S$ 6.98"
+      },
+      "primaryCategory": {
+        "id": "6005",
+        "name": "Social Networking"
+      },
+      "releaseDate": "19 July 2014"
+    },
+    {
+      "rank": 3,
+      "previousRank": 2,
+      "rankChange": -1,
+      "isNew": false,
+      "appleId": "577628510",
+      "name": "TeamSpeak 3",
+      "developer": "TeamSpeak Systems Inc",
+      "developerUrl": "https://apps.apple.com/sg/developer/teamspeak-systems-inc/id577628513?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2f/68/c1/2f68c132-4533-d431-35b1-0a7447ba2d0c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/sg/app/teamspeak-3/id577628510?uo=2",
+      "price": {
+        "amount": 0.98,
+        "currency": "SGD",
+        "formatted": "S$ 0.98"
+      },
+      "primaryCategory": {
+        "id": "6005",
+        "name": "Social Networking"
+      },
+      "releaseDate": "10 December 2012"
+    },
+    {
       "rank": 4,
-      "previousRank": 5,
-      "rankChange": 1,
+      "previousRank": 4,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "302000478",
       "name": "Colloquy - IRC Client",
@@ -113,8 +113,8 @@
     },
     {
       "rank": 5,
-      "previousRank": 6,
-      "rankChange": 1,
+      "previousRank": 5,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "473563535",
       "name": "Message Makeover - Colorful Text Message Bubbles",
@@ -135,8 +135,8 @@
     },
     {
       "rank": 6,
-      "previousRank": 7,
-      "rankChange": 1,
+      "previousRank": 6,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "403684733",
       "name": "Badoo Premium",
@@ -157,8 +157,8 @@
     },
     {
       "rank": 7,
-      "previousRank": 8,
-      "rankChange": 1,
+      "previousRank": 7,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "383790206",
       "name": "3D Animations + Emoji Icons",
@@ -179,8 +179,8 @@
     },
     {
       "rank": 8,
-      "previousRank": 9,
-      "rankChange": 1,
+      "previousRank": 8,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "298766460",
       "name": "LimeChat - IRC Client",
@@ -201,8 +201,8 @@
     },
     {
       "rank": 9,
-      "previousRank": 10,
-      "rankChange": 1,
+      "previousRank": 9,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1114394167",
       "name": "Griddy Pro: Split Pic in Grids",
@@ -223,8 +223,8 @@
     },
     {
       "rank": 10,
-      "previousRank": 11,
-      "rankChange": 1,
+      "previousRank": 10,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "359107042",
       "name": "Handwritten email",
@@ -245,8 +245,8 @@
     },
     {
       "rank": 11,
-      "previousRank": 4,
-      "rankChange": -7,
+      "previousRank": 11,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1505636751",
       "name": "TeleGuard",
@@ -1873,30 +1873,8 @@
     },
     {
       "rank": 85,
-      "previousRank": 85,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "1239146891",
-      "name": "Pulk",
-      "developer": "Giuseppe Cigala",
-      "developerUrl": "https://apps.apple.com/sg/developer/giuseppe-cigala/id337940988?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/02/ad/3b/02ad3b40-bd6f-cbc5-b69b-5690be0ad66a/AppIcon-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/sg/app/pulk/id1239146891?uo=2",
-      "price": {
-        "amount": 0.98,
-        "currency": "SGD",
-        "formatted": "S$ 0.98"
-      },
-      "primaryCategory": {
-        "id": "6005",
-        "name": "Social Networking"
-      },
-      "releaseDate": "19 June 2017"
-    },
-    {
-      "rank": 86,
       "previousRank": 86,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "403007541",
       "name": "Oil Painting for Facebook",
@@ -1916,9 +1894,9 @@
       "releaseDate": "13 November 2010"
     },
     {
-      "rank": 87,
+      "rank": 86,
       "previousRank": 87,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "317637651",
       "name": "Amazing Birthday Cake",
@@ -1938,9 +1916,9 @@
       "releaseDate": "06 June 2009"
     },
     {
-      "rank": 88,
+      "rank": 87,
       "previousRank": 88,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "6754257092",
       "name": "Block YT Shorts for Safari",
@@ -1960,9 +1938,9 @@
       "releaseDate": "21 October 2025"
     },
     {
-      "rank": 89,
+      "rank": 88,
       "previousRank": 89,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "6742193472",
       "name": "YT Shorts Blocker",
@@ -1982,9 +1960,9 @@
       "releaseDate": "20 February 2025"
     },
     {
-      "rank": 90,
+      "rank": 89,
       "previousRank": 90,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "6737591230",
       "name": "Spool for Safari",
@@ -2004,9 +1982,9 @@
       "releaseDate": "01 November 2024"
     },
     {
-      "rank": 91,
+      "rank": 90,
       "previousRank": 91,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1544474468",
       "name": "思慕至尊版",
@@ -2026,9 +2004,9 @@
       "releaseDate": "13 December 2020"
     },
     {
-      "rank": 92,
+      "rank": 91,
       "previousRank": 92,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1526432372",
       "name": "PixGallery for Google Photos",
@@ -2048,9 +2026,9 @@
       "releaseDate": "06 August 2020"
     },
     {
-      "rank": 93,
+      "rank": 92,
       "previousRank": 93,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1501099917",
       "name": "WristPin for Pinterest",
@@ -2070,9 +2048,9 @@
       "releaseDate": "09 March 2020"
     },
     {
-      "rank": 94,
+      "rank": 93,
       "previousRank": 94,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1367202624",
       "name": "CLIPish Tall Animations",
@@ -2092,15 +2070,15 @@
       "releaseDate": "22 April 2018"
     },
     {
-      "rank": 95,
+      "rank": 94,
       "previousRank": 95,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1308118507",
       "name": "V2er - Best client for V2EX",
       "developer": "Huizhou Jiqu Technology Co., Ltd.",
       "developerUrl": "https://apps.apple.com/sg/developer/huizhou-jiqu-technology-co-ltd/id1308118506?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/14/99/b1/1499b143-8b2e-f8cb-b3bc-e3bcf0c16d41/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/90/b4/e4/90b4e4cb-1c2e-07e1-eac6-9cc4590b513b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
       "storeUrl": "https://apps.apple.com/sg/app/v2er-best-client-for-v2ex/id1308118507?uo=2",
       "price": {
         "amount": 3.98,
@@ -2114,9 +2092,9 @@
       "releaseDate": "09 November 2017"
     },
     {
-      "rank": 96,
+      "rank": 95,
       "previousRank": 96,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1188755504",
       "name": "InstantGrid",
@@ -2136,9 +2114,9 @@
       "releaseDate": "02 January 2017"
     },
     {
-      "rank": 97,
+      "rank": 96,
       "previousRank": 97,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "566844252",
       "name": "iQuassel for Quassel Cores",
@@ -2158,9 +2136,9 @@
       "releaseDate": "19 October 2012"
     },
     {
-      "rank": 98,
+      "rank": 97,
       "previousRank": 98,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "435833309",
       "name": "Profile Pro",

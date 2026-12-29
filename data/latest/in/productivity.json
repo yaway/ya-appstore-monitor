@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "snapshotDate": "2026-12-28",
-  "collectedAt": "2026-12-28T07:53:34.256Z",
-  "sourceUpdatedAt": "2026-12-27T23:53:33-07:00",
+  "snapshotDate": "2026-12-29",
+  "collectedAt": "2026-12-29T07:59:00.934Z",
+  "sourceUpdatedAt": "2026-12-28T23:59:00-07:00",
   "source": "Apple iTunes RSS",
   "sourceUrl": "https://itunes.apple.com/in/rss/toppaidapplications/limit=100/genre=6007/json",
   "chartType": "paid",
@@ -21,12 +21,34 @@
   "actualCount": 100,
   "status": "complete",
   "issues": [],
-  "previousSnapshotDate": "2026-12-27",
+  "previousSnapshotDate": "2026-12-28",
   "apps": [
     {
       "rank": 1,
+      "previousRank": 45,
+      "rankChange": 44,
+      "isNew": false,
+      "appleId": "6826478625",
+      "name": "Pocket Mac Lab",
+      "developer": "Declann Tan",
+      "developerUrl": "https://apps.apple.com/in/developer/declann-tan/id6820676118?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/14/93/98/1493989c-1f3b-74f1-c06e-0139d9a2ef75/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/pocket-mac-lab/id6826478625?uo=2",
+      "price": {
+        "amount": 599,
+        "currency": "INR",
+        "formatted": "₹ 599"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "01 November 2026"
+    },
+    {
+      "rank": 2,
       "previousRank": 1,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6822194774",
       "name": "TypeDraw: Your Notebook",
@@ -46,31 +68,9 @@
       "releaseDate": "20 October 2026"
     },
     {
-      "rank": 2,
-      "previousRank": 4,
-      "rankChange": 2,
-      "isNew": false,
-      "appleId": "6449003064",
-      "name": "Goblin Tools",
-      "developer": "Skyhook",
-      "developerUrl": "https://apps.apple.com/in/developer/skyhook/id1695118263?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/78/bf/c9/78bfc938-dc36-764d-16a7-46bc36731f2b/AppIcon-1x_U007epad-0-1-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/goblin-tools/id6449003064?uo=2",
-      "price": {
-        "amount": 99,
-        "currency": "INR",
-        "formatted": "₹ 99"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "31 May 2023"
-    },
-    {
       "rank": 3,
-      "previousRank": 20,
-      "rankChange": 17,
+      "previousRank": 3,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6849516181",
       "name": "ApexScan - Smart PDF Scanner",
@@ -91,8 +91,8 @@
     },
     {
       "rank": 4,
-      "previousRank": 7,
-      "rankChange": 3,
+      "previousRank": 4,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "904237743",
       "name": "Things 3",
@@ -113,30 +113,52 @@
     },
     {
       "rank": 5,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1260915283",
-      "name": "Yoink - Improved Drag and Drop",
-      "developer": "Matthias Gansrigler-Hrad",
-      "developerUrl": "https://apps.apple.com/in/developer/matthias-gansrigler-hrad/id403111076?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9e/b8/d5/9eb8d5a1-2f16-bc08-2563-0d3f2f24f247/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/yoink-improved-drag-and-drop/id1260915283?uo=2",
+      "previousRank": 2,
+      "rankChange": -3,
+      "isNew": false,
+      "appleId": "6449003064",
+      "name": "Goblin Tools",
+      "developer": "Skyhook",
+      "developerUrl": "https://apps.apple.com/in/developer/skyhook/id1695118263?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/78/bf/c9/78bfc938-dc36-764d-16a7-46bc36731f2b/AppIcon-1x_U007epad-0-1-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/goblin-tools/id6449003064?uo=2",
       "price": {
-        "amount": 399,
+        "amount": 99,
         "currency": "INR",
-        "formatted": "₹ 399"
+        "formatted": "₹ 99"
       },
       "primaryCategory": {
         "id": "6007",
         "name": "Productivity"
       },
-      "releaseDate": "12 October 2017"
+      "releaseDate": "31 May 2023"
     },
     {
       "rank": 6,
-      "previousRank": 24,
-      "rankChange": 18,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6840237317",
+      "name": "White To-Do List",
+      "developer": "焕勇 周",
+      "developerUrl": "https://apps.apple.com/in/developer/%E7%84%95%E5%8B%87-%E5%91%A8/id6784816184?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/5c/33/275c330d-5171-3081-f4e0-dcd0469be9bd/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/white-to-do-list/id6840237317?uo=2",
+      "price": {
+        "amount": 9,
+        "currency": "INR",
+        "formatted": "₹ 9"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "30 November 2026"
+    },
+    {
+      "rank": 7,
+      "previousRank": 6,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6447090616",
       "name": "Whisper Notes - Speech to Text",
@@ -156,207 +178,9 @@
       "releaseDate": "04 April 2023"
     },
     {
-      "rank": 7,
-      "previousRank": 26,
-      "rankChange": 19,
-      "isNew": false,
-      "appleId": "390017969",
-      "name": "Due - Reminders & Timers",
-      "developer": "Due Apps LLP",
-      "developerUrl": "https://apps.apple.com/in/developer/due-apps-llp/id387681526?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/12/21/8a/12218ab0-6350-f00a-a266-58141590012e/AppIcon-Default-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/due-reminders-timers/id390017969?uo=2",
-      "price": {
-        "amount": 699,
-        "currency": "INR",
-        "formatted": "₹ 699"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "14 September 2010"
-    },
-    {
       "rank": 8,
-      "previousRank": 42,
-      "rankChange": 34,
-      "isNew": false,
-      "appleId": "6749840287",
-      "name": "Conduit: Open WebUI & AI",
-      "developer": "Tunap Paul",
-      "developerUrl": "https://apps.apple.com/in/developer/tunap-paul/id1830510913?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/99/90/c49990cd-c76f-8cc5-a3c9-52c4bed3e596/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/conduit-open-webui-ai/id6749840287?uo=2",
-      "price": {
-        "amount": 399,
-        "currency": "INR",
-        "formatted": "₹ 399"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "17 August 2025"
-    },
-    {
-      "rank": 9,
-      "previousRank": 8,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "520231936",
-      "name": "eDrawings",
-      "developer": "Dassault Systemes SolidWorks Corporation",
-      "developerUrl": "https://apps.apple.com/in/developer/dassault-systemes-solidworks-corporation/id520231939?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/d5/c2/e4d5c21e-ee64-41f1-fbee-b96d3c4fc68a/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/edrawings/id520231936?uo=2",
-      "price": {
-        "amount": 199,
-        "currency": "INR",
-        "formatted": "₹ 199"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "01 May 2012"
-    },
-    {
-      "rank": 10,
-      "previousRank": 18,
+      "previousRank": 16,
       "rankChange": 8,
-      "isNew": false,
-      "appleId": "6751417226",
-      "name": "Auto Scroller+ for Safari",
-      "developer": "Seiya.k",
-      "developerUrl": "https://apps.apple.com/in/developer/seiya-k/id383021944?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/a0/92/69a09268-3e8b-ba9e-7d3c-46019362c5fc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/auto-scroller-for-safari/id6751417226?uo=2",
-      "price": {
-        "amount": 49,
-        "currency": "INR",
-        "formatted": "₹ 49"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "28 August 2025"
-    },
-    {
-      "rank": 11,
-      "previousRank": 2,
-      "rankChange": -9,
-      "isNew": false,
-      "appleId": "6751397514",
-      "name": "PDF Scanner - Easy Scan PDF",
-      "developer": "Tsz Chung Chau",
-      "developerUrl": "https://apps.apple.com/in/developer/tsz-chung-chau/id1827813256?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/39/72/1b/39721b5f-39f2-3e39-07f9-eb328069770a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/pdf-scanner-easy-scan-pdf/id6751397514?uo=2",
-      "price": {
-        "amount": 29,
-        "currency": "INR",
-        "formatted": "₹ 29"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "24 August 2025"
-    },
-    {
-      "rank": 12,
-      "previousRank": 30,
-      "rankChange": 18,
-      "isNew": false,
-      "appleId": "6738342400",
-      "name": "Tampermonkey",
-      "developer": "Jan Biniok",
-      "developerUrl": "https://apps.apple.com/in/developer/jan-biniok/id1482490088?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/9e/84/739e845c-3970-0174-ffef-75ec375a6706/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/tampermonkey/id6738342400?uo=2",
-      "price": {
-        "amount": 299,
-        "currency": "INR",
-        "formatted": "₹ 299"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "18 November 2024"
-    },
-    {
-      "rank": 13,
-      "previousRank": 33,
-      "rankChange": 20,
-      "isNew": false,
-      "appleId": "775737172",
-      "name": "iA Writer: Focused Writing",
-      "developer": "Information Architects AG",
-      "developerUrl": "https://apps.apple.com/in/developer/information-architects-ag/id775737175?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/26/15/3f/26153f0e-e7bb-0e54-5693-ee598eb0ef8b/Writer-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/ia-writer-focused-writing/id775737172?uo=2",
-      "price": {
-        "amount": 1999,
-        "currency": "INR",
-        "formatted": "₹ 1,999"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "18 December 2013"
-    },
-    {
-      "rank": 14,
-      "previousRank": 40,
-      "rankChange": 26,
-      "isNew": false,
-      "appleId": "6848924434",
-      "name": "Saddlepoint: Reminders & Notes",
-      "developer": "Venkata Bhojanapalli",
-      "developerUrl": "https://apps.apple.com/in/developer/venkata-bhojanapalli/id6848924436?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/aa/54/7f/aa547f3a-f51d-68b4-627d-f0f2f8965a97/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/saddlepoint-reminders-notes/id6848924434?uo=2",
-      "price": {
-        "amount": 149,
-        "currency": "INR",
-        "formatted": "₹ 149"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "22 December 2026"
-    },
-    {
-      "rank": 15,
-      "previousRank": 49,
-      "rankChange": 34,
-      "isNew": false,
-      "appleId": "6762390417",
-      "name": "Script Glide Teleprompter",
-      "developer": "Fable Labs",
-      "developerUrl": "https://apps.apple.com/in/developer/fable-labs/id1894017848?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/e6/34/00e6349d-1f9d-897a-5d29-14b4df0d4a19/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/script-glide-teleprompter/id6762390417?uo=2",
-      "price": {
-        "amount": 199,
-        "currency": "INR",
-        "formatted": "₹ 199"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "21 April 2026"
-    },
-    {
-      "rank": 16,
-      "previousRank": 70,
-      "rankChange": 54,
       "isNew": false,
       "appleId": "1046592104",
       "name": "Pipedata-Plus",
@@ -376,295 +200,9 @@
       "releaseDate": "18 October 2015"
     },
     {
-      "rank": 17,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6842799429",
-      "name": "Tirja Bhoobani",
-      "developer": "Shreos Roychowdhury",
-      "developerUrl": "https://apps.apple.com/in/developer/shreos-roychowdhury/id6834450706?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4b/f6/d9/4bf6d931-e3e7-11aa-b4ca-6f52d1ac4c4c/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/tirja-bhoobani/id6842799429?uo=2",
-      "price": {
-        "amount": 99,
-        "currency": "INR",
-        "formatted": "₹ 99"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "11 December 2026"
-    },
-    {
-      "rank": 18,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "1639687057",
-      "name": "Galactic: Web Browser for TV",
-      "developer": "Luigi Mazzeo",
-      "developerUrl": "https://apps.apple.com/in/developer/luigi-mazzeo/id1526107726?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/77/37/4677374f-e9bf-b48f-8ffe-f7694386736e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/galactic-web-browser-for-tv/id1639687057?uo=2",
-      "price": {
-        "amount": 199,
-        "currency": "INR",
-        "formatted": "₹ 199"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "16 June 2023"
-    },
-    {
-      "rank": 19,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6840882056",
-      "name": "Zombie Survival: Habit Tracker",
-      "developer": "Raj Mehta",
-      "developerUrl": "https://apps.apple.com/in/developer/raj-mehta/id6827870440?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/8d/ab/948dab91-9596-5f71-a575-037d02a6ce48/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/zombie-survival-habit-tracker/id6840882056?uo=2",
-      "price": {
-        "amount": 199,
-        "currency": "INR",
-        "formatted": "₹ 199"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "18 December 2026"
-    },
-    {
-      "rank": 20,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "290339294",
-      "name": "Pointer Remote for PowerPoint and Keynote",
-      "developer": "Zentropy Software",
-      "developerUrl": "https://apps.apple.com/in/developer/zentropy-software/id289446244?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple71/v4/be/33/65/be336522-3ed2-a868-45e0-64cce8aea6ac/pr_source.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/pointer-remote-for-powerpoint-and-keynote/id290339294?uo=2",
-      "price": {
-        "amount": 99,
-        "currency": "INR",
-        "formatted": "₹ 99"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "02 February 2019"
-    },
-    {
-      "rank": 21,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6740916724",
-      "name": "Quick Search Pro-For Browser",
-      "developer": "昆 李",
-      "developerUrl": "https://apps.apple.com/in/developer/%E6%98%86-%E6%9D%8E/id1480980920?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/48/c2/3c/48c23c9f-3e32-5731-fa84-789fc5bab6a0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/quick-search-pro-for-browser/id6740916724?uo=2",
-      "price": {
-        "amount": 9,
-        "currency": "INR",
-        "formatted": "₹ 9"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "04 February 2025"
-    },
-    {
-      "rank": 22,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6825166311",
-      "name": "Foreweek: Weekly Planner",
-      "developer": "Rahul Chowdhury",
-      "developerUrl": "https://apps.apple.com/in/developer/rahul-chowdhury/id1866110132?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a8/96/dc/a896dc1c-0c39-2687-29c4-570f469355c6/ForeweekIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/foreweek-weekly-planner/id6825166311?uo=2",
-      "price": {
-        "amount": 299,
-        "currency": "INR",
-        "formatted": "₹ 299"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "28 October 2026"
-    },
-    {
-      "rank": 23,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6759173372",
-      "name": "Ai Assistant for open claw",
-      "developer": "DIGITALSTALK PRIVATE LIMITED",
-      "developerUrl": "https://apps.apple.com/in/developer/digitalstalk-private-limited/id1519420254?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/df/38/1c/df381c97-e995-30bd-7d05-c4c9e1e4286c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/ai-assistant-for-open-claw/id6759173372?uo=2",
-      "price": {
-        "amount": 599,
-        "currency": "INR",
-        "formatted": "₹ 599"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "20 February 2026"
-    },
-    {
-      "rank": 24,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6796707156",
-      "name": "Typebell – Typewriter Notes",
-      "developer": "Sensonet",
-      "developerUrl": "https://apps.apple.com/in/developer/sensonet/id793745582?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/55/73/d1/5573d17a-d67d-b6b7-5226-e0f4d9fc5c91/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/typebell-typewriter-notes/id6796707156?uo=2",
-      "price": {
-        "amount": 399,
-        "currency": "INR",
-        "formatted": "₹ 399"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "14 August 2026"
-    },
-    {
-      "rank": 25,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6477729206",
-      "name": "PipingData",
-      "developer": "ELM-web",
-      "developerUrl": "https://apps.apple.com/in/developer/elm-web/id1460558731?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/f9/2d/c4f92d3b-30d8-748a-5573-cba5bb16c7ad/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/pipingdata/id6477729206?uo=2",
-      "price": {
-        "amount": 799,
-        "currency": "INR",
-        "formatted": "₹ 799"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "25 February 2024"
-    },
-    {
-      "rank": 26,
-      "previousRank": 3,
-      "rankChange": -23,
-      "isNew": false,
-      "appleId": "1491473755",
-      "name": "Notehot - notes&voice text",
-      "developer": "Play Era",
-      "developerUrl": "https://apps.apple.com/in/developer/play-era/id1491473754?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/07/82/2c/07822c52-3263-52e6-c5a8-b711be1f613d/AppIcon-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/notehot-notes-voice-text/id1491473755?uo=2",
-      "price": {
-        "amount": 9,
-        "currency": "INR",
-        "formatted": "₹ 9"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "17 December 2019"
-    },
-    {
-      "rank": 27,
-      "previousRank": 5,
-      "rankChange": -22,
-      "isNew": false,
-      "appleId": "6451469297",
-      "name": "DeArrow for YouTube",
-      "developer": "Ajay Ramachandran",
-      "developerUrl": "https://apps.apple.com/in/developer/ajay-ramachandran/id1573461919?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/03/c6/2d/03c62d14-aebe-636b-ca68-71fd08b2ed0e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/dearrow-for-youtube/id6451469297?uo=2",
-      "price": {
-        "amount": 199,
-        "currency": "INR",
-        "formatted": "₹ 199"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "20 July 2023"
-    },
-    {
-      "rank": 28,
-      "previousRank": 6,
-      "rankChange": -22,
-      "isNew": false,
-      "appleId": "6759538450",
-      "name": "LandArea Measure App",
-      "developer": "AHMAD ALMHASNEH",
-      "developerUrl": "https://apps.apple.com/in/developer/ahmad-almhasneh/id1860029379?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8b/fd/b3/8bfdb3be-8fd2-f6fd-baee-e48f580cf8a1/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/landarea-measure-app/id6759538450?uo=2",
-      "price": {
-        "amount": 29,
-        "currency": "INR",
-        "formatted": "₹ 29"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "24 February 2026"
-    },
-    {
-      "rank": 29,
-      "previousRank": 34,
-      "rankChange": 5,
-      "isNew": false,
-      "appleId": "1035689743",
-      "name": "BusyCal: Calendar & Tasks",
-      "developer": "Busy Apps FZE",
-      "developerUrl": "https://apps.apple.com/in/developer/busy-apps-fze/id409966805?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/55/02/02/55020281-6d9b-5291-8fa0-39c867efdb35/BusyCal-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/busycal-calendar-tasks/id1035689743?uo=2",
-      "price": {
-        "amount": 999,
-        "currency": "INR",
-        "formatted": "₹ 999"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "21 June 2016"
-    },
-    {
-      "rank": 30,
-      "previousRank": 9,
-      "rankChange": -21,
+      "rank": 9,
+      "previousRank": 30,
+      "rankChange": 21,
       "isNew": false,
       "appleId": "378503081",
       "name": "Groundwire: VoIP SIP Softphone",
@@ -684,9 +222,669 @@
       "releaseDate": "17 August 2010"
     },
     {
-      "rank": 31,
+      "rank": 10,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6470132467",
+      "name": "Clicker – Presentation Remote",
+      "developer": "AppTrix AB",
+      "developerUrl": "https://apps.apple.com/in/developer/apptrix-ab/id1468876095?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/50/8f/f9508f91-3e8a-3b91-2629-40294c86461f/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/clicker-presentation-remote/id6470132467?uo=2",
+      "price": {
+        "amount": 299,
+        "currency": "INR",
+        "formatted": "₹ 299"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "28 April 2024"
+    },
+    {
+      "rank": 11,
+      "previousRank": 81,
+      "rankChange": 70,
+      "isNew": false,
+      "appleId": "972387337",
+      "name": "Scrivener",
+      "developer": "Literature & Latte",
+      "developerUrl": "https://apps.apple.com/in/developer/literature-latte/id418889514?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cf/31/72/cf3172e3-d090-62ed-5ca3-46e438936bf8/Scrivener-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/scrivener/id972387337?uo=2",
+      "price": {
+        "amount": 2499,
+        "currency": "INR",
+        "formatted": "₹ 2,499"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "20 July 2016"
+    },
+    {
+      "rank": 12,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6761436602",
+      "name": "Study Hours",
+      "developer": "Aniket Mishra",
+      "developerUrl": "https://apps.apple.com/in/developer/aniket-mishra/id1868618740?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/31/35/81/31358146-1e30-b900-bb00-0a9cf1961f3e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/study-hours/id6761436602?uo=2",
+      "price": {
+        "amount": 99,
+        "currency": "INR",
+        "formatted": "₹ 99"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "02 April 2026"
+    },
+    {
+      "rank": 13,
+      "previousRank": 5,
+      "rankChange": -8,
+      "isNew": false,
+      "appleId": "1260915283",
+      "name": "Yoink - Improved Drag and Drop",
+      "developer": "Matthias Gansrigler-Hrad",
+      "developerUrl": "https://apps.apple.com/in/developer/matthias-gansrigler-hrad/id403111076?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9e/b8/d5/9eb8d5a1-2f16-bc08-2563-0d3f2f24f247/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/yoink-improved-drag-and-drop/id1260915283?uo=2",
+      "price": {
+        "amount": 399,
+        "currency": "INR",
+        "formatted": "₹ 399"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "12 October 2017"
+    },
+    {
+      "rank": 14,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6444667067",
+      "name": "Hyperduck",
+      "developer": "Sindre Sorhus",
+      "developerUrl": "https://apps.apple.com/in/developer/sindre-sorhus/id328077650?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/28/bf/ec28bfe9-bed4-5e2e-db9c-d63fd4a1a44b/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/hyperduck/id6444667067?uo=2",
+      "price": {
+        "amount": 499,
+        "currency": "INR",
+        "formatted": "₹ 499"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "27 January 2023"
+    },
+    {
+      "rank": 15,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6502815806",
+      "name": "Auto Refresh & Clicker",
+      "developer": "培克 罗",
+      "developerUrl": "https://apps.apple.com/in/developer/%E5%9F%B9%E5%85%8B-%E7%BD%97/id1516557687?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2d/d3/d2/2dd3d2d4-ea27-b5e8-d4d0-2cc3f0a4b24a/RefreshClock-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/auto-refresh-clicker/id6502815806?uo=2",
+      "price": {
+        "amount": 299,
+        "currency": "INR",
+        "formatted": "₹ 299"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "20 May 2024"
+    },
+    {
+      "rank": 16,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "1615634427",
+      "name": "quicklook",
+      "developer": "TouchTap",
+      "developerUrl": "https://apps.apple.com/in/developer/touchtap/id1089091766?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/7d/c4/b47dc4b8-08e9-5151-7ced-1ba8279b7961/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/quicklook/id1615634427?uo=2",
+      "price": {
+        "amount": 399,
+        "currency": "INR",
+        "formatted": "₹ 399"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "17 May 2022"
+    },
+    {
+      "rank": 17,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6830354776",
+      "name": "Pal Again",
+      "developer": "Andrei Kondratev",
+      "developerUrl": "https://apps.apple.com/in/developer/andrei-kondratev/id6786983517?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dd/42/af/dd42af30-9d5a-1206-7329-c81c2831f740/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/pal-again/id6830354776?uo=2",
+      "price": {
+        "amount": 99,
+        "currency": "INR",
+        "formatted": "₹ 99"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "06 November 2026"
+    },
+    {
+      "rank": 18,
+      "previousRank": 7,
+      "rankChange": -11,
+      "isNew": false,
+      "appleId": "390017969",
+      "name": "Due - Reminders & Timers",
+      "developer": "Due Apps LLP",
+      "developerUrl": "https://apps.apple.com/in/developer/due-apps-llp/id387681526?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/12/21/8a/12218ab0-6350-f00a-a266-58141590012e/AppIcon-Default-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/due-reminders-timers/id390017969?uo=2",
+      "price": {
+        "amount": 699,
+        "currency": "INR",
+        "formatted": "₹ 699"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "14 September 2010"
+    },
+    {
+      "rank": 19,
+      "previousRank": 8,
+      "rankChange": -11,
+      "isNew": false,
+      "appleId": "6749840287",
+      "name": "Conduit: Open WebUI & AI",
+      "developer": "Tunap Paul",
+      "developerUrl": "https://apps.apple.com/in/developer/tunap-paul/id1830510913?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/63/00/83/63008362-5a54-6f70-d7a9-d53fde35b22f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/conduit-open-webui-ai/id6749840287?uo=2",
+      "price": {
+        "amount": 399,
+        "currency": "INR",
+        "formatted": "₹ 399"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "17 August 2025"
+    },
+    {
+      "rank": 20,
+      "previousRank": 9,
+      "rankChange": -11,
+      "isNew": false,
+      "appleId": "520231936",
+      "name": "eDrawings",
+      "developer": "Dassault Systemes SolidWorks Corporation",
+      "developerUrl": "https://apps.apple.com/in/developer/dassault-systemes-solidworks-corporation/id520231939?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/d5/c2/e4d5c21e-ee64-41f1-fbee-b96d3c4fc68a/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/edrawings/id520231936?uo=2",
+      "price": {
+        "amount": 199,
+        "currency": "INR",
+        "formatted": "₹ 199"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "01 May 2012"
+    },
+    {
+      "rank": 21,
       "previousRank": 10,
-      "rankChange": -21,
+      "rankChange": -11,
+      "isNew": false,
+      "appleId": "6751417226",
+      "name": "Auto Scroller+ for Safari",
+      "developer": "Seiya.k",
+      "developerUrl": "https://apps.apple.com/in/developer/seiya-k/id383021944?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/a0/92/69a09268-3e8b-ba9e-7d3c-46019362c5fc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/auto-scroller-for-safari/id6751417226?uo=2",
+      "price": {
+        "amount": 49,
+        "currency": "INR",
+        "formatted": "₹ 49"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "28 August 2025"
+    },
+    {
+      "rank": 22,
+      "previousRank": 11,
+      "rankChange": -11,
+      "isNew": false,
+      "appleId": "6751397514",
+      "name": "PDF Scanner - Easy Scan PDF",
+      "developer": "Tsz Chung Chau",
+      "developerUrl": "https://apps.apple.com/in/developer/tsz-chung-chau/id1827813256?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/39/72/1b/39721b5f-39f2-3e39-07f9-eb328069770a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/pdf-scanner-easy-scan-pdf/id6751397514?uo=2",
+      "price": {
+        "amount": 29,
+        "currency": "INR",
+        "formatted": "₹ 29"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "24 August 2025"
+    },
+    {
+      "rank": 23,
+      "previousRank": 12,
+      "rankChange": -11,
+      "isNew": false,
+      "appleId": "6738342400",
+      "name": "Tampermonkey",
+      "developer": "Jan Biniok",
+      "developerUrl": "https://apps.apple.com/in/developer/jan-biniok/id1482490088?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/9e/84/739e845c-3970-0174-ffef-75ec375a6706/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/tampermonkey/id6738342400?uo=2",
+      "price": {
+        "amount": 299,
+        "currency": "INR",
+        "formatted": "₹ 299"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "18 November 2024"
+    },
+    {
+      "rank": 24,
+      "previousRank": 13,
+      "rankChange": -11,
+      "isNew": false,
+      "appleId": "775737172",
+      "name": "iA Writer: Focused Writing",
+      "developer": "Information Architects AG",
+      "developerUrl": "https://apps.apple.com/in/developer/information-architects-ag/id775737175?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/26/15/3f/26153f0e-e7bb-0e54-5693-ee598eb0ef8b/Writer-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/ia-writer-focused-writing/id775737172?uo=2",
+      "price": {
+        "amount": 1999,
+        "currency": "INR",
+        "formatted": "₹ 1,999"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "18 December 2013"
+    },
+    {
+      "rank": 25,
+      "previousRank": 14,
+      "rankChange": -11,
+      "isNew": false,
+      "appleId": "6848924434",
+      "name": "Saddlepoint: Reminders & Notes",
+      "developer": "Venkata Bhojanapalli",
+      "developerUrl": "https://apps.apple.com/in/developer/venkata-bhojanapalli/id6848924436?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/aa/54/7f/aa547f3a-f51d-68b4-627d-f0f2f8965a97/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/saddlepoint-reminders-notes/id6848924434?uo=2",
+      "price": {
+        "amount": 149,
+        "currency": "INR",
+        "formatted": "₹ 149"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "22 December 2026"
+    },
+    {
+      "rank": 26,
+      "previousRank": 15,
+      "rankChange": -11,
+      "isNew": false,
+      "appleId": "6762390417",
+      "name": "Script Glide Teleprompter",
+      "developer": "Fable Labs",
+      "developerUrl": "https://apps.apple.com/in/developer/fable-labs/id1894017848?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/e6/34/00e6349d-1f9d-897a-5d29-14b4df0d4a19/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/script-glide-teleprompter/id6762390417?uo=2",
+      "price": {
+        "amount": 199,
+        "currency": "INR",
+        "formatted": "₹ 199"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "21 April 2026"
+    },
+    {
+      "rank": 27,
+      "previousRank": 17,
+      "rankChange": -10,
+      "isNew": false,
+      "appleId": "6842799429",
+      "name": "Tirja Bhoobani",
+      "developer": "Shreos Roychowdhury",
+      "developerUrl": "https://apps.apple.com/in/developer/shreos-roychowdhury/id6834450706?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4b/f6/d9/4bf6d931-e3e7-11aa-b4ca-6f52d1ac4c4c/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/tirja-bhoobani/id6842799429?uo=2",
+      "price": {
+        "amount": 99,
+        "currency": "INR",
+        "formatted": "₹ 99"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "11 December 2026"
+    },
+    {
+      "rank": 28,
+      "previousRank": 18,
+      "rankChange": -10,
+      "isNew": false,
+      "appleId": "1639687057",
+      "name": "Galactic: Web Browser for TV",
+      "developer": "Luigi Mazzeo",
+      "developerUrl": "https://apps.apple.com/in/developer/luigi-mazzeo/id1526107726?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/77/37/4677374f-e9bf-b48f-8ffe-f7694386736e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/galactic-web-browser-for-tv/id1639687057?uo=2",
+      "price": {
+        "amount": 199,
+        "currency": "INR",
+        "formatted": "₹ 199"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "16 June 2023"
+    },
+    {
+      "rank": 29,
+      "previousRank": 19,
+      "rankChange": -10,
+      "isNew": false,
+      "appleId": "6840882056",
+      "name": "Zombie Survival: Habit Tracker",
+      "developer": "Raj Mehta",
+      "developerUrl": "https://apps.apple.com/in/developer/raj-mehta/id6827870440?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/8d/ab/948dab91-9596-5f71-a575-037d02a6ce48/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/zombie-survival-habit-tracker/id6840882056?uo=2",
+      "price": {
+        "amount": 199,
+        "currency": "INR",
+        "formatted": "₹ 199"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "18 December 2026"
+    },
+    {
+      "rank": 30,
+      "previousRank": 20,
+      "rankChange": -10,
+      "isNew": false,
+      "appleId": "290339294",
+      "name": "Pointer Remote for PowerPoint and Keynote",
+      "developer": "Zentropy Software",
+      "developerUrl": "https://apps.apple.com/in/developer/zentropy-software/id289446244?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple71/v4/be/33/65/be336522-3ed2-a868-45e0-64cce8aea6ac/pr_source.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/pointer-remote-for-powerpoint-and-keynote/id290339294?uo=2",
+      "price": {
+        "amount": 99,
+        "currency": "INR",
+        "formatted": "₹ 99"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "02 February 2019"
+    },
+    {
+      "rank": 31,
+      "previousRank": 21,
+      "rankChange": -10,
+      "isNew": false,
+      "appleId": "6740916724",
+      "name": "Quick Search Pro-For Browser",
+      "developer": "昆 李",
+      "developerUrl": "https://apps.apple.com/in/developer/%E6%98%86-%E6%9D%8E/id1480980920?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/48/c2/3c/48c23c9f-3e32-5731-fa84-789fc5bab6a0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/quick-search-pro-for-browser/id6740916724?uo=2",
+      "price": {
+        "amount": 9,
+        "currency": "INR",
+        "formatted": "₹ 9"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "04 February 2025"
+    },
+    {
+      "rank": 32,
+      "previousRank": 22,
+      "rankChange": -10,
+      "isNew": false,
+      "appleId": "6825166311",
+      "name": "Foreweek: Weekly Planner",
+      "developer": "Rahul Chowdhury",
+      "developerUrl": "https://apps.apple.com/in/developer/rahul-chowdhury/id1866110132?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a8/96/dc/a896dc1c-0c39-2687-29c4-570f469355c6/ForeweekIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/foreweek-weekly-planner/id6825166311?uo=2",
+      "price": {
+        "amount": 299,
+        "currency": "INR",
+        "formatted": "₹ 299"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "28 October 2026"
+    },
+    {
+      "rank": 33,
+      "previousRank": 23,
+      "rankChange": -10,
+      "isNew": false,
+      "appleId": "6759173372",
+      "name": "Ai Assistant for open claw",
+      "developer": "DIGITALSTALK PRIVATE LIMITED",
+      "developerUrl": "https://apps.apple.com/in/developer/digitalstalk-private-limited/id1519420254?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/df/38/1c/df381c97-e995-30bd-7d05-c4c9e1e4286c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/ai-assistant-for-open-claw/id6759173372?uo=2",
+      "price": {
+        "amount": 599,
+        "currency": "INR",
+        "formatted": "₹ 599"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "20 February 2026"
+    },
+    {
+      "rank": 34,
+      "previousRank": 24,
+      "rankChange": -10,
+      "isNew": false,
+      "appleId": "6796707156",
+      "name": "Typebell – Typewriter Notes",
+      "developer": "Sensonet",
+      "developerUrl": "https://apps.apple.com/in/developer/sensonet/id793745582?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/55/73/d1/5573d17a-d67d-b6b7-5226-e0f4d9fc5c91/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/typebell-typewriter-notes/id6796707156?uo=2",
+      "price": {
+        "amount": 399,
+        "currency": "INR",
+        "formatted": "₹ 399"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "14 August 2026"
+    },
+    {
+      "rank": 35,
+      "previousRank": 25,
+      "rankChange": -10,
+      "isNew": false,
+      "appleId": "6477729206",
+      "name": "PipingData",
+      "developer": "ELM-web",
+      "developerUrl": "https://apps.apple.com/in/developer/elm-web/id1460558731?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/f9/2d/c4f92d3b-30d8-748a-5573-cba5bb16c7ad/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/pipingdata/id6477729206?uo=2",
+      "price": {
+        "amount": 799,
+        "currency": "INR",
+        "formatted": "₹ 799"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "25 February 2024"
+    },
+    {
+      "rank": 36,
+      "previousRank": 26,
+      "rankChange": -10,
+      "isNew": false,
+      "appleId": "1491473755",
+      "name": "Notehot - notes&voice text",
+      "developer": "Play Era",
+      "developerUrl": "https://apps.apple.com/in/developer/play-era/id1491473754?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/07/82/2c/07822c52-3263-52e6-c5a8-b711be1f613d/AppIcon-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/notehot-notes-voice-text/id1491473755?uo=2",
+      "price": {
+        "amount": 9,
+        "currency": "INR",
+        "formatted": "₹ 9"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "17 December 2019"
+    },
+    {
+      "rank": 37,
+      "previousRank": 27,
+      "rankChange": -10,
+      "isNew": false,
+      "appleId": "6451469297",
+      "name": "DeArrow for YouTube",
+      "developer": "Ajay Ramachandran",
+      "developerUrl": "https://apps.apple.com/in/developer/ajay-ramachandran/id1573461919?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/af/75/d9af755f-c056-f8ce-3a4b-77cbed62ca22/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/dearrow-for-youtube/id6451469297?uo=2",
+      "price": {
+        "amount": 199,
+        "currency": "INR",
+        "formatted": "₹ 199"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "20 July 2023"
+    },
+    {
+      "rank": 38,
+      "previousRank": 28,
+      "rankChange": -10,
+      "isNew": false,
+      "appleId": "6759538450",
+      "name": "LandArea Measure App",
+      "developer": "AHMAD ALMHASNEH",
+      "developerUrl": "https://apps.apple.com/in/developer/ahmad-almhasneh/id1860029379?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8b/fd/b3/8bfdb3be-8fd2-f6fd-baee-e48f580cf8a1/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/landarea-measure-app/id6759538450?uo=2",
+      "price": {
+        "amount": 29,
+        "currency": "INR",
+        "formatted": "₹ 29"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "24 February 2026"
+    },
+    {
+      "rank": 39,
+      "previousRank": 29,
+      "rankChange": -10,
+      "isNew": false,
+      "appleId": "1035689743",
+      "name": "BusyCal: Calendar & Tasks",
+      "developer": "Busy Apps FZE",
+      "developerUrl": "https://apps.apple.com/in/developer/busy-apps-fze/id409966805?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/55/02/02/55020281-6d9b-5291-8fa0-39c867efdb35/BusyCal-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/busycal-calendar-tasks/id1035689743?uo=2",
+      "price": {
+        "amount": 999,
+        "currency": "INR",
+        "formatted": "₹ 999"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "21 June 2016"
+    },
+    {
+      "rank": 40,
+      "previousRank": 31,
+      "rankChange": -9,
       "isNew": false,
       "appleId": "1470214600",
       "name": "2Do: To Do List & Task Manager",
@@ -706,9 +904,9 @@
       "releaseDate": "06 September 2026"
     },
     {
-      "rank": 32,
-      "previousRank": 11,
-      "rankChange": -21,
+      "rank": 41,
+      "previousRank": 32,
+      "rankChange": -9,
       "isNew": false,
       "appleId": "777310222",
       "name": "GoodReader PDF Editor & Viewer",
@@ -728,9 +926,9 @@
       "releaseDate": "07 May 2014"
     },
     {
-      "rank": 33,
-      "previousRank": 12,
-      "rankChange": -21,
+      "rank": 42,
+      "previousRank": 33,
+      "rankChange": -9,
       "isNew": false,
       "appleId": "6503428826",
       "name": "10000 Hours - Skill Tracker",
@@ -750,9 +948,9 @@
       "releaseDate": "14 June 2024"
     },
     {
-      "rank": 34,
-      "previousRank": 14,
-      "rankChange": -20,
+      "rank": 43,
+      "previousRank": 34,
+      "rankChange": -9,
       "isNew": false,
       "appleId": "1641084877",
       "name": "List Habits",
@@ -772,9 +970,9 @@
       "releaseDate": "25 August 2022"
     },
     {
-      "rank": 35,
-      "previousRank": 13,
-      "rankChange": -22,
+      "rank": 44,
+      "previousRank": 35,
+      "rankChange": -9,
       "isNew": false,
       "appleId": "1194813074",
       "name": "aWallet Cloud Password Manager",
@@ -794,9 +992,9 @@
       "releaseDate": "24 January 2017"
     },
     {
-      "rank": 36,
-      "previousRank": 15,
-      "rankChange": -21,
+      "rank": 45,
+      "previousRank": 36,
+      "rankChange": -9,
       "isNew": false,
       "appleId": "648978819",
       "name": "Writing Challenge",
@@ -816,9 +1014,9 @@
       "releaseDate": "20 May 2013"
     },
     {
-      "rank": 37,
-      "previousRank": 16,
-      "rankChange": -21,
+      "rank": 46,
+      "previousRank": 37,
+      "rankChange": -9,
       "isNew": false,
       "appleId": "1639868071",
       "name": "CRUMB",
@@ -838,9 +1036,9 @@
       "releaseDate": "15 August 2022"
     },
     {
-      "rank": 38,
-      "previousRank": 19,
-      "rankChange": -19,
+      "rank": 47,
+      "previousRank": 38,
+      "rankChange": -9,
       "isNew": false,
       "appleId": "1664229037",
       "name": "Watch Browser",
@@ -860,9 +1058,9 @@
       "releaseDate": "12 January 2023"
     },
     {
-      "rank": 39,
-      "previousRank": 17,
-      "rankChange": -22,
+      "rank": 48,
+      "previousRank": 39,
+      "rankChange": -9,
       "isNew": false,
       "appleId": "6761165330",
       "name": "Soulo: Multi-Search Browser",
@@ -882,9 +1080,9 @@
       "releaseDate": "30 March 2026"
     },
     {
-      "rank": 40,
-      "previousRank": 21,
-      "rankChange": -19,
+      "rank": 49,
+      "previousRank": 40,
+      "rankChange": -9,
       "isNew": false,
       "appleId": "6831160679",
       "name": "Infinite Translation: Offline",
@@ -904,9 +1102,9 @@
       "releaseDate": "09 November 2026"
     },
     {
-      "rank": 41,
-      "previousRank": 22,
-      "rankChange": -19,
+      "rank": 50,
+      "previousRank": 41,
+      "rankChange": -9,
       "isNew": false,
       "appleId": "6826537449",
       "name": "Spril: AI Notes & Journal",
@@ -926,9 +1124,9 @@
       "releaseDate": "19 December 2026"
     },
     {
-      "rank": 42,
-      "previousRank": 23,
-      "rankChange": -19,
+      "rank": 51,
+      "previousRank": 42,
+      "rankChange": -9,
       "isNew": false,
       "appleId": "6760871472",
       "name": "PNG to EBOOK",
@@ -948,9 +1146,9 @@
       "releaseDate": "23 March 2026"
     },
     {
-      "rank": 43,
-      "previousRank": 25,
-      "rankChange": -18,
+      "rank": 52,
+      "previousRank": 43,
+      "rankChange": -9,
       "isNew": false,
       "appleId": "1637438059",
       "name": "UnTrap for YouTube",
@@ -970,229 +1168,9 @@
       "releaseDate": "08 August 2022"
     },
     {
-      "rank": 44,
-      "previousRank": 27,
-      "rankChange": -17,
-      "isNew": false,
-      "appleId": "623690732",
-      "name": "Calzy",
-      "developer": "Raja Vijayaraman",
-      "developerUrl": "https://apps.apple.com/in/developer/raja-vijayaraman/id562575890?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/39/21/4f/39214f82-76a0-92bc-f33e-21b5c8c07d3e/calzy_v9-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/calzy/id623690732?uo=2",
-      "price": {
-        "amount": 95,
-        "currency": "INR",
-        "formatted": "₹ 95"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "18 April 2013"
-    },
-    {
-      "rank": 45,
-      "previousRank": 28,
-      "rankChange": -17,
-      "isNew": false,
-      "appleId": "6826478625",
-      "name": "Pocket Mac Lab",
-      "developer": "Declann Tan",
-      "developerUrl": "https://apps.apple.com/in/developer/declann-tan/id6820676118?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/14/93/98/1493989c-1f3b-74f1-c06e-0139d9a2ef75/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/pocket-mac-lab/id6826478625?uo=2",
-      "price": {
-        "amount": 599,
-        "currency": "INR",
-        "formatted": "₹ 599"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "01 November 2026"
-    },
-    {
-      "rank": 46,
-      "previousRank": 29,
-      "rankChange": -17,
-      "isNew": false,
-      "appleId": "505904421",
-      "name": "AirDisk Pro: Photo Transfer",
-      "developer": "Felix Yew",
-      "developerUrl": "https://apps.apple.com/in/developer/felix-yew/id505904424?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/c3/5e/29c35e2e-b0b9-e59c-34d7-fcc241f80075/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/airdisk-pro-photo-transfer/id505904421?uo=2",
-      "price": {
-        "amount": 199,
-        "currency": "INR",
-        "formatted": "₹ 199"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "04 March 2012"
-    },
-    {
-      "rank": 47,
-      "previousRank": 31,
-      "rankChange": -16,
-      "isNew": false,
-      "appleId": "1489470545",
-      "name": "iFacialMocap",
-      "developer": "DevelopW LLC",
-      "developerUrl": "https://apps.apple.com/in/developer/developw-llc/id1489470544?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3a/e8/a5/3ae8a5ff-b268-b600-300e-93d093a92873/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/ifacialmocap/id1489470545?uo=2",
-      "price": {
-        "amount": 799,
-        "currency": "INR",
-        "formatted": "₹ 799"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "13 January 2020"
-    },
-    {
-      "rank": 48,
-      "previousRank": 32,
-      "rankChange": -16,
-      "isNew": false,
-      "appleId": "1470799776",
-      "name": "DRC - Diamond Rate Calc",
-      "developer": "Shah Deep Shrenik",
-      "developerUrl": "https://apps.apple.com/in/developer/shah-deep-shrenik/id1470730424?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1e/4f/63/1e4f635d-66cf-c750-9ff6-3e1620956911/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/drc-diamond-rate-calc/id1470799776?uo=2",
-      "price": {
-        "amount": 699,
-        "currency": "INR",
-        "formatted": "₹ 699"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "02 July 2019"
-    },
-    {
-      "rank": 49,
-      "previousRank": 35,
-      "rankChange": -14,
-      "isNew": false,
-      "appleId": "1269010857",
-      "name": "Magic Call Pro: AI Voices",
-      "developer": "Roxwin Vietnam Technologies Company Limited",
-      "developerUrl": "https://apps.apple.com/in/developer/roxwin-vietnam-technologies-company-limited/id1077249023?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e7/b1/d4/e7b1d45b-5271-845e-ff48-e9706748fd8c/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/magic-call-pro-ai-voices/id1269010857?uo=2",
-      "price": {
-        "amount": 299,
-        "currency": "INR",
-        "formatted": "₹ 299"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "31 August 2017"
-    },
-    {
-      "rank": 50,
-      "previousRank": 36,
-      "rankChange": -14,
-      "isNew": false,
-      "appleId": "970221138",
-      "name": "Daily Achievements with 3 Wins",
-      "developer": "Funn Media, LLC",
-      "developerUrl": "https://apps.apple.com/in/developer/funn-media-llc/id646811578?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/22/34/b42234f4-afbd-ec5f-f748-b317bf5312e5/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/daily-achievements-with-3-wins/id970221138?uo=2",
-      "price": {
-        "amount": 99,
-        "currency": "INR",
-        "formatted": "₹ 99"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "09 January 2016"
-    },
-    {
-      "rank": 51,
-      "previousRank": 37,
-      "rankChange": -14,
-      "isNew": false,
-      "appleId": "471257090",
-      "name": "Guest List Organizer Pro",
-      "developer": "Olha Ievenko",
-      "developerUrl": "https://apps.apple.com/in/developer/olha-ievenko/id1816692277?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/0b/38/09/0b380930-4021-6f40-eae7-5c8d82ace730/AppIcon-0-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-7.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/guest-list-organizer-pro/id471257090?uo=2",
-      "price": {
-        "amount": 499,
-        "currency": "INR",
-        "formatted": "₹ 499"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "12 October 2011"
-    },
-    {
-      "rank": 52,
-      "previousRank": 38,
-      "rankChange": -14,
-      "isNew": false,
-      "appleId": "6841278732",
-      "name": "Shorts Blocker: Reels & Feed",
-      "developer": "Trach Huynh",
-      "developerUrl": "https://apps.apple.com/in/developer/trach-huynh/id6822375118?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a4/e9/2a/a4e92a01-160b-3326-f507-c7adfd65e662/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/shorts-blocker-reels-feed/id6841278732?uo=2",
-      "price": {
-        "amount": 299,
-        "currency": "INR",
-        "formatted": "₹ 299"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "06 December 2026"
-    },
-    {
       "rank": 53,
-      "previousRank": 39,
-      "rankChange": -14,
-      "isNew": false,
-      "appleId": "1546685508",
-      "name": "Plotline Screenwriting Tool",
-      "developer": "Pei Tzu Chang",
-      "developerUrl": "https://apps.apple.com/in/developer/pei-tzu-chang/id1543346678?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/9c/91/17/9c91174e-b575-c5ca-5be1-d3d6c8f83d29/AppIcon-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/plotline-screenwriting-tool/id1546685508?uo=2",
-      "price": {
-        "amount": 199,
-        "currency": "INR",
-        "formatted": "₹ 199"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "30 December 2020"
-    },
-    {
-      "rank": 54,
-      "previousRank": 51,
-      "rankChange": -3,
+      "previousRank": 54,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "466388978",
       "name": "My Contacts Backup Pro",
@@ -1212,9 +1190,9 @@
       "releaseDate": "03 October 2011"
     },
     {
-      "rank": 55,
-      "previousRank": 52,
-      "rankChange": -3,
+      "rank": 54,
+      "previousRank": 55,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "311349103",
       "name": "Tips & Tricks Pro - for iPhone",
@@ -1234,9 +1212,9 @@
       "releaseDate": "11 May 2009"
     },
     {
-      "rank": 56,
-      "previousRank": 53,
-      "rankChange": -3,
+      "rank": 55,
+      "previousRank": 56,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "680169170",
       "name": "Contact Cleaner & Merge",
@@ -1256,9 +1234,31 @@
       "releaseDate": "31 July 2013"
     },
     {
+      "rank": 56,
+      "previousRank": 48,
+      "rankChange": -8,
+      "isNew": false,
+      "appleId": "1470799776",
+      "name": "DRC - Diamond Rate Calc",
+      "developer": "Shah Deep Shrenik",
+      "developerUrl": "https://apps.apple.com/in/developer/shah-deep-shrenik/id1470730424?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1e/4f/63/1e4f635d-66cf-c750-9ff6-3e1620956911/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/drc-diamond-rate-calc/id1470799776?uo=2",
+      "price": {
+        "amount": 699,
+        "currency": "INR",
+        "formatted": "₹ 699"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "02 July 2019"
+    },
+    {
       "rank": 57,
-      "previousRank": 54,
-      "rankChange": -3,
+      "previousRank": 57,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "647233948",
       "name": "Week Agenda Ultimate",
@@ -1279,8 +1279,30 @@
     },
     {
       "rank": 58,
-      "previousRank": 55,
-      "rankChange": -3,
+      "previousRank": 44,
+      "rankChange": -14,
+      "isNew": false,
+      "appleId": "623690732",
+      "name": "Calzy",
+      "developer": "Raja Vijayaraman",
+      "developerUrl": "https://apps.apple.com/in/developer/raja-vijayaraman/id562575890?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/39/21/4f/39214f82-76a0-92bc-f33e-21b5c8c07d3e/calzy_v9-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/calzy/id623690732?uo=2",
+      "price": {
+        "amount": 95,
+        "currency": "INR",
+        "formatted": "₹ 95"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "18 April 2013"
+    },
+    {
+      "rank": 59,
+      "previousRank": 58,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "903019028",
       "name": "Keyplan 3D - Home design",
@@ -1300,9 +1322,9 @@
       "releaseDate": "09 October 2014"
     },
     {
-      "rank": 59,
-      "previousRank": 56,
-      "rankChange": -3,
+      "rank": 60,
+      "previousRank": 59,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "568266312",
       "name": "Password Manager-",
@@ -1322,9 +1344,9 @@
       "releaseDate": "07 August 2013"
     },
     {
-      "rank": 60,
-      "previousRank": 57,
-      "rankChange": -3,
+      "rank": 61,
+      "previousRank": 60,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "336683524",
       "name": "iFiles",
@@ -1344,9 +1366,9 @@
       "releaseDate": "05 December 2009"
     },
     {
-      "rank": 61,
-      "previousRank": 58,
-      "rankChange": -3,
+      "rank": 62,
+      "previousRank": 61,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "531198828",
       "name": "Amerigo - File Manager",
@@ -1366,9 +1388,9 @@
       "releaseDate": "15 June 2012"
     },
     {
-      "rank": 62,
-      "previousRank": 59,
-      "rankChange": -3,
+      "rank": 63,
+      "previousRank": 62,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "659672658",
       "name": "Morning — Weather, To-Do, News",
@@ -1388,9 +1410,9 @@
       "releaseDate": "17 June 2013"
     },
     {
-      "rank": 63,
-      "previousRank": 60,
-      "rankChange": -3,
+      "rank": 64,
+      "previousRank": 63,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1328806990",
       "name": "Bear Focus Timer: Work & Study",
@@ -1410,9 +1432,9 @@
       "releaseDate": "12 January 2018"
     },
     {
-      "rank": 64,
-      "previousRank": 61,
-      "rankChange": -3,
+      "rank": 65,
+      "previousRank": 64,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1587368490",
       "name": "Construction Calculator A1 Pro",
@@ -1432,9 +1454,9 @@
       "releaseDate": "02 October 2021"
     },
     {
-      "rank": 65,
-      "previousRank": 62,
-      "rankChange": -3,
+      "rank": 66,
+      "previousRank": 65,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "560750783",
       "name": "Amount - Unit Converter",
@@ -1454,9 +1476,9 @@
       "releaseDate": "18 September 2012"
     },
     {
-      "rank": 66,
-      "previousRank": 63,
-      "rankChange": -3,
+      "rank": 67,
+      "previousRank": 66,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "740660941",
       "name": "3D Animated Emoji PRO + Emoticons - SMS,MMS,WhatsApp Smileys Animoticons Stickers",
@@ -1476,9 +1498,9 @@
       "releaseDate": "15 November 2013"
     },
     {
-      "rank": 67,
-      "previousRank": 64,
-      "rankChange": -3,
+      "rank": 68,
+      "previousRank": 67,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1324977953",
       "name": "OneCalc+ All-in-one Calculator",
@@ -1498,9 +1520,9 @@
       "releaseDate": "21 February 2018"
     },
     {
-      "rank": 68,
-      "previousRank": 65,
-      "rankChange": -3,
+      "rank": 69,
+      "previousRank": 68,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "953426154",
       "name": "Be Focused Pro- Pomodoro Timer",
@@ -1520,9 +1542,9 @@
       "releaseDate": "27 January 2015"
     },
     {
-      "rank": 69,
-      "previousRank": 66,
-      "rankChange": -3,
+      "rank": 70,
+      "previousRank": 69,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1085978097",
       "name": "Pythonista 3",
@@ -1542,9 +1564,9 @@
       "releaseDate": "13 June 2016"
     },
     {
-      "rank": 70,
-      "previousRank": 67,
-      "rankChange": -3,
+      "rank": 71,
+      "previousRank": 70,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "513188658",
       "name": "Polaris Office Mobile",
@@ -1564,9 +1586,9 @@
       "releaseDate": "16 April 2012"
     },
     {
-      "rank": 71,
-      "previousRank": 68,
-      "rankChange": -3,
+      "rank": 72,
+      "previousRank": 71,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "625477515",
       "name": "Fast Flash -Browser and Player",
@@ -1586,9 +1608,9 @@
       "releaseDate": "29 March 2013"
     },
     {
-      "rank": 72,
-      "previousRank": 69,
-      "rankChange": -3,
+      "rank": 73,
+      "previousRank": 72,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "787863350",
       "name": "Zoiper Premium voip soft phone",
@@ -1608,9 +1630,9 @@
       "releaseDate": "06 January 2014"
     },
     {
-      "rank": 73,
-      "previousRank": 71,
-      "rankChange": -2,
+      "rank": 74,
+      "previousRank": 73,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "314192799",
       "name": "Acrobits: VoIP SIP Softphone",
@@ -1630,9 +1652,9 @@
       "releaseDate": "01 July 2009"
     },
     {
-      "rank": 74,
-      "previousRank": 72,
-      "rankChange": -2,
+      "rank": 75,
+      "previousRank": 74,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "313005710",
       "name": "Documents Pro",
@@ -1652,9 +1674,9 @@
       "releaseDate": "30 April 2009"
     },
     {
-      "rank": 75,
-      "previousRank": 73,
-      "rankChange": -2,
+      "rank": 76,
+      "previousRank": 75,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "455190486",
       "name": "oneSafe password manager",
@@ -1674,9 +1696,9 @@
       "releaseDate": "12 October 2011"
     },
     {
-      "rank": 76,
-      "previousRank": 74,
-      "rankChange": -2,
+      "rank": 77,
+      "previousRank": 76,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1030156203",
       "name": "Purify: Block Ads and Tracking",
@@ -1696,9 +1718,9 @@
       "releaseDate": "16 September 2015"
     },
     {
-      "rank": 77,
-      "previousRank": 75,
-      "rankChange": -2,
+      "rank": 78,
+      "previousRank": 77,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1582453698",
       "name": "Wallipop Walls",
@@ -1718,9 +1740,9 @@
       "releaseDate": "26 August 2021"
     },
     {
-      "rank": 78,
-      "previousRank": 76,
-      "rankChange": -2,
+      "rank": 79,
+      "previousRank": 78,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "591840203",
       "name": "CARROT To-Do",
@@ -1740,9 +1762,9 @@
       "releaseDate": "22 January 2013"
     },
     {
-      "rank": 79,
-      "previousRank": 77,
-      "rankChange": -2,
+      "rank": 80,
+      "previousRank": 79,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "301656026",
       "name": "Print n Share",
@@ -1762,8 +1784,30 @@
       "releaseDate": "12 January 2009"
     },
     {
-      "rank": 80,
-      "previousRank": 78,
+      "rank": 81,
+      "previousRank": 46,
+      "rankChange": -35,
+      "isNew": false,
+      "appleId": "505904421",
+      "name": "AirDisk Pro: Photo Transfer",
+      "developer": "Felix Yew",
+      "developerUrl": "https://apps.apple.com/in/developer/felix-yew/id505904424?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/35/dc/80/35dc80ea-4a36-6957-a088-2ea78f6c18ef/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/airdisk-pro-photo-transfer/id505904421?uo=2",
+      "price": {
+        "amount": 199,
+        "currency": "INR",
+        "formatted": "₹ 199"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "04 March 2012"
+    },
+    {
+      "rank": 82,
+      "previousRank": 80,
       "rankChange": -2,
       "isNew": false,
       "appleId": "1633174714",
@@ -1784,31 +1828,9 @@
       "releaseDate": "16 August 2022"
     },
     {
-      "rank": 81,
-      "previousRank": 79,
-      "rankChange": -2,
-      "isNew": false,
-      "appleId": "972387337",
-      "name": "Scrivener",
-      "developer": "Literature & Latte",
-      "developerUrl": "https://apps.apple.com/in/developer/literature-latte/id418889514?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cf/31/72/cf3172e3-d090-62ed-5ca3-46e438936bf8/Scrivener-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/scrivener/id972387337?uo=2",
-      "price": {
-        "amount": 2499,
-        "currency": "INR",
-        "formatted": "₹ 2,499"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "20 July 2016"
-    },
-    {
-      "rank": 82,
-      "previousRank": 80,
-      "rankChange": -2,
+      "rank": 83,
+      "previousRank": 82,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "794829634",
       "name": "DownloadMate - Music, Video, File Downloader & Manager",
@@ -1828,9 +1850,9 @@
       "releaseDate": "04 March 2014"
     },
     {
-      "rank": 83,
-      "previousRank": 81,
-      "rankChange": -2,
+      "rank": 84,
+      "previousRank": 83,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "582793399",
       "name": "Rocket Video Cast",
@@ -1850,9 +1872,9 @@
       "releaseDate": "19 December 2012"
     },
     {
-      "rank": 84,
-      "previousRank": 82,
-      "rankChange": -2,
+      "rank": 85,
+      "previousRank": 84,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "952813813",
       "name": "oneSafe+ password manager",
@@ -1872,9 +1894,9 @@
       "releaseDate": "02 February 2017"
     },
     {
-      "rank": 85,
-      "previousRank": 83,
-      "rankChange": -2,
+      "rank": 86,
+      "previousRank": 85,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "785120026",
       "name": "SafeInCloud 1",
@@ -1894,9 +1916,9 @@
       "releaseDate": "15 January 2014"
     },
     {
-      "rank": 86,
-      "previousRank": 84,
-      "rankChange": -2,
+      "rank": 87,
+      "previousRank": 86,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "796959534",
       "name": "Nintype",
@@ -1916,31 +1938,9 @@
       "releaseDate": "18 February 2014"
     },
     {
-      "rank": 87,
-      "previousRank": 85,
-      "rankChange": -2,
-      "isNew": false,
-      "appleId": "6480082872",
-      "name": "Dumbify",
-      "developer": "AB Apps Inc.",
-      "developerUrl": "https://apps.apple.com/in/developer/ab-apps-inc/id1738125989?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e1/7e/4f/e17e4f8e-9c47-e2ef-d27a-001f18ac8760/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/dumbify/id6480082872?uo=2",
-      "price": {
-        "amount": 499,
-        "currency": "INR",
-        "formatted": "₹ 499"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "02 April 2024"
-    },
-    {
       "rank": 88,
-      "previousRank": 86,
-      "rankChange": -2,
+      "previousRank": 88,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "506632088",
       "name": "Orderly Check Lists",
@@ -1964,6 +1964,28 @@
       "previousRank": 87,
       "rankChange": -2,
       "isNew": false,
+      "appleId": "6480082872",
+      "name": "Dumbify",
+      "developer": "AB Apps Inc.",
+      "developerUrl": "https://apps.apple.com/in/developer/ab-apps-inc/id1738125989?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e1/7e/4f/e17e4f8e-9c47-e2ef-d27a-001f18ac8760/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/in/app/dumbify/id6480082872?uo=2",
+      "price": {
+        "amount": 499,
+        "currency": "INR",
+        "formatted": "₹ 499"
+      },
+      "primaryCategory": {
+        "id": "6007",
+        "name": "Productivity"
+      },
+      "releaseDate": "02 April 2024"
+    },
+    {
+      "rank": 90,
+      "previousRank": 89,
+      "rankChange": -1,
+      "isNew": false,
       "appleId": "686378579",
       "name": "Contacts Sync Pro",
       "developer": "Playa Apps",
@@ -1982,9 +2004,9 @@
       "releaseDate": "15 August 2013"
     },
     {
-      "rank": 90,
-      "previousRank": 88,
-      "rankChange": -2,
+      "rank": 91,
+      "previousRank": 90,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "927944141",
       "name": "Alfred Remote",
@@ -2004,9 +2026,9 @@
       "releaseDate": "28 January 2015"
     },
     {
-      "rank": 91,
-      "previousRank": 89,
-      "rankChange": -2,
+      "rank": 92,
+      "previousRank": 91,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1201419241",
       "name": "Bullet Journal Companion",
@@ -2026,8 +2048,8 @@
       "releaseDate": "23 February 2017"
     },
     {
-      "rank": 92,
-      "previousRank": 91,
+      "rank": 93,
+      "previousRank": 92,
       "rankChange": -1,
       "isNew": false,
       "appleId": "378174507",
@@ -2048,8 +2070,8 @@
       "releaseDate": "24 June 2010"
     },
     {
-      "rank": 93,
-      "previousRank": 92,
+      "rank": 94,
+      "previousRank": 93,
       "rankChange": -1,
       "isNew": false,
       "appleId": "325962257",
@@ -2070,9 +2092,9 @@
       "releaseDate": "13 August 2009"
     },
     {
-      "rank": 94,
-      "previousRank": 90,
-      "rankChange": -4,
+      "rank": 95,
+      "previousRank": 94,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "541109232",
       "name": "Occasions 3 - Reminders",
@@ -2092,9 +2114,9 @@
       "releaseDate": "06 March 2013"
     },
     {
-      "rank": 95,
-      "previousRank": 93,
-      "rankChange": -2,
+      "rank": 96,
+      "previousRank": 95,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "480102733",
       "name": "Awesome Calendar",
@@ -2114,9 +2136,9 @@
       "releaseDate": "17 November 2011"
     },
     {
-      "rank": 96,
-      "previousRank": 94,
-      "rankChange": -2,
+      "rank": 97,
+      "previousRank": 96,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1438243180",
       "name": "Dark Reader for Safari",
@@ -2136,31 +2158,9 @@
       "releaseDate": "10 October 2018"
     },
     {
-      "rank": 97,
-      "previousRank": 50,
-      "rankChange": -47,
-      "isNew": false,
-      "appleId": "415038787",
-      "name": "Photo Measures",
-      "developer": "Cubent",
-      "developerUrl": "https://apps.apple.com/in/developer/cubent/id1385727984?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/be/5d/4cbe5d74-bb0a-4c86-9f60-e67d345b1144/AppIcon-1x_U007emarketing-0-9-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/in/app/photo-measures/id415038787?uo=2",
-      "price": {
-        "amount": 699,
-        "currency": "INR",
-        "formatted": "₹ 699"
-      },
-      "primaryCategory": {
-        "id": "6007",
-        "name": "Productivity"
-      },
-      "releaseDate": "19 January 2011"
-    },
-    {
       "rank": 98,
-      "previousRank": 95,
-      "rankChange": -3,
+      "previousRank": 98,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "410824816",
       "name": "Password Manager iPassSafe .",
@@ -2181,8 +2181,8 @@
     },
     {
       "rank": 99,
-      "previousRank": 96,
-      "rankChange": -3,
+      "previousRank": 99,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "400899317",
       "name": "Meeting Planner by timeanddate",
@@ -2203,8 +2203,8 @@
     },
     {
       "rank": 100,
-      "previousRank": 97,
-      "rankChange": -3,
+      "previousRank": 100,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "369859228",
       "name": "Tips & Tricks Pro - for iPad",
