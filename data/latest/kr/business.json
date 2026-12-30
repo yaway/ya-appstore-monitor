@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "snapshotDate": "2026-12-29",
-  "collectedAt": "2026-12-29T07:58:46.749Z",
-  "sourceUpdatedAt": "2026-12-28T23:58:45-07:00",
+  "snapshotDate": "2026-12-30",
+  "collectedAt": "2026-12-30T07:45:01.004Z",
+  "sourceUpdatedAt": "2026-12-29T23:45:00-07:00",
   "source": "Apple iTunes RSS",
   "sourceUrl": "https://itunes.apple.com/kr/rss/toppaidapplications/limit=100/genre=6000/json",
   "chartType": "paid",
@@ -17,11 +17,11 @@
     "name": "商务"
   },
   "requestedLimit": 100,
-  "expectedCount": 98,
-  "actualCount": 98,
+  "expectedCount": 99,
+  "actualCount": 99,
   "status": "complete",
   "issues": [],
-  "previousSnapshotDate": "2026-12-28",
+  "previousSnapshotDate": "2026-12-29",
   "apps": [
     {
       "rank": 1,
@@ -69,52 +69,8 @@
     },
     {
       "rank": 3,
-      "previousRank": 12,
-      "rankChange": 9,
-      "isNew": false,
-      "appleId": "522627917",
-      "name": "FTPManager Pro",
-      "developer": "Skyjos Co., Ltd.",
-      "developerUrl": "https://apps.apple.com/kr/developer/skyjos-co-ltd/id499470116?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/2f/4c/b72f4cd6-da7a-e8ff-7f0b-6d8323343831/FTPManagerAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/kr/app/ftpmanager-pro/id522627917?uo=2",
-      "price": {
-        "amount": 4400,
-        "currency": "KRW",
-        "formatted": "￦4,400"
-      },
-      "primaryCategory": {
-        "id": "6000",
-        "name": "비즈니스"
-      },
-      "releaseDate": "2012.05.03"
-    },
-    {
-      "rank": 4,
-      "previousRank": 3,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "6800326263",
-      "name": "원격 데스크톱: itssle Link",
-      "developer": "SnapWorks Lab",
-      "developerUrl": "https://apps.apple.com/kr/developer/snapworks-lab/id1885406324?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/59/0c/89/590c894e-cb51-852e-8eb1-07986854d4c2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/kr/app/%EC%9B%90%EA%B2%A9-%EB%8D%B0%EC%8A%A4%ED%81%AC%ED%86%B1-itssle-link/id6800326263?uo=2",
-      "price": {
-        "amount": 9900,
-        "currency": "KRW",
-        "formatted": "￦9,900"
-      },
-      "primaryCategory": {
-        "id": "6000",
-        "name": "비즈니스"
-      },
-      "releaseDate": "2026.09.23"
-    },
-    {
-      "rank": 5,
-      "previousRank": 4,
-      "rankChange": -1,
+      "previousRank": 5,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "867478383",
       "name": "Gamma Calculator Pro",
@@ -134,9 +90,53 @@
       "releaseDate": "2014.05.05"
     },
     {
+      "rank": 4,
+      "previousRank": 4,
+      "rankChange": 0,
+      "isNew": false,
+      "appleId": "6800326263",
+      "name": "원격 데스크톱: itssle Link",
+      "developer": "SnapWorks Lab",
+      "developerUrl": "https://apps.apple.com/kr/developer/snapworks-lab/id1885406324?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/ac/8e/41ac8ea9-9129-47ee-e03b-1d160cea37da/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/kr/app/%EC%9B%90%EA%B2%A9-%EB%8D%B0%EC%8A%A4%ED%81%AC%ED%86%B1-itssle-link/id6800326263?uo=2",
+      "price": {
+        "amount": 9900,
+        "currency": "KRW",
+        "formatted": "￦9,900"
+      },
+      "primaryCategory": {
+        "id": "6000",
+        "name": "비즈니스"
+      },
+      "releaseDate": "2026.09.23"
+    },
+    {
+      "rank": 5,
+      "previousRank": 3,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "522627917",
+      "name": "FTPManager Pro",
+      "developer": "Skyjos Co., Ltd.",
+      "developerUrl": "https://apps.apple.com/kr/developer/skyjos-co-ltd/id499470116?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/2f/4c/b72f4cd6-da7a-e8ff-7f0b-6d8323343831/FTPManagerAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/kr/app/ftpmanager-pro/id522627917?uo=2",
+      "price": {
+        "amount": 4400,
+        "currency": "KRW",
+        "formatted": "￦4,400"
+      },
+      "primaryCategory": {
+        "id": "6000",
+        "name": "비즈니스"
+      },
+      "releaseDate": "2012.05.03"
+    },
+    {
       "rank": 6,
-      "previousRank": 5,
-      "rankChange": -1,
+      "previousRank": 6,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1525128168",
       "name": "VDS 바로콘블루매니저 주차차단기 관리자 앱",
@@ -157,8 +157,8 @@
     },
     {
       "rank": 7,
-      "previousRank": 6,
-      "rankChange": -1,
+      "previousRank": 7,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "342548956",
       "name": "TurboScan",
@@ -179,30 +179,8 @@
     },
     {
       "rank": 8,
-      "previousRank": 7,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "936694037",
-      "name": "Voice Recorder : 오디오 녹음",
-      "developer": "LiveBird Technologies Private Limited",
-      "developerUrl": "https://apps.apple.com/kr/developer/livebird-technologies-private-limited/id551521372?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d8/a0/fd/d8a0fd82-ba6e-5bd2-cf47-19ddf5e0c466/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/kr/app/voice-recorder-%EC%98%A4%EB%94%94%EC%98%A4-%EB%85%B9%EC%9D%8C/id936694037?uo=2",
-      "price": {
-        "amount": 6600,
-        "currency": "KRW",
-        "formatted": "￦6,600"
-      },
-      "primaryCategory": {
-        "id": "6000",
-        "name": "비즈니스"
-      },
-      "releaseDate": "2014.11.20"
-    },
-    {
-      "rank": 9,
       "previousRank": 9,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "341991991",
       "name": "WorldCard Mobile (한국어 버전)",
@@ -222,9 +200,9 @@
       "releaseDate": "2009.12.07"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "previousRank": 10,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "892393815",
       "name": "어썸 보이스 레코더 - AVR PRO",
@@ -244,9 +222,9 @@
       "releaseDate": "2014.07.05"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "previousRank": 11,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "307868751",
       "name": "JotNot 스캐너 앱 프로",
@@ -266,8 +244,8 @@
       "releaseDate": "2009.03.26"
     },
     {
-      "rank": 12,
-      "previousRank": 13,
+      "rank": 11,
+      "previousRank": 12,
       "rankChange": 1,
       "isNew": false,
       "appleId": "288362053",
@@ -288,9 +266,31 @@
       "releaseDate": "2019.02.12"
     },
     {
+      "rank": 12,
+      "previousRank": 14,
+      "rankChange": 2,
+      "isNew": false,
+      "appleId": "295798315",
+      "name": "서류",
+      "developer": "Savy Soda Pty Ltd",
+      "developerUrl": "https://apps.apple.com/kr/developer/savy-soda-pty-ltd/id295726257?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e9/2c/b5/e92cb53a-11e3-4716-e436-28d75bbb4861/DocumentsPlusAppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/kr/app/%EC%84%9C%EB%A5%98/id295798315?uo=2",
+      "price": {
+        "amount": 7700,
+        "currency": "KRW",
+        "formatted": "￦7,700"
+      },
+      "primaryCategory": {
+        "id": "6000",
+        "name": "비즈니스"
+      },
+      "releaseDate": "2008.11.20"
+    },
+    {
       "rank": 13,
-      "previousRank": 8,
-      "rankChange": -5,
+      "previousRank": 13,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6541753681",
       "name": "바로 녹음 - 세상에 없던 가장 빠른 애플워치 녹음기",
@@ -311,30 +311,8 @@
     },
     {
       "rank": 14,
-      "previousRank": 14,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "295798315",
-      "name": "서류",
-      "developer": "Savy Soda Pty Ltd",
-      "developerUrl": "https://apps.apple.com/kr/developer/savy-soda-pty-ltd/id295726257?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e9/2c/b5/e92cb53a-11e3-4716-e436-28d75bbb4861/DocumentsPlusAppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/kr/app/%EC%84%9C%EB%A5%98/id295798315?uo=2",
-      "price": {
-        "amount": 7700,
-        "currency": "KRW",
-        "formatted": "￦7,700"
-      },
-      "primaryCategory": {
-        "id": "6000",
-        "name": "비즈니스"
-      },
-      "releaseDate": "2008.11.20"
-    },
-    {
-      "rank": 15,
       "previousRank": 15,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "338550388",
       "name": "Audio Memos",
@@ -354,9 +332,9 @@
       "releaseDate": "2009.11.25"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "previousRank": 16,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "401818935",
       "name": "Genius Scan Enterprise - PDF",
@@ -376,9 +354,9 @@
       "releaseDate": "2010.12.15"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "previousRank": 17,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "347345474",
       "name": "명함스캐너 Business Card Reader Pro",
@@ -398,9 +376,9 @@
       "releaseDate": "2009.12.23"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "previousRank": 18,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1135811739",
       "name": "FAX APP: 모바일팩스, 보내기문서",
@@ -420,9 +398,9 @@
       "releaseDate": "2016.09.01"
     },
     {
-      "rank": 19,
+      "rank": 18,
       "previousRank": 19,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "946930094",
       "name": "FineReader Pro: PDF Scanner",
@@ -442,9 +420,9 @@
       "releaseDate": "2015.01.07"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "previousRank": 20,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "379262343",
       "name": "SA Contacts",
@@ -464,9 +442,9 @@
       "releaseDate": "2010.07.01"
     },
     {
-      "rank": 21,
+      "rank": 20,
       "previousRank": 21,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "285877935",
       "name": "QuickVoice2Text Email (PRO Recorder)",
@@ -486,9 +464,9 @@
       "releaseDate": "2019.01.31"
     },
     {
-      "rank": 22,
+      "rank": 21,
       "previousRank": 22,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "333211045",
       "name": "WorldCard Mobile",
@@ -508,9 +486,9 @@
       "releaseDate": "2009.11.02"
     },
     {
-      "rank": 23,
+      "rank": 22,
       "previousRank": 23,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "412366083",
       "name": "CameraVision",
@@ -530,9 +508,9 @@
       "releaseDate": "2011.01.03"
     },
     {
-      "rank": 24,
+      "rank": 23,
       "previousRank": 24,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "425341262",
       "name": "FTP Client Pro",
@@ -552,9 +530,9 @@
       "releaseDate": "2011.03.17"
     },
     {
-      "rank": 25,
+      "rank": 24,
       "previousRank": 25,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "284981670",
       "name": "Mocha VNC",
@@ -574,9 +552,9 @@
       "releaseDate": "2019.02.11"
     },
     {
-      "rank": 26,
+      "rank": 25,
       "previousRank": 26,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "428974099",
       "name": "Mail+ for Outlook",
@@ -596,9 +574,9 @@
       "releaseDate": "2011.04.18"
     },
     {
-      "rank": 27,
+      "rank": 26,
       "previousRank": 27,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "373045717",
       "name": "Voice Recorder HD",
@@ -618,9 +596,9 @@
       "releaseDate": "2010.05.27"
     },
     {
-      "rank": 28,
+      "rank": 27,
       "previousRank": 28,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "699434089",
       "name": "QuickPlan - Project Gantt Plan",
@@ -640,9 +618,9 @@
       "releaseDate": "2013.10.20"
     },
     {
-      "rank": 29,
+      "rank": 28,
       "previousRank": 29,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1522298956",
       "name": "VDS 바로콘블루 주차장 자동입차 앱",
@@ -662,9 +640,9 @@
       "releaseDate": "2020.07.16"
     },
     {
-      "rank": 30,
+      "rank": 29,
       "previousRank": 30,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "310425060",
       "name": "WiFi HD - Instant Hard Drive SMB Network Server Share",
@@ -684,9 +662,9 @@
       "releaseDate": "2009.04.02"
     },
     {
-      "rank": 31,
+      "rank": 30,
       "previousRank": 31,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "301097580",
       "name": "Vibration",
@@ -706,9 +684,9 @@
       "releaseDate": "2009.01.12"
     },
     {
-      "rank": 32,
+      "rank": 31,
       "previousRank": 32,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1119117405",
       "name": "SketchCut PRO",
@@ -728,9 +706,9 @@
       "releaseDate": "2016.06.14"
     },
     {
-      "rank": 33,
+      "rank": 32,
       "previousRank": 33,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "423213182",
       "name": "inShort",
@@ -748,6 +726,28 @@
         "name": "비즈니스"
       },
       "releaseDate": "2011.03.08"
+    },
+    {
+      "rank": 33,
+      "previousRank": 8,
+      "rankChange": -25,
+      "isNew": false,
+      "appleId": "936694037",
+      "name": "Voice Recorder : 오디오 녹음",
+      "developer": "LiveBird Technologies Private Limited",
+      "developerUrl": "https://apps.apple.com/kr/developer/livebird-technologies-private-limited/id551521372?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d8/a0/fd/d8a0fd82-ba6e-5bd2-cf47-19ddf5e0c466/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/kr/app/voice-recorder-%EC%98%A4%EB%94%94%EC%98%A4-%EB%85%B9%EC%9D%8C/id936694037?uo=2",
+      "price": {
+        "amount": 6600,
+        "currency": "KRW",
+        "formatted": "￦6,600"
+      },
+      "primaryCategory": {
+        "id": "6000",
+        "name": "비즈니스"
+      },
+      "releaseDate": "2014.11.20"
     },
     {
       "rank": 34,
@@ -1499,30 +1499,8 @@
     },
     {
       "rank": 68,
-      "previousRank": 68,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "854618029",
-      "name": "FileBrowser Professional",
-      "developer": "Stratospherix Ltd",
-      "developerUrl": "https://apps.apple.com/kr/developer/stratospherix-ltd/id323133606?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/36/1c/89/361c8959-9aff-ba92-1c43-5410e8b8cef5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/kr/app/filebrowser-professional/id854618029?uo=2",
-      "price": {
-        "amount": 25000,
-        "currency": "KRW",
-        "formatted": "￦25,000"
-      },
-      "primaryCategory": {
-        "id": "6000",
-        "name": "비즈니스"
-      },
-      "releaseDate": "2014.04.17"
-    },
-    {
-      "rank": 69,
       "previousRank": 69,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "530058716",
       "name": "BusinessCardDesigner - PDF, AirPrint와 이메일 기능을 갖춘 비즈니스 카드 메이커, 크리에이터, 에디터, 템플릿, 디자인",
@@ -1542,9 +1520,9 @@
       "releaseDate": "2012.06.01"
     },
     {
-      "rank": 70,
+      "rank": 69,
       "previousRank": 70,
-      "rankChange": 0,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "284941506",
       "name": "aSubnet",
@@ -1562,6 +1540,28 @@
         "name": "비즈니스"
       },
       "releaseDate": "2019.02.01"
+    },
+    {
+      "rank": 70,
+      "previousRank": 68,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "854618029",
+      "name": "FileBrowser Professional",
+      "developer": "Stratospherix Ltd",
+      "developerUrl": "https://apps.apple.com/kr/developer/stratospherix-ltd/id323133606?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/36/1c/89/361c8959-9aff-ba92-1c43-5410e8b8cef5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/kr/app/filebrowser-professional/id854618029?uo=2",
+      "price": {
+        "amount": 25000,
+        "currency": "KRW",
+        "formatted": "￦25,000"
+      },
+      "primaryCategory": {
+        "id": "6000",
+        "name": "비즈니스"
+      },
+      "releaseDate": "2014.04.17"
     },
     {
       "rank": 71,
@@ -1836,7 +1836,7 @@
       "name": "Inkflow Plus 비주얼 노트",
       "developer": "Qrayon, LLC",
       "developerUrl": "https://apps.apple.com/kr/developer/qrayon-llc/id354980265?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/49/52/0f/49520fcc-2330-269d-4e99-3c95efe55eb0/AppIcon-Plus-0-0-1x_U007emarketing-0-5-0-85-220.png/100x100bb.png",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ba/37/75/ba3775e7-36d4-ba57-8ce0-2aa356d83f39/AppIcon-Plus-0-0-1x_U007emarketing-0-5-0-85-220.png/100x100bb.png",
       "storeUrl": "https://apps.apple.com/kr/app/inkflow-plus-%EB%B9%84%EC%A3%BC%EC%96%BC-%EB%85%B8%ED%8A%B8/id550062698?uo=2",
       "price": {
         "amount": 33000,
@@ -2049,8 +2049,8 @@
     },
     {
       "rank": 93,
-      "previousRank": 94,
-      "rankChange": 1,
+      "previousRank": 93,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "377193830",
       "name": "eProjector",
@@ -2071,8 +2071,8 @@
     },
     {
       "rank": 94,
-      "previousRank": 95,
-      "rankChange": 1,
+      "previousRank": 94,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "353431586",
       "name": "BizXpenseTracker",
@@ -2093,8 +2093,8 @@
     },
     {
       "rank": 95,
-      "previousRank": 96,
-      "rankChange": 1,
+      "previousRank": 95,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "288013812",
       "name": "TimeScroller - timezone helper",
@@ -2115,8 +2115,8 @@
     },
     {
       "rank": 96,
-      "previousRank": 97,
-      "rankChange": 1,
+      "previousRank": 96,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1088678259",
       "name": "RawCodeScan",
@@ -2137,8 +2137,8 @@
     },
     {
       "rank": 97,
-      "previousRank": 98,
-      "rankChange": 1,
+      "previousRank": 97,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "916273338",
       "name": "Mp3 Recorder Pro: Notes,Memos",
@@ -2159,14 +2159,14 @@
     },
     {
       "rank": 98,
-      "previousRank": 99,
-      "rankChange": 1,
+      "previousRank": 98,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1452061743",
       "name": "OpenDocument Reader Pro",
       "developer": "Stefl und Taschauer OG",
       "developerUrl": "https://apps.apple.com/kr/developer/stefl-und-taschauer-og/id1452061742?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/6b/24/416b24fd-e358-31d2-170b-37778ce2ec73/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/2e/ad/7f2ead25-f945-1adf-935f-6e3a7087e690/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
       "storeUrl": "https://apps.apple.com/kr/app/opendocument-reader-pro/id1452061743?uo=2",
       "price": {
         "amount": 22000,
@@ -2178,6 +2178,28 @@
         "name": "비즈니스"
       },
       "releaseDate": "2019.02.15"
+    },
+    {
+      "rank": 99,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "884189563",
+      "name": "ScanWritr Pro",
+      "developer": "Vanaia LLC",
+      "developerUrl": "https://apps.apple.com/kr/developer/vanaia-llc/id641480807?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/36/89/c8/3689c8ce-7b0c-976a-d457-c76f7c557ee0/AppIconPro-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/kr/app/scanwritr-pro/id884189563?uo=2",
+      "price": {
+        "amount": 6600,
+        "currency": "KRW",
+        "formatted": "￦6,600"
+      },
+      "primaryCategory": {
+        "id": "6000",
+        "name": "비즈니스"
+      },
+      "releaseDate": "2014.06.08"
     }
   ]
 }
