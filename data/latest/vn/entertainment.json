@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "snapshotDate": "2026-12-30",
-  "collectedAt": "2026-12-30T07:45:21.458Z",
-  "sourceUpdatedAt": "2026-12-29T23:45:20-07:00",
+  "snapshotDate": "2026-12-31",
+  "collectedAt": "2026-12-31T07:48:22.850Z",
+  "sourceUpdatedAt": "2026-12-30T23:48:22-07:00",
   "source": "Apple iTunes RSS",
   "sourceUrl": "https://itunes.apple.com/vn/rss/toppaidapplications/limit=100/genre=6016/json",
   "chartType": "paid",
@@ -17,11 +17,11 @@
     "name": "娱乐"
   },
   "requestedLimit": 100,
-  "expectedCount": 100,
-  "actualCount": 100,
+  "expectedCount": 99,
+  "actualCount": 99,
   "status": "complete",
   "issues": [],
-  "previousSnapshotDate": "2026-12-29",
+  "previousSnapshotDate": "2026-12-30",
   "apps": [
     {
       "rank": 1,
@@ -47,8 +47,30 @@
     },
     {
       "rank": 2,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6852412829",
+      "name": "Nowhere Train",
+      "developer": "Merisa Hasen",
+      "developerUrl": "https://apps.apple.com/vn/developer/merisa-hasen/id6852412981?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f5/5b/e9/f55be983-263b-a73d-d8b4-7bdded3b1161/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/vn/app/nowhere-train/id6852412829?uo=2",
+      "price": {
+        "amount": 29000,
+        "currency": "VND",
+        "formatted": "29.000đ"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "29 December 2026"
+    },
+    {
+      "rank": 3,
       "previousRank": 2,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6842351318",
       "name": "Defilade",
@@ -68,9 +90,75 @@
       "releaseDate": "19 December 2026"
     },
     {
-      "rank": 3,
-      "previousRank": 6,
-      "rankChange": 3,
+      "rank": 4,
+      "previousRank": 100,
+      "rankChange": 96,
+      "isNew": false,
+      "appleId": "6757948828",
+      "name": "Feed and Grow: FISH 2026",
+      "developer": "磊 罗",
+      "developerUrl": "https://apps.apple.com/vn/developer/%E7%A3%8A-%E7%BD%97/id1608670712?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b8/b6/d4/b8b6d44e-ec0d-fa1d-6ce1-35f87b90ebd7/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/vn/app/feed-and-grow-fish-2026/id6757948828?uo=2",
+      "price": {
+        "amount": 99000,
+        "currency": "VND",
+        "formatted": "99.000đ"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "04 March 2026"
+    },
+    {
+      "rank": 5,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "529881343",
+      "name": "Tarot of Trees",
+      "developer": "The Fool's Dog, LLC",
+      "developerUrl": "https://apps.apple.com/vn/developer/the-fools-dog-llc/id520181595?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/5b/49/12/5b491283-061a-e77a-5ac9-3a04b53907f9/AppIconTT-0-0-1x_U007emarketing-0-0-0-6-85-220.jpeg/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/vn/app/tarot-of-trees/id529881343?uo=2",
+      "price": {
+        "amount": 99000,
+        "currency": "VND",
+        "formatted": "99.000đ"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "06 June 2012"
+    },
+    {
+      "rank": 6,
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "6852348881",
+      "name": "Dirt Town!",
+      "developer": "Selina Sevirre",
+      "developerUrl": "https://apps.apple.com/vn/developer/selina-sevirre/id6847488903?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/93/90/4e/93904ef9-b7c7-fa7c-5576-7a4e47afd846/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/vn/app/dirt-town/id6852348881?uo=2",
+      "price": {
+        "amount": 99000,
+        "currency": "VND",
+        "formatted": "99.000đ"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "29 December 2026"
+    },
+    {
+      "rank": 7,
+      "previousRank": 3,
+      "rankChange": -4,
       "isNew": false,
       "appleId": "6816896250",
       "name": "Tiny Computers",
@@ -90,9 +178,9 @@
       "releaseDate": "23 October 2026"
     },
     {
-      "rank": 4,
-      "previousRank": 69,
-      "rankChange": 65,
+      "rank": 8,
+      "previousRank": 4,
+      "rankChange": -4,
       "isNew": false,
       "appleId": "6840866819",
       "name": "Beer Tap: Fill Up",
@@ -112,32 +200,10 @@
       "releaseDate": "05 December 2026"
     },
     {
-      "rank": 5,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
-      "appleId": "6762309864",
-      "name": "Watch Audio Player",
-      "developer": "Ashkan Zanjani",
-      "developerUrl": "https://apps.apple.com/vn/developer/ashkan-zanjani/id1501855480?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/fd/95/9cfd95e8-e63c-9183-2959-370706d37ab8/AppIcon-0-0-1x_U007ephone-0-1-P3-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/vn/app/watch-audio-player/id6762309864?uo=2",
-      "price": {
-        "amount": 29000,
-        "currency": "VND",
-        "formatted": "29.000đ"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "16 April 2026"
-    },
-    {
-      "rank": 6,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
+      "rank": 9,
+      "previousRank": 6,
+      "rankChange": -3,
+      "isNew": false,
       "appleId": "6838253292",
       "name": "Drink the Ocean!",
       "developer": "Laker Roams",
@@ -156,10 +222,32 @@
       "releaseDate": "25 November 2026"
     },
     {
-      "rank": 7,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
+      "rank": 10,
+      "previousRank": 5,
+      "rankChange": -5,
+      "isNew": false,
+      "appleId": "6762309864",
+      "name": "Watch Audio Player",
+      "developer": "Ashkan Zanjani",
+      "developerUrl": "https://apps.apple.com/vn/developer/ashkan-zanjani/id1501855480?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/5f/9f/8d5f9f7b-9bd8-7316-b23a-1e9f90e52c90/AppIcon-0-0-1x_U007ephone-0-1-P3-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/vn/app/watch-audio-player/id6762309864?uo=2",
+      "price": {
+        "amount": 29000,
+        "currency": "VND",
+        "formatted": "29.000đ"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "16 April 2026"
+    },
+    {
+      "rank": 11,
+      "previousRank": 7,
+      "rankChange": -4,
+      "isNew": false,
       "appleId": "6836308120",
       "name": "Lost Bitcoin",
       "developer": "Denis Grove",
@@ -178,10 +266,10 @@
       "releaseDate": "07 December 2026"
     },
     {
-      "rank": 8,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
+      "rank": 12,
+      "previousRank": 8,
+      "rankChange": -4,
+      "isNew": false,
       "appleId": "6840914221",
       "name": "Every Last Grain!",
       "developer": "Zaner Geste",
@@ -200,9 +288,9 @@
       "releaseDate": "01 December 2026"
     },
     {
-      "rank": 9,
-      "previousRank": 3,
-      "rankChange": -6,
+      "rank": 13,
+      "previousRank": 9,
+      "rankChange": -4,
       "isNew": false,
       "appleId": "1375311035",
       "name": "Don't catch Cats",
@@ -222,9 +310,9 @@
       "releaseDate": "23 April 2018"
     },
     {
-      "rank": 10,
-      "previousRank": 4,
-      "rankChange": -6,
+      "rank": 14,
+      "previousRank": 10,
+      "rankChange": -4,
       "isNew": false,
       "appleId": "301387274",
       "name": "Pocket God",
@@ -244,9 +332,9 @@
       "releaseDate": "09 January 2009"
     },
     {
-      "rank": 11,
-      "previousRank": 5,
-      "rankChange": -6,
+      "rank": 15,
+      "previousRank": 11,
+      "rankChange": -4,
       "isNew": false,
       "appleId": "6839571330",
       "name": "Moon Sweepers!",
@@ -266,75 +354,9 @@
       "releaseDate": "06 December 2026"
     },
     {
-      "rank": 12,
-      "previousRank": 7,
-      "rankChange": -5,
-      "isNew": false,
-      "appleId": "1371140984",
-      "name": "Living Worlds - Mark Ferrari",
-      "developer": "Pixfabrik",
-      "developerUrl": "https://apps.apple.com/vn/developer/pixfabrik/id1371140983?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/b0/04/94/b00494d8-4bc5-7496-9a56-ad2157044519/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/vn/app/living-worlds-mark-ferrari/id1371140984?uo=2",
-      "price": {
-        "amount": 59000,
-        "currency": "VND",
-        "formatted": "59.000đ"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "01 February 2019"
-    },
-    {
-      "rank": 13,
-      "previousRank": 8,
-      "rankChange": -5,
-      "isNew": false,
-      "appleId": "6830231836",
-      "name": "Tortuga Player",
-      "developer": "Edvard Wikhall",
-      "developerUrl": "https://apps.apple.com/vn/developer/edvard-wikhall/id1847830664?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4b/b6/ea/4bb6ea1c-cfcd-1dee-bdbd-4d86e5f510c1/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/vn/app/tortuga-player/id6830231836?uo=2",
-      "price": {
-        "amount": 119000,
-        "currency": "VND",
-        "formatted": "119.000đ"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "06 November 2026"
-    },
-    {
-      "rank": 14,
-      "previousRank": 9,
-      "rankChange": -5,
-      "isNew": false,
-      "appleId": "6845463976",
-      "name": "Put Out The Sun!",
-      "developer": "Pavel Nikolaevich Ivanchenko",
-      "developerUrl": "https://apps.apple.com/vn/developer/pavel-nikolaevich-ivanchenko/id6828791960?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/ed/25/f9ed25fb-5518-71dd-845a-d5d112d5a0b1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/vn/app/put-out-the-sun/id6845463976?uo=2",
-      "price": {
-        "amount": 99000,
-        "currency": "VND",
-        "formatted": "99.000đ"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "11 December 2026"
-    },
-    {
-      "rank": 15,
+      "rank": 16,
       "previousRank": 15,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "395680819",
       "name": "AVPlayer",
@@ -354,9 +376,9 @@
       "releaseDate": "15 November 2010"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "previousRank": 16,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1116905928",
       "name": "nPlayer",
@@ -376,9 +398,9 @@
       "releaseDate": "20 July 2016"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "previousRank": 17,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6740471827",
       "name": "Classic Maze Game for Watch",
@@ -398,9 +420,9 @@
       "releaseDate": "13 January 2025"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "previousRank": 18,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "344784375",
       "name": "OPlayer - video player",
@@ -420,9 +442,9 @@
       "releaseDate": "14 January 2010"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "previousRank": 19,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6737512463",
       "name": "怦然心动的瞬间-轻科幻真人互动恋爱影游",
@@ -442,9 +464,9 @@
       "releaseDate": "09 February 2025"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "previousRank": 20,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "486222633",
       "name": "JRemote",
@@ -464,9 +486,9 @@
       "releaseDate": "21 December 2011"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "previousRank": 21,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "539397400",
       "name": "nPlayer Plus",
@@ -486,9 +508,9 @@
       "releaseDate": "23 July 2012"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "previousRank": 22,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1610582431",
       "name": "CardChoice: Random Picker",
@@ -508,9 +530,9 @@
       "releaseDate": "19 February 2022"
     },
     {
-      "rank": 23,
+      "rank": 24,
       "previousRank": 23,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6498623389",
       "name": "Folium",
@@ -528,28 +550,6 @@
         "name": "Entertainment"
       },
       "releaseDate": "31 May 2024"
-    },
-    {
-      "rank": 24,
-      "previousRank": 24,
-      "rankChange": 0,
-      "isNew": false,
-      "appleId": "6740051873",
-      "name": "Classic Number Games for Watch",
-      "developer": "泳诗 陈",
-      "developerUrl": "https://apps.apple.com/vn/developer/%E6%B3%B3%E8%AF%97-%E9%99%88/id1548283802?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/96/bb/63/96bb63a0-c2e0-6a29-082b-f9cff32615dd/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/vn/app/classic-number-games-for-watch/id6740051873?uo=2",
-      "price": {
-        "amount": 5000,
-        "currency": "VND",
-        "formatted": "5.000đ"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "03 January 2025"
     },
     {
       "rank": 25,
@@ -575,8 +575,30 @@
     },
     {
       "rank": 26,
+      "previousRank": 24,
+      "rankChange": -2,
+      "isNew": false,
+      "appleId": "6740051873",
+      "name": "Classic Number Games for Watch",
+      "developer": "泳诗 陈",
+      "developerUrl": "https://apps.apple.com/vn/developer/%E6%B3%B3%E8%AF%97-%E9%99%88/id1548283802?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/96/bb/63/96bb63a0-c2e0-6a29-082b-f9cff32615dd/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/vn/app/classic-number-games-for-watch/id6740051873?uo=2",
+      "price": {
+        "amount": 5000,
+        "currency": "VND",
+        "formatted": "5.000đ"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "03 January 2025"
+    },
+    {
+      "rank": 27,
       "previousRank": 26,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "670717375",
       "name": "Youtify + for Spotify Premium",
@@ -596,9 +618,9 @@
       "releaseDate": "25 July 2013"
     },
     {
-      "rank": 27,
+      "rank": 28,
       "previousRank": 27,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6742443951",
       "name": "完蛋！我被美女包围了！房间里的心跳",
@@ -618,9 +640,9 @@
       "releaseDate": "29 April 2025"
     },
     {
-      "rank": 28,
+      "rank": 29,
       "previousRank": 28,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "410031728",
       "name": "VLC Streamer Pro",
@@ -640,9 +662,9 @@
       "releaseDate": "21 December 2010"
     },
     {
-      "rank": 29,
+      "rank": 30,
       "previousRank": 29,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1065311870",
       "name": "VRPlayer Pro : 2D 3D 360°Video",
@@ -662,9 +684,9 @@
       "releaseDate": "17 December 2015"
     },
     {
-      "rank": 30,
+      "rank": 31,
       "previousRank": 30,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "621561671",
       "name": "Oldify - Old Face App",
@@ -684,9 +706,9 @@
       "releaseDate": "22 May 2013"
     },
     {
-      "rank": 31,
+      "rank": 32,
       "previousRank": 31,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "507828762",
       "name": "Super Tank Battle - MobileArmy",
@@ -706,30 +728,30 @@
       "releaseDate": "10 May 2012"
     },
     {
-      "rank": 32,
-      "previousRank": 10,
-      "rankChange": -22,
+      "rank": 33,
+      "previousRank": 34,
+      "rankChange": 1,
       "isNew": false,
-      "appleId": "1316946736",
-      "name": "CITY REAL ESTATE TYCOON",
-      "developer": "Gansu Jidao Information Technology Co., Ltd.",
-      "developerUrl": "https://apps.apple.com/vn/developer/gansu-jidao-information-technology-co-ltd/id1165963315?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2f/0f/df/2f0fdff2-bcaa-f16c-9658-eea4438e4edd/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/vn/app/city-real-estate-tycoon/id1316946736?uo=2",
+      "appleId": "348124237",
+      "name": "Fish Fingers! 3D Interactive Aquarium",
+      "developer": "Useless Creations Pty Ltd",
+      "developerUrl": "https://apps.apple.com/vn/developer/useless-creations-pty-ltd/id290021485?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple6/v4/11/59/1e/11591eac-44d2-a6e0-1e9b-4383d57b0909/mzl.oevvrtwx.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/vn/app/fish-fingers-3d-interactive-aquarium/id348124237?uo=2",
       "price": {
-        "amount": 5000,
+        "amount": 29000,
         "currency": "VND",
-        "formatted": "5.000đ"
+        "formatted": "29.000đ"
       },
       "primaryCategory": {
         "id": "6016",
         "name": "Entertainment"
       },
-      "releaseDate": "15 February 2018"
+      "releaseDate": "22 January 2010"
     },
     {
-      "rank": 33,
-      "previousRank": 32,
+      "rank": 34,
+      "previousRank": 33,
       "rankChange": -1,
       "isNew": false,
       "appleId": "1520506334",
@@ -750,31 +772,9 @@
       "releaseDate": "02 July 2020"
     },
     {
-      "rank": 34,
-      "previousRank": 33,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "348124237",
-      "name": "Fish Fingers! 3D Interactive Aquarium",
-      "developer": "Useless Creations Pty Ltd",
-      "developerUrl": "https://apps.apple.com/vn/developer/useless-creations-pty-ltd/id290021485?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple6/v4/11/59/1e/11591eac-44d2-a6e0-1e9b-4383d57b0909/mzl.oevvrtwx.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/vn/app/fish-fingers-3d-interactive-aquarium/id348124237?uo=2",
-      "price": {
-        "amount": 29000,
-        "currency": "VND",
-        "formatted": "29.000đ"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "22 January 2010"
-    },
-    {
       "rank": 35,
-      "previousRank": 34,
-      "rankChange": -1,
+      "previousRank": 35,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6744356917",
       "name": "开局五个亿-超现实模拟经营真人互动影游",
@@ -795,8 +795,8 @@
     },
     {
       "rank": 36,
-      "previousRank": 35,
-      "rankChange": -1,
+      "previousRank": 36,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1317265106",
       "name": "Die With Me",
@@ -817,7 +817,29 @@
     },
     {
       "rank": 37,
-      "previousRank": 36,
+      "previousRank": 32,
+      "rankChange": -5,
+      "isNew": false,
+      "appleId": "1316946736",
+      "name": "CITY REAL ESTATE TYCOON",
+      "developer": "Gansu Jidao Information Technology Co., Ltd.",
+      "developerUrl": "https://apps.apple.com/vn/developer/gansu-jidao-information-technology-co-ltd/id1165963315?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2f/0f/df/2f0fdff2-bcaa-f16c-9658-eea4438e4edd/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/vn/app/city-real-estate-tycoon/id1316946736?uo=2",
+      "price": {
+        "amount": 5000,
+        "currency": "VND",
+        "formatted": "5.000đ"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "15 February 2018"
+    },
+    {
+      "rank": 38,
+      "previousRank": 37,
       "rankChange": -1,
       "isNew": false,
       "appleId": "6523429851",
@@ -838,8 +860,8 @@
       "releaseDate": "11 July 2024"
     },
     {
-      "rank": 38,
-      "previousRank": 37,
+      "rank": 39,
+      "previousRank": 38,
       "rankChange": -1,
       "isNew": false,
       "appleId": "320171764",
@@ -860,8 +882,8 @@
       "releaseDate": "09 July 2009"
     },
     {
-      "rank": 39,
-      "previousRank": 38,
+      "rank": 40,
+      "previousRank": 39,
       "rankChange": -1,
       "isNew": false,
       "appleId": "527611850",
@@ -882,8 +904,8 @@
       "releaseDate": "29 May 2012"
     },
     {
-      "rank": 40,
-      "previousRank": 39,
+      "rank": 41,
+      "previousRank": 40,
       "rankChange": -1,
       "isNew": false,
       "appleId": "6739980516",
@@ -904,8 +926,8 @@
       "releaseDate": "02 January 2025"
     },
     {
-      "rank": 41,
-      "previousRank": 40,
+      "rank": 42,
+      "previousRank": 41,
       "rankChange": -1,
       "isNew": false,
       "appleId": "6740203698",
@@ -926,8 +948,8 @@
       "releaseDate": "07 January 2025"
     },
     {
-      "rank": 42,
-      "previousRank": 41,
+      "rank": 43,
+      "previousRank": 42,
       "rankChange": -1,
       "isNew": false,
       "appleId": "294415285",
@@ -948,15 +970,15 @@
       "releaseDate": "09 November 2008"
     },
     {
-      "rank": 43,
-      "previousRank": 42,
+      "rank": 44,
+      "previousRank": 43,
       "rankChange": -1,
       "isNew": false,
       "appleId": "1497473331",
       "name": "iSTB",
       "developer": "Nihal Ahmed",
       "developerUrl": "https://apps.apple.com/vn/developer/nihal-ahmed/id1497473330?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9f/01/b8/9f01b8a9-b225-9569-ec7b-485c117957f3/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c3/c8/1d/c3c81d9e-26f6-d033-5e34-a6a8d9a936d0/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
       "storeUrl": "https://apps.apple.com/vn/app/istb/id1497473331?uo=2",
       "price": {
         "amount": 499000,
@@ -970,8 +992,8 @@
       "releaseDate": "14 February 2020"
     },
     {
-      "rank": 44,
-      "previousRank": 43,
+      "rank": 45,
+      "previousRank": 44,
       "rankChange": -1,
       "isNew": false,
       "appleId": "1522425038",
@@ -992,8 +1014,8 @@
       "releaseDate": "13 October 2020"
     },
     {
-      "rank": 45,
-      "previousRank": 44,
+      "rank": 46,
+      "previousRank": 45,
       "rankChange": -1,
       "isNew": false,
       "appleId": "6479896772",
@@ -1014,8 +1036,8 @@
       "releaseDate": "15 May 2024"
     },
     {
-      "rank": 46,
-      "previousRank": 45,
+      "rank": 47,
+      "previousRank": 46,
       "rankChange": -1,
       "isNew": false,
       "appleId": "730873197",
@@ -1036,31 +1058,9 @@
       "releaseDate": "27 November 2013"
     },
     {
-      "rank": 47,
-      "previousRank": 46,
-      "rankChange": -1,
-      "isNew": false,
-      "appleId": "493845493",
-      "name": "iComics",
-      "developer": "Timothy Oliver",
-      "developerUrl": "https://apps.apple.com/vn/developer/timothy-oliver/id6841555419?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/62/1f/99621f27-d0bc-e3b5-3b3a-8373d0d7954c/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/vn/app/icomics/id493845493?uo=2",
-      "price": {
-        "amount": 29000,
-        "currency": "VND",
-        "formatted": "29.000đ"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "25 September 2012"
-    },
-    {
       "rank": 48,
-      "previousRank": 47,
-      "rankChange": -1,
+      "previousRank": 48,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1294588923",
       "name": "Office Origami",
@@ -1081,8 +1081,8 @@
     },
     {
       "rank": 49,
-      "previousRank": 48,
-      "rankChange": -1,
+      "previousRank": 49,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "380090605",
       "name": "Let's create! Pottery HD",
@@ -1103,8 +1103,8 @@
     },
     {
       "rank": 50,
-      "previousRank": 49,
-      "rankChange": -1,
+      "previousRank": 50,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "484090401",
       "name": "Akinator VIP",
@@ -1125,8 +1125,8 @@
     },
     {
       "rank": 51,
-      "previousRank": 50,
-      "rankChange": -1,
+      "previousRank": 51,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "383010873",
       "name": "Cleverbot",
@@ -1147,8 +1147,8 @@
     },
     {
       "rank": 52,
-      "previousRank": 51,
-      "rankChange": -1,
+      "previousRank": 52,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "740191225",
       "name": "737 Flight Simulator",
@@ -1169,8 +1169,8 @@
     },
     {
       "rank": 53,
-      "previousRank": 52,
-      "rankChange": -1,
+      "previousRank": 53,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "415007304",
       "name": "Sexy Maria",
@@ -1191,8 +1191,8 @@
     },
     {
       "rank": 54,
-      "previousRank": 53,
-      "rankChange": -1,
+      "previousRank": 54,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "335862325",
       "name": "Blower",
@@ -1213,8 +1213,8 @@
     },
     {
       "rank": 55,
-      "previousRank": 54,
-      "rankChange": -1,
+      "previousRank": 55,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1671475521",
       "name": "DNA Transform!",
@@ -1257,8 +1257,8 @@
     },
     {
       "rank": 57,
-      "previousRank": 55,
-      "rankChange": -2,
+      "previousRank": 57,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "635717885",
       "name": "YACReader - Comic Reader",
@@ -1279,8 +1279,8 @@
     },
     {
       "rank": 58,
-      "previousRank": 57,
-      "rankChange": -1,
+      "previousRank": 58,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1438820350",
       "name": "Delivery From the Pain(No Ads)",
@@ -1301,30 +1301,8 @@
     },
     {
       "rank": 59,
-      "previousRank": 11,
-      "rankChange": -48,
-      "isNew": false,
-      "appleId": "434756152",
-      "name": "Nighty Night!",
-      "developer": "Fox and Sheep GmbH",
-      "developerUrl": "https://apps.apple.com/vn/developer/fox-and-sheep-gmbh/id666759463?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/a5/0b/c4a50b8d-5b83-65b4-512f-5939cfd884cb/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/vn/app/nighty-night/id434756152?uo=2",
-      "price": {
-        "amount": 119000,
-        "currency": "VND",
-        "formatted": "119.000đ"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "06 May 2011"
-    },
-    {
-      "rank": 60,
-      "previousRank": 58,
-      "rankChange": -2,
+      "previousRank": 60,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1050339928",
       "name": "Silk 2 – Generative Art",
@@ -1344,9 +1322,9 @@
       "releaseDate": "01 February 2016"
     },
     {
-      "rank": 61,
-      "previousRank": 59,
-      "rankChange": -2,
+      "rank": 60,
+      "previousRank": 61,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1012274888",
       "name": "Zen Brush 2",
@@ -1366,9 +1344,9 @@
       "releaseDate": "02 September 2015"
     },
     {
-      "rank": 62,
-      "previousRank": 60,
-      "rankChange": -2,
+      "rank": 61,
+      "previousRank": 62,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "383718755",
       "name": "Decide Now! Spin the Wheel",
@@ -1388,9 +1366,31 @@
       "releaseDate": "30 July 2010"
     },
     {
+      "rank": 62,
+      "previousRank": 59,
+      "rankChange": -3,
+      "isNew": false,
+      "appleId": "434756152",
+      "name": "Nighty Night!",
+      "developer": "Fox and Sheep GmbH",
+      "developerUrl": "https://apps.apple.com/vn/developer/fox-and-sheep-gmbh/id666759463?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/a5/0b/c4a50b8d-5b83-65b4-512f-5939cfd884cb/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/vn/app/nighty-night/id434756152?uo=2",
+      "price": {
+        "amount": 119000,
+        "currency": "VND",
+        "formatted": "119.000đ"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "06 May 2011"
+    },
+    {
       "rank": 63,
-      "previousRank": 61,
-      "rankChange": -2,
+      "previousRank": 63,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1609823657",
       "name": "Needle Shoot:Eagle eye master",
@@ -1411,8 +1411,8 @@
     },
     {
       "rank": 64,
-      "previousRank": 62,
-      "rankChange": -2,
+      "previousRank": 64,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "417373312",
       "name": "Talking Carl",
@@ -1433,8 +1433,8 @@
     },
     {
       "rank": 65,
-      "previousRank": 63,
-      "rankChange": -2,
+      "previousRank": 65,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "581983831",
       "name": "Beardify - Beard Photo Booth",
@@ -1455,8 +1455,8 @@
     },
     {
       "rank": 66,
-      "previousRank": 64,
-      "rankChange": -2,
+      "previousRank": 66,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "581258186",
       "name": "Hue Disco",
@@ -1477,8 +1477,8 @@
     },
     {
       "rank": 67,
-      "previousRank": 65,
-      "rankChange": -2,
+      "previousRank": 67,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "578230583",
       "name": "Magic Spider - My Pet Boris",
@@ -1499,8 +1499,8 @@
     },
     {
       "rank": 68,
-      "previousRank": 66,
-      "rankChange": -2,
+      "previousRank": 68,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "297244048",
       "name": "VLC Remote Pro!",
@@ -1521,8 +1521,8 @@
     },
     {
       "rank": 69,
-      "previousRank": 67,
-      "rankChange": -2,
+      "previousRank": 69,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6738272916",
       "name": "NetTV: Watch Global TV",
@@ -1543,8 +1543,8 @@
     },
     {
       "rank": 70,
-      "previousRank": 68,
-      "rankChange": -2,
+      "previousRank": 70,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "331480970",
       "name": "iForce",
@@ -1565,8 +1565,8 @@
     },
     {
       "rank": 71,
-      "previousRank": 70,
-      "rankChange": -1,
+      "previousRank": 71,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "932128168",
       "name": "Stick Nodes Pro - Animator",
@@ -1587,8 +1587,8 @@
     },
     {
       "rank": 72,
-      "previousRank": 71,
-      "rankChange": -1,
+      "previousRank": 72,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "480018989",
       "name": "Baldify - Go Bald",
@@ -1609,8 +1609,8 @@
     },
     {
       "rank": 73,
-      "previousRank": 72,
-      "rankChange": -1,
+      "previousRank": 73,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "683942610",
       "name": "My PlayHome Stores",
@@ -1631,8 +1631,8 @@
     },
     {
       "rank": 74,
-      "previousRank": 73,
-      "rankChange": -1,
+      "previousRank": 74,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "439628153",
       "name": "My PlayHome",
@@ -1653,8 +1653,8 @@
     },
     {
       "rank": 75,
-      "previousRank": 74,
-      "rankChange": -1,
+      "previousRank": 75,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "284288607",
       "name": "Bubbles",
@@ -1675,8 +1675,8 @@
     },
     {
       "rank": 76,
-      "previousRank": 75,
-      "rankChange": -1,
+      "previousRank": 76,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6443923265",
       "name": "GSE SMART IPTV PRO",
@@ -1697,8 +1697,8 @@
     },
     {
       "rank": 77,
-      "previousRank": 76,
-      "rankChange": -1,
+      "previousRank": 77,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "452990487",
       "name": "RushPlayer",
@@ -1719,8 +1719,8 @@
     },
     {
       "rank": 78,
-      "previousRank": 77,
-      "rankChange": -1,
+      "previousRank": 78,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6745711999",
       "name": "青签助手",
@@ -1741,8 +1741,8 @@
     },
     {
       "rank": 79,
-      "previousRank": 78,
-      "rankChange": -1,
+      "previousRank": 79,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "922188121",
       "name": "My PlayHome School",
@@ -1763,8 +1763,8 @@
     },
     {
       "rank": 80,
-      "previousRank": 79,
-      "rankChange": -1,
+      "previousRank": 80,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6444409103",
       "name": "Dice Pro",
@@ -1785,8 +1785,8 @@
     },
     {
       "rank": 81,
-      "previousRank": 80,
-      "rankChange": -1,
+      "previousRank": 81,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1367977894",
       "name": "Top Notch",
@@ -1807,8 +1807,8 @@
     },
     {
       "rank": 82,
-      "previousRank": 81,
-      "rankChange": -1,
+      "previousRank": 82,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1152147166",
       "name": "Animation Desk® Ultimate",
@@ -1829,8 +1829,8 @@
     },
     {
       "rank": 83,
-      "previousRank": 82,
-      "rankChange": -1,
+      "previousRank": 83,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "680795363",
       "name": "Shadowscapes Tarot",
@@ -1851,8 +1851,8 @@
     },
     {
       "rank": 84,
-      "previousRank": 83,
-      "rankChange": -1,
+      "previousRank": 84,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "328011357",
       "name": "Wa Kingyo - Goldfish Pond",
@@ -1873,8 +1873,8 @@
     },
     {
       "rank": 85,
-      "previousRank": 84,
-      "rankChange": -1,
+      "previousRank": 85,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1252405664",
       "name": "Deviant Moon Tarot",
@@ -1895,7 +1895,29 @@
     },
     {
       "rank": 86,
-      "previousRank": 85,
+      "previousRank": 14,
+      "rankChange": -72,
+      "isNew": false,
+      "appleId": "6845463976",
+      "name": "Put Out The Sun!",
+      "developer": "Pavel Nikolaevich Ivanchenko",
+      "developerUrl": "https://apps.apple.com/vn/developer/pavel-nikolaevich-ivanchenko/id6828791960?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/ed/25/f9ed25fb-5518-71dd-845a-d5d112d5a0b1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/vn/app/put-out-the-sun/id6845463976?uo=2",
+      "price": {
+        "amount": 99000,
+        "currency": "VND",
+        "formatted": "99.000đ"
+      },
+      "primaryCategory": {
+        "id": "6016",
+        "name": "Entertainment"
+      },
+      "releaseDate": "11 December 2026"
+    },
+    {
+      "rank": 87,
+      "previousRank": 86,
       "rankChange": -1,
       "isNew": false,
       "appleId": "6745145526",
@@ -1916,8 +1938,8 @@
       "releaseDate": "19 May 2025"
     },
     {
-      "rank": 87,
-      "previousRank": 86,
+      "rank": 88,
+      "previousRank": 87,
       "rankChange": -1,
       "isNew": false,
       "appleId": "335768291",
@@ -1938,8 +1960,8 @@
       "releaseDate": "22 October 2009"
     },
     {
-      "rank": 88,
-      "previousRank": 87,
+      "rank": 89,
+      "previousRank": 88,
       "rankChange": -1,
       "isNew": false,
       "appleId": "1620255013",
@@ -1960,8 +1982,8 @@
       "releaseDate": "18 October 2022"
     },
     {
-      "rank": 89,
-      "previousRank": 88,
+      "rank": 90,
+      "previousRank": 89,
       "rankChange": -1,
       "isNew": false,
       "appleId": "6738590491",
@@ -1982,8 +2004,8 @@
       "releaseDate": "10 January 2025"
     },
     {
-      "rank": 90,
-      "previousRank": 89,
+      "rank": 91,
+      "previousRank": 90,
       "rankChange": -1,
       "isNew": false,
       "appleId": "1095280287",
@@ -2004,9 +2026,9 @@
       "releaseDate": "20 April 2016"
     },
     {
-      "rank": 91,
-      "previousRank": 92,
-      "rankChange": 1,
+      "rank": 92,
+      "previousRank": 91,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6742526717",
       "name": "WatchTube Play",
@@ -2026,15 +2048,15 @@
       "releaseDate": "09 April 2025"
     },
     {
-      "rank": 92,
-      "previousRank": 90,
-      "rankChange": -2,
+      "rank": 93,
+      "previousRank": 92,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1578203914",
       "name": "Peggy Cat - A Virtual Pet",
       "developer": "Funsora LIMITED",
       "developerUrl": "https://apps.apple.com/vn/developer/funsora-limited/id1182878500?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/82/c6/0082c6f7-24b7-0148-52e0-5f5866944d16/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4b/58/c0/4b58c08f-6234-26d6-2fca-e74df740b46e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
       "storeUrl": "https://apps.apple.com/vn/app/peggy-cat-a-virtual-pet/id1578203914?uo=2",
       "price": {
         "amount": 59000,
@@ -2048,9 +2070,9 @@
       "releaseDate": "28 July 2021"
     },
     {
-      "rank": 93,
-      "previousRank": 91,
-      "rankChange": -2,
+      "rank": 94,
+      "previousRank": 93,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "464955893",
       "name": "Custom Alert Tones & Sounds",
@@ -2070,8 +2092,8 @@
       "releaseDate": "14 October 2011"
     },
     {
-      "rank": 94,
-      "previousRank": 93,
+      "rank": 95,
+      "previousRank": 94,
       "rankChange": -1,
       "isNew": false,
       "appleId": "301027080",
@@ -2092,9 +2114,9 @@
       "releaseDate": "06 January 2009"
     },
     {
-      "rank": 95,
+      "rank": 96,
       "previousRank": 95,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1078705809",
       "name": "I Dig It Remastered",
@@ -2114,9 +2136,9 @@
       "releaseDate": "15 March 2016"
     },
     {
-      "rank": 96,
+      "rank": 97,
       "previousRank": 96,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "395767185",
       "name": "Tesla Toy",
@@ -2136,31 +2158,9 @@
       "releaseDate": "07 October 2010"
     },
     {
-      "rank": 97,
-      "previousRank": 12,
-      "rankChange": -85,
-      "isNew": false,
-      "appleId": "6833418964",
-      "name": "Potato Please",
-      "developer": "HAIZA BIN HASHIM",
-      "developerUrl": "https://apps.apple.com/vn/developer/haiza-bin-hashim/id6829637564?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/39/05/60/39056007-fa69-c0b8-58c9-27b889379b88/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/vn/app/potato-please/id6833418964?uo=2",
-      "price": {
-        "amount": 149000,
-        "currency": "VND",
-        "formatted": "149.000đ"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "02 December 2026"
-    },
-    {
       "rank": 98,
-      "previousRank": 97,
-      "rankChange": -1,
+      "previousRank": 98,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1586897675",
       "name": "我的大学：当大学校长",
@@ -2181,47 +2181,25 @@
     },
     {
       "rank": 99,
-      "previousRank": 13,
-      "rankChange": -86,
-      "isNew": false,
-      "appleId": "6801110029",
-      "name": "Machine Party",
-      "developer": "Vitaliy Koop",
-      "developerUrl": "https://apps.apple.com/vn/developer/vitaliy-koop/id6801110031?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/a9/71/3ea97162-0566-ef1c-090d-bc71b5d653de/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/vn/app/machine-party/id6801110029?uo=2",
+      "previousRank": null,
+      "rankChange": null,
+      "isNew": true,
+      "appleId": "403391202",
+      "name": "Atomic Toy",
+      "developer": "PDJ Apps",
+      "developerUrl": "https://apps.apple.com/vn/developer/pdj-apps/id290231771?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/01/37/32/013732da-eccf-97ab-c19c-d64a6bc55e6f/AppIcon-1x_U007emarketing-85-220-5.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/vn/app/atomic-toy/id403391202?uo=2",
       "price": {
-        "amount": 99000,
+        "amount": 29000,
         "currency": "VND",
-        "formatted": "99.000đ"
+        "formatted": "29.000đ"
       },
       "primaryCategory": {
         "id": "6016",
         "name": "Entertainment"
       },
-      "releaseDate": "15 September 2026"
-    },
-    {
-      "rank": 100,
-      "previousRank": 94,
-      "rankChange": -6,
-      "isNew": false,
-      "appleId": "6757948828",
-      "name": "Feed and Grow: FISH 2026",
-      "developer": "磊 罗",
-      "developerUrl": "https://apps.apple.com/vn/developer/%E7%A3%8A-%E7%BD%97/id1608670712?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b8/b6/d4/b8b6d44e-ec0d-fa1d-6ce1-35f87b90ebd7/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/vn/app/feed-and-grow-fish-2026/id6757948828?uo=2",
-      "price": {
-        "amount": 99000,
-        "currency": "VND",
-        "formatted": "99.000đ"
-      },
-      "primaryCategory": {
-        "id": "6016",
-        "name": "Entertainment"
-      },
-      "releaseDate": "04 March 2026"
+      "releaseDate": "15 November 2010"
     }
   ]
 }
