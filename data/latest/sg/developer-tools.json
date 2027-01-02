@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "snapshotDate": "2027-01-01",
-  "collectedAt": "2027-01-01T07:59:14.508Z",
-  "sourceUpdatedAt": "2026-12-31T23:59:13-07:00",
+  "snapshotDate": "2027-01-02",
+  "collectedAt": "2027-01-02T07:39:10.825Z",
+  "sourceUpdatedAt": "2027-01-01T23:39:10-07:00",
   "source": "Apple iTunes RSS",
   "sourceUrl": "https://itunes.apple.com/sg/rss/toppaidapplications/limit=100/genre=6026/json",
   "chartType": "paid",
@@ -21,12 +21,34 @@
   "actualCount": 99,
   "status": "complete",
   "issues": [],
-  "previousSnapshotDate": "2026-12-29",
+  "previousSnapshotDate": "2027-01-01",
   "apps": [
     {
       "rank": 1,
-      "previousRank": 41,
-      "rankChange": 40,
+      "previousRank": 20,
+      "rankChange": 19,
+      "isNew": false,
+      "appleId": "6787238415",
+      "name": "Nextpad++",
+      "developer": "Andrey Letov",
+      "developerUrl": "https://apps.apple.com/sg/developer/andrey-letov/id6787238417?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/30/c3/7b30c351-20f7-f545-e166-5752998650af/npp-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/sg/app/nextpad/id6787238415?uo=2",
+      "price": {
+        "amount": 7.98,
+        "currency": "SGD",
+        "formatted": "S$ 7.98"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "Developer Tools"
+      },
+      "releaseDate": "11 November 2026"
+    },
+    {
+      "rank": 2,
+      "previousRank": 1,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6835051884",
       "name": "Web Inspector: HTTP Debug",
@@ -46,9 +68,9 @@
       "releaseDate": "10 December 2026"
     },
     {
-      "rank": 2,
-      "previousRank": 68,
-      "rankChange": 66,
+      "rank": 3,
+      "previousRank": 2,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6760011289",
       "name": "Attach - ssh & native tmux",
@@ -68,10 +90,10 @@
       "releaseDate": "25 March 2026"
     },
     {
-      "rank": 3,
-      "previousRank": null,
-      "rankChange": null,
-      "isNew": true,
+      "rank": 4,
+      "previousRank": 3,
+      "rankChange": -1,
+      "isNew": false,
       "appleId": "6446419487",
       "name": "Tanuki for GitLab",
       "developer": "Felix Schindler",
@@ -90,9 +112,9 @@
       "releaseDate": "22 March 2023"
     },
     {
-      "rank": 4,
-      "previousRank": 6,
-      "rankChange": 2,
+      "rank": 5,
+      "previousRank": 4,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1567601472",
       "name": "ESP32 BLE Terminal",
@@ -112,9 +134,9 @@
       "releaseDate": "01 June 2021"
     },
     {
-      "rank": 5,
-      "previousRank": 7,
-      "rankChange": 2,
+      "rank": 6,
+      "previousRank": 5,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1470146079",
       "name": "Smart NFC",
@@ -134,9 +156,9 @@
       "releaseDate": "19 September 2019"
     },
     {
-      "rank": 6,
-      "previousRank": 8,
-      "rankChange": 2,
+      "rank": 7,
+      "previousRank": 6,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1469009452",
       "name": "MQTT Terminal Pro",
@@ -156,9 +178,9 @@
       "releaseDate": "03 September 2019"
     },
     {
-      "rank": 7,
-      "previousRank": 10,
-      "rankChange": 3,
+      "rank": 8,
+      "previousRank": 7,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1252988123",
       "name": "RegEx Lab: Regular Expressions",
@@ -178,9 +200,9 @@
       "releaseDate": "26 July 2017"
     },
     {
-      "rank": 8,
-      "previousRank": 11,
-      "rankChange": 3,
+      "rank": 9,
+      "previousRank": 8,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "6758669847",
       "name": "Echo - SSH + Mosh Client",
@@ -200,9 +222,9 @@
       "releaseDate": "07 February 2026"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "previousRank": 9,
-      "rankChange": 0,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1260223542",
       "name": "SSH Tunnel: VPN & SOCKS5 proxy",
@@ -222,31 +244,9 @@
       "releaseDate": "24 July 2017"
     },
     {
-      "rank": 10,
-      "previousRank": 1,
-      "rankChange": -9,
-      "isNew": false,
-      "appleId": "6759411482",
-      "name": "Website to Markdown for Safari",
-      "developer": "Alfredo Grassau",
-      "developerUrl": "https://apps.apple.com/sg/developer/alfredo-grassau/id1564157928?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/54/18/d1/5418d15b-354c-f753-5723-24c49bb47b8e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/sg/app/website-to-markdown-for-safari/id6759411482?uo=2",
-      "price": {
-        "amount": 3.98,
-        "currency": "SGD",
-        "formatted": "S$ 3.98"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "Developer Tools"
-      },
-      "releaseDate": "23 February 2026"
-    },
-    {
       "rank": 11,
-      "previousRank": 12,
-      "rankChange": 1,
+      "previousRank": 11,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1512938504",
       "name": "Code App",
@@ -267,29 +267,7 @@
     },
     {
       "rank": 12,
-      "previousRank": 2,
-      "rankChange": -10,
-      "isNew": false,
-      "appleId": "6768802586",
-      "name": "Cookie Inspector for Safari",
-      "developer": "Alfredo Grassau",
-      "developerUrl": "https://apps.apple.com/sg/developer/alfredo-grassau/id1564157928?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/b9/1d/efb91d90-e884-e84b-29f1-f3d1c9077adf/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/sg/app/cookie-inspector-for-safari/id6768802586?uo=2",
-      "price": {
-        "amount": 3.98,
-        "currency": "SGD",
-        "formatted": "S$ 3.98"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "Developer Tools"
-      },
-      "releaseDate": "14 May 2026"
-    },
-    {
-      "rank": 13,
-      "previousRank": 14,
+      "previousRank": 13,
       "rankChange": 1,
       "isNew": false,
       "appleId": "1314212521",
@@ -310,9 +288,31 @@
       "releaseDate": "20 November 2017"
     },
     {
+      "rank": 13,
+      "previousRank": 10,
+      "rankChange": -3,
+      "isNew": false,
+      "appleId": "6759411482",
+      "name": "Website to Markdown for Safari",
+      "developer": "Alfredo Grassau",
+      "developerUrl": "https://apps.apple.com/sg/developer/alfredo-grassau/id1564157928?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/54/18/d1/5418d15b-354c-f753-5723-24c49bb47b8e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/sg/app/website-to-markdown-for-safari/id6759411482?uo=2",
+      "price": {
+        "amount": 3.98,
+        "currency": "SGD",
+        "formatted": "S$ 3.98"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "Developer Tools"
+      },
+      "releaseDate": "23 February 2026"
+    },
+    {
       "rank": 14,
-      "previousRank": 15,
-      "rankChange": 1,
+      "previousRank": 14,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1496093635",
       "name": "Lorem Ipsum Keyboard",
@@ -333,8 +333,30 @@
     },
     {
       "rank": 15,
-      "previousRank": 16,
-      "rankChange": 1,
+      "previousRank": 12,
+      "rankChange": -3,
+      "isNew": false,
+      "appleId": "6768802586",
+      "name": "Cookie Inspector for Safari",
+      "developer": "Alfredo Grassau",
+      "developerUrl": "https://apps.apple.com/sg/developer/alfredo-grassau/id1564157928?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/b9/1d/efb91d90-e884-e84b-29f1-f3d1c9077adf/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/sg/app/cookie-inspector-for-safari/id6768802586?uo=2",
+      "price": {
+        "amount": 3.98,
+        "currency": "SGD",
+        "formatted": "S$ 3.98"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "Developer Tools"
+      },
+      "releaseDate": "14 May 2026"
+    },
+    {
+      "rank": 16,
+      "previousRank": 15,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "475312085",
       "name": "SQLed - SQL Database Manager",
@@ -354,9 +376,9 @@
       "releaseDate": "15 November 2011"
     },
     {
-      "rank": 16,
-      "previousRank": 17,
-      "rankChange": 1,
+      "rank": 17,
+      "previousRank": 16,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "386737169",
       "name": "LadderTouch",
@@ -376,9 +398,9 @@
       "releaseDate": "30 October 2010"
     },
     {
-      "rank": 17,
-      "previousRank": 18,
-      "rankChange": 1,
+      "rank": 18,
+      "previousRank": 17,
+      "rankChange": -1,
       "isNew": false,
       "appleId": "1633950905",
       "name": "SMTPTester - Test smtp service",
@@ -398,75 +420,9 @@
       "releaseDate": "11 July 2022"
     },
     {
-      "rank": 18,
-      "previousRank": 3,
-      "rankChange": -15,
-      "isNew": false,
-      "appleId": "6850490300",
-      "name": "SSL Inspector: Cert Checker",
-      "developer": "Kim Siong Chua",
-      "developerUrl": "https://apps.apple.com/sg/developer/kim-siong-chua/id1847156315?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/29/34/942934dc-894e-fdd5-2652-b6c9499fdd29/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/sg/app/ssl-inspector-cert-checker/id6850490300?uo=2",
-      "price": {
-        "amount": 3.98,
-        "currency": "SGD",
-        "formatted": "S$ 3.98"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "Developer Tools"
-      },
-      "releaseDate": "26 December 2026"
-    },
-    {
       "rank": 19,
-      "previousRank": 4,
-      "rankChange": -15,
-      "isNew": false,
-      "appleId": "6832025387",
-      "name": "KRemote Mobile",
-      "developer": "Emircan Kavas",
-      "developerUrl": "https://apps.apple.com/sg/developer/emircan-kavas/id6832025389?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cb/24/2b/cb242b9f-6153-854e-3867-36f9f143bcce/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/sg/app/kremote-mobile/id6832025387?uo=2",
-      "price": {
-        "amount": 6.98,
-        "currency": "SGD",
-        "formatted": "S$ 6.98"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "Developer Tools"
-      },
-      "releaseDate": "09 November 2026"
-    },
-    {
-      "rank": 20,
-      "previousRank": 5,
-      "rankChange": -15,
-      "isNew": false,
-      "appleId": "6787238415",
-      "name": "Nextpad++",
-      "developer": "Andrey Letov",
-      "developerUrl": "https://apps.apple.com/sg/developer/andrey-letov/id6787238417?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/30/c3/7b30c351-20f7-f545-e166-5752998650af/npp-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/sg/app/nextpad/id6787238415?uo=2",
-      "price": {
-        "amount": 7.98,
-        "currency": "SGD",
-        "formatted": "S$ 7.98"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "Developer Tools"
-      },
-      "releaseDate": "11 November 2026"
-    },
-    {
-      "rank": 21,
-      "previousRank": 20,
-      "rankChange": -1,
+      "previousRank": 21,
+      "rankChange": 2,
       "isNew": false,
       "appleId": "1203594958",
       "name": "Inspect Browser",
@@ -486,31 +442,53 @@
       "releaseDate": "06 June 2017"
     },
     {
-      "rank": 22,
-      "previousRank": 13,
-      "rankChange": -9,
+      "rank": 20,
+      "previousRank": 18,
+      "rankChange": -2,
       "isNew": false,
-      "appleId": "6850257138",
-      "name": "Wifi Inspector: Network Tools",
+      "appleId": "6850490300",
+      "name": "SSL Inspector: Cert Checker",
       "developer": "Kim Siong Chua",
       "developerUrl": "https://apps.apple.com/sg/developer/kim-siong-chua/id1847156315?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/33/5d/b5335dc6-c961-6bd3-d579-ef22b0170bbf/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/sg/app/wifi-inspector-network-tools/id6850257138?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/29/34/942934dc-894e-fdd5-2652-b6c9499fdd29/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/sg/app/ssl-inspector-cert-checker/id6850490300?uo=2",
       "price": {
-        "amount": 0.98,
+        "amount": 3.98,
         "currency": "SGD",
-        "formatted": "S$ 0.98"
+        "formatted": "S$ 3.98"
       },
       "primaryCategory": {
         "id": "6026",
         "name": "Developer Tools"
       },
-      "releaseDate": "24 December 2026"
+      "releaseDate": "26 December 2026"
     },
     {
-      "rank": 23,
-      "previousRank": 21,
+      "rank": 21,
+      "previousRank": 19,
       "rankChange": -2,
+      "isNew": false,
+      "appleId": "6832025387",
+      "name": "KRemote Mobile",
+      "developer": "Emircan Kavas",
+      "developerUrl": "https://apps.apple.com/sg/developer/emircan-kavas/id6832025389?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cb/24/2b/cb242b9f-6153-854e-3867-36f9f143bcce/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/sg/app/kremote-mobile/id6832025387?uo=2",
+      "price": {
+        "amount": 6.98,
+        "currency": "SGD",
+        "formatted": "S$ 6.98"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "Developer Tools"
+      },
+      "releaseDate": "09 November 2026"
+    },
+    {
+      "rank": 22,
+      "previousRank": 23,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "932296259",
       "name": "websta$-learn html css and js",
@@ -530,9 +508,9 @@
       "releaseDate": "12 November 2014"
     },
     {
-      "rank": 24,
-      "previousRank": 22,
-      "rankChange": -2,
+      "rank": 23,
+      "previousRank": 24,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1558236648",
       "name": "Packet Sender - UDP/TCP/HTTP",
@@ -552,9 +530,9 @@
       "releaseDate": "20 March 2021"
     },
     {
-      "rank": 25,
-      "previousRank": 23,
-      "rankChange": -2,
+      "rank": 24,
+      "previousRank": 25,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1095213378",
       "name": "Continuous .NET C# and F# IDE",
@@ -574,9 +552,31 @@
       "releaseDate": "06 July 2016"
     },
     {
+      "rank": 25,
+      "previousRank": 22,
+      "rankChange": -3,
+      "isNew": false,
+      "appleId": "6850257138",
+      "name": "Wifi Inspector: Network Tools",
+      "developer": "Kim Siong Chua",
+      "developerUrl": "https://apps.apple.com/sg/developer/kim-siong-chua/id1847156315?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/33/5d/b5335dc6-c961-6bd3-d579-ef22b0170bbf/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/sg/app/wifi-inspector-network-tools/id6850257138?uo=2",
+      "price": {
+        "amount": 0.98,
+        "currency": "SGD",
+        "formatted": "S$ 0.98"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "Developer Tools"
+      },
+      "releaseDate": "24 December 2026"
+    },
+    {
       "rank": 26,
-      "previousRank": 24,
-      "rankChange": -2,
+      "previousRank": 26,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1237825358",
       "name": "MongoLime - manage databases",
@@ -597,8 +597,8 @@
     },
     {
       "rank": 27,
-      "previousRank": 26,
-      "rankChange": -1,
+      "previousRank": 27,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1582439659",
       "name": "Harbour - Docker Manager",
@@ -619,8 +619,8 @@
     },
     {
       "rank": 28,
-      "previousRank": 27,
-      "rankChange": -1,
+      "previousRank": 28,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1461666739",
       "name": "Kuber - Kubernetes Dashboard",
@@ -641,30 +641,8 @@
     },
     {
       "rank": 29,
-      "previousRank": 19,
-      "rankChange": -10,
-      "isNew": false,
-      "appleId": "6760799367",
-      "name": "TDInput",
-      "developer": "ari lintzeris",
-      "developerUrl": "https://apps.apple.com/sg/developer/ari-lintzeris/id1874497643?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/40/e4/7d/40e47df5-e66c-1f61-4909-0dceeaf83c9d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/sg/app/tdinput/id6760799367?uo=2",
-      "price": {
-        "amount": 0.98,
-        "currency": "SGD",
-        "formatted": "S$ 0.98"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "Developer Tools"
-      },
-      "releaseDate": "23 March 2026"
-    },
-    {
-      "rank": 30,
-      "previousRank": 28,
-      "rankChange": -2,
+      "previousRank": 30,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1611554653",
       "name": "Logger for Shortcuts",
@@ -684,9 +662,9 @@
       "releaseDate": "10 March 2022"
     },
     {
-      "rank": 31,
-      "previousRank": 29,
-      "rankChange": -2,
+      "rank": 30,
+      "previousRank": 31,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1315744137",
       "name": "Juno Connect: Jupyter Client",
@@ -706,9 +684,31 @@
       "releaseDate": "23 January 2018"
     },
     {
-      "rank": 32,
-      "previousRank": 30,
+      "rank": 31,
+      "previousRank": 29,
       "rankChange": -2,
+      "isNew": false,
+      "appleId": "6760799367",
+      "name": "TDInput",
+      "developer": "ari lintzeris",
+      "developerUrl": "https://apps.apple.com/sg/developer/ari-lintzeris/id1874497643?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/40/e4/7d/40e47df5-e66c-1f61-4909-0dceeaf83c9d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/sg/app/tdinput/id6760799367?uo=2",
+      "price": {
+        "amount": 0.98,
+        "currency": "SGD",
+        "formatted": "S$ 0.98"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "Developer Tools"
+      },
+      "releaseDate": "23 March 2026"
+    },
+    {
+      "rank": 32,
+      "previousRank": 32,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6446626905",
       "name": "Cookie Editor Safari Extension",
@@ -729,8 +729,8 @@
     },
     {
       "rank": 33,
-      "previousRank": 31,
-      "rankChange": -2,
+      "previousRank": 33,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6443893597",
       "name": "Simple Server: HTTP Server",
@@ -751,8 +751,8 @@
     },
     {
       "rank": 34,
-      "previousRank": 32,
-      "rankChange": -2,
+      "previousRank": 34,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6474695786",
       "name": "iPulse - Monitor Your Device",
@@ -773,8 +773,8 @@
     },
     {
       "rank": 35,
-      "previousRank": 33,
-      "rankChange": -2,
+      "previousRank": 35,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1511763524",
       "name": "RegEx+",
@@ -795,8 +795,8 @@
     },
     {
       "rank": 36,
-      "previousRank": 34,
-      "rankChange": -2,
+      "previousRank": 36,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "921385542",
       "name": "Source 3",
@@ -817,30 +817,8 @@
     },
     {
       "rank": 37,
-      "previousRank": 25,
-      "rankChange": -12,
-      "isNew": false,
-      "appleId": "6795102984",
-      "name": "One Access - Private Tunnel",
-      "developer": "Yiwei Gong",
-      "developerUrl": "https://apps.apple.com/sg/developer/yiwei-gong/id1150979483?uo=2",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/99/4e/f9994ea7-39bf-46d7-8761-a89a414f0629/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "storeUrl": "https://apps.apple.com/sg/app/one-access-private-tunnel/id6795102984?uo=2",
-      "price": {
-        "amount": 6.98,
-        "currency": "SGD",
-        "formatted": "S$ 6.98"
-      },
-      "primaryCategory": {
-        "id": "6026",
-        "name": "Developer Tools"
-      },
-      "releaseDate": "13 August 2026"
-    },
-    {
-      "rank": 38,
-      "previousRank": 36,
-      "rankChange": -2,
+      "previousRank": 38,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "6760114671",
       "name": "Internet Speed Limiter",
@@ -860,9 +838,9 @@
       "releaseDate": "14 March 2026"
     },
     {
-      "rank": 39,
-      "previousRank": 37,
-      "rankChange": -2,
+      "rank": 38,
+      "previousRank": 39,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1526052028",
       "name": "Zeitgeist",
@@ -882,9 +860,9 @@
       "releaseDate": "02 December 2020"
     },
     {
-      "rank": 40,
-      "previousRank": 38,
-      "rankChange": -2,
+      "rank": 39,
+      "previousRank": 40,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "1468880337",
       "name": "Hexer — Hex File Viewer",
@@ -904,9 +882,9 @@
       "releaseDate": "01 October 2019"
     },
     {
-      "rank": 41,
-      "previousRank": 39,
-      "rankChange": -2,
+      "rank": 40,
+      "previousRank": 41,
+      "rankChange": 1,
       "isNew": false,
       "appleId": "704834976",
       "name": "FTP On The Go PRO",
@@ -924,6 +902,28 @@
         "name": "Developer Tools"
       },
       "releaseDate": "25 September 2013"
+    },
+    {
+      "rank": 41,
+      "previousRank": 37,
+      "rankChange": -4,
+      "isNew": false,
+      "appleId": "6795102984",
+      "name": "One Access - Private Tunnel",
+      "developer": "Yiwei Gong",
+      "developerUrl": "https://apps.apple.com/sg/developer/yiwei-gong/id1150979483?uo=2",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/99/4e/f9994ea7-39bf-46d7-8761-a89a414f0629/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "storeUrl": "https://apps.apple.com/sg/app/one-access-private-tunnel/id6795102984?uo=2",
+      "price": {
+        "amount": 6.98,
+        "currency": "SGD",
+        "formatted": "S$ 6.98"
+      },
+      "primaryCategory": {
+        "id": "6026",
+        "name": "Developer Tools"
+      },
+      "releaseDate": "13 August 2026"
     },
     {
       "rank": 42,
@@ -1113,9 +1113,9 @@
       "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d9/65/0b/d9650b92-dfa1-09ea-d279-e8f582a9f059/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
       "storeUrl": "https://apps.apple.com/sg/app/view-source-premier/id1425213172?uo=2",
       "price": {
-        "amount": 9.98,
+        "amount": 0.98,
         "currency": "SGD",
-        "formatted": "S$ 9.98"
+        "formatted": "S$ 0.98"
       },
       "primaryCategory": {
         "id": "6026",
@@ -1499,8 +1499,8 @@
     },
     {
       "rank": 68,
-      "previousRank": 69,
-      "rankChange": 1,
+      "previousRank": 68,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6757679404",
       "name": "CUStats Go - AI Usage Tracker",
@@ -1521,8 +1521,8 @@
     },
     {
       "rank": 69,
-      "previousRank": 70,
-      "rankChange": 1,
+      "previousRank": 69,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6757485881",
       "name": "Assembly Lab: 8086 NASM IDE",
@@ -1543,8 +1543,8 @@
     },
     {
       "rank": 70,
-      "previousRank": 71,
-      "rankChange": 1,
+      "previousRank": 70,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6483049943",
       "name": "Sutāto - Retro Emulator",
@@ -1565,8 +1565,8 @@
     },
     {
       "rank": 71,
-      "previousRank": 72,
-      "rankChange": 1,
+      "previousRank": 71,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1662190389",
       "name": "BlueSim: Bluetooth Simulator",
@@ -1587,8 +1587,8 @@
     },
     {
       "rank": 72,
-      "previousRank": 73,
-      "rankChange": 1,
+      "previousRank": 72,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1638254225",
       "name": "Html Editor Plus",
@@ -1609,8 +1609,8 @@
     },
     {
       "rank": 73,
-      "previousRank": 74,
-      "rankChange": 1,
+      "previousRank": 73,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1609125369",
       "name": "IDFA",
@@ -1631,8 +1631,8 @@
     },
     {
       "rank": 74,
-      "previousRank": 75,
-      "rankChange": 1,
+      "previousRank": 74,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1608053878",
       "name": "UDevice - Dev Assistant",
@@ -1653,8 +1653,8 @@
     },
     {
       "rank": 75,
-      "previousRank": 76,
-      "rankChange": 1,
+      "previousRank": 75,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1534485108",
       "name": "Nan - Packet Capture",
@@ -1675,8 +1675,8 @@
     },
     {
       "rank": 76,
-      "previousRank": 77,
-      "rankChange": 1,
+      "previousRank": 76,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1515506950",
       "name": "Code - Compile & Run Program",
@@ -1697,8 +1697,8 @@
     },
     {
       "rank": 77,
-      "previousRank": 78,
-      "rankChange": 1,
+      "previousRank": 77,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1511127976",
       "name": "RevenueCat Sales: RCReporting",
@@ -1719,8 +1719,8 @@
     },
     {
       "rank": 78,
-      "previousRank": 79,
-      "rankChange": 1,
+      "previousRank": 78,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1506388148",
       "name": "Neural Object Detector",
@@ -1741,8 +1741,8 @@
     },
     {
       "rank": 79,
-      "previousRank": 80,
-      "rankChange": 1,
+      "previousRank": 79,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1505337953",
       "name": "WSS WebSocket Client",
@@ -1763,8 +1763,8 @@
     },
     {
       "rank": 80,
-      "previousRank": 81,
-      "rankChange": 1,
+      "previousRank": 80,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1474606532",
       "name": "Haptics - Test Haptic Feedback",
@@ -1785,8 +1785,8 @@
     },
     {
       "rank": 81,
-      "previousRank": 82,
-      "rankChange": 1,
+      "previousRank": 81,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1445874104",
       "name": "BLE Spy",
@@ -1807,8 +1807,8 @@
     },
     {
       "rank": 82,
-      "previousRank": 83,
-      "rankChange": 1,
+      "previousRank": 82,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1288339266",
       "name": "Pixel Resizer: Custom Metadata",
@@ -1829,8 +1829,8 @@
     },
     {
       "rank": 83,
-      "previousRank": 84,
-      "rankChange": 1,
+      "previousRank": 83,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "1245341806",
       "name": "My Lisp",
@@ -1851,8 +1851,8 @@
     },
     {
       "rank": 84,
-      "previousRank": 35,
-      "rankChange": -49,
+      "previousRank": 84,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6847585457",
       "name": "Pretty Print: Dev Formatter",
@@ -1917,8 +1917,8 @@
     },
     {
       "rank": 87,
-      "previousRank": 40,
-      "rankChange": -47,
+      "previousRank": 87,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6805699104",
       "name": "HAPI: vibe coding anywhere",
@@ -1939,8 +1939,8 @@
     },
     {
       "rank": 88,
-      "previousRank": 87,
-      "rankChange": -1,
+      "previousRank": 88,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6789029918",
       "name": "iRTSP",
@@ -1961,8 +1961,8 @@
     },
     {
       "rank": 89,
-      "previousRank": 88,
-      "rankChange": -1,
+      "previousRank": 89,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6787046968",
       "name": "Portable Komari",
@@ -1983,8 +1983,8 @@
     },
     {
       "rank": 90,
-      "previousRank": 89,
-      "rankChange": -1,
+      "previousRank": 90,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6784713824",
       "name": "GitKittie Folder",
@@ -2005,8 +2005,8 @@
     },
     {
       "rank": 91,
-      "previousRank": 90,
-      "rankChange": -1,
+      "previousRank": 91,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6775427037",
       "name": "Terminal Champion SSH Mobile",
@@ -2027,8 +2027,8 @@
     },
     {
       "rank": 92,
-      "previousRank": 91,
-      "rankChange": -1,
+      "previousRank": 92,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6774837597",
       "name": "gterm: Ghostty SSH",
@@ -2049,8 +2049,8 @@
     },
     {
       "rank": 93,
-      "previousRank": 92,
-      "rankChange": -1,
+      "previousRank": 93,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6772983977",
       "name": "Node.JS学习大全 - 入门教程nodejs编译器",
@@ -2071,8 +2071,8 @@
     },
     {
       "rank": 94,
-      "previousRank": 93,
-      "rankChange": -1,
+      "previousRank": 94,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6770150116",
       "name": "DroidShell",
@@ -2093,8 +2093,8 @@
     },
     {
       "rank": 95,
-      "previousRank": 94,
-      "rankChange": -1,
+      "previousRank": 95,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6762072070",
       "name": "Termux Suite",
@@ -2115,8 +2115,8 @@
     },
     {
       "rank": 96,
-      "previousRank": 95,
-      "rankChange": -1,
+      "previousRank": 96,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6762069031",
       "name": "Kali Strike",
@@ -2137,8 +2137,8 @@
     },
     {
       "rank": 97,
-      "previousRank": 96,
-      "rankChange": -1,
+      "previousRank": 97,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6761602982",
       "name": "Voyager Shell",
@@ -2159,8 +2159,8 @@
     },
     {
       "rank": 98,
-      "previousRank": 97,
-      "rankChange": -1,
+      "previousRank": 98,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6760520816",
       "name": "Low-earth Orbit (LEO)",
@@ -2181,8 +2181,8 @@
     },
     {
       "rank": 99,
-      "previousRank": 98,
-      "rankChange": -1,
+      "previousRank": 99,
+      "rankChange": 0,
       "isNew": false,
       "appleId": "6759969606",
       "name": "PocketHog: All Your Projects",
